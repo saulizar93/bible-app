@@ -91,6 +91,17 @@ const ALIAS = {
   mt: 'MAT', mat: 'MAT', mk: 'MRK', mr: 'MRK', lk: 'LUK', jn: 'JHN', jhn: 'JHN',
   rom: 'ROM', ro: 'ROM', apoc: 'REV', ap: 'REV', rev: 'REV', sal: 'PSA', ps: 'PSA',
   gn: 'GEN', ex: 'EXO', dt: 'DEU', is: 'ISA', jer: 'JER', hch: 'ACT', ac: 'ACT',
+  // Common English / Spanish abbreviations (Lc = Lucas, Mc = Marcos, Stg = Santiago, ...)
+  lc: 'LUK', lu: 'LUK', mc: 'MRK', jua: 'JHN', lv: 'LEV', nm: 'NUM', nu: 'NUM',
+  jue: 'JDG', jdg: 'JDG', rt: 'RUT', '1s': '1SA', '2s': '2SA', '1sm': '1SA', '2sm': '2SA',
+  '1r': '1KI', '2r': '2KI', '1re': '1KI', '2re': '2KI', '1k': '1KI', '2k': '2KI',
+  '1cr': '1CH', '2cr': '2CH', esd: 'EZR', jb: 'JOB', pr: 'PRO', ec: 'ECC', ecl: 'ECC',
+  cnt: 'SNG', ct: 'SNG', sng: 'SNG', jr: 'JER', lm: 'LAM', ez: 'EZK', eze: 'EZK', ezk: 'EZK',
+  dn: 'DAN', os: 'HOS', jl: 'JOL', am: 'AMO', abd: 'OBA', ob: 'OBA', mi: 'MIC', miq: 'MIC',
+  sof: 'ZEP', zep: 'ZEP', zac: 'ZEC', zec: 'ZEC', rm: 'ROM', ga: 'GAL', ef: 'EPH',
+  fil: 'PHP', flp: 'PHP', php: 'PHP', flm: 'PHM', phm: 'PHM', he: 'HEB', heb: 'HEB',
+  stg: 'JAS', sant: 'JAS', san: 'JAS', jas: 'JAS', '1ts': '1TH', '2ts': '2TH',
+  '1p': '1PE', '2p': '2PE', jds: 'JUD',
 };
 
 /**
@@ -134,9 +145,12 @@ export function suggest(input, lang = 'en', limit = 6) {
   const m = raw.match(/^(.*?)[\s.]*(\d+)?(?::(\d+))?$/) || [];
   const key = strip(m[1] || '');
   if (!key) return [];
-  return BOOKS.filter(
-    b => strip(b.en).startsWith(key) || strip(b.es).startsWith(key) || strip(b.id) === key
-  )
+  // An abbreviation like "Lc" goes first, then name-prefix matches
+  const alias = ALIAS[key] ? BOOKS.filter(b => b.id === ALIAS[key]) : [];
+  const hits = BOOKS.filter(
+    b => b.id !== ALIAS[key] && (strip(b.en).startsWith(key) || strip(b.es).startsWith(key) || strip(b.id) === key)
+  );
+  return [...alias, ...hits]
     .slice(0, limit)
     .map(b => ({ ...b, label: lang === 'es' ? b.es : b.en, chapter: +m[2] || 1, verse: m[3] ? +m[3] : null }));
 }
