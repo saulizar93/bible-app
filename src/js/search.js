@@ -6,6 +6,12 @@ const BOOKS_WITH_NOTES = new Set(NOTES_BOOKS); // see data.js
 
 const stripAccents = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 
+// Curly/typographic quotes and apostrophes typed or pasted differently from the
+// text (Men's vs Men\u2019s) still match: fold them all to ' and " (one char for one,
+// so match positions stay the same in the original text).
+const foldQuotes = (s) =>
+  s.replace(/[\u2018\u2019\u201A\u201B\u02BC\u00B4\u0060\u2032]/g, "'").replace(/[\u201C\u201D\u201E\u201F\u2033\u00AB\u00BB]/g, '"');
+
 function makeAccentPattern(str) {
   const map = {
     a: "[aáàäâã]",
@@ -15,6 +21,8 @@ function makeAccentPattern(str) {
     u: "[uúùüû]",
     n: "[nñ]",
     c: "[cç]",
+    "'": "['\u2018\u2019\u201A\u201B\u02BC\u00B4\u0060\u2032]",
+    '"': '["\u201C\u201D\u201E\u201F\u2033\u00AB\u00BB]',
   };
   return str
     .split("")
@@ -28,16 +36,16 @@ function makeAccentPattern(str) {
 
 export function textMatches(text, query) {
   if (!text || !query) return false;
-  const lowerText = text.toLowerCase();
-  const lowerQuery = query.toLowerCase();
+  const lowerText = foldQuotes(text.toLowerCase());
+  const lowerQuery = foldQuotes(query.toLowerCase());
   if (lowerText.includes(lowerQuery)) return true;
   return stripAccents(lowerText).includes(stripAccents(lowerQuery));
 }
 
 export function createSnippet(text, query, maxLen = 160) {
   if (!text || !query) return text || "";
-  const lowerText = text.toLowerCase();
-  const lowerQuery = query.toLowerCase();
+  const lowerText = foldQuotes(text.toLowerCase());
+  const lowerQuery = foldQuotes(query.toLowerCase());
   let idx = lowerText.indexOf(lowerQuery);
 
   if (idx === -1) {
