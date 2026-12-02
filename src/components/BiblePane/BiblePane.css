@@ -90,14 +90,14 @@
   padding-bottom: max(1rem, calc(40vh - 4em));
 }
 
-/* Translator notes: † after the word (or the verse when Strong's is off) toggles the note */
+/* Translator notes: * after the word (or the verse when Strong's is off) toggles the note */
 .tn-mark {
   margin: 0 0 0 1px;
   padding: 0 2px;
   border: none;
   background: none;
   color: #c9a227;
-  font: 700 0.75em/1 ui-sans-serif, system-ui, sans-serif;
+  font: 700 0.9em/1 ui-sans-serif, system-ui, sans-serif;
   vertical-align: super;
   cursor: pointer;
 }

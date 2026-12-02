@@ -209,7 +209,7 @@ Its goal is to be **modern, understandable and full of translation notes**, so t
 
 - **The name of God is written YHWH** instead of "Jehová": "YHWH es mi pastor; nada me faltará" (Psalm 23:1).
 - **Archaic words and constructions are updated** into everyday Spanish, and the text is retouched where the 1909 wording no longer says clearly what the Greek says: "Libro de la generación de **Jesús el Mesías**, hijo de David" (Matthew 1:1).
-- **Translator's notes** (marked †) explain words and idioms of the original — what _mammon_ means, why "adding a cubit to one's stature" is a Hebrew way of speaking about the length of life, how much a denarius was worth — and where the Greek texts differ.
+- **Translator's notes** (marked with an asterisk) explain words and idioms of the original — what _mammon_ means, why "adding a cubit to one's stature" is a Hebrew way of speaking about the length of life, how much a denarius was worth — and where the Greek texts differ.
 - **TR, MT and CT.** The base is the Textus Receptus (TR), like the 1909, but the notes point out where the Majority Text (MT) and the Critical Text (CT) read differently, for example: "The Critical Text (CT) omits 'without a cause' (_eikē_, G1500)… The Textus Receptus (TR) and the Majority Text (MT) include it" (Matthew 5:22).
 
 Its words carry Strong's numbers, so the RVO works with the lexicon and the Hebrew and Greek interlinear like the other Bibles in the app.

@@ -115,7 +115,7 @@ export default function BiblePane({
     const tokens = tokensByVerse?.[i];
     const notes = (allTokens?.[i] || []).filter((t) => t.n).map((t) => t.n);
     // icon: Strong's off -> one speech-bubble button at the end of the verse
-    // (a bigger target); Strong's on -> a † after each word with a note.
+    // (a bigger target); Strong's on -> a * after each word with a note.
     const mark = (key, icon = false) => (
       <button
         key={key}
@@ -139,7 +139,7 @@ export default function BiblePane({
             />
           </svg>
         ) : (
-          "†"
+          "*"
         )}
       </button>
     );
@@ -179,7 +179,7 @@ export default function BiblePane({
         </span>
         {tokens
           ? renderTokens(tokens, onWordClick, mark, italics)
-          : (italics && renderItalics(allTokens?.[i], text)) || text}
+          : renderPlain(allTokens?.[i], text, italics, openNotes.has(i + 1) ? mark : null) || text}
         {!tokens && notes.length > 0 && mark("tn-end", true)}
         {greekChapter && greekVerses.has(i + 1) && (
           <Interlinear
@@ -224,20 +224,23 @@ export default function BiblePane({
  *  Tagged words get a `.sw` span (clickable/underlined only while Strong's
  *  mode is on, via the .strongs-on CSS toggle — see app.css). */
 /** Strong's off: the verse as plain text, with the translators' supplied words in
- *  italics. Returns null (show the plain text) if the tokens don't spell the verse. */
-function renderItalics(tokens, text) {
-  if (!tokens?.some((t) => t.it)) return null;
+ *  italics (if `italics`) and, while the verse's note is open (`mark` given), a *
+ *  after each word the note is about. Returns null (show the plain text) if there
+ *  is nothing to mark up or the tokens don't spell the verse. */
+function renderPlain(tokens, text, italics, mark) {
+  const it = italics && tokens?.some((t) => t.it);
+  const marks = mark && tokens?.some((t) => t.n);
+  if (!it && !marks) return null;
   const joined = tokens.map((t, i) => (i === 0 || t.j ? "" : " ") + t.t).join("");
   if (joined !== text) return null;
   return tokens.map((t, i) => {
     const sp = i === 0 || t.j ? "" : " ";
-    return t.it ? (
+    return (
       <span key={i}>
         {sp}
-        <em className="supplied">{t.t}</em>
+        {it && t.it ? <em className="supplied">{t.t}</em> : t.t}
+        {marks && t.n && mark(`tn${i}`)}
       </span>
-    ) : (
-      sp + t.t
     );
   });
 }
@@ -263,7 +266,7 @@ function renderTokens(tokens, onWordClick, mark, italics) {
         {tok.t}
       </span>
     );
-    // `n` = translator note on this word: a † right after it opens the note
+    // `n` = translator note on this word: a * right after it opens the note
     const out = tok.n ? [word, mark(`tn${i}`)] : [word];
     // `j` = no space in the source before this token (a tag boundary inside a word)
     return i === 0 || tok.j ? out : [<span key={`sp${i}`}> </span>, ...out];

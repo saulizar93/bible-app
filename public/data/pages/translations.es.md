@@ -209,7 +209,7 @@ Su meta es ser **moderna, comprensible y llena de notas de traducción**, para q
 
 - **El nombre de Dios se escribe YHWH** en lugar de «Jehová»: «YHWH es mi pastor; nada me faltará» (Salmo 23:1).
 - **Se actualizan palabras y construcciones arcaicas** al español de hoy, y se retoca el texto donde la redacción de 1909 ya no dice con claridad lo que dice el griego: «Libro de la generación de **Jesús el Mesías**, hijo de David» (Mateo 1:1).
-- **Notas del traductor** (marcadas con †) explican palabras y modismos del original —qué significa _mamón_, por qué «añadir un codo a la estatura» es una forma hebrea de hablar de la duración de la vida, cuánto valía un denario— y dónde difieren los textos griegos.
+- **Notas del traductor** (marcadas con un asterisco) explican palabras y modismos del original —qué significa _mamón_, por qué «añadir un codo a la estatura» es una forma hebrea de hablar de la duración de la vida, cuánto valía un denario— y dónde difieren los textos griegos.
 - **TR, MT y CT.** La base es el Texto Recibido (TR), como la de 1909, pero las notas señalan dónde leen distinto el Texto Mayoritario (MT) y el Texto Crítico (CT), por ejemplo: «El texto crítico (CT) omite "sin razón" (_eikē_, G1500)… El Texto Recibido (TR) y el Texto Mayoritario (MT) lo incluyen» (Mateo 5:22).
 
 Sus palabras llevan números Strong, así que la RVO funciona con el léxico y con el interlineal hebreo y griego como las demás Biblias de la app.
