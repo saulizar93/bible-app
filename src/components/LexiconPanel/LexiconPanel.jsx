@@ -21,6 +21,7 @@ import { normalizeStrong } from "../../js/strongsCode.js";
 import { renderingOf } from "../../js/renderings.js";
 import "../StrongsPanel/StrongsPanel.css"; // same panel frame as the Strong's panel
 import "./LexiconPanel.css";
+import AlphabetChart, { AlphabetButton } from "../AlphabetChart/AlphabetChart.jsx";
 
 const CHUNK = 30;
 const MAX_RESULTS = 100;
@@ -667,6 +668,7 @@ function WordPage({
     };
   }, [filtered, count, source, code, word]);
 
+  const [abcOpen, setAbcOpen] = useState(false); // alphabet chart
   const def = entry && (lang === "es" ? entry["def-es"] : entry["def-en"]);
   const left = filtered ? Math.max(0, filtered.length - count) : 0;
 
@@ -676,13 +678,17 @@ function WordPage({
         ‹ {t.back}
       </button>
 
-      <p
-        className={isHeb ? "lexicon-orig hebrew" : "lexicon-orig"}
-        lang={isHeb ? "hbo" : "grc"}
-        dir={isHeb ? "rtl" : undefined}
-      >
-        {entry?.gr || " "}
-      </p>
+      <div className="lexicon-orig-row">
+        <p
+          className={isHeb ? "lexicon-orig hebrew" : "lexicon-orig"}
+          lang={isHeb ? "hbo" : "grc"}
+          dir={isHeb ? "rtl" : undefined}
+        >
+          {entry?.gr || " "}
+        </p>
+        <AlphabetButton hebrew={isHeb} open={abcOpen} lang={lang} onClick={() => setAbcOpen((v) => !v)} />
+      </div>
+      {abcOpen && <AlphabetChart hebrew={isHeb} lang={lang} onClose={() => setAbcOpen(false)} />}
       {entry?.tr && <p className="lexicon-tr">{entry.tr}</p>}
       <p className="lexicon-code dim">
         {code} · {isHeb ? t.hebrew : t.greek}

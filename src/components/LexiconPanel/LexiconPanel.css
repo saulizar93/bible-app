@@ -156,6 +156,11 @@
   margin: 4px 0 0;
   font: 34px/1.25 "SBL Greek", "Gentium Plus", "Times New Roman", serif;
 }
+.lexicon-orig-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
 .lexicon-orig.hebrew {
   font-family: "SBL Hebrew", "Ezra SIL", "Times New Roman", serif;
 }

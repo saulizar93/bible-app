@@ -1,4 +1,5 @@
 import { useState, useEffect, useMemo, useTransition, useRef } from "react";
+import AlphabetChart, { AlphabetButton } from "../AlphabetChart/AlphabetChart.jsx";
 import BookFilterChart from "../BookFilterChart/BookFilterChart.jsx";
 import { byNum } from "../../js/books.js";
 import {
@@ -56,6 +57,7 @@ export default function StrongsPanel({
   onJump,
 }) {
   const [entry, setEntry] = useState(undefined);
+  const [abcOpen, setAbcOpen] = useState(false); // alphabet chart
 
   // Occurrences UI toggle state
   const [showOccurrences, setShowOccurrences] = useState(false);
@@ -281,7 +283,9 @@ export default function StrongsPanel({
             {entry.gr}
           </span>
         )}
+        <AlphabetButton hebrew={code.startsWith("H")} open={abcOpen} lang={lang} onClick={() => setAbcOpen((v) => !v)} />
       </div>
+      {abcOpen && <AlphabetChart hebrew={code.startsWith("H")} lang={lang} onClose={() => setAbcOpen(false)} />}
 
       {entry?.tr && (
         <p className="dim strongs-translit">

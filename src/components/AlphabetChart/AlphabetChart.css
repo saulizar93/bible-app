@@ -1,0 +1,126 @@
+/* Greek / Hebrew alphabet reference (Strong's and lexicon panels) */
+.abc-btn {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 1.5px solid var(--dim);
+  border-radius: 50%;
+  background: none;
+  color: var(--dim);
+  font: 17px/1 "SBL Greek", "SBL Hebrew", "Gentium Plus", "Times New Roman", serif;
+  cursor: pointer;
+  align-self: center;
+}
+.abc-btn span {
+  margin-top: -2px;
+}
+.abc-btn:hover,
+.abc-btn.on {
+  border-color: var(--fg);
+  background: var(--fg);
+  color: var(--bg);
+}
+.abc {
+  margin: 8px 0 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--hit) 30%, transparent);
+  font: 13px/1.4 ui-sans-serif, system-ui, sans-serif;
+  text-align: left;
+}
+.abc-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.abc-title,
+.abc-sub {
+  margin: 0 0 8px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+.abc-sub {
+  margin-top: 12px;
+}
+.abc-close {
+  margin: -6px -6px 0 0;
+  padding: 2px 8px;
+  border: none;
+  background: none;
+  color: var(--dim);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+.abc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(118px, 1fr));
+  gap: 6px;
+}
+.abc-cell {
+  display: flex;
+  flex-direction: column;
+  padding: 6px 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+}
+.abc-letter {
+  font: 26px/1.2 "SBL Greek", "Gentium Plus", "Times New Roman", serif;
+  color: var(--fg);
+}
+.abc-letter.hebrew,
+.abc-notes .hebrew {
+  font-family: "SBL Hebrew", "Ezra SIL", "Taamey Frank CLM", "Times New Roman", serif;
+}
+.abc-letter.hebrew {
+  font-size: 30px;
+  text-align: right;
+}
+.abc-final {
+  color: var(--dim);
+  font-size: 0.8em;
+}
+.abc-name {
+  font-weight: 700;
+  color: var(--fg);
+}
+.abc-name [lang="grc"] {
+  font: 400 14px "SBL Greek", "Gentium Plus", "Times New Roman", serif;
+  color: var(--dim);
+}
+.abc-tr {
+  font-style: italic;
+  color: var(--fg);
+}
+.abc-sound {
+  font-size: 12px;
+  color: var(--dim);
+}
+.abc-vowels {
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+}
+.abc-notes {
+  margin: 12px 0 0;
+}
+.abc-notes > div {
+  display: grid;
+  grid-template-columns: minmax(64px, auto) 1fr;
+  gap: 10px;
+  padding: 4px 0;
+  border-top: 1px solid var(--line);
+}
+.abc-notes dt {
+  font: 17px/1.3 "SBL Greek", "Gentium Plus", "Times New Roman", serif;
+  white-space: nowrap;
+}
+.abc-notes dd {
+  margin: 0;
+}
