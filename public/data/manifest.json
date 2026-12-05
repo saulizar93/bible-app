@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-05",
  "packs": {
   "bible:bsb": {
    "v": 1,
@@ -46,8 +46,8 @@
    "sig": "2e8aefa115aa"
   },
   "bible:rvg-strong": {
-   "v": 4,
-   "sig": "6bcc61ae8073"
+   "v": 5,
+   "sig": "64cb9830d4a4"
   },
   "bible:rvo-strong": {
    "v": 4,
@@ -86,8 +86,8 @@
    "sig": "0832b355032c"
   },
   "concord:rvg-strong": {
-   "v": 5,
-   "sig": "4cc296793a9a"
+   "v": 6,
+   "sig": "ffed91cc3a59"
   },
   "concord:rvo-strong": {
    "v": 3,
@@ -98,8 +98,8 @@
    "sig": "1f639a339247"
   },
   "lexicon": {
-   "v": 14,
-   "sig": "be31314466ad"
+   "v": 16,
+   "sig": "55765d5b381c"
   },
   "notes:en": {
    "v": 1,
@@ -844,7 +844,7 @@
   "bibles/rvg-strong/38.json": "c8f8cbed42",
   "bibles/rvg-strong/39.json": "f6828d98d2",
   "bibles/rvg-strong/4.json": "75e2313c58",
-  "bibles/rvg-strong/40.json": "cf9f0acbf5",
+  "bibles/rvg-strong/40.json": "00ddf36fb0",
   "bibles/rvg-strong/41.json": "1cbdff7c2a",
   "bibles/rvg-strong/42.json": "ce8c26edee",
   "bibles/rvg-strong/43.json": "0658e31c81",
@@ -1199,7 +1199,7 @@
   "strongs/greek/1.json": "643a4a8686",
   "strongs/greek/1001.json": "3c63a2e144",
   "strongs/greek/1501.json": "9bfb6c0aa3",
-  "strongs/greek/2001.json": "5c3c1b0e17",
+  "strongs/greek/2001.json": "8664544c69",
   "strongs/greek/2501.json": "a64438fe80",
   "strongs/greek/3001.json": "aad4d5c800",
   "strongs/greek/3501.json": "d8777a7538",
@@ -1227,7 +1227,7 @@
   "strongs/hebrew/8001.json": "5529d8f788",
   "strongs/hebrew/8501.json": "a8063f1fe9",
   "strongs/index.json": "63aed6214b",
-  "strongs/kjtr/40.json": "a0bdc2841c",
+  "strongs/kjtr/40.json": "6eb2ee149d",
   "strongs/kjtr/41.json": "dab1fdbf67",
   "strongs/kjtr/42.json": "42defb9b40",
   "strongs/kjtr/43.json": "7fd4b6b5c6",
@@ -1254,7 +1254,7 @@
   "strongs/kjtr/64.json": "b7081086a9",
   "strongs/kjtr/65.json": "f40a0aded2",
   "strongs/kjtr/66.json": "b6e6ba30ae",
-  "strongs/kjtr/forms.json": "0118c6b2a1",
+  "strongs/kjtr/forms.json": "2007c0d3cf",
   "strongs/lxx/1.json": "3e084db8a6",
   "strongs/lxx/10.json": "4c0bf06fa4",
   "strongs/lxx/11.json": "4bd476c052",
@@ -1483,7 +1483,7 @@
   "concord/rvg-strong/greek/1001.json": "9e68e1bae3",
   "concord/rvg-strong/greek/11501.json": "4f8f7a8113",
   "concord/rvg-strong/greek/1501.json": "7540cdf591",
-  "concord/rvg-strong/greek/2001.json": "7320e71ea8",
+  "concord/rvg-strong/greek/2001.json": "318e214eea",
   "concord/rvg-strong/greek/2501.json": "ab13160d03",
   "concord/rvg-strong/greek/3001.json": "e6e20875b9",
   "concord/rvg-strong/greek/3501.json": "3294bfd268",
@@ -1492,7 +1492,7 @@
   "concord/rvg-strong/greek/5001.json": "ecc3a1e83c",
   "concord/rvg-strong/greek/501.json": "cec56838c1",
   "concord/rvg-strong/greek/5501.json": "2d6fc53220",
-  "concord/rvg-strong/greek/renderings.json": "13cb1ce361",
+  "concord/rvg-strong/greek/renderings.json": "4607b3d0d9",
   "concord/rvg-strong/hebrew/1.json": "81906da436",
   "concord/rvg-strong/hebrew/1001.json": "f752d2c385",
   "concord/rvg-strong/hebrew/1501.json": "ceeb61dd33",

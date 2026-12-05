@@ -133,6 +133,13 @@ let viaKjv = 0;
 let viaLemma = 0;
 let none = 0;
 let mismatch = 0;
+// Words the KJTR source tags wrongly: "BBCCCVVV word" -> [Strong's, morphology, lemma]
+const FIXES = {
+  // Mt 11:16 τοῖς ἑταίροις αὐτῶν "their fellows": ἑταῖρος (G2083), not ἕτερος (the
+  // critical text's reading ἑτέροις); the KJV module tags it G2083 too.
+  "40011016 ἑταίροις": ["G2083", "N-DPM", "ἑταῖρος"],
+};
+
 for (const line of lines) {
   if (!line.trim()) continue;
   const f = line.split("\t");
@@ -164,12 +171,15 @@ for (const line of lines) {
       viaLemma++;
     } else none++;
   } else if (foldGreek(lexLemma.get(code)) !== foldGreek(lemma)) mismatch++;
-  const morph = robinson(f[cRole], f[cMorph] || ".......", lemma);
+  let morph = robinson(f[cRole], f[cMorph] || ".......", lemma);
+  let lem = lemma;
+  const fix = FIXES[`${ref.slice(0, 8)} ${word}`];
+  if (fix) [code, morph, lem] = fix;
   if (!books.has(b)) books.set(b, {});
   const chs = books.get(b);
   (chs[c] ||= []);
   while (chs[c].length < v) chs[c].push([]);
-  const w = [word, code, morph, lemma];
+  const w = [word, code, morph, lem];
   if (split) w.split = true;
   chs[c][v - 1].push(w);
   words++;
