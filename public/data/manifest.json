@@ -98,8 +98,8 @@
    "sig": "1f639a339247"
   },
   "lexicon": {
-   "v": 16,
-   "sig": "55765d5b381c"
+   "v": 17,
+   "sig": "794a8bf7938a"
   },
   "notes:en": {
    "v": 1,
@@ -1211,19 +1211,19 @@
   "strongs/hebrew/1.json": "2a82e969f9",
   "strongs/hebrew/1001.json": "ef0fbe4326",
   "strongs/hebrew/1501.json": "16a0308317",
-  "strongs/hebrew/2001.json": "0736db68d6",
-  "strongs/hebrew/2501.json": "a542eb0a34",
+  "strongs/hebrew/2001.json": "c36a95a04b",
+  "strongs/hebrew/2501.json": "fb6728eabf",
   "strongs/hebrew/3001.json": "e3b959c6db",
   "strongs/hebrew/3501.json": "a07beb18f5",
-  "strongs/hebrew/4001.json": "1d5a05ee9b",
+  "strongs/hebrew/4001.json": "6fc6eec17e",
   "strongs/hebrew/4501.json": "77b93e8997",
-  "strongs/hebrew/5001.json": "64ffebf052",
+  "strongs/hebrew/5001.json": "be78b6007f",
   "strongs/hebrew/501.json": "54bd767690",
   "strongs/hebrew/5501.json": "c4f0ebdf61",
   "strongs/hebrew/6001.json": "5c45212730",
-  "strongs/hebrew/6501.json": "0516be695f",
+  "strongs/hebrew/6501.json": "a35aa7e01e",
   "strongs/hebrew/7001.json": "15207d038a",
-  "strongs/hebrew/7501.json": "94428e3154",
+  "strongs/hebrew/7501.json": "8d310f4589",
   "strongs/hebrew/8001.json": "5529d8f788",
   "strongs/hebrew/8501.json": "a8063f1fe9",
   "strongs/index.json": "63aed6214b",
