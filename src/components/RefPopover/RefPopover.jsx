@@ -83,10 +83,20 @@ export default function RefPopover({ target, anchor, lang = "en", onGo, onClose 
   }, [onClose]);
 
   const range = target.verses.length ? `:${compact(target.verses)}` : "";
+  // Clicks inside the pop-up must not reach the pane underneath: the pane clears
+  // its verse highlight on click, which undid "Go to passage"'s highlight.
+  const stop = (e) => e.stopPropagation();
   return (
     <>
-      <div className="ref-backdrop" onClick={onClose} />
       <div
+        className="ref-backdrop"
+        onClick={(e) => {
+          stop(e);
+          onClose();
+        }}
+      />
+      <div
+        onClick={stop}
         className="ref-popover"
         role="dialog"
         aria-label={`${bookName(book, lang)} ${target.chapter}${range}`}
@@ -120,7 +130,9 @@ export default function RefPopover({ target, anchor, lang = "en", onGo, onClose 
           type="button"
           className="ref-go"
           onClick={() => {
-            onGo({ book: target.book, chapter: target.chapter, verse: target.verses[0] || null });
+            // The first (top-most) verse cited: Mt 26:65-66 -> 26:65, highlighted
+            // and scrolled to as when jumping from the search bar.
+            onGo({ book: target.book, chapter: target.chapter, verse: target.verses.length ? Math.min(...target.verses) : null });
             onClose();
           }}
         >
