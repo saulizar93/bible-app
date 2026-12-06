@@ -7,7 +7,8 @@ import RefPopover, { RefText } from "../RefPopover/RefPopover.jsx";
 
 export default function NotesPane({ lang, refPos, highlight, scroller, onGo }) {
   const [pop, setPop] = useState(null); // { target, anchor, id }: verse pop-up for a tapped reference
-  const openRef = (target, anchor) => setPop((p) => ({ target, anchor, id: (p?.id || 0) + 1 }));
+  // from = the verse of the note the reference was tapped in, for "Return to …"
+  const openRef = (target, anchor, from) => setPop((p) => ({ target, anchor, from, id: (p?.id || 0) + 1 }));
   const bookNum = byId[refPos.book].n;
   // The loaded result remembers which chapter it belongs to; while a new chapter
   // loads, the old result simply doesn't match, so it counts as "loading" without
@@ -60,6 +61,8 @@ export default function NotesPane({ lang, refPos, highlight, scroller, onGo }) {
 
   const noteEls = keys.map((key) => {
     const isHit = highlight != null && keyCovers(key, highlight);
+    const from = { book: refPos.book, chapter: refPos.chapter, verse: keyStart(key) };
+    const open = (target, anchor) => openRef(target, anchor, from);
     return (
       <div
         key={key}
@@ -72,11 +75,11 @@ export default function NotesPane({ lang, refPos, highlight, scroller, onGo }) {
         {notes[key].map((para, i) =>
           para.t === "hl" ? (
             <blockquote key={i} className="note-hl">
-              <RefText text={para.x} onOpen={openRef} />
+              <RefText text={para.x} onOpen={open} />
             </blockquote>
           ) : (
             <p key={i} className="note-p">
-              <RefText text={para.x} onOpen={openRef} />
+              <RefText text={para.x} onOpen={open} />
             </p>
           ),
         )}
@@ -93,7 +96,7 @@ export default function NotesPane({ lang, refPos, highlight, scroller, onGo }) {
           target={pop.target}
           anchor={pop.anchor}
           lang={lang}
-          onGo={(r) => onGo?.(r)}
+          onGo={(r) => onGo?.(r, pop.from)}
           onClose={() => setPop(null)}
         />
       )}

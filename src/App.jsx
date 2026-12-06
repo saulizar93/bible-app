@@ -13,6 +13,7 @@ import LanguageSelectionModal from "./components/Modals/LanguageSelectionModal.j
 import SettingsModal from "./components/SettingsModal/SettingsModal.jsx";
 import InfoPanel from "./components/InfoPanel/InfoPanel.jsx";
 import CompareModal from "./components/CompareModal/CompareModal.jsx";
+import ReturnButton from "./components/ReturnButton/ReturnButton.jsx";
 import { loadSettings, saveSettings, fontStack, loadTheme, applyTheme } from "./js/settings.js";
 import { isStandalone, startStarterPack } from "./js/offline.js";
 import "./app.css";
@@ -218,6 +219,24 @@ export default function App() {
     setQuery("");
     setOpen(false);
   }, []);
+
+  // "Go to passage" from a study note's reference: remember the verse the note
+  // was on, so the "Return to …" button can bring the reader back (a stack, so
+  // several jumps in a row each go back one step).
+  const [backStack, setBackStack] = useState([]);
+  const goFromNote = useCallback(
+    (next, from) => {
+      setBackStack((s) => [...s.slice(-19), from || refPos]);
+      go(next);
+    },
+    [go, refPos],
+  );
+  const goBack = useCallback(() => {
+    const prev = backStack[backStack.length - 1];
+    if (!prev) return;
+    setBackStack((s) => s.slice(0, -1));
+    go(prev);
+  }, [backStack, go]);
 
   const selectVerse = useCallback((verse) => {
     setRefPos((prev) => ({
@@ -513,14 +532,24 @@ export default function App() {
         <SplitPanes
           hideSecond={bottomHidden}
           overlay={
-            <ChapterNav
-              onStep={step}
-              onVerseStep={stepVerse}
-              lang={lang || "en"}
-              bottomHidden={bottomHidden}
-              onToggleBottom={() => changeBottomHidden(!bottomHidden)}
-              aboveBar={verseSelection.verses.size > 0}
-            />
+            <>
+              <ChapterNav
+                onStep={step}
+                onVerseStep={stepVerse}
+                lang={lang || "en"}
+                bottomHidden={bottomHidden}
+                onToggleBottom={() => changeBottomHidden(!bottomHidden)}
+                aboveBar={verseSelection.verses.size > 0}
+              />
+              <ReturnButton
+                to={backStack[backStack.length - 1]}
+                count={backStack.length}
+                lang={lang || "en"}
+                aboveBar={verseSelection.verses.size > 0}
+                onReturn={goBack}
+                onDismiss={() => setBackStack([])}
+              />
+            </>
           }
         >
           <PaneSlot
@@ -548,7 +577,7 @@ export default function App() {
             onVerseToggle={(verse) => toggleVerse(top, verse)}
             greekVerses={greekFor(top)}
             onCloseGreek={closeGreek}
-            onGo={go}
+            onGo={goFromNote}
             onAbout={openAbout}
             onClearHighlight={() =>
               setRefPos((prev) => ({ ...prev, verse: null }))
@@ -581,7 +610,7 @@ export default function App() {
             onVerseToggle={(verse) => toggleVerse(bottom, verse)}
             greekVerses={greekFor(bottom)}
             onCloseGreek={closeGreek}
-            onGo={go}
+            onGo={goFromNote}
             onAbout={openAbout}
             onClearHighlight={() =>
               setRefPos((prev) => ({ ...prev, verse: null }))

@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import "./SelectionBar.css";
 
 const T = {
@@ -20,13 +20,33 @@ export default function SelectionBar({ count, selectionKey, onCopy, onCompare, o
     setCopied(false);
   }, [selectionKey]);
 
+  // Publish the bar's real height (it can grow with larger text) as
+  // --selection-bar-h, so floating buttons over the panes (the "Return to …"
+  // pill) can sit just above it instead of under it.
+  const barRef = useRef(null);
+  useEffect(() => {
+    const el = barRef.current;
+    if (!el) return;
+    const root = document.documentElement;
+    const update = () => root.style.setProperty("--selection-bar-h", `${Math.ceil(window.innerHeight - el.getBoundingClientRect().top)}px`);
+    update();
+    const ro = new ResizeObserver(update);
+    ro.observe(el);
+    window.addEventListener("resize", update);
+    return () => {
+      ro.disconnect();
+      window.removeEventListener("resize", update);
+      root.style.removeProperty("--selection-bar-h");
+    };
+  }, []);
+
   const handleCopy = async () => {
     const ok = await onCopy();
     if (ok !== false) setCopied(true);
   };
 
   return (
-    <div className="selection-bar">
+    <div className="selection-bar" ref={barRef}>
       {/* Short count ("+1", "+2"…); the full wording stays for screen readers. */}
       <span
         className="selection-count"
