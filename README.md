@@ -161,6 +161,8 @@ Each chapter has the plain text of every verse (`v`) and, in tagged Bibles, the 
 
    ```bash
    python3 scripts/lxx/build-lxx.py --eng path/to/eng-lxx2012_usfm --greek path/to/LXX
+   # re-apply the hand-corrected verses (scripts/lxx/tag-fixes.json, e.g. Ps 22:16 "pierced" = G3736):
+   python3 scripts/lxx/apply-tag-fixes.py
    # then its word search (LXX Old Testament + KJV New Testament in one folder):
    mkdir -p /tmp/lxxc && cp public/data/bibles/lxx/*.json /tmp/lxxc/ && \
      for n in $(seq 40 66); do cp public/data/bibles/kjv-strong/$n.json /tmp/lxxc/; done && \

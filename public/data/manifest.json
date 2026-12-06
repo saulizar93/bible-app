@@ -26,8 +26,8 @@
    "sig": "e9f308d96eab"
   },
   "bible:lxx": {
-   "v": 4,
-   "sig": "4db18633dd3c"
+   "v": 5,
+   "sig": "13868f256738"
   },
   "bible:msb": {
    "v": 1,
@@ -70,8 +70,8 @@
    "sig": "f54414744059"
   },
   "concord:lxx": {
-   "v": 3,
-   "sig": "0f8ad93cd766"
+   "v": 4,
+   "sig": "acb2585042d4"
   },
   "concord:msb-strong": {
    "v": 2,
@@ -98,8 +98,8 @@
    "sig": "1f639a339247"
   },
   "lexicon": {
-   "v": 18,
-   "sig": "1600e4a3edce"
+   "v": 19,
+   "sig": "66e01c167fdf"
   },
   "notes:en": {
    "v": 1,
@@ -517,13 +517,13 @@
   "bibles/lxx/16.json": "6771d27741",
   "bibles/lxx/17.json": "53ff68fcae",
   "bibles/lxx/18.json": "228c444f1d",
-  "bibles/lxx/19.json": "0bfed4e916",
+  "bibles/lxx/19.json": "d30e7cbaff",
   "bibles/lxx/2.json": "e2311228e1",
-  "bibles/lxx/20.json": "5f2ab4d24f",
+  "bibles/lxx/20.json": "c9caf077c7",
   "bibles/lxx/21.json": "a19ffcca00",
   "bibles/lxx/22.json": "385e6da6af",
   "bibles/lxx/23.json": "2f6ad350bf",
-  "bibles/lxx/24.json": "6eb14d73da",
+  "bibles/lxx/24.json": "01e91722ec",
   "bibles/lxx/25.json": "7ebad33e74",
   "bibles/lxx/26.json": "8d56d2b13c",
   "bibles/lxx/27.json": "399054d2ad",
@@ -1214,11 +1214,11 @@
   "strongs/hebrew/2001.json": "c36a95a04b",
   "strongs/hebrew/2501.json": "fb6728eabf",
   "strongs/hebrew/3001.json": "e3b959c6db",
-  "strongs/hebrew/3501.json": "a07beb18f5",
+  "strongs/hebrew/3501.json": "107e526c46",
   "strongs/hebrew/4001.json": "6fc6eec17e",
   "strongs/hebrew/4501.json": "77b93e8997",
   "strongs/hebrew/5001.json": "be78b6007f",
-  "strongs/hebrew/501.json": "54bd767690",
+  "strongs/hebrew/501.json": "5e57b11a93",
   "strongs/hebrew/5501.json": "c4f0ebdf61",
   "strongs/hebrew/6001.json": "5c45212730",
   "strongs/hebrew/6501.json": "a35aa7e01e",
@@ -1401,15 +1401,15 @@
   "concord/hebrew/renderings.json": "bef7191b84",
   "concord/lxx/greek/1.json": "9843e72416",
   "concord/lxx/greek/1001.json": "68d58a8228",
-  "concord/lxx/greek/1501.json": "1eed5896d7",
+  "concord/lxx/greek/1501.json": "4c1c9d4961",
   "concord/lxx/greek/2001.json": "07c5e94845",
   "concord/lxx/greek/2501.json": "74954bbf11",
-  "concord/lxx/greek/3001.json": "c8d6cee423",
-  "concord/lxx/greek/3501.json": "282b8344b0",
+  "concord/lxx/greek/3001.json": "eb1b73e255",
+  "concord/lxx/greek/3501.json": "70d46af2a3",
   "concord/lxx/greek/4001.json": "57c47b2663",
   "concord/lxx/greek/4501.json": "23344704b3",
   "concord/lxx/greek/5001.json": "8aa8f632aa",
-  "concord/lxx/greek/501.json": "3954d41879",
+  "concord/lxx/greek/501.json": "2ef049bbaa",
   "concord/lxx/greek/5501.json": "528a90802f",
   "concord/lxx/greek/renderings.json": "fe871157c6",
   "concord/lxx/hebrew/renderings.json": "bf21a9e8fb",
