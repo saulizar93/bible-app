@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "packs": {
   "bible:bsb": {
    "v": 1,
@@ -98,8 +98,8 @@
    "sig": "1f639a339247"
   },
   "lexicon": {
-   "v": 17,
-   "sig": "794a8bf7938a"
+   "v": 18,
+   "sig": "1600e4a3edce"
   },
   "notes:en": {
    "v": 1,
@@ -1200,7 +1200,7 @@
   "strongs/greek/1001.json": "3c63a2e144",
   "strongs/greek/1501.json": "9bfb6c0aa3",
   "strongs/greek/2001.json": "8664544c69",
-  "strongs/greek/2501.json": "a64438fe80",
+  "strongs/greek/2501.json": "f72d4a1e6b",
   "strongs/greek/3001.json": "aad4d5c800",
   "strongs/greek/3501.json": "d8777a7538",
   "strongs/greek/4001.json": "2fd66da4a1",
