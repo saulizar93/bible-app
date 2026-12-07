@@ -114,12 +114,10 @@ La **Septuaginta** es la traducción griega de las Escrituras hebreas hecha por 
 **Nunca hubo una sola lista fija de libros.** «La Septuaginta» no es un libro con un índice, sino una colección que creció y varió:
 
 - **Filón** de Alejandría (c. 20 a. C.–50 d. C.), que leía las Escrituras en griego, cita o alude a muchísimos libros de la Biblia hebrea, pero nunca a ninguno de los apócrifos.
-- **Josefo** (c. 95 d. C.) cuenta 22 libros sagrados, el canon hebreo, y dice que nada se les ha añadido (_Contra Apión_ 1.38–42).
+- **Josefo** (c. 95 d. C.) cuenta 22 libros sagrados, el canon hebreo (con libros como 1 y 2 Samuel combinados en uno), y dice que nada se les ha añadido (_Contra Apión_ 1.38–42).
 - Los grandes códices cristianos de los siglos IV y V tienen cada uno una lista distinta. El **Códice Vaticano** tiene Sabiduría, Eclesiástico, Judit, Tobías y Baruc, pero **ningún libro de Macabeos**; el **Códice Sinaítico** tiene **1 y 4 Macabeos**; el **Códice Alejandrino** tiene **los cuatro** libros de Macabeos, y su índice incluye además los Salmos de Salomón.
 
 En esta app el panel LXX muestra **solo los 39 libros del canon hebreo** (judío y protestante); los apócrifos se dejan fuera. Su Nuevo Testamento es el de la KJV.
-
-**Cómo se hizo este panel.** El inglés es la traducción de **Sir Lancelot Brenton** de 1851 (de la edición sixtina de 1587, basada sobre todo en el Códice Vaticano), con ligeras actualizaciones de lenguaje (LXX2012, eBible.org, dominio público). El griego del interlineal es la _Septuaginta_ de **Alfred Rahlfs** (1935), con el análisis gramatical del CCAT de la Universidad de Pensilvania y los números Strong añadidos por CrossWire Bible Society. En Daniel ambos siguen la versión de Teodoción, y en Jueces el texto «B». Las palabras inglesas de Brenton se etiquetaron con los números Strong de las palabras griegas que traducen (unas tres de cada cuatro; la mayoría de los nombres quedan sin etiqueta, porque el griego no tiene número para ellos).
 
 **Versículos movidos a la numeración de la KJV.** La Septuaginta numera capítulos y versículos a su manera, y en algunos libros tiene otro orden. Para que el panel LXX pueda ponerse junto a la KJV, cada versículo se emparejó por su contenido con el versículo de la KJV al que corresponde, sin partir nunca un versículo: donde la Septuaginta tiene más, dos de sus versículos comparten un número de la KJV, y donde le falta uno, ese número queda vacío. Los cambios principales:
 
@@ -153,6 +151,40 @@ En esta app el panel LXX muestra **solo los 39 libros del canon hebreo** (judío
 - **Hebreos 1:6**: «adórenle todos los ángeles de Dios»: Deuteronomio 32:43 en el griego, una línea que no está en el hebreo.
 - **Hebreos 11:21**: Jacob «adoró apoyándose sobre **el extremo de su bordón**»: la Septuaginta de Génesis 47:31, donde el hebreo dice «la cabecera de la cama».
 - **Mateo 1:23**: «He aquí una **virgen** concebirá»: el _parthenos_ de la Septuaginta en Isaías 7:14.
+- **Hebreos 2:7**: «Le hiciste un poco menor que **los ángeles**»: la Septuaginta del Salmo 8:5, donde el hebreo dice _elohim_, «Dios» (la RVG también dice «ángeles» en el salmo).
+- **Hebreos 10:38**: «y si **retrocediere**, no agradará a mi alma»: Habacuc 2:4 en el griego, donde el hebreo dice «se enorgullece aquel cuya alma no es recta en él».
+- **Hechos 15:16–17**: Jacobo cita Amós 9:12 así: «para que **el resto de los hombres busque al Señor**, y todos los gentiles»: el griego, donde el hebreo dice «**posean el resto de Idumea**».
+- **Lucas 4:18**: en la sinagoga de Nazaret Jesús lee Isaías 61:1 con «**y a los ciegos vista**», palabras de la Septuaginta.
+
+**El libro de Hebreos** se apoya en la Septuaginta más que ningún otro libro del Nuevo Testamento. Su argumento se construye sobre la redacción griega de los Salmos y de la Ley: los ángeles que adoran al Hijo (1:6, Dt 32:43), los ángeles hechos «espíritus» (1:7, Sal 104:4), el Hijo hecho «un poco menor que los ángeles» (2:7, Sal 8:5), «me preparaste cuerpo» (10:5, Sal 40:6), el que «retrocede» (10:38, Hab 2:4) y Jacob «sobre el extremo de su bordón» (11:21, Gn 47:31). El autor hablaba a creyentes de habla griega en la Biblia que ellos leían, y el Espíritu Santo usó esa Biblia para enseñar.
+
+**Cómo trabajaron los traductores.** La Septuaginta no es una sola traducción sino muchas, y el estilo cambia de un libro a otro. La **Ley** es cuidadosa y bastante literal, pero escrita en un griego natural; **Eclesiastés** y partes de **Jueces** y **Reyes** siguen el hebreo casi palabra por palabra, aunque el griego quede forzado; **Isaías**, **Job** y **Proverbios** son más libres, a veces casi una paráfrasis; el antiguo **Daniel** griego era tan suelto que las iglesias lo reemplazaron con la versión de Teodoción. En conjunto es una **traducción palabra por palabra con muchos modismos hebreos** («y aconteció», «respondió y dijo»), que pasa a traducir el sentido donde el traductor encontraba difícil el hebreo o quería explicarlo. Fue lo bastante buena para que los apóstoles la usaran —la citan mucho más a menudo de lo que traducen ellos mismos el hebreo—, pero no tan perfecta que nunca la dejaran a un lado.
+
+**Donde el griego y el hebreo no coinciden.** Dos ejemplos muestran los dos lados:
+
+- **Salmo 22:16**: el texto hebreo dice _kaari_, «**como un león** mis manos y mis pies», una línea sin verbo; la Septuaginta dice **ōryxan**, «**cavaron** (horadaron) mis manos y mis pies». Aquí el griego, traducido antes de Cristo, coincide con un rollo de los Salmos del mar Muerto (5/6ḤevPs, _kaaru_, «cavaron») y con el «horadaron mis manos y mis pies» de la Reina-Valera.
+- **Zacarías 12:10**: el hebreo dice «mirarán a mí, a quien **traspasaron** (_daqaru_)»; la Septuaginta dice «me mirarán, **porque se burlaron de mí** (_katōrchēsanto_, danzaron en triunfo)», al parecer leyendo las letras hebreas _d-q-r_, «traspasar», como _r-q-d_, «danzar». **Juan sigue el hebreo**: «Mirarán a Aquél a quien **traspasaron**» (Juan 19:37).
+
+**Por qué nuestras Biblias traducen el hebreo, y por qué a veces siguen el griego.** El Antiguo Testamento se escribió en hebreo, y el texto masorético es la Biblia hebrea misma, copiada por escribas judíos con extraordinario cuidado; sus manuscritos completos más antiguos son el Códice de Alepo (c. 930) y el Códice de Leningrado (1008). La Septuaginta es una traducción, y una traducción siempre está un paso lejos del original. Por eso la KJV, la Reina-Valera y casi todas las Biblias modernas traducen el **texto masorético**. Pero la Septuaginta se hizo de manuscritos hebreos **más de mil años más antiguos** que esos códices, y los **rollos del mar Muerto** (siglo III a. C. – siglo I d. C.) muestran que algunas de sus diferencias vienen de lecturas hebreas reales, no de los traductores:
+
+- **Salmo 22:16** «horadaron» (arriba).
+- **Deuteronomio 32:8**: «según el número de **los hijos de Dios**»: la lectura de un rollo de Qumrán (4QDeut^j), detrás de los «ángeles de Dios» de la Septuaginta, donde el texto masorético dice «los hijos de Israel».
+- **Deuteronomio 32:43**: un rollo de Qumrán (4QDeut^q) tiene un versículo más largo, con una línea como la que cita Hebreos 1:6.
+- **Jeremías**: la Septuaginta es casi una octava parte más breve, y dos fragmentos de Jeremías de Qumrán (4QJer^b, ^d) tienen la misma forma breve.
+
+Así que donde la Septuaginta coincide con los rollos hebreos más antiguos, o donde el mismo Nuevo Testamento la cita, los traductores a veces toman su lectura; en todo lo demás siguen el hebreo.
+
+**Donde el hebreo es más confiable.** En muchos lugares el griego es claramente el testigo más débil:
+
+- **Zacarías 12:10**: «traspasaron», confirmado por Juan 19:37 (arriba).
+- **Oseas 11:1**: el hebreo dice «de Egipto **llamé a mi hijo**»; el griego dice «de Egipto llamé **a sus hijos**». Mateo cita el hebreo: «De Egipto llamé **a mi Hijo**» (Mateo 2:15).
+- **Job 5:13**: el «Él prende a los sabios **en la astucia de ellos**» de Pablo (1 Corintios 3:19) sigue el hebreo, no el «en su sabiduría» del griego.
+- **Isaías 9:6**: el hebreo llama al niño «Admirable, Consejero, **Dios Fuerte, Padre Eterno**, Príncipe de Paz»; la Septuaginta tiene solo «**el Mensajero del gran consejo**». Los títulos que llaman al niño Dios y Padre faltan en el griego.
+- **Génesis 5**: la Septuaginta cambia las edades de los patriarcas, y sus números no cuadran: Matusalén engendra a Lamec a los 167 años, Lamec a Noé a los 188, y el diluvio llega cuando Noé tiene 600: 955 años después del nacimiento de Matusalén, pero él vive 969 años. Según el griego, Matusalén sobrevivió al diluvio catorce años.
+- **Job** es casi una sexta parte más breve en el antiguo griego (las líneas que faltaban se completaron después con Teodoción), y **Proverbios** y **Ester** tienen añadiduras que no están en ningún texto hebreo.
+- Los cambios sobre el nombre de Dios y sobre el «cuerpo» y los sentimientos de Dios (arriba) son la interpretación de los traductores, no las palabras de los profetas.
+
+**Esto no hace de los apócrifos Escritura.** Los códices cristianos que contienen los apócrifos se copiaron tres y cuatro siglos después de Cristo, y no hay dos que coincidan en la lista (arriba). No hay evidencia de que la Biblia griega que leían los apóstoles los tuviera: bien pudieron usar rollos griegos como los de Filón, que conocía las Escrituras en griego y nunca cita un libro apócrifo. El Nuevo Testamento cita o alude a casi todos los libros de la Biblia hebrea, y nunca cita uno de los apócrifos como Escritura («escrito está», «dice la Escritura»). Jesús habló de «la ley de Moisés, y los profetas, y los Salmos» (Lucas 24:44) y de los mártires «desde la sangre de Abel el justo, hasta la sangre de Zacarías» (Mateo 23:35): de Génesis a Crónicas, el primero y el último libro de la Biblia hebrea. A los judíos, dice Pablo, «les ha sido confiada la palabra de Dios» (Romanos 3:2), y los judíos nunca recibieron los apócrifos en su Biblia. Los apóstoles usaron la Septuaginta como traducción de las Escrituras hebreas, no como lista de cuáles libros son Escritura.
 
 ## Douay-Rheims, revisión de Challoner (DRC)
 

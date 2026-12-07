@@ -114,12 +114,10 @@ The **Septuagint** is the Greek translation of the Hebrew Scriptures made by Jew
 **There was never one fixed list of books.** "The Septuagint" is not a single book with a table of contents but a collection that grew and varied:
 
 - **Philo** of Alexandria (c. 20 BC–AD 50), who read the Scriptures in Greek, quotes or alludes to a great many books of the Hebrew Bible but never to any of the apocrypha.
-- **Josephus** (c. AD 95) counts 22 sacred books, the Hebrew canon, and says nothing has been added to them (_Against Apion_ 1.38–42).
+- **Josephus** (c. AD 95) counts 22 sacred books (with books like 1 & 2 Samuel combined as one book), the Hebrew canon, and says nothing has been added to them (_Against Apion_ 1.38–42).
 - The great Christian codices of the 4th–5th centuries each have a different list. **Codex Vaticanus** has Wisdom, Sirach, Judith, Tobit and Baruch but **no Maccabees**; **Codex Sinaiticus** has **1 and 4 Maccabees**; **Codex Alexandrinus** has **all four** books of Maccabees, and its table of contents also lists the Psalms of Solomon.
 
 In this app the LXX pane shows **only the 39 books of the Hebrew (Jewish and Protestant) canon**; the apocrypha are left out. Its New Testament is the KJV's.
-
-**How this pane was made.** The English is **Sir Lancelot Brenton's** translation of 1851 (from the Sixtine edition of 1587, based mainly on Codex Vaticanus), with light language updates (LXX2012, eBible.org, public domain). The Greek of the interlinear is **Alfred Rahlfs'** _Septuaginta_ (1935), with grammatical parsing from the CCAT of the University of Pennsylvania and Strong's numbers added by the CrossWire Bible Society. In Daniel both follow Theodotion's version, and in Judges the "B" text. Brenton's English words were tagged with the Strong's numbers of the Greek words they translate (about three words in four; most names are untagged, because the Greek has no number for them).
 
 **Verses moved to the KJV's numbers.** The Septuagint numbers chapters and verses its own way, and in some books it has a different order. So that the LXX pane can stand beside the KJV, every verse was matched by its content to the KJV verse it corresponds to, without ever splitting a verse: where the Septuagint has more, two of its verses share one KJV number, and where it lacks a verse, that number stays empty. The main moves:
 
@@ -153,6 +151,40 @@ In this app the LXX pane shows **only the 39 books of the Hebrew (Jewish and Pro
 - **Hebrews 1:6**: "let all the angels of God worship him" — Deuteronomy 32:43 in the Greek, a line not in the Hebrew.
 - **Hebrews 11:21**: Jacob "worshipped, leaning upon **the top of his staff**" — the Septuagint of Genesis 47:31, where the Hebrew has "the bed's head."
 - **Matthew 1:23**: "Behold, a **virgin** shall be with child" — the Septuagint's _parthenos_ in Isaiah 7:14.
+- **Hebrews 2:7**: "Thou madest him a little lower than **the angels**" — the Septuagint of Psalm 8:5, where the Hebrew has _elohim_, "God" (the KJV keeps "angels" in the psalm too).
+- **Hebrews 10:38**: "if any man **draw back**, my soul shall have no pleasure in him" — Habakkuk 2:4 in the Greek, where the Hebrew says "his soul which is lifted up is not upright in him."
+- **Acts 15:16–17**: James quotes Amos 9:12 as "that **the residue of men might seek after the Lord**, and all the Gentiles" — the Greek, where the Hebrew says "that they may **possess the remnant of Edom**."
+- **Luke 4:18**: in the synagogue of Nazareth Jesus reads Isaiah 61:1 with "**recovering of sight to the blind**," the Septuagint's words.
+
+**The book of Hebrews** leans on the Septuagint more than any other book of the New Testament. Its argument is built on the Greek wording of the Psalms and the Law: the angels who worship the Son (1:6, Deut 32:43), the angels made "spirits" (1:7, Ps 104:4), the Son made "a little lower than the angels" (2:7, Ps 8:5), "a body hast thou prepared me" (10:5, Ps 40:6), the one who "draws back" (10:38, Hab 2:4), and Jacob on "the top of his staff" (11:21, Gen 47:31). The writer was speaking to Greek-speaking believers in the Bible they read, and the Holy Spirit used that Bible to make the point.
+
+**How the translators worked.** The Septuagint is not one translation but many, and the style changes from book to book. The **Law** is careful and fairly literal, yet written in natural Greek; **Ecclesiastes** and parts of **Judges** and **Kings** follow the Hebrew almost word for word, even where the Greek becomes awkward; **Isaiah**, **Job** and **Proverbs** are freer, at times closer to paraphrase; the old Greek **Daniel** was so loose that the churches replaced it with the version of Theodotion. Overall it is a **word-for-word translation with many Hebrew idioms carried over** ("and it came to pass," "answered and said"), turning to thought-for-thought where the translator found the Hebrew hard or wished to explain it. It was good enough for the apostles to use — they quote it far more often than they translate the Hebrew themselves — but not so perfect that they never set it aside.
+
+**Where the Greek and the Hebrew disagree.** Two examples show both sides:
+
+- **Psalm 22:16**: the Hebrew text has _kaari_, "**like a lion** my hands and my feet," a line with no verb; the Septuagint has **ōryxan**, "**they dug** (pierced) my hands and my feet." Here the Greek, translated before Christ, agrees with a Dead Sea Psalms scroll (5/6ḤevPs, _kaaru_, "they dug") and with the KJV's "they pierced my hands and my feet."
+- **Zechariah 12:10**: the Hebrew says "they shall look upon me whom they have **pierced** (_daqaru_)"; the Septuagint says "they shall look upon me, **because they have mocked me** (_katōrchēsanto_, danced in triumph)" — apparently reading the Hebrew letters _d-q-r_, "pierce," as _r-q-d_, "dance." **John follows the Hebrew**: "They shall look on him whom they **pierced**" (John 19:37).
+
+**Why our Bibles translate the Hebrew, and why they sometimes follow the Greek.** The Old Testament was written in Hebrew, and the Masoretic text is the Hebrew Bible itself, copied by Jewish scribes with extraordinary care; its oldest complete manuscripts are the Aleppo Codex (c. 930) and the Leningrad Codex (1008). The Septuagint is a translation, and a translation is always one step away from the original. So the KJV, the Reina-Valera and nearly every modern Bible translate the **Masoretic text**. But the Septuagint was made from Hebrew manuscripts **more than a thousand years older** than those codices, and the **Dead Sea Scrolls** (3rd century BC – 1st century AD) show that some of its differences go back to real Hebrew readings, not to the translators:
+
+- **Psalm 22:16** "they pierced" (above).
+- **Deuteronomy 32:8**: "according to the number of **the sons of God**" — the reading of a Qumran scroll (4QDeut^j), behind the Septuagint's "angels of God," where the Masoretic text has "the children of Israel."
+- **Deuteronomy 32:43**: a Qumran scroll (4QDeut^q) has a longer verse, with a line like the one Hebrews 1:6 quotes.
+- **Jeremiah**: the Septuagint is about one-eighth shorter, and two Qumran fragments of Jeremiah (4QJer^b, ^d) have the same shorter form.
+
+So where the Septuagint agrees with the older Hebrew scrolls, or where the New Testament itself quotes it, translators sometimes take its reading; everywhere else they follow the Hebrew.
+
+**Where the Hebrew is more reliable.** In many places the Greek is plainly the weaker witness:
+
+- **Zechariah 12:10** — "pierced," confirmed by John 19:37 (above).
+- **Hosea 11:1** — the Hebrew says "out of Egypt **I called my son**"; the Greek says "out of Egypt have I called **his children**." Matthew quotes the Hebrew: "Out of Egypt have I called **my son**" (Matthew 2:15).
+- **Job 5:13** — Paul's "He taketh the wise **in their own craftiness**" (1 Corinthians 3:19) follows the Hebrew, not the Greek's "in their wisdom."
+- **Isaiah 9:6** — the Hebrew names the child "Wonderful, Counsellor, **The mighty God, The everlasting Father**, The Prince of Peace"; the Septuagint has only "**the Messenger of great counsel**." The titles that call the child God and Father are missing in the Greek.
+- **Genesis 5** — the Septuagint changes the ages of the patriarchs, and its numbers do not work: Methuselah becomes father of Lamech at 167, Lamech of Noah at 188, and the flood comes when Noah is 600 — 955 years after Methuselah's birth, yet he lives 969 years. By the Greek, Methuselah outlived the flood by fourteen years.
+- **Job** is about one-sixth shorter in the old Greek (the missing lines were later filled in from Theodotion), and **Proverbs** and **Esther** have additions not found in any Hebrew text.
+- The changes about the name of God and about God's "body" and feelings (above) are the translators' own interpretation, not the words of the prophets.
+
+**This does not make the apocrypha Scripture.** The Christian codices that contain the apocrypha were copied three and four centuries after Christ, and no two of them agree on the list (above). There is no evidence that the Greek Bible the apostles read had them: the apostles could well have used Greek scrolls like Philo's, who knew the Scriptures in Greek and never once cites an apocryphal book. The New Testament quotes or alludes to nearly every book of the Hebrew Bible, and never quotes one of the apocrypha as Scripture ("it is written," "the scripture saith"). Jesus spoke of "the law of Moses, and the prophets, and the psalms" (Luke 24:44) and of the martyrs "from the blood of righteous Abel unto the blood of Zacharias" (Matthew 23:35) — from Genesis to Chronicles, the first and last books of the Hebrew Bible. To the Jews, Paul says, "were committed the oracles of God" (Romans 3:2), and the Jews never received the apocrypha into their Bible. The apostles used the Septuagint as a translation of the Hebrew Scriptures — not as a list of which books are Scripture.
 
 ## Douay-Rheims Bible, Challoner revision (DRC)
 
