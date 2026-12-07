@@ -4,6 +4,7 @@ import { loadNotes, keyCovers, keyStart, optionFor, packVersion } from "../../js
 import "./NotesPane.css";
 import { scrollToVerse } from "../../js/scrollToVerse.js";
 import RefPopover, { RefText } from "../RefPopover/RefPopover.jsx";
+import PaneLoading from "../PaneLoading/PaneLoading.jsx";
 
 export default function NotesPane({ lang, refPos, highlight, scroller, onGo }) {
   const [pop, setPop] = useState(null); // { target, anchor, id }: verse pop-up for a tapped reference
@@ -43,7 +44,7 @@ export default function NotesPane({ lang, refPos, highlight, scroller, onGo }) {
 
   const es = lang === "es";
   if (error) return <p className="err">{es ? "No se pudieron cargar las notas" : "Couldn't load notes"}: {error}</p>;
-  if (!notes) return <p className="dim">{es ? "Cargando…" : "Loading…"}</p>;
+  if (!notes) return <PaneLoading lang={es ? "es" : "en"} />;
 
   const keys = Object.keys(notes).sort((a, b) => keyStart(a) - keyStart(b));
   if (!keys.length) {

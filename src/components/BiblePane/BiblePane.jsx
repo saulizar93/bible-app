@@ -5,6 +5,7 @@ import Interlinear from "../Interlinear/Interlinear.jsx";
 import { normalizeStrong } from "../../js/strongsCode.js";
 import "./BiblePane.css";
 import { scrollToVerse } from "../../js/scrollToVerse.js";
+import PaneLoading from "../PaneLoading/PaneLoading.jsx";
 
 export default function BiblePane({
   code,
@@ -114,7 +115,7 @@ export default function BiblePane({
         Missing data file — run the build script for “{code}”.
       </p>
     );
-  if (!verses) return <p className="dim">Loading…</p>;
+  if (!verses) return <PaneLoading lang={optionFor(code)?.lang === "es" ? "es" : "en"} />;
 
   const copyright = optionFor(code)?.copyright;
 
