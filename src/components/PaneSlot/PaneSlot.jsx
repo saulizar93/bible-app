@@ -21,6 +21,7 @@ export default function PaneSlot({
   greekVerses, // verses showing their Greek (Interlinear)
   onCloseGreek,
   onAbout, // (code) => show this Bible's section of Bible Translations
+  activeWord, // { verse, index } of the word open in the Strong's panel, if it's in this pane
 }) {
   const opt = optionFor(code) || PANE_OPTIONS[0];
   const scroller = useRef(null);
@@ -117,6 +118,7 @@ export default function PaneSlot({
             greekVerses={greekVerses}
             onCloseGreek={onCloseGreek}
             uiLang={es ? "es" : "en"}
+            activeWord={activeWord}
           />
         ) : (
           <NotesPane

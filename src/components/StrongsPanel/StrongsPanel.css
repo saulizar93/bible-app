@@ -87,9 +87,45 @@
 }
 .strongs-head {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   gap: 10px;
   margin-bottom: 2px;
+  padding-right: 40px; /* clear of the × button */
+}
+/* ◀ 3/120 ▶ : previous / next tagged word of the chapter */
+.word-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: auto;
+  align-self: center;
+  font: 12px/1 ui-sans-serif, system-ui, sans-serif;
+  color: var(--dim);
+}
+.word-nav button {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: none;
+  color: var(--fg);
+  cursor: pointer;
+}
+.word-nav button:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--fg) 10%, transparent);
+}
+.word-nav button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+.word-nav-count {
+  min-width: 42px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
 }
 .strongs-code {
   font:

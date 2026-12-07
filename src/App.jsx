@@ -2,6 +2,7 @@ import { useState, useCallback, useEffect, useMemo, startTransition } from "reac
 import { BOOKS, byId, parseRef, suggest } from "./js/books.js";
 import { usePrefetchNextChapter } from "./hooks/usePrefetchNextChapter.js";
 import { loadBook, PANE_OPTIONS, optionFor } from "./js/data.js";
+import { normalizeStrong } from "./js/strongsCode.js";
 import JumpBar from "./components/JumpBar/JumpBar.jsx";
 import PaneSlot from "./components/PaneSlot/PaneSlot.jsx";
 import StrongsPanel from "./components/StrongsPanel/StrongsPanel.jsx";
@@ -237,6 +238,57 @@ export default function App() {
     setBackStack((s) => s.slice(0, -1));
     go(prev);
   }, [backStack, go]);
+
+  // ◀ ▶ in the Strong's panel: the previous / next tagged word of the same
+  // chapter in the same pane. wordNav = { key, prev, next, n, total }.
+  const [wordNav, setWordNav] = useState(null);
+  const selPos = selection?.pos;
+  const selSource = selection?.source;
+  const selKey = selPos ? `${selSource}|${selPos.book}|${selPos.chapter}|${selPos.verse}|${selPos.index}` : null;
+  useEffect(() => {
+    if (!selKey) return;
+    let alive = true;
+    const [source, bk, ch, v, idx] = selKey.split("|");
+    const chapter = +ch;
+    loadBook(source, byId[bk].n)
+      .then((b) => {
+        if (!alive) return;
+        const words = []; // every tagged word of the chapter, in reading order
+        (b?.w?.[chapter] || []).forEach((toks, vi) =>
+          (toks || []).forEach((tok, i) => {
+            const code = tok.s && normalizeStrong(tok.s);
+            if (code) words.push({ book: bk, chapter, verse: vi + 1, index: i, code, tok });
+          }),
+        );
+        const at = words.findIndex((w) => w.verse === +v && w.index === +idx);
+        setWordNav({
+          key: selKey,
+          prev: at > 0 ? words[at - 1] : null,
+          next: at >= 0 && at < words.length - 1 ? words[at + 1] : null,
+          n: at + 1,
+          total: words.length,
+        });
+      })
+      .catch(() => alive && setWordNav(null));
+    return () => {
+      alive = false;
+    };
+  }, [selKey]);
+  const nav = wordNav && wordNav.key === selKey ? wordNav : null;
+  const stepWord = (w) =>
+    setSelection((sel) => ({
+      ...sel,
+      code: w.code,
+      word: w.tok.t,
+      morph: w.tok.m,
+      form: w.tok.g,
+      note: w.tok.n,
+      pos: { book: w.book, chapter: w.chapter, verse: w.verse, index: w.index },
+    }));
+  const activeWordFor = (code) =>
+    selSource === code && selPos && selPos.book === refPos.book && selPos.chapter === refPos.chapter
+      ? { verse: selPos.verse, index: selPos.index }
+      : null;
 
   const selectVerse = useCallback((verse) => {
     setRefPos((prev) => ({
@@ -561,7 +613,7 @@ export default function App() {
             }
             onSelect={setTop}
             strongsOn={strongsOn}
-            onWordClick={(code, word, tok) => {
+            onWordClick={(code, word, tok, at) => {
               setInfoPage(null); // one side panel at a time
               setLexiconOpen(false);
               setSelection({
@@ -571,11 +623,14 @@ export default function App() {
                 form: tok?.g,
                 note: tok?.n,
                 source: top,
+                // where the word is, for ◀ ▶ in the panel (not for interlinear words)
+                pos: at ? { book: refPos.book, chapter: refPos.chapter, ...at } : null,
               });
             }}
             onVerseClick={selectVerse}
             onVerseToggle={(verse) => toggleVerse(top, verse)}
             greekVerses={greekFor(top)}
+            activeWord={activeWordFor(top)}
             onCloseGreek={closeGreek}
             onGo={goFromNote}
             onAbout={openAbout}
@@ -594,7 +649,7 @@ export default function App() {
             }
             onSelect={setBottom}
             strongsOn={strongsOn}
-            onWordClick={(code, word, tok) => {
+            onWordClick={(code, word, tok, at) => {
               setInfoPage(null); // one side panel at a time
               setLexiconOpen(false);
               setSelection({
@@ -604,11 +659,14 @@ export default function App() {
                 form: tok?.g,
                 note: tok?.n,
                 source: bottom,
+                // where the word is, for ◀ ▶ in the panel (not for interlinear words)
+                pos: at ? { book: refPos.book, chapter: refPos.chapter, ...at } : null,
               });
             }}
             onVerseClick={selectVerse}
             onVerseToggle={(verse) => toggleVerse(bottom, verse)}
             greekVerses={greekFor(bottom)}
+            activeWord={activeWordFor(bottom)}
             onCloseGreek={closeGreek}
             onGo={goFromNote}
             onAbout={openAbout}
@@ -662,6 +720,16 @@ export default function App() {
               source={selection.source}
               lang={lang || "en"}
               currentBookId={refPos.book}
+              wordNav={
+                selPos
+                  ? {
+                      onPrev: nav?.prev ? () => stepWord(nav.prev) : null,
+                      onNext: nav?.next ? () => stepWord(nav.next) : null,
+                      n: nav?.n,
+                      total: nav?.total,
+                    }
+                  : null
+              }
               onClose={handleCloseStrongs}
               onJump={jumpFromConcordance}
             />

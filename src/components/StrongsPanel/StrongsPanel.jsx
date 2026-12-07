@@ -53,6 +53,7 @@ export default function StrongsPanel({
   source,
   lang = "en",
   currentBookId,
+  wordNav, // { onPrev, onNext, n, total }: step to the previous / next tagged word of the chapter
   onClose,
   onJump,
 }) {
@@ -284,6 +285,7 @@ export default function StrongsPanel({
           </span>
         )}
         <AlphabetButton hebrew={code.startsWith("H")} open={abcOpen} lang={lang} onClick={() => setAbcOpen((v) => !v)} />
+        {wordNav && <WordNav nav={wordNav} lang={lang} />}
       </div>
       {abcOpen && <AlphabetChart hebrew={code.startsWith("H")} lang={lang} onClose={() => setAbcOpen(false)} />}
 
@@ -528,5 +530,42 @@ function MorphHelp({ morph, decoded, hasForm, lang, showAll, setShowAll }) {
           </div>
         ))}
     </div>
+  );
+}
+
+/** ◀ n / total ▶ : step through the tagged words of the chapter, in reading order.
+ *  The ← → keys do the same while the panel is open. */
+function WordNav({ nav, lang }) {
+  const es = lang === "es";
+  const { onPrev, onNext, n, total } = nav;
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.target.closest?.("input, textarea, select, [contenteditable]")) return;
+      if (e.key === "ArrowLeft" && onPrev) onPrev();
+      if (e.key === "ArrowRight" && onNext) onNext();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [onPrev, onNext]);
+  const prev = es ? "Palabra anterior" : "Previous word";
+  const next = es ? "Palabra siguiente" : "Next word";
+  return (
+    <span className="word-nav">
+      <button type="button" onClick={onPrev || undefined} disabled={!onPrev} aria-label={prev} title={prev}>
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+          <path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      </button>
+      {total > 0 && (
+        <span className="word-nav-count" title={es ? "Palabra del capítulo" : "Word of the chapter"}>
+          {n}/{total}
+        </span>
+      )}
+      <button type="button" onClick={onNext || undefined} disabled={!onNext} aria-label={next} title={next}>
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+          <path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      </button>
+    </span>
   );
 }

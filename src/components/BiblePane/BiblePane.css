@@ -64,6 +64,12 @@
   background: var(--hit);
   border-radius: 3px;
 }
+/* The word open in the Strong's panel (◀ ▶ in the panel step through the chapter) */
+.strongs-underline.sw-active {
+  background: color-mix(in srgb, #e5c96b 45%, transparent);
+  border-radius: 3px;
+  text-decoration-color: currentColor;
+}
 
 /* Copyright notice at the bottom of the scrollable pane, a short way under the
    last verse. .pane-body (PaneSlot.css) normally ends with 40vh of padding so the

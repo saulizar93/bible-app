@@ -19,6 +19,7 @@ export default function BiblePane({
   greekVerses, // Set of verse numbers showing the original (Hebrew OT / Greek NT) underneath
   onCloseGreek, // (verse) => hide that verse's original
   uiLang = "en",
+  activeWord = null, // { verse, index }: the word open in the Strong's panel (◀ ▶ step through them)
 }) {
   const [book, setBook] = useState(null);
   const [greek, setGreek] = useState(null); // { n, w } Hebrew/Greek book, loaded when first needed
@@ -86,6 +87,13 @@ export default function BiblePane({
       alive = false;
     };
   }, [wantGreek, glossCode, code, bookNum, glossKey, gloss?.key]);
+  // Keep the word open in the Strong's panel in view as ◀ ▶ step through the chapter.
+  const activeKey = activeWord ? `${activeWord.verse}-${activeWord.index}` : null;
+  useEffect(() => {
+    if (!activeKey) return;
+    const el = scroller?.current?.querySelector(`[data-w="${activeKey}"]`);
+    el?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }, [activeKey, scroller, book]);
   const greekChapter = wantGreek && greek?.n === origKey ? greek.w[refPos.chapter] || [] : null;
 
   const verses = book?.v[refPos.chapter];
@@ -178,7 +186,7 @@ export default function BiblePane({
           {i + 1}
         </span>
         {tokens
-          ? renderTokens(tokens, onWordClick, mark, italics)
+          ? renderTokens(tokens, onWordClick, mark, italics, i + 1, activeKey)
           : renderPlain(allTokens?.[i], text, italics, openNotes.has(i + 1) ? mark : null) || text}
         {!tokens && notes.length > 0 && mark("tn-end", true)}
         {greekChapter && greekVerses.has(i + 1) && (
@@ -245,18 +253,20 @@ function renderPlain(tokens, text, italics, mark) {
   });
 }
 
-function renderTokens(tokens, onWordClick, mark, italics) {
+function renderTokens(tokens, onWordClick, mark, italics, verse, activeKey) {
   return tokens.flatMap((tok, i) => {
     const code = tok.s && normalizeStrong(tok.s);
     const supplied = italics && tok.it ? " supplied" : "";
+    const active = activeKey === `${verse}-${i}` ? " sw-active" : "";
     const word = code ? (
       <span
         key={i}
-        className={`strongs-underline${supplied}`}
+        className={`strongs-underline${supplied}${active}`}
         data-strong={code}
+        data-w={`${verse}-${i}`}
         onClick={(e) => {
           e.stopPropagation();
-          onWordClick(code, tok.t, tok);
+          onWordClick(code, tok.t, tok, { verse, index: i });
         }}
       >
         {tok.t}
