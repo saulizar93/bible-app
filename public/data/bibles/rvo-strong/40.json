@@ -299,7 +299,7 @@
       "Felipe, y Bartolomé; Tomás, y Mateo el publicano; Jacobo hijo de Alfeo, y Lebeo, por sobrenombre Tadeo;",
       "Simón el Cananita y Judas Iscariote, el que lo traicionó.",
       "A estos doce envió Jesús, y les dio instrucciones, diciendo: Por camino de los gentiles no vayáis, y en ciudad de Samaritanos no entréis;",
-      "Pero id antes a las ovejas perdidas de la casa de Israel.",
+      "sino id antes a las ovejas perdidas de la casa de Israel.",
       "Y yendo, predicad, diciendo: El reino de los cielos se ha acercado.",
       "Sanad enfermos, limpiad leprosos, resucitad muertos, echad fuera demonios: de gracia recibisteis, dad de gracia.",
       "No aprestéis oro, ni plata, ni cobre en vuestras bolsas;",
@@ -27632,7 +27632,7 @@
       ],
       [
         {
-          "t": "Pero",
+          "t": "sino",
           "s": "G1161",
           "m": "CONJ",
           "g": "δε"
@@ -97461,9 +97461,9 @@
         },
         {
           "t": "sirviéndole:",
-          "s": "G846",
-          "m": "P-DSM",
-          "g": "αυτω"
+          "s": "G1247",
+          "m": "V-PAP-NPF",
+          "g": "διακονουσαι"
         }
       ],
       [
