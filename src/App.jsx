@@ -15,6 +15,7 @@ import SettingsModal from "./components/SettingsModal/SettingsModal.jsx";
 import InfoPanel from "./components/InfoPanel/InfoPanel.jsx";
 import CompareModal from "./components/CompareModal/CompareModal.jsx";
 import ReturnButton from "./components/ReturnButton/ReturnButton.jsx";
+import CleanViewButton from "./components/CleanViewButton/CleanViewButton.jsx";
 import { loadSettings, saveSettings, fontStack, loadTheme, applyTheme } from "./js/settings.js";
 import { isStandalone, startStarterPack } from "./js/offline.js";
 import "./app.css";
@@ -241,6 +242,9 @@ export default function App() {
 
   // ◀ ▶ in the Strong's panel: the previous / next tagged word of the same
   // chapter in the same pane. wordNav = { key, prev, next, n, total }.
+  // 👁 clean view: hide the floating buttons over the text (for screenshots);
+  // the eye moves to the lowest left corner to bring them back.
+  const [cleanView, setCleanView] = useState(false);
   const [wordNav, setWordNav] = useState(null);
   const selPos = selection?.pos;
   const selSource = selection?.source;
@@ -513,7 +517,7 @@ export default function App() {
 
   return (
     <div
-      className={strongsOn ? "app strongs-on" : "app"}
+      className={["app", strongsOn && "strongs-on", cleanView && "clean-view"].filter(Boolean).join(" ")}
       style={{
         // read by .pane-body (PaneSlot.css) and .vnum (BiblePane.css)
         "--reading-scale": settings.scale / 100,
@@ -592,6 +596,12 @@ export default function App() {
                 bottomHidden={bottomHidden}
                 onToggleBottom={() => changeBottomHidden(!bottomHidden)}
                 aboveBar={verseSelection.verses.size > 0}
+              />
+              <CleanViewButton
+                on={cleanView}
+                lang={lang || "en"}
+                aboveBar={verseSelection.verses.size > 0}
+                onToggle={() => setCleanView((v) => !v)}
               />
               <ReturnButton
                 to={backStack[backStack.length - 1]}

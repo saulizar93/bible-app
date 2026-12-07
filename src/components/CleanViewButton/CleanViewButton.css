@@ -1,0 +1,55 @@
+/* 👁 clean view toggle. Uses the round see-through look of .chapter-nav
+   (ChapterNav.css); .panes is the positioning box. */
+
+/* Phones (stacked panes): lower left of the top pane, ending a little above the
+   divider, level with the ▲ ▼ column on the right. One pane: same height as ▲ ▼. */
+.chapter-nav.clean-toggle {
+  left: 12px;
+  top: calc(var(--split, calc(50% + 50px)) - 16px);
+  transform: translateY(-100%);
+}
+.chapter-nav.clean-toggle:active {
+  transform: translateY(-100%) scale(0.92);
+}
+/* Side by side: lower left of the left pane. */
+@media (min-width: 820px) {
+  .chapter-nav.clean-toggle {
+    top: auto;
+    bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+    transform: none;
+  }
+  .chapter-nav.clean-toggle.above-bar {
+    bottom: calc(var(--selection-bar-h, 56px) + 12px);
+  }
+  .chapter-nav.clean-toggle:active {
+    transform: scale(0.92);
+  }
+}
+
+/* Clean view: every floating button over the text disappears... */
+.clean-view .chapter-nav:not(.clean-toggle),
+.clean-view .verse-nav,
+.clean-view .return-chip {
+  display: none;
+}
+/* ...and the eye moves to the lowest left corner (on phones, of the bottom pane,
+   where ← normally is), still visible, to bring them back. */
+.clean-view .chapter-nav.clean-toggle {
+  top: auto;
+  bottom: calc(40px + env(safe-area-inset-bottom, 0px));
+  transform: none;
+}
+.clean-view .chapter-nav.clean-toggle.above-bar {
+  bottom: calc(var(--selection-bar-h, 56px) + 12px);
+}
+.clean-view .chapter-nav.clean-toggle:active {
+  transform: scale(0.92);
+}
+@media (min-width: 820px) {
+  .clean-view .chapter-nav.clean-toggle {
+    bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  }
+  .clean-view .chapter-nav.clean-toggle.above-bar {
+    bottom: calc(var(--selection-bar-h, 56px) + 12px);
+  }
+}
