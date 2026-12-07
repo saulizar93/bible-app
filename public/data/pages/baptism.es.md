@@ -302,6 +302,14 @@ Y explica por qué los apóstoles mandaron bautizar en el nombre de Jesús:
 
 Cita a los samaritanos, que «solo habían sido bautizados **en el nombre del Señor Jesús**» (3), y las palabras de Pedro en casa de Cornelio, «les mandó que fueran bautizados **en el nombre de Jesucristo**» (5), y cita Hechos 4:12: «no hay otro nombre bajo del cielo, dado a los hombres, en que debamos ser salvos» (6). Insiste en que se debe guardar «la santísima invocación del nombre de Jesucristo» (15). A mediados del siglo III, el bautismo en el nombre de Jesús todavía se practicaba lo bastante como para que un obispo de Roma lo defendiera y un obispo de Cartago lo atacara.
 
+### Un testigo pagano: Porfirio (hacia 234–305)
+
+El nombre de Jesús pronunciado en el bautismo era tan conocido que hasta los enemigos de la iglesia lo conocían. **Porfirio de Tiro**, el filósofo neoplatónico, escribió quince libros _Contra los cristianos_ (finales del siglo III). Los emperadores mandaron después quemar la obra, pero partes de ella sobreviven en respuestas cristianas. Una de ellas, de Macario de Magnesia, responde al ataque de un filósofo pagano contra las palabras de Pablo: «ya sois lavados, ya sois santificados, ya sois justificados **en el nombre del Señor Jesús**» (1 Corintios 6:11). El filósofo se burla de la idea de que un pecador pueda quedar limpio por el bautismo:
+
+> «…si semejante criatura, digo, queda libre de todo tan fácilmente, desechando toda su culpa como la serpiente muda sus escamas viejas, solo porque ha sido **bautizado y ha invocado el nombre de Cristo**…» (Macario de Magnesia, _Apocrítico_ 4.19)
+
+No estaba defendiendo el bautismo en el nombre de Jesús; lo estaba atacando. Eso lo hace un testigo valioso: alguien de fuera, sin parte en los debates de la iglesia, describe el bautismo cristiano, tal como él lo conocía, como un lavamiento unido a **la invocación del nombre de Cristo**, tal como Ananías le dijo a Saulo: «Levántate y sé bautizado; y lava tus pecados **invocando el nombre del Señor**» (Hechos 22:16).
+
 # 5. La iglesia imperial lo prohíbe
 
 Después de Constantino, la iglesia del imperio convirtió en regla la fórmula triple y la triple inmersión, y condenó a quienes hacían otra cosa:
@@ -361,6 +369,7 @@ En la iglesia del Nuevo Testamento hay un solo bautismo (Efesios 4:5): los creye
 - _El Pastor de Hermas_; _Epístola de Bernabé_; _La Didajé_ (_Ante-Nicene Fathers_, vols. 1, 2, 7).
 - _Hechos de Pablo y Tecla_; _Hechos de Pedro_ (M. R. James, _The Apocryphal New Testament_, 1924).
 - Cipriano, _Cartas_ 64 [58], 72 [73], 75 [69]; Firmiliano, _Carta a Cipriano_; _Tratado sobre el rebautismo_ (_Ante-Nicene Fathers_, vol. 5).
+- Macario de Magnesia, _Apocrítico_ 4.19, la objeción del filósofo pagano sobre 1 Corintios 6:11 (que generalmente se identifica con Porfirio, _Contra los cristianos_); en inglés en T. W. Crafer, _The Apocriticus of Macarius Magnes_ (SPCK, 1919), p. 138, donde las mismas palabras dicen "calling on the name of Christ" («invocando el nombre de Cristo»).
 - Tertuliano, _Sobre el bautismo_ 18; _Contra Práxeas_ 26 (_Ante-Nicene Fathers_, vol. 3).
 - Eusebio, _Historia eclesiástica_ 6.43; Ambrosio, _Sobre el Espíritu Santo_ 1.3 (_Nicene and Post-Nicene Fathers_, 2.ª serie).
 - Cánones Apostólicos 49–50; Concilio de Constantinopla (381), canon 7; Concilio Trullano (692), canon 95 (_Nicene and Post-Nicene Fathers_, 2.ª serie, vol. 14).

@@ -302,6 +302,14 @@ And he explains why the apostles commanded baptism in the name of Jesus:
 
 He cites the Samaritans, who "had only been baptized **in the name of the Lord Jesus**" (3), and Peter's words at the house of Cornelius, "he commanded them to be baptized **in the name of Jesus Christ**" (5), and quotes Acts 4:12: "For there is none other name under heaven given among men whereby we must be saved" (6). He insists that "the most holy invocation of the name of Jesus Christ" must be guarded (15). In the middle of the third century, baptism in the name of Jesus was still practised widely enough to be defended by one bishop of Rome and attacked by another bishop of Carthage.
 
+### A pagan witness: Porphyry (c. 234–305)
+
+The name of Jesus spoken at baptism was so well known that even the enemies of the church knew it. **Porphyry of Tyre**, the Neoplatonic philosopher, wrote fifteen books _Against the Christians_ (late third century). The emperors later had the work burned, but parts of it survive in Christian replies. One of them, by Macarius Magnes, answers a pagan philosopher's attack on Paul's words "but ye are washed, but ye are sanctified, but ye are justified **in the name of the Lord Jesus**" (1 Corinthians 6:11). The philosopher mocks the idea that a sinner could be cleansed by baptism:
+
+> "…if such a creature, I say, is lightly set free from it all, throwing off the whole guilt as a snake sheds its old scales, merely because he has been **baptized and has invoked the name of Christ**…" (Macarius Magnes, _Apocriticus_ 4.19)
+
+He was not defending baptism in the name of Jesus; he was attacking it. That makes him a valuable witness: an outsider with no part in the church's debates describes Christian baptism, as he knew it, as a washing joined to **invoking the name of Christ**, just as Ananias told Saul: "arise, and be baptized, and wash away thy sins, **calling on the name of the Lord**" (Acts 22:16).
+
 # 5. The imperial church forbids it
 
 After Constantine, the church of the empire made the threefold formula and triple immersion a rule, and condemned those who did otherwise:
@@ -361,6 +369,7 @@ In the New Testament church there is one baptism (Ephesians 4:5): believers who 
 - _The Shepherd of Hermas_; _Epistle of Barnabas_; _The Didache_ (_Ante-Nicene Fathers_, vols. 1, 2, 7).
 - _Acts of Paul and Thecla_; _Acts of Peter_ (M. R. James, _The Apocryphal New Testament_, 1924).
 - Cyprian, _Letters_ 64 [58], 72 [73], 75 [69]; Firmilian, _Letter to Cyprian_; _A Treatise on Rebaptism_ (_Ante-Nicene Fathers_, vol. 5).
+- Macarius Magnes, _Apocriticus_ 4.19, the pagan philosopher's objection on 1 Corinthians 6:11 (generally identified with Porphyry, _Against the Christians_); English in T. W. Crafer, _The Apocriticus of Macarius Magnes_ (SPCK, 1919), p. 138, where the same words read "calling on the name of Christ"; the wording quoted above is a more recent rendering of the same Greek.
 - Tertullian, _On Baptism_ 18; _Against Praxeas_ 26 (_Ante-Nicene Fathers_, vol. 3).
 - Eusebius, _Church History_ 6.43; Ambrose, _On the Holy Spirit_ 1.3 (_Nicene and Post-Nicene Fathers_, 2nd series).
 - The Apostolic Canons 49–50; Council of Constantinople (381), canon 7; Council in Trullo (692), canon 95 (_Nicene and Post-Nicene Fathers_, 2nd series, vol. 14).
