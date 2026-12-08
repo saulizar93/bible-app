@@ -33,6 +33,17 @@ Puede dar seguridad creer lo que cree la mayoría de los cristianos. Pero la may
 
 Si la mayoría pudo equivocarse en estas cosas durante siglos, el hecho de que hoy la mayoría de los cristianos veneren imágenes no prueba que los apóstoles lo hicieran. La pregunta debe resolverse con la Escritura y con la evidencia de la historia.
 
+### Los hijos de Abraham están de acuerdo
+
+La mayoría de los cristianos de hoy se inclinan ante imágenes, pero la mayoría de los que adoran al Dios de Abraham nunca lo han hecho. **El judaísmo, el islam y la iglesia primitiva entendieron que Dios no quiere ser adorado por medio de imágenes.**
+
+- **Abraham mismo** fue llamado de una familia que adoraba ídolos: «Taré, padre de Abraham y de Nacor; y servían a dioses extraños. Y yo tomé a vuestro padre Abraham del otro lado del río» (Josué 24:2-3). La tradición judía lo recuerda como el muchacho que rompió los ídolos de su padre (_Génesis Rabá_ 38:13), y el Corán cuenta la misma historia de Abraham destrozando los ídolos de su pueblo (_Sura_ 21:51-67).
+- **Los judíos** nunca han tenido imágenes ante las cuales inclinarse en sus sinagogas. En tiempos de Cristo estaban dispuestos a morir antes que permitir imágenes en Jerusalén: cuando Pilato metió en la ciudad los estandartes del ejército con la imagen de César, los judíos se tendieron en el suelo durante días y ofrecieron el cuello a las espadas de los soldados hasta que él los retiró (Josefo, _Antigüedades_ 18.55-59; _Guerra de los judíos_ 2.169-174). Maimónides cuenta «No te harás imagen» y «No te inclinarás a ellas» entre los mandamientos de la Ley.
+- **Los musulmanes** no tienen imágenes en sus mezquitas, y cuando Mahoma tomó La Meca (630) los ídolos alrededor de la Kaaba fueron destruidos. En los siglos VII y VIII judíos y musulmanes acusaban a los cristianos del Imperio bizantino de idolatría por inclinarse ante los íconos; las primeras defensas cristianas de la veneración de íconos se escribieron para responderles (véase la sección 6).
+- **La iglesia primitiva**, como muestra esta página, no tuvo imágenes que venerar durante tres siglos, y sus obispos condenaron la adoración de pinturas mucho después de que las imágenes entraran en las iglesias.
+
+El mandamiento de Dios no es difícil de entender: «No te harás imagen, ni ninguna semejanza… No te inclinarás a ellas, ni las honrarás» (Éxodo 20:4-5). Los que conservan la veneración de imágenes lo hacen no porque las Escrituras lo enseñen, sino porque un concilio y una tradición lo enseñaron; justo lo que Jesús advirtió: «en vano me adoran, enseñando como doctrina, mandamientos de hombres. Porque haciendo a un lado el mandamiento de Dios, os aferráis a la tradición de los hombres… Bien invalidáis el mandamiento de Dios para guardar vuestra tradición» (Marcos 7:7-9).
+
 # 2. Lo que Dios mandó en el Antiguo Testamento
 
 ### El segundo mandamiento prohíbe inclinarse, no solo adorar

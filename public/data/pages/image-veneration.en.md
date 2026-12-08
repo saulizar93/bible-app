@@ -33,6 +33,17 @@ It can feel safe to believe what most Christians believe. But the majority, even
 
 If the majority could be wrong about these things for centuries, then the fact that most Christians venerate images today does not prove that the apostles did. The question has to be settled by Scripture and by the evidence of history.
 
+### The children of Abraham agree
+
+The majority of Christians today bow before images, but the majority of those who worship the God of Abraham never have. **Judaism, Islam and the early church all understood that God does not want to be worshipped through images.**
+
+- **Abraham himself** was called out of a family of idol-worshippers: "Terah, the father of Abraham… served other gods. And I took your father Abraham from the other side of the flood" (Joshua 24:2-3). Jewish tradition remembers him as the boy who broke his father's idols (_Genesis Rabbah_ 38:13), and the Qur'an tells the same story of Abraham smashing the idols of his people (_Sura_ 21:51-67).
+- **The Jews** have never had images to bow to in their synagogues. In the time of Christ they were ready to die rather than allow images into Jerusalem: when Pilate brought the army's standards bearing Caesar's image into the city, the Jews lay on the ground for days and bared their necks to the soldiers' swords until he took them away (Josephus, _Antiquities_ 18.55-59; _Jewish War_ 2.169-174). Maimonides counts "Thou shalt not make unto thee any graven image" and "Thou shalt not bow down thyself to them" among the commandments of the Law.
+- **Muslims** have no images in their mosques, and when Muhammad took Mecca (630) the idols around the Kaaba were destroyed. In the seventh and eighth centuries Jews and Muslims both accused the Christians of the Byzantine Empire of idolatry for bowing to icons — the first Christian defenses of icon veneration were written to answer them (see section 6).
+- **The early church**, as this page shows, had no images to venerate for three centuries, and its bishops condemned the adoration of pictures long after images entered the churches.
+
+God's command is not hard to understand: "Thou shalt not make unto thee any graven image… Thou shalt not bow down thyself to them, nor serve them" (Exodus 20:4-5). Those who keep the veneration of images do so not because the Scriptures teach it, but because a council and a tradition taught it — the very thing Jesus warned against: "in vain do they worship me, teaching for doctrines the commandments of men. For laying aside the commandment of God, ye hold the tradition of men… Full well ye reject the commandment of God, that ye may keep your own tradition" (Mark 7:7-9).
+
 # 2. What God commanded in the Old Testament
 
 ### The second commandment forbids bowing, not only worshipping
