@@ -350,6 +350,19 @@ Even without the Bible, the body itself shows that some sexual practices are har
 
 > **Galatians 6:7-8:** "Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap. For he that soweth to his flesh shall of the flesh reap corruption; but he that soweth to the Spirit shall of the Spirit reap life everlasting."
 
+## "Born that way"?
+
+It is often said that people are "born gay," that there is a "gay gene" and so nothing can be said about it. The science does not show that.
+
+- **There is no gay gene.** The largest study ever made, of 477,522 people in the UK Biobank and 23andMe (Ganna et al., _Science_, 2019), found only a handful of genetic markers linked to having same-sex partners, each with a tiny effect. All the genetic variants together accounted for **8 to 25%** of the variation in same-sex behavior, and they **cannot predict** any one person's behavior. In the words of one of its authors: "There is no 'gay gene' that determines whether someone has same-sex partners."
+- **Twins show that genes do not decide it.** Identical twins share all their genes; if genes determined sexual behavior, when one twin is gay the other would always be too. They are not. The largest twin study (all adult twins in Sweden, 3,826 pairs; Långström et al., 2010) found that genes explained about **34–39%** of the variation in men and **18–19%** in women; most of it (**61–66%**) came from each person's own, individual environment and experiences.
+
+So genes may incline a person, but they do not determine who he becomes. And the Bible never said our desires are chosen; it says what we **do** with them is. Every one of us is born with inclinations to sin: "in sin did my mother conceive me" (Psalm 51:5). A temptation is not yet sin: "every man is tempted, when he is drawn away of his own lust… Then when lust hath conceived, it bringeth forth sin" (James 1:14-15). God promises a way of escape in every temptation (1 Corinthians 10:13), and the gospel promises change: after naming fornicators, adulterers, the effeminate and "abusers of themselves with mankind," Paul says, "**And such were some of you**: but ye are washed, but ye are sanctified, but ye are justified in the name of the Lord Jesus, and by the Spirit of our God" (1 Corinthians 6:9-11).
+
+> **James 1:14-15:** "But every man is tempted, when he is drawn away of his own lust, and enticed. Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death."
+
+> **1 Corinthians 10:13:** "There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it."
+
 ## Men and women: equal in worth, different in design
 
 Scripture teaches that men and women are **equally** made in God's image, equally redeemed and "heirs together of the grace of life." But it does not teach that they are the same. The woman was made as a "help meet" (_ʿezer kenegdo_), a helper corresponding to the man; the same word _ʿezer_ is used of God Himself as Israel's help, so it is not a lesser role. The husband is called to lead by sacrificing himself, the wife to respect and support his leadership.
@@ -646,6 +659,7 @@ Christians submit to government, pray for their leaders, and may vote to protect
 - Gregory of Nyssa, _Homilies on Ecclesiastes_ 4; Patrick, _Letter to Coroticus_; _Didache_ 2.2; _Epistle to Diognetus_ 5; _Oxyrhynchus Papyri_ 744; Codex Theodosianus 9.14.1 (Valentinian I, 374); Rodney Stark, _The Rise of Christianity_ (1996).
 - Jordan B. Peterson, _12 Rules for Life_ (2018), Rules 2 and 6; Adam Smith, _The Theory of Moral Sentiments_ (1759), 2.2.3.
 - Centers for Disease Control and Prevention, "Fast Facts: HIV in the United States" (2022 data); Gallup, LGBTQ+ identification (2012-2024); Eric Kaufmann, "Why Are Fewer Young People Identifying as Trans?" (2025); Dr. Hilary Cass, _Independent Review of Gender Identity Services for Children and Young People_ (2024); Y. J. Weisberg et al., "Gender Differences in Personality across the Ten Aspects of the Big Five" (2011); R. Su, J. Rounds and P. Armstrong, "Men and Things, Women and People" (2009).
+- A. Ganna et al., "Large-scale GWAS reveals insights into the genetic architecture of same-sex sexual behavior," _Science_ 365 (2019); N. Långström, Q. Rahman, E. Carlström and P. Lichtenstein, "Genetic and Environmental Effects on Same-sex Sexual Behavior: A Population Study of Twins in Sweden," _Archives of Sexual Behavior_ 39 (2010): 75–80.
 - _Calvary Chapel Dayton Valley v. Sisolak_ (2020), Gorsuch dissenting; _Roman Catholic Diocese of Brooklyn v. Cuomo_ (2020); Constitution of Mexico, Article 33.
 - James Talarico: Texas House floor speech (2021); _The Joe Rogan Experience_ (2025); sermon "God Is Not a Christian," St. Andrew's Presbyterian Church, Austin (22 October 2023); interview with Jamie Kern Lima (May 2026), as reported by _The Christian Post_, _Just the News_, _The Daily Wire_ and _Catholic Answers_; Jim Rigby, Facebook post (2015), reported by _The Christian Post_ (2026).
 - _Document on Human Fraternity_ (Abu Dhabi, 2019); Pope Francis, interreligious meeting with young people, Singapore (13 September 2024), reported by _Crux_; Robert Barron, interview with Ben Shapiro (2018), _Word on Fire_; Vatican II, _Lumen Gentium_ 16.
