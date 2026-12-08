@@ -461,7 +461,7 @@ Why would monks of the same monastery, and the emperor himself, still be asking 
 Transubstantiation was dogmatized for the first time by the **Fourth Lateran Council**, called by **Innocent III**, the most powerful pope in history, who claimed authority over kings and launched crusades against both Muslims and Christians. The council met from **11 to 30 November 1215**, under three weeks. Its **71 canons were proposed by the pope himself** and read and approved in the final session on 30 November. Among them:
 
 - **Canon 1**: the body and blood of Christ "are truly contained in the sacrament of the altar under the forms of bread and wine, the bread and wine having been **changed in substance** (_transsubstantiatis_), by God's power, into his body and blood."
-- **Canon 3**: heretics condemned by the church are to be **handed over to the secular authorities** for punishment. Rulers are to swear to **expel (_exterminare_) all heretics** from their lands; a ruler who refuses is excommunicated, and if he still neglects it, his vassals are released from their oath and **his land is given to Catholics** who will drive the heretics out. Those who take up arms against heretics receive the same **indulgence** as crusaders to the Holy Land.
+- **Canon 3**: heretics condemned by the church are to be **handed over to the secular authorities** "to be punished with due punishment" (_animadversione debita_). Rulers must swear to **exterminate** (_exterminare_) all heretics from their lands; a ruler who refuses is excommunicated, and if he still neglects it, his vassals are released from their oath and **his land is given to Catholics** who will "exterminate the heretics." Catholics who "take the cross for the **extermination of heretics**" (_ad haereticorum exterminium_) receive the same **indulgence** as crusaders to the Holy Land.
 - **Canon 21**: every Christian must confess to a priest and receive communion at least once a year, at Easter.
 - **Canon 67**: Jews who charge "heavy and immoderate" interest are to be cut off from contact with Christians.
 - **Canon 68**: Jews and Muslims must wear **distinctive dress**, so that Christians can tell them apart, and Jews may not appear in public during the last three days before Easter.
@@ -470,6 +470,14 @@ Transubstantiation was dogmatized for the first time by the **Fourth Lateran Cou
 - **Canon 71**: for the coming crusade, the secular powers must **compel Jews to cancel the interest** owed to them by crusaders.
 
 The same council that defined the host as Christ's body ordered Jews to be marked out by their clothing, and rulers to clear their lands of heretics.
+
+**What "exterminate" meant.** The Latin _exterminare_ literally means "to drive beyond the borders" (_ex_, out, + _terminus_, boundary), and defenders of the council say it only ordered heretics to be banished. But the canon itself, and how it was carried out, show what it meant:
+
+- **"Due punishment" meant death.** The emperor Frederick II made **burning** the penalty for condemned heretics (1224, 1231), and Pope **Gregory IX** took the same formula into church law in 1231 (_Excommunicamus_): heretics condemned by the church "are to be left to the secular judgment, to receive due punishment" — and the secular judgment burned them.
+- **It was a crusade, with the Holy Land indulgence.** Men do not take the cross and receive a crusader's indulgence to escort people over a border. Canon 3 gave that indulgence for the "extermination of heretics" in the middle of the **Albigensian Crusade** (1209–1229), in which whole towns of southern France were put to the sword (see section 15).
+- **The Church's own theologian used the word for killing.** Thomas Aquinas, explaining the Church's practice, wrote that if a heretic remains obstinate, the Church "delivers him to the secular tribunal **to be exterminated thereby from the world by death**" (_a mundo exterminandum per mortem_, _Summa Theologiae_ II-II, q. 11, a. 3).
+
+So the council that defined transubstantiation did not only expel the heretics who denied it: it handed them to the state to be put to death, and promised heaven's reward to the soldiers who killed them.
 
 # 14. The host desecration libels
 
@@ -652,6 +660,7 @@ Transubstantiation turned the memorial into a repeated sacrifice, the elders int
 # Sources
 
 - _Catechism of the Catholic Church_ (2nd ed., 1997), 1367, 1374, 1376-1378, 1390; Council of Trent, Session 13 (1551), Session 21 (1562) and Session 22 (1562); Fourth Lateran Council (1215), canons 1, 3, 21, 67-71; Council of Constance, session 13 (1415); Leo X, _Exsurge Domine_ (1520); Innocent IV, _Ad extirpanda_ (1252); Urban IV, _Transiturus_ (1264).
+- Frederick II, constitutions against heretics (1224, 1231); Gregory IX, _Excommunicamus_ (1231).
 - Ignatius, _Smyrnaeans_ 2, 5, 7; _Trallians_ 8; _Romans_ 7; _Philadelphians_ 5; Justin Martyr, _First Apology_ 66, _Dialogue with Trypho_ 70, 117; Irenaeus, _Against Heresies_ 4.18.5; Minucius Felix, _Octavius_ 10, 32; Tertullian, _Against Marcion_ 4.40, _On Baptism_ 17, _On Exhortation to Chastity_ 7; Clement of Alexandria, _The Instructor_ 1.6; Origen, _Commentary on Matthew_ 11.14, _Homilies on Leviticus_ 7.5; Cyprian, _Letter_ 63; Eusebius, _Proof of the Gospel_ 1.10; Athanasius, _Letters to Serapion_ 4.19; Cyril of Jerusalem, _Mystagogical Catecheses_ 4-5; Ambrose, _On the Mysteries_ 9; Augustine, _Tractates on John_ 25-26, _On Christian Doctrine_ 3.16, _Against Adimantus_ 12, _Sermon_ 272, _Letters_ 93 and 185; Theodoret, _Eranistes_ 2; Gelasius I, _On the Two Natures in Christ_ 14.
 - Paschasius Radbertus and Ratramnus, _On the Body and Blood of the Lord_ (9th century); the oath of Berengar (1059); Thomas Aquinas, _Summa Theologiae_ II-II, q. 11, a. 3; q. 64, a. 2; III, q. 76, a. 2, 8; q. 80, a. 3, 12; Caesarius of Heisterbach, _Dialogue on Miracles_ 5.21.
 - Confession of Dositheus, Synod of Jerusalem (1672), decree 17; Edict of Thessalonica (380).

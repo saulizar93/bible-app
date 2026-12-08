@@ -461,7 +461,7 @@ Si el cambio de sustancia hubiera sido la enseñanza de los apóstoles, no habr�
 La transustanciación fue hecha dogma por primera vez en el **IV Concilio de Letrán**, convocado por **Inocencio III**, el papa más poderoso de la historia, que reclamó autoridad sobre los reyes y lanzó cruzadas tanto contra musulmanes como contra cristianos. El concilio se reunió del **11 al 30 de noviembre de 1215**, menos de tres semanas. Sus **71 cánones los propuso el mismo papa**, y se leyeron y aprobaron en la sesión final del 30 de noviembre. Entre ellos:
 
 - **Canon 1**: el cuerpo y la sangre de Cristo «están verdaderamente contenidos en el sacramento del altar bajo las especies de pan y vino, **transustanciados** (_transsubstantiatis_) el pan en el cuerpo y el vino en la sangre por el poder de Dios».
-- **Canon 3**: los herejes condenados por la iglesia deben ser **entregados a las autoridades seculares** para su castigo. Los gobernantes deben jurar **expulsar (_exterminare_) a todos los herejes** de sus tierras; al gobernante que se niegue se le excomulga, y si aún lo descuida, sus vasallos quedan libres de su juramento y **su tierra se entrega a católicos** que expulsen a los herejes. Los que toman las armas contra los herejes reciben la misma **indulgencia** que los cruzados a Tierra Santa.
+- **Canon 3**: los herejes condenados por la iglesia deben ser **entregados a las autoridades seculares** «para ser castigados con el castigo debido» (_animadversione debita_). Los gobernantes deben jurar **exterminar** (_exterminare_) a todos los herejes de sus tierras; al gobernante que se niegue se le excomulga, y si aún lo descuida, sus vasallos quedan libres de su juramento y **su tierra se entrega a católicos** que «exterminen a los herejes». Los católicos que «toman la cruz para el **exterminio de los herejes**» (_ad haereticorum exterminium_) reciben la misma **indulgencia** que los cruzados a Tierra Santa.
 - **Canon 21**: todo cristiano debe confesarse con un sacerdote y comulgar al menos una vez al año, en Pascua.
 - **Canon 67**: a los judíos que cobren intereses «graves y excesivos» se les debe cortar el trato con los cristianos.
 - **Canon 68**: los judíos y los musulmanes deben llevar **ropa distintiva**, para que los cristianos puedan distinguirlos, y los judíos no pueden salir en público los tres últimos días antes de la Pascua.
@@ -470,6 +470,14 @@ La transustanciación fue hecha dogma por primera vez en el **IV Concilio de Let
 - **Canon 71**: para la cruzada próxima, los poderes seculares deben **obligar a los judíos a perdonar los intereses** que les debían los cruzados.
 
 El mismo concilio que definió la hostia como el cuerpo de Cristo mandó que los judíos fueran señalados por su ropa, y que los gobernantes limpiaran sus tierras de herejes.
+
+**Qué significaba «exterminar».** El latín _exterminare_ significa literalmente «echar fuera de los límites» (_ex_, fuera, + _terminus_, límite), y los que defienden el concilio dicen que solo mandaba desterrar a los herejes. Pero el mismo canon, y cómo se cumplió, muestran lo que significaba:
+
+- **«El castigo debido» era la muerte.** El emperador Federico II hizo de la **hoguera** (fuego hecho al aire libre con leña o ramas) la pena para los herejes condenados (1224, 1231), y el papa **Gregorio IX** llevó la misma fórmula al derecho de la iglesia en 1231 (_Excommunicamus_): los herejes condenados por la iglesia «han de dejarse al juicio secular, para recibir el castigo debido»; y el juicio secular los quemaba.
+- **Era una cruzada, con la indulgencia de Tierra Santa.** Nadie toma la cruz y recibe la indulgencia de un cruzado para acompañar gente hasta una frontera. El canon 3 dio esa indulgencia para el «exterminio de los herejes» en plena **cruzada albigense** (1209–1229), en la que pueblos enteros del sur de Francia fueron pasados a espada (véase la sección 15).
+- **El teólogo de la Iglesia usó la palabra para matar.** Tomás de Aquino, explicando la práctica de la Iglesia, escribió que si el hereje sigue obstinado, la Iglesia «lo entrega al juicio secular **para que sea exterminado del mundo por la muerte**» (_a mundo exterminandum per mortem_, _Suma Teológica_ II-II, c. 11, a. 3).
+
+Así que el concilio que definió la transustanciación no solo expulsaba a los herejes que la negaban: los entregaba al Estado para que los mataran, y prometía la recompensa del cielo a los soldados que los mataban.
 
 # 14. Las calumnias de profanación de hostias
 
@@ -652,6 +660,7 @@ La transustanciación convirtió el memorial en un sacrificio repetido, a los an
 # Fuentes
 
 - _Catecismo de la Iglesia Católica_ (2.ª ed., 1997), 1367, 1374, 1376-1378, 1390; Concilio de Trento, sesión 13 (1551), sesión 21 (1562) y sesión 22 (1562); IV Concilio de Letrán (1215), cánones 1, 3, 21, 67-71; Concilio de Constanza, sesión 13 (1415); León X, _Exsurge Domine_ (1520); Inocencio IV, _Ad extirpanda_ (1252); Urbano IV, _Transiturus_ (1264).
+- Federico II, constituciones contra los herejes (1224, 1231); Gregorio IX, _Excommunicamus_ (1231).
 - Ignacio, _A los de Esmirna_ 2, 5, 7; _A los de Tralles_ 8; _A los Romanos_ 7; _A los de Filadelfia_ 5; Justino Mártir, _Primera Apología_ 66, _Diálogo con Trifón_ 70, 117; Ireneo, _Contra las herejías_ 4.18.5; Minucio Félix, _Octavio_ 10, 32; Tertuliano, _Contra Marción_ 4.40, _Sobre el bautismo_ 17, _Exhortación a la castidad_ 7; Clemente de Alejandría, _El Pedagogo_ 1.6; Orígenes, _Comentario a Mateo_ 11.14, _Homilías sobre Levítico_ 7.5; Cipriano, _Carta_ 63; Eusebio, _Demostración evangélica_ 1.10; Atanasio, _Cartas a Serapión_ 4.19; Cirilo de Jerusalén, _Catequesis mistagógicas_ 4-5; Ambrosio, _Sobre los misterios_ 9; Agustín, _Tratados sobre Juan_ 25-26, _Sobre la doctrina cristiana_ 3.16, _Contra Adimanto_ 12, _Sermón_ 272, _Cartas_ 93 y 185; Teodoreto, _Eranistes_ 2; Gelasio I, _Sobre las dos naturalezas en Cristo_ 14.
 - Pascasio Radberto y Ratramno, _Sobre el cuerpo y la sangre del Señor_ (siglo IX); el juramento de Berengario (1059); Tomás de Aquino, _Suma Teológica_ II-II, c. 11, a. 3; c. 64, a. 2; III, c. 76, a. 2, 8; c. 80, a. 3, 12; Cesáreo de Heisterbach, _Diálogo de los milagros_ 5.21.
 - Confesión de Dositeo, Sínodo de Jerusalén (1672), decreto 17; Edicto de Tesalónica (380).
