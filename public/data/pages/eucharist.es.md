@@ -142,6 +142,24 @@ La última cena fue una comida de **Pascua**. En la Ley, al cordero mismo se le 
 
 > **1 Corintios 11:24-25:** «y habiendo dado gracias, lo partió, y dijo: Tomad, comed; esto es mi cuerpo que por vosotros es partido; haced esto en memoria de mí. Asimismo tomó también la copa, después de haber cenado, diciendo: Esta copa es el nuevo testamento en mi sangre; haced esto todas las veces que la bebiereis, en memoria de mí.»
 
+## Un memorial, no un sacrificio
+
+Jesús no dijo «ofreced esto» ni «sacrificad esto». Dijo «haced esto **en memoria de mí**» (τοῦτο ποιεῖτε εἰς τὴν ἐμὴν **ἀνάμνησιν**, _anamnēsin_, «memoria, memorial»). Un memorial, por su misma naturaleza, es para alguien que **no está presente físicamente**. Nadie hace memoria de una persona que está de pie en la habitación; se recuerda a los que se han ido. Si el cuerpo de Cristo estuviera corporalmente presente sobre la mesa, no habría nada que recordar ni nadie a quien esperar.
+
+La misma Cena dice que Él está ausente en la carne: anuncia «la muerte del Señor **hasta que Él venga**». Espera una venida, lo cual significa que todavía no está aquí en cuerpo. Jesús dijo lo mismo: «a mí no siempre me tenéis» (Mateo 26:11), y «Os es necesario que **yo me vaya**; porque si no me fuera, el Consolador no vendría a vosotros» (Juan 16:7). Él está presente con su pueblo por su Espíritu, no por su carne sobre un altar; su cuerpo está en el cielo, «a quien ciertamente es necesario que el cielo reciba hasta los tiempos de la restauración de todas las cosas» (Hechos 3:21).
+
+La misma palabra muestra la diferencia entre un memorial y un sacrificio. Hebreos usa _anamnēsis_ de los sacrificios antiguos: «en estos sacrificios cada año se hace **memoria** de los pecados» (Hebreos 10:3). Esos sacrificios repetidos recordaban que el pecado seguía allí; pero «Éste, habiendo ofrecido por los pecados **un solo sacrificio** para siempre, **se ha sentado**» (Hebreos 10:12). La Cena recuerda un sacrificio que ya fue consumado; no lo ofrece de nuevo.
+
+> **1 Corintios 11:26:** «Porque todas las veces que comiereis este pan, y bebiereis esta copa, la muerte del Señor anunciáis hasta que Él venga».
+
+> **Mateo 26:11:** «Porque a los pobres siempre los tenéis con vosotros, pero a mí no siempre me tenéis».
+
+> **Juan 16:7:** «Pero yo os digo la verdad: Os es necesario que yo me vaya; porque si no me fuera, el Consolador no vendría a vosotros; mas si me fuere, os lo enviaré».
+
+> **Hechos 3:21:** «a quien ciertamente es necesario que el cielo reciba hasta los tiempos de la restauración de todas las cosas, de que habló Dios por boca de todos sus santos profetas que han sido desde el principio del mundo».
+
+> **Hebreos 10:3, 12:** «Pero en estos sacrificios cada año se hace memoria de los pecados… Pero Éste, habiendo ofrecido por los pecados un solo sacrificio para siempre, se ha sentado a la diestra de Dios».
+
 # 5. Juan 6
 
 Juan 6 es el texto principal que usan los católicos. Pero leído en orden, el capítulo se explica a sí mismo.

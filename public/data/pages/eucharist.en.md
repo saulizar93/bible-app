@@ -142,6 +142,24 @@ The Last Supper was a **Passover** meal. In the Law, the lamb itself was called 
 
 > **1 Corinthians 11:24-25:** "And when he had given thanks, he brake it, and said, Take, eat: this is my body, which is broken for you: this do in remembrance of me. After the same manner also he took the cup, when he had supped, saying, This cup is the new testament in my blood: this do ye, as oft as ye drink it, in remembrance of me."
 
+## A memorial, not a sacrifice
+
+Jesus did not say "offer this" or "sacrifice this." He said "this do **in remembrance of me**" (τοῦτο ποιεῖτε εἰς τὴν ἐμὴν **ἀνάμνησιν**, _anamnēsin_, "remembrance, memorial"). A memorial, by its very nature, is for someone who is **not physically present**. No one keeps a memorial of a person standing in the room; we remember those who have gone away. If Christ's body were bodily present on the table, there would be nothing to remember and no one to wait for.
+
+The Supper itself says that He is absent in the flesh: it shows "the Lord's death **till he come**." It looks for a coming, which means He is not yet here in body. Jesus said the same: "me ye have not always" (Matthew 26:11), and "It is expedient for you that **I go away**: for if I go not away, the Comforter will not come unto you" (John 16:7). He is present with His people by His Spirit, not by His flesh on an altar; His body is in heaven, "whom the heaven must receive until the times of restitution of all things" (Acts 3:21).
+
+The same word shows the difference between a memorial and a sacrifice. Hebrews uses _anamnēsis_ of the old sacrifices: "in those sacrifices there is **a remembrance** again made of sins every year" (Hebrews 10:3). Those repeated sacrifices were a reminder that sin was still there; but "this man, after he had offered **one sacrifice** for sins for ever, **sat down**" (Hebrews 10:12). The Supper remembers a sacrifice that was finished; it does not offer it again.
+
+> **1 Corinthians 11:26:** "For as often as ye eat this bread, and drink this cup, ye do shew the Lord’s death till he come."
+
+> **Matthew 26:11:** "For ye have the poor always with you; but me ye have not always."
+
+> **John 16:7:** "Nevertheless I tell you the truth; It is expedient for you that I go away: for if I go not away, the Comforter will not come unto you; but if I depart, I will send him unto you."
+
+> **Acts 3:21:** "Whom the heaven must receive until the times of restitution of all things, which God hath spoken by the mouth of all his holy prophets since the world began."
+
+> **Hebrews 10:3, 12:** "But in those sacrifices there is a remembrance again made of sins every year… But this man, after he had offered one sacrifice for sins for ever, sat down on the right hand of God;"
+
 # 5. John 6
 
 John 6 is the main text Catholics use. But read in order, the chapter explains itself.
