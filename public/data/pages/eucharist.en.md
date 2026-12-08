@@ -487,7 +487,7 @@ In many of these cases the "bleeding" host was simply bread with a red bacterium
 
 # 15. Killing in the name of the Church
 
-The Lateran canons were not words on paper. Scripture was bent to justify force:
+The Lateran canons were not just words on paper. Scripture was bent to justify force:
 
 - **"Compel them to come in"** (Luke 14:23), from the parable of the great supper, was used by **Augustine** to justify imperial force against the Donatists (_Letter_ 93; _Letter_ 185), and became the standard proof text for coercion in religion.
 - **Thomas Aquinas** taught that heretics "deserve not only to be separated from the Church by excommunication, but also to be severed from the world by death," because corrupting the faith is worse than forging money. He quotes Jerome: "Cut off the decayed flesh, expel the mangy sheep from the fold" (_Summa Theologiae_ II-II, q. 11, a. 3). He justified it with the image of cutting off a diseased limb to save the body (II-II, q. 64, a. 2), the image Jesus used to tell each person to cut off **his own** sin (Matthew 5:29-30), not to kill his neighbor.
@@ -522,7 +522,7 @@ But as the wine came to be seen as Christ's literal blood, the fear of **spillin
 - **c. 1200**: priests in Paris began to **elevate** the host after the words of consecration so that the people could adore it, a practice confirmed by Bishop **Odo of Sully** (d. 1208).
 - **1219**: Pope **Honorius III** ordered priests to teach the people to bow reverently at the elevation and when the host was carried to the sick.
 - **1264**: Pope **Urban IV** established the feast of **Corpus Christi**, with processions of the host through the streets.
-- Later came exposition of the host in a **monstrance** and perpetual **adoration**.
+- Later came exposition of the host in a **monstrance** (golden carrier) and perpetual **adoration**.
 - **1551**: Trent declared that the host must be adored "with the worship of _latria_," the worship due to God, and anathematized anyone who denies it (Session 13, canon 6).
 
 ## The East
@@ -543,29 +543,29 @@ To adore with the worship due to God an object made by human hands is what Scrip
 
 > **Acts 17:29:** "Forasmuch then as we are the offspring of God, we ought not to think that the Godhead is like unto gold, or silver, or stone, graven by art and man’s device."
 
-# 18. The right God, the wrong way: the golden calf
+# 18. The right God, but the wrong method: the golden calf
 
 The Israelites at Sinai did not think they were abandoning the LORD. They made a calf and said it was the God who brought them out of Egypt, and Aaron proclaimed "a feast **to the LORD**," to YHWH.
 
 ## "These be thy gods" or "This is thy God"?
 
-The Hebrew word **אֱלֹהִים** (_ʾelohim_) is plural in form, but when it refers to the one true God it means "God," singular, as in "In the beginning God (_ʾelohim_) created" (Genesis 1:1), where the verb is singular. So in Exodus 32:4 it can be translated either way. The KJV and RVG have "These be thy gods," because the Hebrew verb in that sentence is plural. But there was only **one** calf, and the **NKJV** translates:
+The Hebrew word **אֱלֹהִים** (_ʾelohim_) is plural in form, but when it refers to the one true God it means "God," singular, as in "In the beginning God (_ʾelohim_) created" (Genesis 1:1), where the verb is singular. So in Exodus 32:4 it can be translated either way. The KJV and RVG have "These be thy gods," because the Hebrew verb in that sentence is plural. But there was only **one** calf, so the **NKJV** translates:
 
-> **Exodus 32:4 (NKJV):** "And he received the gold from their hand, and he fashioned it with an engraving tool, and made a molded calf. Then they said, 'This is your god, O Israel, that brought you out of the land of Egypt!'"
+> **Exodus 32:4 (NKJV):** "And he received the gold from their hand, and he fashioned it with an engraving tool, and made a molded calf. Then they said, '**This is your god**, O Israel, that brought you out of the land of Egypt!'"
 
-Nehemiah, retelling the same event, puts it in the singular, with a singular verb: "This is thy **God** that brought thee up out of Egypt." The Psalms, Deuteronomy and Stephen all speak of **a calf**, one image:
+Nehemiah, retelling the same event, puts it in the singular, with a singular verb: "This is **thy God** that brought thee up out of Egypt." The Psalms, Deuteronomy and Stephen all speak of **a calf**, one image:
 
-> **Exodus 32:4-5:** "And he received them at their hand, and fashioned it with a graving tool, after he had made it a molten calf: and they said, These be thy gods, O Israel, which brought thee up out of the land of Egypt. And when Aaron saw it, he built an altar before it; and Aaron made proclamation, and said, To morrow is a feast to the LORD."
+> **Exodus 32:4-5:** "And he received them at their hand, and fashioned it with a graving tool, after he had made it a molten calf: and they said, **These be thy gods**, O Israel, which brought thee up out of the land of Egypt. And when Aaron saw it, he built an altar before it; and Aaron made proclamation, and said, To morrow is a feast to the LORD."
 
-> **Nehemiah 9:18:** "Yea, when they had made them a molten calf, and said, This is thy God that brought thee up out of Egypt, and had wrought great provocations;"
+> **Nehemiah 9:18:** "Yea, when they had made them a molten calf, and said, **This is thy God** that brought thee up out of Egypt, and had wrought great provocations;"
 
-> **Psalm 106:19-20:** "They made a calf in Horeb, and worshipped the molten image. Thus they changed their glory into the similitude of an ox that eateth grass."
+> **Psalm 106:19-20:** "They made **a calf** in Horeb, and worshipped the molten image. Thus they changed their glory into the similitude of an ox that eateth grass."
 
-> **Deuteronomy 9:16:** "And I looked, and, behold, ye had sinned against the LORD your God, and had made you a molten calf: ye had turned aside quickly out of the way which the LORD had commanded you."
+> **Deuteronomy 9:16:** "And I looked, and, behold, ye had sinned against the LORD your God, and had made you **a molten calf**: ye had turned aside quickly out of the way which the LORD had commanded you."
 
-> **Acts 7:41:** "And they made a calf in those days, and offered sacrifice unto the idol, and rejoiced in the works of their own hands."
+> **Acts 7:41:** "And they made **a calf** in those days, and offered sacrifice unto the idol, and rejoiced in the works of their own hands."
 
-Compare Jeroboam, who made **two** calves and said "behold thy gods" (1 Kings 12:28). At Sinai there was one calf, presented as the God of the Exodus.
+Compare Jeroboam, who deliberately made **two golden calves** and placed one in Bethel and the other in Dan (1 Kings 12:28–29). Unlike the golden calf at Sinai, which was presented as the god who brought Israel out of Egypt (Exodus 32:4), Jeroboam's actions were driven by political motives. He feared that if the people continued traveling to Jerusalem to worship, their loyalty might return to Rehoboam, king of Judah. To prevent this, he established alternative places of worship in Bethel and Dan, declaring, "It is too much for you to go up to Jerusalem: behold **thy gods**, O Israel, which brought thee up out of the land of Egypt" (1 Kings 12:28). Thus, Jeroboam deliberately used religious idolatry as a political tool to keep the northern kingdom under his control.
 
 ## Worshipping the right God the wrong way was death
 

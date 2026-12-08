@@ -487,9 +487,9 @@ En muchos de estos casos la hostia «sangrante» era simplemente pan con una bac
 
 # 15. Matar en nombre de la Iglesia
 
-Los cánones de Letrán no quedaron en el papel. Se torció la Escritura para justificar la fuerza:
+Los cánones de Letrán no eran solo palabras en papel. Se torció la Escritura para justificar la fuerza:
 
-- **«fuérzalos a entrar»** (Lucas 14:23), de la parábola de la gran cena, lo usó **Agustín** para justificar la fuerza imperial contra los donatistas (_Cartas_ 93 y 185), y se volvió el texto de prueba clásico para la coacción en la religión.
+- **«fuérzalos a entrar»** (Lucas 14:23), de la parábola de la gran cena, lo usó **Agustín** para justificar la fuerza imperial contra los donatistas (_Cartas_ 93 y 185), y se volvió el texto de prueba clásico para la coacción (obligar por medio de fuerza o violencia) en la religión.
 - **Tomás de Aquino** enseñó que los herejes «merecen no solo ser separados de la Iglesia por la excomunión, sino también ser apartados del mundo por la muerte», porque corromper la fe es peor que falsificar moneda. Cita a Jerónimo: «Cortad la carne podrida, expulsad del redil a la oveja sarnosa» (_Suma Teológica_ II-II, c. 11, a. 3). Lo justificó con la imagen de cortar un miembro enfermo para salvar el cuerpo (II-II, c. 64, a. 2), la imagen que Jesús usó para que cada uno corte **su propio** pecado (Mateo 5:29-30), no para que mate a su prójimo.
 - **Inocencio III** lanzó la **cruzada albigense** (1209) contra los cátaros del sur de Francia. En Béziers toda la ciudad fue masacrada; Cesáreo de Heisterbach cuenta que el legado papal, al preguntársele cómo distinguir a los católicos de los herejes, respondió: «Matadlos a todos; Dios conocerá a los suyos».
 - **Inocencio IV** autorizó a la Inquisición el uso de la **tortura** en la bula _Ad extirpanda_ (1252).
@@ -522,7 +522,7 @@ Pero a medida que el vino se llegó a ver como la sangre literal de Cristo, crec
 - **c. 1200**: los sacerdotes de París empezaron a **elevar** la hostia después de las palabras de la consagración para que el pueblo la adorara, práctica confirmada por el obispo **Odón de Sully** (m. 1208).
 - **1219**: el papa **Honorio III** mandó a los sacerdotes enseñar al pueblo a inclinarse con reverencia en la elevación y cuando se llevaba la hostia a los enfermos.
 - **1264**: el papa **Urbano IV** estableció la fiesta del **Corpus Christi**, con procesiones de la hostia por las calles.
-- Después vinieron la exposición de la hostia en una **custodia** y la **adoración** perpetua.
+- Después vinieron la exposición de la hostia en una **custodia** (recipiente de oro) y la **adoración** perpetua.
 - **1551**: Trento declaró que la hostia debe ser adorada «con culto de _latría_», la adoración debida a Dios, y lanzó anatema contra quien lo niegue (sesión 13, canon 6).
 
 ## Oriente
@@ -543,9 +543,9 @@ Adorar con el culto debido a Dios un objeto hecho por manos humanas es lo que la
 
 > **Hechos 17:29:** «Siendo, pues, linaje de Dios, no debemos pensar que la Divinidad sea semejante a oro, o plata, o piedra, escultura de arte e imaginación de hombres.»
 
-# 18. El Dios verdadero, de la manera equivocada: el becerro de oro
+# 18. El Dios verdadero, pero el método equivocado: el becerro de oro
 
-Los israelitas en el Sinaí no pensaban que estaban abandonando a Jehová. Hicieron un becerro y dijeron que era el Dios que los sacó de Egipto, y Aarón pregonó «fiesta **a Jehová**», a YHWH.
+Los israelitas en el Sinaí no pensaban que estaban abandonando a Jehová. Hicieron un becerro y dijeron que era el Dios que los sacó de Egipto, y Aarón proclamó «fiesta **a Jehová**», a YHWH.
 
 ## ¿«Estos son tus dioses» o «Este es tu Dios»?
 
@@ -565,7 +565,7 @@ Nehemías, al relatar el mismo suceso, lo pone en singular, con verbo singular: 
 
 > **Hechos 7:41:** «Y en aquellos días hicieron un becerro, y ofrecieron sacrificio al ídolo, y se regocijaron en la obra de sus manos.»
 
-Compare con Jeroboam, que hizo **dos** becerros y dijo «he aquí tus dioses» (1 Reyes 12:28). En el Sinaí había un solo becerro, presentado como el Dios del éxodo.
+Compare con Jeroboam, quien deliberadamente fabricó **dos becerros de oro** y colocó uno en Betel y el otro en Dan (1 Reyes 12:28–29). A diferencia del becerro de oro en el Sinaí, que fue presentado como el dios que sacó a Israel de Egipto (Éxodo 32:4), las acciones de Jeroboam estuvieron motivadas por razones políticas. Él temía que, si el pueblo seguía viajando a Jerusalén para adorar, su lealtad pudiera volver hacia Roboam, rey de Judá. Para evitar esto, estableció lugares de culto alternativos en Betel y Dan, declarando: «Bastante habéis subido a Jerusalén; he aquí **tus dioses**, oh Israel, que te hicieron subir de la tierra de Egipto» (1 Reyes 12:28). De este modo, Jeroboam utilizó deliberadamente la idolatría religiosa como una herramienta política para mantener el reino del norte bajo su control.
 
 ## Adorar al Dios verdadero de la manera equivocada fue muerte
 
