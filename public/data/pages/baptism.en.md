@@ -10,6 +10,19 @@ Water baptism is part of salvation, not an optional ceremony:
 
 > **Acts 22:16:** "And now why tarriest thou? arise, and be baptized, and wash away thy sins, calling on the name of the Lord."
 
+**Not a public display, but an urgent need.** Many say baptism is only an outward sign of an inward faith, a public testimony before the church. But in the Bible people were baptized **at once**, at any hour, with no congregation watching — because they saw it as necessary, not as a ceremony that could wait:
+
+- **The Philippian jailer** heard the gospel after an earthquake at **midnight** in a prison; "the same hour of the night" he "was baptized, he and all his, **straightway**" (Acts 16:25-33). No church was gathered, no one waited for the morning.
+- **The Ethiopian eunuch** was baptized on a road "**which is desert**," with Philip as the only preacher present; he did not wait to reach a congregation, but asked at the first water, "**what doth hinder me** to be baptized?" (Acts 8:26-38).
+- **Saul** was baptized by Ananias in a house in Damascus as soon as his eyes were opened — "he received sight forthwith, and arose, and was baptized" (Acts 9:18) — and the question put to him was "**why tarriest thou?**" (Acts 22:16).
+- **On the day of Pentecost** three thousand were baptized "**the same day**" (Acts 2:41), and at Cornelius' house Peter, seeing they had received the Holy Ghost, asked "Can any man forbid water?" and **commanded** them to be baptized at once (Acts 10:47-48).
+
+If baptism were only a display of faith for others to see, there would be no reason to do it in the middle of the night or on a desert road; it could wait for the Sunday gathering. The haste shows what the apostles taught: baptism is "for the remission of sins" (Acts 2:38), to "wash away thy sins" (Acts 22:16), and it "doth also now save us" (1 Peter 3:21).
+
+> **Acts 16:33:** "And he took them the same hour of the night, and washed their stripes; and was baptized, he and all his, straightway."
+
+> **Acts 8:36:** "And as they went on their way, they came unto a certain water: and the eunuch said, See, here is water; what doth hinder me to be baptized?"
+
 Baptism expresses faith in God by obedience to His Word, and it specifically confesses faith in **Jesus** as Saviour. In the Bible:
 
 - **The mode is immersion** in water. Only immersion shows what baptism means: a **burial** with Christ and a rising to new life (Romans 6:4; Colossians 2:12).

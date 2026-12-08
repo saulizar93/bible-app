@@ -10,6 +10,19 @@ El bautismo en agua es parte de la salvación, no una ceremonia opcional:
 
 > **Hechos 22:16:** «Ahora, pues, ¿por qué te detienes? Levántate y sé bautizado; y lava tus pecados invocando el nombre del Señor.»
 
+**No es una demostración pública, sino una necesidad urgente.** Muchos dicen que el bautismo es solo una señal exterior de una fe interior, un testimonio público delante de la iglesia. Pero en la Biblia la gente se bautizaba **de inmediato**, a cualquier hora, sin una congregación mirando, porque lo veían como necesario, no como una ceremonia que podía esperar:
+
+- **El carcelero de Filipos** oyó el evangelio después de un terremoto a **media noche** en una cárcel; «en aquella misma hora de la noche… **enseguida** fue bautizado él, y todos los suyos» (Hechos 16:25-33). No había una iglesia reunida, nadie esperó a la mañana.
+- **El eunuco etíope** fue bautizado en un camino «**el cual es desierto**», con Felipe como único predicador presente; no esperó a llegar a una congregación, sino que preguntó en la primera agua: «**¿qué impide** que yo sea bautizado?» (Hechos 8:26-38).
+- **Saulo** fue bautizado por Ananías en una casa de Damasco en cuanto se le abrieron los ojos: «al instante recobró la vista; y levantándose, fue bautizado» (Hechos 9:18), y la pregunta que se le hizo fue «**¿por qué te detienes?**» (Hechos 22:16).
+- **El día de Pentecostés** unos tres mil fueron bautizados **ese mismo día** (Hechos 2:41), y en casa de Cornelio Pedro, al ver que habían recibido el Espíritu Santo, preguntó «¿Puede alguno impedir el agua?» y les **mandó** que fueran bautizados en seguida (Hechos 10:47-48).
+
+Si el bautismo fuera solo una demostración de fe para que otros la vieran, no habría razón para hacerlo en medio de la noche o en un camino desierto; podría esperar a la reunión del domingo. La prisa muestra lo que enseñaron los apóstoles: el bautismo es «para remisión de pecados» (Hechos 2:38), para «lavar tus pecados» (Hechos 22:16), y «nos salva» (1 Pedro 3:21).
+
+> **Hechos 16:33:** «Y él, tomándolos en aquella misma hora de la noche, les lavó las heridas; y enseguida fue bautizado él, y todos los suyos».
+
+> **Hechos 8:36:** «Y yendo por el camino, llegaron a cierta agua; y dijo el eunuco: He aquí agua; ¿qué impide que yo sea bautizado?»
+
 El bautismo expresa fe en Dios por medio de la obediencia a su Palabra, y confiesa específicamente la fe en **Jesús** como Salvador. En la Biblia:
 
 - **El modo es la inmersión** en agua. Solo la inmersión muestra lo que significa el bautismo: una **sepultura** con Cristo y una resurrección a vida nueva (Romanos 6:4; Colosenses 2:12).
