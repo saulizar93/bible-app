@@ -117,7 +117,7 @@ The **Septuagint** is the Greek translation of the Hebrew Scriptures made by Jew
 - **Josephus** (c. AD 95) counts 22 sacred books (with books like 1 & 2 Samuel combined as one book), the Hebrew canon, and says nothing has been added to them (_Against Apion_ 1.38–42).
 - The great Christian codices of the 4th–5th centuries each have a different list. **Codex Vaticanus** has Wisdom, Sirach, Judith, Tobit and Baruch but **no Maccabees**; **Codex Sinaiticus** has **1 and 4 Maccabees**; **Codex Alexandrinus** has **all four** books of Maccabees, and its table of contents also lists the Psalms of Solomon.
 
-In this app the LXX pane shows **only the 39 books of the Hebrew (Jewish and Protestant) canon**; the apocrypha are left out. Its New Testament is the KJV's.
+In this app the LXX pane shows **only the 39 books of the Hebrew (Jewish and Protestant) canon**; the apocrypha are left out for now. Its New Testament is the KJV's.
 
 **Verses moved to the KJV's numbers.** The Septuagint numbers chapters and verses its own way, and in some books it has a different order. So that the LXX pane can stand beside the KJV, every verse was matched by its content to the KJV verse it corresponds to, without ever splitting a verse: where the Septuagint has more, two of its verses share one KJV number, and where it lacks a verse, that number stays empty. The main moves:
 

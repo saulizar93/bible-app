@@ -2,7 +2,7 @@ Estas son las Biblias, libros y pódcast que he usado en mis estudios.
 
 La información es limitada; nadie necesita más de 10 años para entender la Biblia o la historia de la Iglesia. He leído unos 50 libros al año durante los últimos 3 años, y la información ya se vuelve repetitiva. Afirmar que solo los sacerdotes «preparados» pueden entender las Escrituras es una estrategia para manipular a la gente en una época en que la información está al alcance de todos, y también es un medio de adoctrinamiento, sobre todo cuando se anima a los seminaristas a dedicar su vida a una organización de tal manera que dejarla se vuelve cada vez más difícil, ya que no están preparados para vivir de ninguna otra cosa.
 
-Las Escrituras son lo bastante sencillas para que un niño las lea y las entienda, y a la vez lo bastante profundas para nadar en ellas toda la vida:
+Las Escrituras son lo bastante poco profundas para que un niño las lea y las entienda, y a la vez lo bastante inmenso para nadar en ellas toda la vida:
 
 > Te doy gracias, Padre, Señor del cielo y de la tierra, porque escondiste estas cosas de los sabios y de los entendidos, y las revelaste a los niños.
 > — Mateo 11:25 (RVG)
@@ -169,12 +169,12 @@ Incluir una obra aquí no significa que esté de acuerdo con ella. Muchas las le
 97. {good} _A History of Christian Doctrine_ — David K. Bernard
 98. {good} _God's Infallible Word_ — David K. Bernard
 99. {good} _The Glory of God in the Face of Jesus Christ_ — David K. Bernard
-100. {good} _The New Birth_ — David K. Bernard
-101. {good} _Understanding God's Word_ — David K. Bernard
-102. {good} _I AM: A Oneness Pentecostal Theology_ — David Norris
-103. {average} _The History & Development of the Doctrine of the Trinity_ — Steven Gill
-104. {average} _God's Kingship_ — Andrew Herbst, Jeremias Zuniga & Steven Gill
-105. {average} _Is God a Trinity?_ — John Miller
+100.  {good} _The New Birth_ — David K. Bernard
+101.  {good} _Understanding God's Word_ — David K. Bernard
+102.  {good} _I AM: A Oneness Pentecostal Theology_ — David Norris
+103.  {average} _The History & Development of the Doctrine of the Trinity_ — Steven Gill
+104.  {average} _God's Kingship_ — Andrew Herbst, Jeremias Zuniga & Steven Gill
+105.  {average} _Is God a Trinity?_ — John Miller
 
 ## Escritos cristianos antiguos (fuentes primarias)
 

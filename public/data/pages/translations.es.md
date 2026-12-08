@@ -117,7 +117,7 @@ La **Septuaginta** es la traducción griega de las Escrituras hebreas hecha por 
 - **Josefo** (c. 95 d. C.) cuenta 22 libros sagrados, el canon hebreo (con libros como 1 y 2 Samuel combinados en uno), y dice que nada se les ha añadido (_Contra Apión_ 1.38–42).
 - Los grandes códices cristianos de los siglos IV y V tienen cada uno una lista distinta. El **Códice Vaticano** tiene Sabiduría, Eclesiástico, Judit, Tobías y Baruc, pero **ningún libro de Macabeos**; el **Códice Sinaítico** tiene **1 y 4 Macabeos**; el **Códice Alejandrino** tiene **los cuatro** libros de Macabeos, y su índice incluye además los Salmos de Salomón.
 
-En esta app el panel LXX muestra **solo los 39 libros del canon hebreo** (judío y protestante); los apócrifos se dejan fuera. Su Nuevo Testamento es el de la KJV.
+En esta app el panel LXX muestra **solo los 39 libros del canon hebreo** (judío y protestante); los apócrifos se dejan fuera por ahora. Su Nuevo Testamento es el de la KJV.
 
 **Versículos movidos a la numeración de la KJV.** La Septuaginta numera capítulos y versículos a su manera, y en algunos libros tiene otro orden. Para que el panel LXX pueda ponerse junto a la KJV, cada versículo se emparejó por su contenido con el versículo de la KJV al que corresponde, sin partir nunca un versículo: donde la Septuaginta tiene más, dos de sus versículos comparten un número de la KJV, y donde le falta uno, ese número queda vacío. Los cambios principales:
 
