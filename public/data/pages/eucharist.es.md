@@ -3,7 +3,7 @@
 La Iglesia católica romana enseña que, al pronunciar las palabras de la consagración, el pan y el vino dejan de ser pan y vino. Toda su **sustancia** se cambia en el cuerpo y la sangre de Cristo, y solo quedan las **apariencias** (el sabor, el color, la forma) del pan y del vino. El IV Concilio de Letrán (1215) llamó a este cambio **transustanciación**, y el Concilio de Trento (1551) lo confirmó. El _Catecismo_ enseña:
 
 - que en la Eucaristía «están contenidos verdadera, real y sustancialmente el Cuerpo y la Sangre junto con el alma y la divinidad de nuestro Señor Jesucristo, y, por consiguiente, Cristo entero» (_CIC_ 1374).
-- que «el sacrificio de Cristo y el sacrificio de la Eucaristía son, pues, un único sacrificio», ofrecido «de manera incruenta» y «verdaderamente propiciatorio» (_CIC_ 1367, citando Trento, sesión 22).
+- que «el sacrificio de Cristo y el sacrificio de la Eucaristía son, pues, un único sacrificio», ofrecido «de manera incruenta (sin sangre)» y «verdaderamente propiciatorio» (_CIC_ 1367, citando Trento, sesión 22).
 - que «la Iglesia católica ha dado y continúa dando al sacramento de la Eucaristía un culto de adoración» (_CIC_ 1378). Trento lanzó anatema contra quien diga que Cristo en el sacramento «no debe ser adorado con culto de _latría_», la adoración que solo se debe a Dios (sesión 13, canon 6).
 
 Esta página examina esa enseñanza a la luz de la Escritura y de la historia. En resumen:
@@ -14,7 +14,7 @@ Esta página examina esa enseñanza a la luz de la Escritura y de la historia. E
 - En la mesa Jesús habló en **figuras**, como lo hizo durante todo su ministerio, y llamó a la copa «este fruto de la vid» después de haber dicho «esto es mi sangre».
 - En **Juan 6**, «comer» se define como **venir** a Jesús y «beber» como **creer** en Él.
 - La Cena del Señor es un **memorial**, una comida de comunión entre creyentes. La iglesia no tiene altar, ni sacerdotes que sacrifican, ni víctima: solo un **real sacerdocio** que ofrece sacrificios espirituales.
-- Los primeros Padres no enseñaron la transustanciación. La palabra se acuñó en el siglo XII, se definió en 1215 por el mismo concilio que marcó a los judíos y mandó a los gobernantes expulsar a los herejes, y se impuso con fuego.
+- Los primeros Padres no enseñaron la transustanciación. La palabra se creó en el siglo XII, se definió en 1215 por el mismo concilio que marcó a los judíos y mandó a los gobernantes expulsar a los herejes, y se impuso con fuego.
 
 Jesús ya terminó la obra:
 
@@ -48,19 +48,27 @@ Roma responde que la misa no añade un sacrificio nuevo, sino que «hace present
 
 # 2. Sin derramamiento de sangre, no hay remisión
 
-Trento dice que en la misa «el mismo Cristo que se ofreció una vez de manera cruenta en el altar de la cruz, está contenido y es inmolado de manera **incruenta**» (sesión 22, cap. 2). Pero la Escritura establece la regla de todo sacrificio por el pecado:
+Trento dice que en la misa «el mismo Cristo que se ofreció una vez de manera cruenta (sangrienta) en el altar de la cruz, está contenido y es inmolado de manera **incruenta** (sin sangre)» (sesión 22, cap. 2). Pero la Escritura establece la regla de todo sacrificio por el pecado:
 
 > **Hebreos 9:22:** «Y casi todo es purificado según la ley con sangre; y sin derramamiento de sangre no hay remisión.»
 
 > **Levítico 17:11:** «Porque la vida de la carne en la sangre está; y yo os la he dado para expiar vuestras almas sobre el altar: porque es la sangre lo que hace expiación por el alma.»
 
-Si la misa es incruenta, no puede remitir pecados. Si remite pecados, tiene que derramar sangre, y entonces Cristo padece otra vez, lo cual Hebreos dice que es imposible (9:25-26). De cualquier manera, la afirmación se derrumba. El perdón viene de la sangre derramada **una sola vez** en la cruz, recibida por la fe:
+Si la misa es incruenta (sin sangre), no puede remitir pecados. Si remite pecados, tiene que derramar sangre, y entonces Cristo padece otra vez, lo cual Hebreos dice que es imposible (9:25-26). De cualquier manera, la afirmación se derrumba. El perdón viene de la sangre derramada **una sola vez** en la cruz, recibida por la fe mediante el agua del bautismo (Hechos 2:38; 8:37; 22:16; Gálatas 3:27):
 
-> **Romanos 3:24-25:** «siendo justificados gratuitamente por su gracia mediante la redención que es en Cristo Jesús; a quien Dios ha puesto en propiciación por medio de la fe en su sangre, para manifestar su justicia por la remisión de los pecados pasados, en la paciencia de Dios,»
+> **Romanos 3:24-25:** «siendo justificados gratuitamente por su gracia mediante la redención que es en Cristo Jesús; a quien Dios ha puesto en propiciación **por medio de la fe en su sangre**, para manifestar su justicia por la remisión de los pecados pasados, en la paciencia de Dios,»
 
-> **1 Juan 1:7:** «mas si andamos en luz, como Él está en luz, tenemos comunión unos con otros, y la sangre de Jesucristo su Hijo nos limpia de todo pecado.»
+> **1 Juan 1:7:** «mas si andamos en luz, como Él está en luz, tenemos comunión unos con otros, y **la sangre de Jesucristo su Hijo nos limpia de todo pecado**.»
 
-> **Apocalipsis 1:5:** «y de Jesucristo, el testigo fiel, el primogénito de los muertos y príncipe de los reyes de la tierra. Al que nos amó y nos lavó de nuestros pecados con su propia sangre,»
+> **Apocalipsis 1:5:** «y de Jesucristo, el testigo fiel, el primogénito de los muertos y príncipe de los reyes de la tierra. Al que nos amó y **nos lavó de nuestros pecados con su propia sangre**,»
+
+> **Hechos 2:38:** «Arrepentíos, y bautícese cada uno de vosotros en el nombre de Jesucristo **para remisión de pecados**; y recibiréis el don del Espíritu Santo»
+
+> **Hechos 8:36-37:** «...He aquí agua; ¿qué impide que yo sea bautizado? Y Felipe dijo: **Si crees de todo corazón**, bien puedes. Y él respondiendo, dijo: Creo que Jesucristo es el Hijo de Dios.»
+
+> **Hechos 22:16:** «Ahora, pues, ¿por qué te detienes? Levántate y sé bautizado; y **lava tus pecados** invocando el nombre del Señor.»
+
+> **Gálatas 3:27:** «porque todos los que habéis sido bautizados en Cristo, de Cristo **estáis revestidos**.»
 
 # 3. Beber sangre fue prohibido antes, durante y después de la Ley
 
@@ -88,7 +96,7 @@ Si los apóstoles hubieran bebido sangre literal en cada Cena del Señor, no hab
 
 > **Hechos 10:14:** «Entonces Pedro dijo: Señor, no; porque ninguna cosa común o inmunda he comido jamás.»
 
-Cuando Jesús habló de comer su carne y beber su sangre en Juan 6, muchos de sus discípulos se escandalizaron y lo dejaron, porque lo oyeron literalmente. Jesús explicó entonces que hablaba de espíritu y de vida (vea la sección 5).
+Cuando Jesús habló de comer su carne y beber su sangre en Juan 6, muchos de sus discípulos se escandalizaron y lo dejaron, porque lo tomaron literalmente, como si tendrían que convertirse en caníbales. Jesús explicó entonces que hablaba de espíritu y de vida (vea la sección 5).
 
 > **Juan 6:60-61:** «Entonces muchos de sus discípulos al oírlo, dijeron: Dura es esta palabra; ¿quién la puede oír? Y sabiendo Jesús en sí mismo que sus discípulos murmuraban de esto, les dijo: ¿Esto os escandaliza?»
 
@@ -198,9 +206,9 @@ Si Jesús hubiera querido decir que había que comer su carne literal, no habrí
 
 Jesús ya había usado la misma figura con sus discípulos en Samaria. Cuando le rogaban que comiera, dijo: «Yo tengo una comida que comer, que vosotros no sabéis», y ellos se preguntaban si alguien le había traído de comer. Él explicó:
 
-> **Juan 4:32-34:** «Pero Él les dijo: Yo tengo una comida que comer, que vosotros no sabéis. Entonces los discípulos se decían el uno al otro: ¿Le habrá traído alguien de comer? Jesús les dijo: Mi comida es que haga la voluntad del que me envió, y que acabe su obra.»
+> **Juan 4:32-34:** «Pero Él les dijo: Yo tengo una comida que comer, que vosotros no sabéis. Entonces los discípulos se decían el uno al otro: ¿Le habrá traído alguien de comer? Jesús les dijo: **Mi comida es que haga la voluntad del que me envió**, y que acabe su obra.»
 
-Su comida era hacer la voluntad del Padre. Nuestra comida es recibirle y vivir por Él: «el que me come, él también vivirá **por mí**» (6:57), así como Él vivía por el Padre, no comiéndose al Padre.
+Su comida era hacer la voluntad del Padre. Nuestra comida es recibirle y vivir por Él: «el que me come, él también vivirá **por mí**» (Juan 6:57), así como Él vivía por el Padre, no comiéndose al Padre.
 
 ## Lo que significaría una lectura literal
 
@@ -390,7 +398,7 @@ Y Justino llama a la Cena un **memorial**, y a su sacrificio, **acción de graci
 
 ## Ireneo (c. 180)
 
-Ireneo, combatiendo a gnósticos que despreciaban el cuerpo, escribió: «el pan, que es de la tierra, cuando recibe la invocación de Dios, ya no es pan común, sino Eucaristía, **compuesta de dos realidades, terrena y celestial**» (_Contra las herejías_ 4.18.5). La realidad terrena, el pan, **permanece**.
+Ireneo, combatiendo a gnósticos que despreciaban el cuerpo, escribió: «el pan, que es de la tierra, cuando recibe la invocación de Dios, ya no es pan común, sino Eucaristía, **compuesta de dos realidades, terrena y celestial**» (_Contra las herejías_ 4.18.5). La realidad terrena, el pan, **permanece**, lo que sugiere que no se convierte por completo en el cuerpo de Cristo, tal como enseña la transustanciación.
 
 ## Tertuliano (c. 207)
 

@@ -54,13 +54,21 @@ Trent says that in the Mass "the same Christ who once offered Himself in a blood
 
 > **Leviticus 17:11:** "For the life of the flesh is in the blood: and I have given it to you upon the altar to make an atonement for your souls: for it is the blood that maketh an atonement for the soul."
 
-If the Mass is unbloody, it cannot remit sins. If it remits sins, it must shed blood, and then Christ suffers again, which Hebrews says is impossible (9:25-26). Either way, the claim collapses. Forgiveness comes from the blood shed **once** on the cross, received by faith:
+If the Mass is unbloody, it cannot remit sins. If it remits sins, it must shed blood, and then Christ suffers again, which Hebrews says is impossible (9:25-26). Either way, the claim collapses. Forgiveness comes from the blood shed **once** on the cross, received by faith through water baptism (Acts 2:38; 8:37; 22:16; Galatians 3:27):
 
-> **Romans 3:24-25:** "Being justified freely by his grace through the redemption that is in Christ Jesus: Whom God hath set forth to be a propitiation through faith in his blood, to declare his righteousness for the remission of sins that are past, through the forbearance of God;"
+> **Romans 3:24-25:** "Being justified freely by his grace through the redemption that is in Christ Jesus: Whom God hath set forth to be a **propitiation through faith in his blood**, to declare his righteousness for the remission of sins that are past, through the forbearance of God;"
 
-> **1 John 1:7:** "But if we walk in the light, as he is in the light, we have fellowship one with another, and the blood of Jesus Christ his Son cleanseth us from all sin."
+> **1 John 1:7:** "But if we walk in the light, as he is in the light, we have fellowship one with another, and **the blood of Jesus Christ his Son cleanseth us from all sin**."
 
-> **Revelation 1:5:** "And from Jesus Christ, who is the faithful witness, and the first begotten of the dead, and the prince of the kings of the earth. Unto him that loved us, and washed us from our sins in his own blood,"
+> **Revelation 1:5:** "And from Jesus Christ, who is the faithful witness, and the first begotten of the dead, and the prince of the kings of the earth. Unto him that loved us, and **washed us from our sins in his own blood**,"
+
+> **Acts 2:38:** "Repent, and be baptized every one of you in the name of Jesus Christ **for the remission of sins**, and ye shall receive the gift of the Holy Ghost."
+
+> **Acts 8:36-37:** "...See, here is water; what doth hinder me to be baptized? And Philip said, **If thou believest** with all thine heart, thou mayest. And he answered and said, I believe that Jesus Christ is the Son of God."
+
+> **Acts 22:16:** "And now why tarriest thou? arise, and be baptized, and **wash away thy sins**, calling on the name of the Lord."
+
+> **Galatians 3:27:** "For as many of you as have been baptized into Christ have **put on Christ**."
 
 # 3. Drinking blood was forbidden before, during and after the Law
 
@@ -88,7 +96,7 @@ If the apostles had been drinking literal blood at every Lord's Supper, they cou
 
 > **Acts 10:14:** "But Peter said, Not so, Lord; for I have never eaten any thing that is common or unclean."
 
-When Jesus spoke of eating His flesh and drinking His blood in John 6, many of His disciples were offended and left Him, because they heard it literally. Jesus then explained that He was speaking of spirit and life (see section 5).
+When Jesus spoke of eating His flesh and drinking His blood in John 6, many of His disciples were offended and left Him, because they took him literally, as if they had to become cannibals. Jesus then explained that He was speaking of spirit and life (see section 5).
 
 > **John 6:60-61:** "Many therefore of his disciples, when they had heard this, said, This is an hard saying; who can hear it? When Jesus knew in himself that his disciples murmured at it, he said unto them, Doth this offend you?"
 
@@ -198,9 +206,9 @@ If Jesus meant that His literal flesh must be eaten, He would not have said "the
 
 Jesus had already used the same figure with His disciples in Samaria. When they urged Him to eat, He said He had "meat to eat that ye know not of," and they wondered if someone had brought Him food. He explained:
 
-> **John 4:32-34:** "But he said unto them, I have meat to eat that ye know not of. Therefore said the disciples one to another, Hath any man brought him ought to eat? Jesus saith unto them, My meat is to do the will of him that sent me, and to finish his work."
+> **John 4:32-34:** "But he said unto them, I have meat to eat that ye know not of. Therefore said the disciples one to another, Hath any man brought him ought to eat? Jesus saith unto them, **My meat is to do the will of him that sent me**, and to finish his work."
 
-His food was to do the Father's will. Our food is to receive Him and live by Him: "he that eateth me, even he shall live **by me**" (6:57), just as He lived by the Father, not by eating the Father.
+His food was to do the Father's will. Our food is to receive Him and live by Him: "he that eateth me, even he shall live **by me**" (John 6:57), just as He lived by the Father, not by eating the Father.
 
 ## What a literal reading would mean
 
@@ -390,7 +398,7 @@ And Justin calls the Supper a **memorial** and its sacrifice **thanksgiving**. T
 
 ## Irenaeus (c. 180)
 
-Irenaeus, fighting Gnostics who despised the body, wrote: "the bread, which is produced from the earth, when it receives the invocation of God, is no longer common bread, but the Eucharist, **consisting of two realities, earthly and heavenly**" (_Against Heresies_ 4.18.5). The earthly reality, the bread, **remains**.
+Irenaeus, fighting Gnostics who despised the body, wrote: "the bread, which is produced from the earth, when it receives the invocation of God, is no longer common bread, but the Eucharist, **consisting of two realities, earthly and heavenly**" (_Against Heresies_ 4.18.5). The earthly reality, the bread, **remains**, suggesting that it is not converted entirely into Christ's body, as transubstantiation teaches.
 
 ## Tertullian (c. 207)
 
