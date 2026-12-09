@@ -204,11 +204,15 @@ His food was to do the Father's will. Our food is to receive Him and live by Him
 
 ## What a literal reading would mean
 
-If John 6:53-56 were literal:
+If Jesus' words in John 6 were literal:
 
 - **Everyone** who eats the host would have eternal life and would dwell in Christ (6:54, 56), including unbelievers, the wicked, and Judas, who ate with Jesus at the Last Supper and then betrayed Him (Luke 22:19-21; John 13:26-27).
 - **No one** who never ate it could have life (6:53), including the thief on the cross, to whom Jesus promised paradise (Luke 23:43), and every believer who died before the Supper was instituted.
 - The bread "came down from heaven" (6:51, 58). Jesus' **flesh** did not literally come down from heaven; it was formed in Mary's womb. The statement is about who He is, not about the substance of His body.
+- **Whoever ate it once would never be hungry or thirsty again**: "he that cometh to me shall never hunger; and he that believeth on me shall never thirst" (6:35). Yet communicants are hungry by the next meal, and Rome itself requires them to come back at least once a year (Fourth Lateran Council, canon 21) and invites them to receive every day. The hunger and thirst Jesus satisfies are of the soul, so the eating and drinking that satisfy them are of the soul too.
+- **Whoever ate it would not die**: "that a man may eat thereof, and **not die**" (6:50). Every communicant dies. If "not die" means the life of the soul, then "eat" is not the mouth either.
+- **One eating would secure eternal life**: "if any man eat of this bread, he shall **live for ever**" (6:51, 58), unlike the fathers who "did eat manna, and are dead" (6:58). Yet Rome teaches that a communicant can still fall into mortal sin and be lost. The contrast Jesus draws is between bread for the body, which could not keep the fathers from dying, and Himself received by faith, who gives life that does not end.
+- **Christ would dwell in a person only for minutes**: "He that eateth my flesh, and drinketh my blood, **dwelleth in me, and I in him**" (6:56). But Rome teaches that Christ's presence lasts only "as long as the Eucharistic species subsist" (_CCC_ 1377), that is, until the host is digested. The abiding Jesus promises is permanent: "Abide in me, and I in you" (John 15:4); "we will come unto him, and make our **abode** with him" (John 14:23).
 
 ## John's readers are trained to see past the literal
 
@@ -256,9 +260,9 @@ The disciples' mistake in Matthew 16 is the same mistake as the crowd's in John 
 
 Jesus taught in parables deliberately. To those who sought Him, the parables opened the mysteries of the kingdom; to those who did not care to understand, they were a judgment. "Whosoever hath, to him shall be given": the one who receives the little light he has is given more, and the one who neglects it loses even what he seems to have.
 
-> **Matthew 13:10-13:** "And the disciples came, and said unto him, Why speakest thou unto them in parables? He answered and said unto them, Because it is given unto you to know the mysteries of the kingdom of heaven, but to them it is not given. For whosoever hath, to him shall be given, and he shall have more abundance: but whosoever hath not, from him shall be taken away even that he hath. Therefore speak I to them in parables: because they seeing see not; and hearing they hear not, neither do they understand."
+> **Matthew 13:10-13:** "And the disciples came, and said unto him, **Why speakest thou unto them in parables?** He answered and said unto them, Because it is given unto you to know the mysteries of the kingdom of heaven, but to them it is not given. For whosoever hath, to him shall be given, and he shall have more abundance: but whosoever hath not, from him shall be taken away even that he hath. Therefore speak I to them in parables: because they seeing see not; and hearing they hear not, neither do they understand."
 
-> **Mark 4:33-34:** "And with many such parables spake he the word unto them, as they were able to hear it. But without a parable spake he not unto them: and when they were alone, he expounded all things to his disciples."
+> **Mark 4:33-34:** "And with many such parables spake he the word unto them, as they were able to hear it. But **without a parable spake he not unto them**: and when they were alone, he expounded all things to his disciples."
 
 > **Luke 8:18:** "Take heed therefore how ye hear: for whosoever hath, to him shall be given; and whosoever hath not, from him shall be taken even that which he seemeth to have."
 
@@ -303,13 +307,15 @@ Catholics read 1 Corinthians 11:29, "not discerning the Lord's body," as a failu
 
 > **1 Corinthians 11:33-34:** "Wherefore, my brethren, when ye come together to eat, tarry one for another. And if any man hunger, let him eat at home; that ye come not together unto condemnation. And the rest will I set in order when I come."
 
-The "body" they failed to discern is the **church**, the body of Christ, which Paul has just explained ("we being many are one bread, and one body," 10:17) and which he explains in the very next chapter: "Now ye are the body of Christ" (12:27). The oldest Greek manuscripts read simply "the body," as modern translations show:
+The "body" they failed to discern is the **church**, the body of Christ, which Paul has just explained ("we being many are one bread, and one body," 10:17) and which he explains in the very next chapter: "Now ye are the body of Christ" (12:27). The oldest Greek manuscripts do not read as: "not discerning **the Lord's** body," rather they read as: "not discerning the body," as modern translations show (even the Catholic ones):
 
-> **1 Corinthians 11:29 (BSB):** "For anyone who eats and drinks without recognizing the body eats and drinks judgment on himself."
+> **1 Corinthians 11:29 (Jerusalem Bible):** "because a person who eats and drinks without recognizing **the body** is eating and drinking his own condemnation."
 
-> **1 Corinthians 12:12-13:** "For as the body is one, and hath many members, and all the members of that one body, being many, are one body: so also is Christ. For by one Spirit are we all baptized into one body, whether we be Jews or Gentiles, whether we be bond or free; and have been all made to drink into one Spirit."
+> **1 Corinthians 11:29:** "For he that eateth and drinketh unworthily, eateth and drinketh damnation to himself, not discerning **the Lord's body**."
 
-> **1 Corinthians 12:27:** "Now ye are the body of Christ, and members in particular."
+> **1 Corinthians 12:12-13:** "For as **the body** is one, and **hath many members**, and all the members of that one body, **being many, are one body**: so also is Christ. For by one Spirit are we all baptized into one body, whether we be Jews or Gentiles, whether we be bond or free; and have been all made to drink into one Spirit."
+
+> **1 Corinthians 12:27:** "Now ye are **the body** of Christ, and members in particular."
 
 **Augustine** read it the same way. Speaking to the newly baptized about the bread on the altar, he said: "If you are the body and members of Christ, it is your own mystery that is placed on the Lord's table… Be what you see, and receive what you are" (_Sermon_ 272).
 
@@ -378,7 +384,9 @@ Nobody thinks faith is literally flesh or love is literally blood. Catholics tod
 
 ## Justin Martyr (c. 155)
 
-Justin says the Eucharist is "not common bread and common drink," but the food "from which our blood and flesh **by transmutation are nourished**, is the flesh and blood of that Jesus who was made flesh" (_First Apology_ 66). The food is **digested** and nourishes our bodies, which is something real bread does, and which transubstantiation denies happens to the substance of bread. Although the consecrated host retains the appearance and physical properties of bread, Catholic doctrine teaches that its substance is no longer bread. Thus, any apparent physical nourishment is attributed to the remaining accidents, not to the substance of bread itself. Elsewhere Justin calls the bread a **memorial**: the bread "which our Christ gave us to eat, **in remembrance** of His being made flesh" (_Dialogue_ 70).
+Justin's words are the strongest that Catholics quote, and they should be read in full. He says the Eucharist is "not common bread and common drink," but "in like manner as Jesus Christ our Saviour, having been made flesh by the Word of God, had both flesh and blood for our salvation, so likewise have we been taught that the food which is blessed by the prayer of His word, and from which our blood and flesh **by transmutation are nourished**, is the flesh and blood of that Jesus who was made flesh" (_First Apology_ 66). Justin compares the Supper to the **Incarnation**: as the Word was joined to flesh, the prayer of His word is joined to the bread. He does not say the bread stops being bread. He says the opposite: it is **food that our bodies digest**, and it nourishes our own flesh and blood "by transmutation" (_kata metabolēn_), which is what real bread does. The later answer that only the "appearances" of bread nourish us depends on Aristotle's distinction between "substance" and "accidents," which the church did not use for the Eucharist until a thousand years after Justin. Read in his own terms, Justin describes consecrated bread, not bread that has ceased to exist.
+
+And Justin calls the Supper a **memorial** and its sacrifice **thanksgiving**. The bread is that "which our Christ gave us to eat, **in remembrance** of His being made flesh" (_Dialogue_ 70). When Malachi's "pure offering" is raised, he answers: "prayers and giving of thanks, when offered by worthy men, are **the only perfect and well-pleasing sacrifices** to God… For such alone Christians have undertaken to offer, and in the **remembrance** effected by their solid and liquid food, whereby the suffering of the Son of God which He endured is brought to mind" (_Dialogue_ 117). For Justin the Christian sacrifice is prayer and thanksgiving, and the bread and cup bring Christ's suffering to mind. He knows no repeated, propitiatory offering of Christ.
 
 ## Irenaeus (c. 180)
 

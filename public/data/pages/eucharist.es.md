@@ -204,11 +204,15 @@ Su comida era hacer la voluntad del Padre. Nuestra comida es recibirle y vivir p
 
 ## Lo que significaría una lectura literal
 
-Si Juan 6:53-56 fuera literal:
+Si las palabras de Jesús en Juan 6 fueran literales:
 
 - **Todo** el que come la hostia tendría vida eterna y permanecería en Cristo (6:54, 56), incluidos los incrédulos, los impíos, y Judas, que comió con Jesús en la última cena y luego lo entregó (Lucas 22:19-21; Juan 13:26-27).
 - **Nadie** que nunca la comiera podría tener vida (6:53), incluido el ladrón en la cruz, a quien Jesús prometió el paraíso (Lucas 23:43), y todo creyente que murió antes de que se instituyera la Cena.
 - El pan «descendió del cielo» (6:51, 58). La **carne** de Jesús no descendió literalmente del cielo; se formó en el vientre de María. La frase habla de quién es Él, no de la sustancia de su cuerpo.
+- **Quien la comiera una vez nunca volvería a tener hambre ni sed**: «el que a mí viene, nunca tendrá hambre; y el que en mí cree, no tendrá sed jamás» (6:35). Pero los que comulgan tienen hambre para la siguiente comida, y Roma misma les exige volver al menos una vez al año (IV Concilio de Letrán, canon 21) y los invita a comulgar cada día. El hambre y la sed que Jesús sacia son del alma, así que el comer y el beber que las sacian también son del alma.
+- **Quien la comiera no moriría**: «para que el que de él comiere, **no muera**» (6:50). Todos los que comulgan mueren. Si «no muera» se refiere a la vida del alma, entonces «comer» tampoco es con la boca.
+- **Comerla una vez aseguraría la vida eterna**: «si alguno comiere de este pan, **vivirá para siempre**» (6:51, 58), a diferencia de los padres que «comieron el maná, y murieron» (6:58). Pero Roma enseña que quien comulga todavía puede caer en pecado mortal y perderse. El contraste que hace Jesús es entre el pan para el cuerpo, que no pudo librar de la muerte a los padres, y Él mismo recibido por la fe, que da una vida que no se acaba.
+- **Cristo moraría en una persona solo unos minutos**: «El que come mi carne y bebe mi sangre, **en mí permanece, y yo en él**» (6:56). Pero Roma enseña que la presencia de Cristo dura solo «mientras subsistan las especies eucarísticas» (_CIC_ 1377), es decir, hasta que la hostia se digiere. La permanencia que Jesús promete es para siempre: «Permaneced en mí, y yo en vosotros» (Juan 15:4); «vendremos a él, y haremos con él **morada**» (Juan 14:23).
 
 ## Juan enseña a sus lectores a ver más allá de lo literal
 
@@ -256,9 +260,9 @@ El error de los discípulos en Mateo 16 es el mismo error de la multitud en Juan
 
 Jesús enseñó en parábolas deliberadamente. A los que lo buscaban, las parábolas les abrían los misterios del reino; a los que no les importaba entender, les eran juicio. «a cualquiera que tiene, se le dará»: al que recibe la poca luz que tiene, se le da más, y al que la descuida, aun lo que parece tener le será quitado.
 
-> **Mateo 13:10-13:** «Entonces vienen los discípulos, y le dicen: ¿Por qué les hablas por parábolas? Él respondiendo, les dijo: Porque a vosotros os es dado el saber los misterios del reino del cielo; mas a ellos no les es dado. Porque a cualquiera que tiene, se le dará, y tendrá más; mas al que no tiene, aun lo que tiene le será quitado. Por eso les hablo por parábolas; porque viendo no ven, y oyendo no oyen, ni entienden.»
+> **Mateo 13:10-13:** «Entonces vienen los discípulos, y le dicen: **¿Por qué les hablas por parábolas?** Él respondiendo, les dijo: Porque a vosotros os es dado el saber los misterios del reino del cielo; mas a ellos no les es dado. Porque a cualquiera que tiene, se le dará, y tendrá más; mas al que no tiene, aun lo que tiene le será quitado. Por eso les hablo por parábolas; porque viendo no ven, y oyendo no oyen, ni entienden.»
 
-> **Marcos 4:33-34:** «Y con muchas parábolas semejantes les hablaba la palabra, conforme ellos podían oír. Y sin parábola no les hablaba, mas a sus discípulos en privado les aclaraba todas las cosas.»
+> **Marcos 4:33-34:** «Y con muchas parábolas semejantes les hablaba la palabra, conforme ellos podían oír. **Y sin parábola no les hablaba**, mas a sus discípulos en privado les aclaraba todas las cosas.»
 
 > **Lucas 8:18:** «Mirad, pues, cómo oís; porque a todo el que tiene, le será dado; y a todo el que no tiene, aun lo que parece tener le será quitado.»
 
@@ -303,13 +307,15 @@ Los católicos leen 1 Corintios 11:29, «no discerniendo el cuerpo del Señor»,
 
 > **1 Corintios 11:33-34:** «Así que, hermanos míos, cuando os reunís a comer, esperaos unos a otros. Y si alguno tuviere hambre, coma en su casa; para que no os reunáis para condenación. Y las demás cosas las pondré en orden cuando yo fuere.»
 
-El «cuerpo» que no discernían es la **iglesia**, el cuerpo de Cristo, que Pablo acaba de explicar («siendo muchos somos un solo pan, y un solo cuerpo», 10:17) y que explica en el capítulo siguiente: «Vosotros, pues, sois el cuerpo de Cristo» (12:27). Los manuscritos griegos más antiguos dicen solamente «el cuerpo», como muestran las traducciones modernas («sin discernir el cuerpo»).
+El «cuerpo» que no discernían es la **iglesia**, el cuerpo de Cristo, que Pablo acaba de explicar («siendo muchos somos un solo pan, y un solo cuerpo», 10:17) y que explica en el capítulo siguiente: «Vosotros, pues, sois el cuerpo de Cristo» (12:27). Los manuscritos griegos más antiguos, enves de decir: «no discerniendo el cuerpo **del Señor**», dicen solamente «no discerniendo el cuerpo», como muestran las traducciones modernas (incluso las Católicas):
 
-> **1 Corintios 11:29:** «Porque el que come y bebe indignamente, come y bebe juicio para sí, no discerniendo el cuerpo del Señor.»
+> **1 Corintios 11:29 (Biblia Jerusalén):**«Pues quien come y bebe sin discernir **el cuerpo**, come y bebe su propio castigo.»
 
-> **1 Corintios 12:12-13:** «Porque así como el cuerpo es uno, y tiene muchos miembros, pero todos los miembros del cuerpo, siendo muchos, son un solo cuerpo, así también Cristo. Porque por un solo Espíritu somos todos bautizados en un cuerpo, ya sean judíos o gentiles, ya sean siervos o libres; y todos hemos bebido de un mismo Espíritu.»
+> **1 Corintios 11:29:** «Porque el que come y bebe indignamente, come y bebe juicio para sí, no discerniendo **el cuerpo del Señor**.»
 
-> **1 Corintios 12:27:** «Vosotros, pues, sois el cuerpo de Cristo, y miembros en particular.»
+> **1 Corintios 12:12-13:** «Porque así como **el cuerpo** es uno, y **tiene muchos miembros**, pero **todos los miembros** del cuerpo, siendo muchos, **son un solo cuerpo**, así también Cristo. Porque por un solo Espíritu somos todos bautizados en un cuerpo, ya sean judíos o gentiles, ya sean siervos o libres; y todos hemos bebido de un mismo Espíritu.»
+
+> **1 Corintios 12:27:** «**Vosotros**, pues, **sois el cuerpo** de Cristo, y miembros en particular.»
 
 **Agustín** lo entendió igual. Hablando a los recién bautizados del pan sobre el altar, dijo: «Si vosotros sois el cuerpo y los miembros de Cristo, sobre la mesa del Señor está vuestro propio misterio… Sed lo que veis, y recibid lo que sois» (_Sermón_ 272).
 
@@ -352,7 +358,7 @@ Los sacrificios de este sacerdocio son **espirituales**, no literales:
 
 ## «Tenemos un altar»
 
-Los católicos citan Hebreos 13:10, «Tenemos un altar». Pero lea el contexto: el escritor advierte contra dejarse llevar por doctrinas acerca de **comidas**, «no con viandas, que nunca aprovecharon a los que se han ocupado en ellas» (13:9). Nuestro altar es Cristo y su cruz, fuera del campamento (13:12-13), y el sacrificio que ofrecemos en él es la **alabanza** (13:15).
+Los católicos citan Hebreos 13:10, «Tenemos un altar». Pero lea el contexto: el escritor advierte contra dejarse llevar por doctrinas acerca de **comidas**, «no con viandas (o "alimentos" LBLA), que nunca aprovecharon a los que se han ocupado en ellas» (13:9). Nuestro altar es Cristo y su cruz, fuera del campamento (13:12-13), y el sacrificio que ofrecemos en él es la **alabanza** (13:15).
 
 > **Hebreos 13:9-15:** «No seáis llevados de acá para allá por doctrinas diversas y extrañas; porque buena cosa es afirmar el corazón con la gracia, no con viandas, que nunca aprovecharon a los que se han ocupado en ellas. Tenemos un altar, del cual no tienen derecho de comer los que sirven al tabernáculo. Porque los cuerpos de aquellos animales, cuya sangre a causa del pecado es introducida en el santuario por el sumo sacerdote, son quemados fuera del campamento. Por lo cual también Jesús, para santificar al pueblo con su propia sangre, padeció fuera de la puerta. Salgamos, pues, a Él, fuera del campamento, llevando su vituperio. Porque no tenemos aquí ciudad permanente, mas buscamos la por venir. Así que, por medio de Él ofrezcamos siempre a Dios sacrificio de alabanza, es decir, el fruto de nuestros labios dando gracias a su nombre.»
 
@@ -378,7 +384,9 @@ Nadie piensa que la fe sea literalmente carne o que el amor sea literalmente san
 
 ## Justino Mártir (c. 155)
 
-Justino dice que la Eucaristía «no es pan común ni bebida común», sino el alimento «con el cual, **por transformación, se nutren** nuestra sangre y nuestra carne, es la carne y la sangre de aquel Jesús encarnado» (_Primera Apología_ 66). El alimento se **digiere** y nutre nuestros cuerpos, lo cual hace el pan real, y lo cual la transustanciación niega que le suceda a la sustancia del pan. Aunque la hostia consagrada conserva la apariencia y las propiedades físicas del pan, la doctrina católica enseña que su sustancia ya no es pan. Por tanto, cualquier aporte nutricional físico aparente se atribuye a los accidentes que permanecen, y no a la sustancia misma del pan. En otro lugar Justino llama al pan un **memorial**: el pan «que nuestro Cristo nos dio a comer **en memoria** de haberse hecho carne» (_Diálogo_ 70).
+Las palabras de Justino son las más fuertes que citan los católicos, y deben leerse completas. Dice que la Eucaristía «no es pan común ni bebida común», sino que «de la misma manera que Jesucristo nuestro Salvador, hecho carne por la Palabra de Dios, tuvo carne y sangre para nuestra salvación, así se nos ha enseñado que el alimento bendecido por la oración de su palabra, y con el cual, **por transformación, se nutren** nuestra sangre y nuestra carne, es la carne y la sangre de aquel Jesús encarnado» (_Primera Apología_ 66). Justino compara la Cena con la **encarnación**: así como la Palabra se unió a la carne, la oración de su palabra se une al pan. No dice que el pan deja de ser pan. Dice lo contrario: es **alimento que nuestro cuerpo digiere**, y nutre nuestra propia carne y sangre «por transformación» (_kata metabolēn_), que es lo que hace el pan real. La respuesta posterior de que solo las «apariencias» del pan nos nutren depende de la distinción de Aristóteles entre «sustancia» y «accidentes», que la iglesia no usó para la Eucaristía hasta mil años después de Justino. Leído en sus propios términos, Justino describe pan consagrado, no pan que ha dejado de existir.
+
+Y Justino llama a la Cena un **memorial**, y a su sacrificio, **acción de gracias**. El pan es el «que nuestro Cristo nos dio a comer **en memoria** de haberse hecho carne» (_Diálogo_ 70). Cuando se plantea la «ofrenda limpia» de Malaquías, responde: «las oraciones y las acciones de gracias, hechas por hombres dignos, son **los únicos sacrificios perfectos y agradables** a Dios… Porque solo estos se han propuesto ofrecer los cristianos, y en la **memoria** que se hace con su alimento sólido y líquido, en la cual se recuerda el sufrimiento que padeció el Hijo de Dios» (_Diálogo_ 117). Para Justino el sacrificio cristiano es oración y acción de gracias, y el pan y la copa traen a la memoria el sufrimiento de Cristo. No conoce ninguna ofrenda de Cristo repetida y propiciatoria.
 
 ## Ireneo (c. 180)
 
