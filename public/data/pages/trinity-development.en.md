@@ -400,7 +400,24 @@ Not a single prayer, healing, sermon or baptism in the New Testament is performe
 
 Jesus commanded baptism in one **name**. The apostles, who heard the command, carried it out by baptizing in the name of Jesus Christ (Acts 2:38). The parallel accounts of the same commission point to the same name: "**in my name**" (Mark 16:15-17), "**in his name** among all nations, beginning at Jerusalem" (Luke 24:47), and John 20:21-23. (Eusebius of Caesarea, before Nicaea, often quoted the commission as "make disciples of all nations **in my name**"; every surviving manuscript of Matthew has the threefold wording, which, as the apostles understood it, describes the one name.)
 
-Baptism in the name of Jesus did not disappear at once. Around A.D. 256, Cyprian of Carthage argued against accepting those baptized "in the name of Jesus Christ" (_Letters_ 73), while an anonymous Roman treatise of the same years, _On Rebaptism_, defended such baptism as valid.
+### How the baptismal formula developed
+
+The words spoken at baptism did not change overnight. The surviving writings show a gradual development, from the name of Jesus, to a threefold formula that still contained the name of Jesus, to three titles with no name at all, and finally to a church that forbade the apostolic practice:
+
+1. **The apostles (c. 30–60): the name of Jesus.** Every baptism in Acts that mentions a name or formula names Jesus: "in the name of Jesus Christ" (2:38), "in the name of the Lord Jesus" (8:16; 19:5), "in the name of the Lord" (10:48).
+2. **The second century: still "the name of the Lord."** The _Shepherd of Hermas_ (Rome, c. 140) speaks of those who wish "to be baptized **into the name of the Lord**" (_Vision_ 3.7.3); the _Didache_ forbids the Eucharist to any but "those who have been baptized **into the name of the Lord**" (9.5); and in the _Acts of Paul and Thecla_ (c. 180) Thecla baptizes herself saying, "**In the name of Jesus Christ** I baptize myself on my last day" (34).
+3. **Justin Martyr (c. 155): three titles, but the name of Jesus kept.** Justin is the first writer to describe a threefold baptism: converts "receive the washing with water in the name of God, the Father and Lord of the universe, and of our Saviour **Jesus Christ**, and of the Holy Spirit." He repeats it: the one who is enlightened is washed "**in the name of Jesus Christ**, who was crucified under Pontius Pilate, and in the name of the Holy Ghost" (_First Apology_ 61). The formula now sounds like Matthew 28:19, but the name spoken over the convert is still **Jesus Christ**. The _Acts of Peter_ (c. 180–200) shows the same mixture: Peter baptizes "in the name of the Father and the Son and the Holy Ghost," yet prays to "God **Jesu Christ**… **in thy name** hath this man now been washed" (5).
+4. **The third century: both formulas, side by side.** Around 256 Stephen, bishop of Rome (considered a Pope by Catholics), accepted as valid anyone "**baptized in the name of Christ**," while Cyprian of Carthage rejected those baptized "in the name of Jesus Christ"; the anonymous _Treatise on Rebaptism_ defended "the invocation of the name of Jesus" (see the Baptism page).
+5. **Eusebius (c. 300–325): the citation changes.** Eusebius of Caesarea, the church historian, quoted the Great Commission many times in his works before Nicaea in a short form: "Go, and make disciples of all nations **in my name**" (for example _Proof of the Gospel_ 3.6–7). From the council onward, in his letter to Caesarea (325) and in his books against Marcellus, he quotes the full threefold wording. Every surviving manuscript of Matthew has the threefold wording, so this does not prove the verse was changed; but it shows how the debates of Nicaea changed the way the verse was used: before the council, a church historian could sum up Jesus' command as "in my name"; after it, the three titles became the point.
+6. **The fourth century and after: the name forbidden.** The _Apostolic Canons_ (c. 380) deposed any bishop or presbyter who baptized with one immersion "into the death of the Lord"; the churches of Constantinople received "Sabellians" — believers in one God who is Father and Son — only **as heathen**, rebaptizing them; and Pope Pelagius I (c. 560) required people baptized "in the name of the Lord" to be baptized again in the threefold name. The name of Jesus, once the only name spoken at baptism, had disappeared from the formula.
+
+**The Didache contradicts itself.** The _Didache_ is often quoted as proof that the earliest church baptized with the threefold formula. But in chapter 7 it says to baptize "in the name of the Father, and of the Son, and of the Holy Spirit" (7.1, 7.3), and in chapter 9 it allows the Eucharist only to those "baptized **into the name of the Lord**" (9.5). It cannot settle the question, and it is a weak witness for anything:
+
+- It was **lost for centuries**. The only complete copy is a single Greek manuscript, Codex Hierosolymitanus, **copied in 1056**, a thousand years after the apostles, discovered by Philotheos Bryennios in 1873. Apart from it there are only small fragments and a reworked version inside the _Apostolic Constitutions_ (c. 380).
+- Its date and author are unknown; scholars place it anywhere from the late first century to the third.
+- Scholars widely agree that it grew in layers and was edited over time, and some consider the threefold formula and threefold pouring of chapter 7 to be among the later additions, while chapter 9's "baptized into the name of the Lord" reflects the older practice.
+
+A document known from one copy made in the eleventh century, edited in stages, and contradicting itself on this very point, cannot outweigh the book of Acts.
 
 ### The Spirit is the Spirit of Jesus
 
@@ -442,6 +459,7 @@ That is a human development. The Bible's development runs the other way: from "m
 ### Sources
 
 - The Church Fathers: _Ante-Nicene Fathers_ and _Nicene and Post-Nicene Fathers_ (Schaff and Wace, eds.); Hippolytus, _Refutation of All Heresies_ (ANF vol. 5).
+- Eusebius, _Proof of the Gospel_ 3.6–7 (trans. W. J. Ferrar, 1920), _Letter to the Church of Caesarea_ (Socrates, _Church History_ 1.8), _Against Marcellus_; F. C. Conybeare, "The Eusebian Form of the Text Matth. 28, 19," _Zeitschrift für die neutestamentliche Wissenschaft_ 2 (1901): 275–288. _Didache_; _Shepherd of Hermas_; _Acts of Paul and Thecla_; _Acts of Peter_ (M. R. James, _The Apocryphal New Testament_, 1924).
 - F. L. Cross and E. A. Livingstone, eds., _The Oxford Dictionary of the Christian Church_, article "Subordinationism."
 - Manlio Simonetti, "Subordinationism," in _Encyclopedia of the Early Church_ (Oxford University Press, 1992).
 - _New Catholic Encyclopedia_ (1967), vol. 14, "Trinity, Holy," p. 299.
