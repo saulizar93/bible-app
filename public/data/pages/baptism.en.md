@@ -1,6 +1,6 @@
 ## What the Bible teaches
 
-Water baptism is part of salvation, not an optional ceremony:
+In the New Testament, water baptism is part of **God's plan of salvation**, joined to faith and repentance in every account of conversion. We cannot teach less than what Scripture teaches:
 
 > **1 Peter 3:21:** "The like figure whereunto even baptism doth also now save us (not the putting away of the filth of the flesh, but the answer of a good conscience toward God,) by the resurrection of Jesus Christ:"
 
@@ -9,6 +9,16 @@ Water baptism is part of salvation, not an optional ceremony:
 > **Acts 2:38:** "Then Peter said unto them, Repent, and be baptized every one of you in the name of Jesus Christ for the remission of sins, and ye shall receive the gift of the Holy Ghost."
 
 > **Acts 22:16:** "And now why tarriest thou? arise, and be baptized, and wash away thy sins, calling on the name of the Lord."
+
+**This is not a judgment on anyone.** Teaching what the Bible says about baptism does not mean condemning those who have not been baptized. Salvation belongs to God, and He is free to show mercy to whomever He wills: "I will have mercy on whom I will have mercy" (Romans 9:15). No one is saved by his own works, and no one is in a position to set limits to God's mercy.
+
+**But mercy is not a reason to disobey.** Many use God's mercy as an excuse not to do what He has plainly commanded. Scripture warns against this: "Shall we continue in sin, that grace may abound? God forbid" (Romans 6:1-2), and Jude speaks of men "turning the grace of our God into lasciviousness" (Jude 4). Faith that refuses to obey is not the faith the Bible describes: "faith, if it hath not works, is dead, being alone" (James 2:17). You cannot claim to believe Jesus and refuse what He commands: "If ye love me, keep my commandments" (John 14:15); "why call ye me, Lord, Lord, and do not the things which I say?" (Luke 6:46). He is "the author of eternal salvation unto all them that **obey** him" (Hebrews 5:9).
+
+**"Does baptism save?" is the wrong question.** The right question is: **what did Jesus command?** And His command is clear: "He that believeth and is baptized shall be saved" (Mark 16:16); "Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God" (John 3:5). The apostles carried it out the same way every time: immersion in water, in the name of Jesus, "for the remission of sins" (Acts 2:38; 22:16).
+
+**"What about the thief on the cross?"** Jesus promised him paradise (Luke 23:43). He may have been saved by a last-minute faith, by the mercy of the Lord who "hath power on earth to forgive sins" (Matthew 9:6). But he also died **before** the New Testament began. "Where a testament is, there must also of necessity be the death of the testator… otherwise it is of no strength at all while the testator liveth" (Hebrews 9:16-17). The thief, very likely a circumcised Jew, died under the old covenant, before Jesus' death and resurrection, before the Great Commission and before the first Christian baptism at Pentecost (Acts 2:38). He is not a pattern for those who live after the cross and have heard the command.
+
+**Why take the risk?** Departing from Jesus' plain command — immersion in water in the name of Jesus — for a substitute of our own is an unnecessary risk. "There is a way which seemeth right unto a man, but the end thereof are the ways of death" (Proverbs 14:12). Naaman was told to wash seven times in the Jordan; he was angry, because he had his own idea of how God should heal him, and he was healed only when he did exactly what he was told (2 Kings 5:10-14). "To obey is better than sacrifice" (1 Samuel 15:22). Think of it this way: if you gave clear instructions, would you be pleased if people did whatever they preferred instead?
 
 **Not a public display, but an urgent need.** Many say baptism is only an outward sign of an inward faith, a public testimony before the church. But in the Bible people were baptized **at once**, at any hour, with no congregation watching — because they saw it as necessary, not as a ceremony that could wait:
 

@@ -1,6 +1,6 @@
 ## Lo que enseña la Biblia
 
-El bautismo en agua es parte de la salvación, no una ceremonia opcional:
+En el Nuevo Testamento, el bautismo en agua es parte del **plan de salvación de Dios**, unido a la fe y al arrepentimiento en cada relato de conversión. No podemos enseñar menos de lo que enseña la Escritura:
 
 > **1 Pedro 3:21:** «A la figura de lo cual el bautismo que ahora corresponde nos salva (no quitando las inmundicias de la carne, sino como testimonio de una buena conciencia delante de Dios) por la resurrección de Jesucristo,»
 
@@ -9,6 +9,16 @@ El bautismo en agua es parte de la salvación, no una ceremonia opcional:
 > **Hechos 2:38:** «Entonces Pedro les dijo: Arrepentíos, y bautícese cada uno de vosotros en el nombre de Jesucristo para remisión de pecados; y recibiréis el don del Espíritu Santo.»
 
 > **Hechos 22:16:** «Ahora, pues, ¿por qué te detienes? Levántate y sé bautizado; y lava tus pecados invocando el nombre del Señor.»
+
+**Esto no es un juicio contra nadie.** Enseñar lo que la Biblia dice sobre el bautismo no significa condenar a los que no han sido bautizados. La salvación pertenece a Dios, y Él es libre de mostrar misericordia a quien quiera: «Tendré misericordia del que yo tenga misericordia» (Romanos 9:15). Nadie es salvo por sus propias obras, y nadie está en posición de ponerle límites a la misericordia de Dios.
+
+**Pero la misericordia no es una razón para desobedecer.** Muchos usan la misericordia de Dios como excusa para no hacer lo que Él ha mandado claramente. La Escritura advierte contra esto: «¿Perseveraremos en el pecado para que la gracia abunde? ¡En ninguna manera!» (Romanos 6:1-2), y Judas habla de hombres «que cambian la gracia de nuestro Dios en libertinaje» (Judas 4). Una fe que se niega a obedecer no es la fe que describe la Biblia: «la fe, si no tiene obras, es muerta en sí misma» (Santiago 2:17). No se puede decir que se cree en Jesús y negarse a lo que Él manda: «Si me amáis, guardad mis mandamientos» (Juan 14:15); «¿Por qué me llamáis, Señor, Señor, y no hacéis lo que yo digo?» (Lucas 6:46). Él es «autor de eterna salvación a todos los que le **obedecen**» (Hebreos 5:9).
+
+**«¿Salva el bautismo?» es la pregunta equivocada.** La pregunta correcta es: **¿qué mandó Jesús?** Y su mandato es claro: «El que creyere y fuere bautizado, será salvo» (Marcos 16:16); «el que no naciere de agua y del Espíritu, no puede entrar en el reino de Dios» (Juan 3:5). Los apóstoles lo cumplieron de la misma manera cada vez: inmersión en agua, en el nombre de Jesús, "para remisión de pecados" (Hechos 2:38; 22:16).
+
+**«¿Y el ladrón en la cruz?»** Jesús le prometió el paraíso (Lucas 23:43). Pudo haber sido salvo por una fe de último momento, por la misericordia del Señor que «tiene potestad en la tierra de perdonar pecados» (Mateo 9:6). Pero también murió **antes** de que comenzara el Nuevo Testamento. «Porque donde hay testamento, necesario es que intervenga muerte del testador… de otra manera no tiene validez entre tanto que el testador vive» (Hebreos 9:16-17). El ladrón, muy probablemente un judío circuncidado, murió bajo el antiguo pacto, antes de la muerte y resurrección de Jesús, antes de la Gran Comisión y antes del primer bautismo cristiano en Pentecostés (Hechos 2:38). No es un modelo para los que viven después de la cruz y han oído el mandato.
+
+**¿Para qué arriesgarse?** Apartarse del mandato claro de Jesús —la inmersión en agua en el nombre de Jesús— por un sustituto propio es un riesgo innecesario. «Hay camino que al hombre le parece derecho; pero su fin es camino de muerte» (Proverbios 14:12). A Naamán se le dijo que se lavara siete veces en el Jordán; se enojó, porque tenía su propia idea de cómo Dios debía sanarlo, y fue sanado solo cuando hizo exactamente lo que se le dijo (2 Reyes 5:10-14). «El obedecer es mejor que los sacrificios» (1 Samuel 15:22). Piénselo así: si usted diera instrucciones claras, ¿le agradaría que la gente hiciera lo que prefiriera en lugar de seguirlas?
 
 **No es una demostración pública, sino una necesidad urgente.** Muchos dicen que el bautismo es solo una señal exterior de una fe interior, un testimonio público delante de la iglesia. Pero en la Biblia la gente se bautizaba **de inmediato**, a cualquier hora, sin una congregación mirando, porque lo veían como necesario, no como una ceremonia que podía esperar:
 
