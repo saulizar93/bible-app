@@ -378,7 +378,7 @@ Nobody thinks faith is literally flesh or love is literally blood. Catholics tod
 
 ## Justin Martyr (c. 155)
 
-Justin says the Eucharist is "not common bread and common drink," but the food "from which our blood and flesh **by transmutation are nourished**, is the flesh and blood of that Jesus who was made flesh" (_First Apology_ 66). The food is **digested** and nourishes our bodies, which is something real bread does, and which transubstantiation denies happens to the substance of bread. Elsewhere Justin calls the bread a **memorial**: the bread "which our Christ gave us to eat, **in remembrance** of His being made flesh" (_Dialogue_ 70).
+Justin says the Eucharist is "not common bread and common drink," but the food "from which our blood and flesh **by transmutation are nourished**, is the flesh and blood of that Jesus who was made flesh" (_First Apology_ 66). The food is **digested** and nourishes our bodies, which is something real bread does, and which transubstantiation denies happens to the substance of bread. Although the consecrated host retains the appearance and physical properties of bread, Catholic doctrine teaches that its substance is no longer bread. Thus, any apparent physical nourishment is attributed to the remaining accidents, not to the substance of bread itself. Elsewhere Justin calls the bread a **memorial**: the bread "which our Christ gave us to eat, **in remembrance** of His being made flesh" (_Dialogue_ 70).
 
 ## Irenaeus (c. 180)
 
@@ -386,15 +386,15 @@ Irenaeus, fighting Gnostics who despised the body, wrote: "the bread, which is p
 
 ## Tertullian (c. 207)
 
-"Having taken the bread and given it to His disciples, He made it His own body, by saying, 'This is my body,' **that is, the figure of my body**" (_Against Marcion_ 4.40).
+"Having taken the bread and given it to His disciples, He made it His own body, by saying, 'This is my body,' **that is, the figure of my body**" (_Against Marcion_ 4.40). By calling the bread a figure of Christ's body, Tertullian uses symbolic rather than literal language, which does not fit the later doctrine of transubstantiation.
 
 ## Clement of Alexandria (c. 200)
 
-"Thus in many ways the Word is **figuratively** described, as meat, and flesh, and food, and bread, and blood, and milk" (_The Instructor_ 1.6).
+"Thus in many ways the Word is **figuratively** described, as meat, and flesh, and food, and bread, and blood, and milk" (_The Instructor_ 1.6). Clement explicitly describes this language as figurative, suggesting that Christ's identification with bread and food is spiritual rather than a literal transformation of their substance.
 
 ## Origen (c. 245)
 
-The consecrated food, "in accordance with the fact that it is material, goes into the belly and is cast out into the draught… it is not the material of the bread but **the word which is said over it** which is of advantage" (_Commentary on Matthew_ 11.14). Of John 6:53 he said: if you follow the words "Except ye eat the flesh of the Son of man" according to the letter, "**that letter kills**" (_Homilies on Leviticus_ 7.5).
+The consecrated food, "in accordance with the fact that it is material, goes into the belly and is cast out into the draught… it is not the material of the bread but **the word which is said over it** which is of advantage" (_Commentary on Matthew_ 11.14). Of John 6:53 he said: if you follow the words "Except ye eat the flesh of the Son of man" according to the letter, "**that letter kills**" (_Homilies on Leviticus_ 7.5). By this, Origen warns against understanding Christ's words as a command to physically consume His flesh. He appeals to the distinction between the letter and the spirit (2 Corinthians 3:6), arguing that the words must be understood spiritually rather than as a crude, literal act of eating human flesh.
 
 ## Eusebius (c. 315)
 
@@ -419,7 +419,7 @@ Against the Eutychians, who said Christ's human nature was swallowed up by His d
 
 ## The Fathers Catholics quote
 
-Some fourth-century Fathers did speak of a change. **Cyril of Jerusalem** told new converts that what seems bread "is not bread, though it be sensible to taste, but the body of Christ" (_Mystagogical Catecheses_ 4.9), and **Ambrose** said that the blessing changes "nature itself" (_On the Mysteries_ 9.52). But the same Cyril calls the bread and wine "the **antitype** of the body and blood of Christ" and says His body is given "in the **figure** of bread" (4.3; 5.20). None of them speaks of the substance of bread ceasing while its "accidents" remain. That language comes from Aristotle's philosophy, rediscovered in the West in the twelfth and thirteenth centuries.
+Some fourth-century Fathers did speak of a change. **Cyril of Jerusalem** told new converts that what seems bread "is not bread, though it be sensible to taste, but the body of Christ" (_Mystagogical Catecheses_ 4.9), and **Ambrose** said that the blessing changes "nature itself" (_On the Mysteries_ 9.52). But the same Cyril calls the bread and wine "the **antitype** of the body and blood of Christ" and says His body is given "in the **figure** of bread" (4.3; 5.20). None of them speaks of the substance of bread ceasing while its "accidents" remain. That language comes from Aristotle's philosophy, particularly his distinction between substance (what something fundamentally is) and accidents (its observable properties, such as its appearance, taste, smell, and texture). Medieval Catholic theologians, especially Thomas Aquinas in the thirteenth century, adopted this philosophical framework to explain how the bread and wine could become Christ's body and blood while retaining all the outward characteristics of bread and wine. This explanation eventually became known as transubstantiation. It is a later philosophical formulation, not terminology used by the fourth-century Fathers.
 
 ## Christ present, but not in the flesh
 

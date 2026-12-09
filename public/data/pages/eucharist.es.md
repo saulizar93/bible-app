@@ -378,7 +378,7 @@ Nadie piensa que la fe sea literalmente carne o que el amor sea literalmente san
 
 ## Justino Mártir (c. 155)
 
-Justino dice que la Eucaristía «no es pan común ni bebida común», sino el alimento «con el cual, **por transformación, se nutren** nuestra sangre y nuestra carne, es la carne y la sangre de aquel Jesús encarnado» (_Primera Apología_ 66). El alimento se **digiere** y nutre nuestros cuerpos, lo cual hace el pan real, y lo cual la transustanciación niega que le suceda a la sustancia del pan. En otro lugar Justino llama al pan un **memorial**: el pan «que nuestro Cristo nos dio a comer **en memoria** de haberse hecho carne» (_Diálogo_ 70).
+Justino dice que la Eucaristía «no es pan común ni bebida común», sino el alimento «con el cual, **por transformación, se nutren** nuestra sangre y nuestra carne, es la carne y la sangre de aquel Jesús encarnado» (_Primera Apología_ 66). El alimento se **digiere** y nutre nuestros cuerpos, lo cual hace el pan real, y lo cual la transustanciación niega que le suceda a la sustancia del pan. Aunque la hostia consagrada conserva la apariencia y las propiedades físicas del pan, la doctrina católica enseña que su sustancia ya no es pan. Por tanto, cualquier aporte nutricional físico aparente se atribuye a los accidentes que permanecen, y no a la sustancia misma del pan. En otro lugar Justino llama al pan un **memorial**: el pan «que nuestro Cristo nos dio a comer **en memoria** de haberse hecho carne» (_Diálogo_ 70).
 
 ## Ireneo (c. 180)
 
@@ -386,15 +386,15 @@ Ireneo, combatiendo a gnósticos que despreciaban el cuerpo, escribió: «el pan
 
 ## Tertuliano (c. 207)
 
-«Habiendo tomado el pan y dándolo a sus discípulos, lo hizo su cuerpo diciendo: "Esto es mi cuerpo", **es decir, la figura de mi cuerpo**» (_Contra Marción_ 4.40).
+«Habiendo tomado el pan y dándolo a sus discípulos, lo hizo su cuerpo diciendo: "Esto es mi cuerpo", **es decir, la figura de mi cuerpo**» (_Contra Marción_ 4.40). Al calificar el pan de figura del cuerpo de Cristo, Tertuliano emplea un lenguaje simbólico —y no literal—, lo cual no concuerda con la doctrina posterior de la transubstanciación.
 
 ## Clemente de Alejandría (c. 200)
 
-«Así, de muchas maneras se describe **figuradamente** al Verbo: como alimento, y carne, y comida, y pan, y sangre, y leche» (_El Pedagogo_ 1.6).
+«Así, de muchas maneras se describe **figuradamente** al Verbo: como alimento, y carne, y comida, y pan, y sangre, y leche» (_El Pedagogo_ 1.6). Clemente describe explícitamente este lenguaje como figurado, sugiriendo que la identificación de Cristo con el pan y el alimento es espiritual, más que una transformación literal de su sustancia.
 
 ## Orígenes (c. 245)
 
-El alimento consagrado, «en cuanto es material, va al vientre y se echa en la letrina… no es la materia del pan sino **la palabra que se dice sobre él** la que aprovecha» (_Comentario a Mateo_ 11.14). De Juan 6:53 dijo: si sigues según la letra las palabras «Si no coméis la carne del Hijo del Hombre», «**esa letra mata**» (_Homilías sobre Levítico_ 7.5).
+El alimento consagrado, «en cuanto es material, va al vientre y se echa en la letrina… no es la materia del pan sino **la palabra que se dice sobre él** la que aprovecha» (_Comentario a Mateo_ 11.14). De Juan 6:53 dijo: si sigues según la letra las palabras «Si no coméis la carne del Hijo del Hombre», «**esa letra mata**» (_Homilías sobre Levítico_ 7.5). Con esto, Orígenes advierte contra la interpretación de las palabras de Cristo como un mandato de consumir físicamente su carne. Él recurre a la distinción entre la letra y el espíritu (2 Corintios 3,6), argumentando que dichas palabras deben entenderse en sentido espiritual, y no como un acto burdo y literal de comer carne humana.
 
 ## Eusebio (c. 315)
 
@@ -419,7 +419,7 @@ Contra los eutiquianos, que decían que la naturaleza humana de Cristo fue absor
 
 ## Los Padres que citan los católicos
 
-Algunos Padres del siglo IV sí hablaron de un cambio. **Cirilo de Jerusalén** dijo a los nuevos convertidos que lo que parece pan «no es pan, aunque al gusto lo parezca, sino el cuerpo de Cristo» (_Catequesis mistagógicas_ 4.9), y **Ambrosio** dijo que la bendición cambia «la naturaleza misma» (_Sobre los misterios_ 9.52). Pero el mismo Cirilo llama al pan y al vino «el **antitipo** del cuerpo y de la sangre de Cristo», y dice que su cuerpo se da «en **figura** de pan» (4.3; 5.20). Ninguno de ellos habla de que la sustancia del pan deje de existir mientras permanecen sus «accidentes». Ese lenguaje viene de la filosofía de Aristóteles, redescubierta en Occidente en los siglos XII y XIII.
+Algunos Padres del siglo IV sí hablaron de un cambio. **Cirilo de Jerusalén** dijo a los nuevos convertidos que lo que parece pan «no es pan, aunque al gusto lo parezca, sino el cuerpo de Cristo» (_Catequesis mistagógicas_ 4.9), y **Ambrosio** dijo que la bendición cambia «la naturaleza misma» (_Sobre los misterios_ 9.52). Pero el mismo Cirilo llama al pan y al vino «el **antitipo** del cuerpo y de la sangre de Cristo», y dice que su cuerpo se da «en **figura** de pan» (4.3; 5.20). Ninguno de ellos habla de que la sustancia del pan deje de existir mientras permanecen sus «accidentes». Este lenguaje viene de la filosofía de Aristóteles, en particular de su distinción entre sustancia (lo que algo es fundamentalmente) y accidentes (sus propiedades observables, tales como su apariencia, sabor, olor y textura). Los teólogos católicos medievales, especialmente Tomás de Aquino en el siglo XIII, adoptaron este marco filosófico para explicar cómo el pan y el vino podían convertirse en el cuerpo y la sangre de Cristo, conservando al mismo tiempo todas las características externas del pan y el vino. Esta explicación llegó a conocerse como transustanciación. Se trata de una formulación filosófica posterior; no es una terminología utilizada por los Padres de la Iglesia del siglo IV.
 
 ## Cristo presente, pero no en la carne
 
@@ -458,7 +458,7 @@ Si el cambio de sustancia hubiera sido la enseñanza de los apóstoles, no habr�
 
 # 13. El IV Concilio de Letrán, 1215
 
-La transustanciación fue hecha dogma por primera vez en el **IV Concilio de Letrán**, convocado por **Inocencio III**, el papa más poderoso de la historia, que reclamó autoridad sobre los reyes y lanzó cruzadas tanto contra musulmanes como contra cristianos. El concilio se reunió del **11 al 30 de noviembre de 1215**, menos de tres semanas. Sus **71 cánones los propuso el mismo papa**, y se leyeron y aprobaron en la sesión final del 30 de noviembre. Entre ellos:
+La transustanciación fue hecha dogma por primera vez en el **IV Concilio de Letrán**, convocado por **Inocencio III**, el papa más poderoso de la historia, que reclamó autoridad sobre los reyes y lanzó cruzadas tanto contra musulmanes como contra cristianos. El concilio se reunió del **11 al 30 de noviembre de 1215**, menos de tres semanas. Sus **71 cánones los propuso el mismo papa**, y se leyeron y se aprobaron en la sesión final del 30 de noviembre. Entre ellos:
 
 - **Canon 1**: el cuerpo y la sangre de Cristo «están verdaderamente contenidos en el sacramento del altar bajo las especies de pan y vino, **transustanciados** (_transsubstantiatis_) el pan en el cuerpo y el vino en la sangre por el poder de Dios».
 - **Canon 3**: los herejes condenados por la iglesia deben ser **entregados a las autoridades seculares** «para ser castigados con el castigo debido» (_animadversione debita_). Los gobernantes deben jurar **exterminar** (_exterminare_) a todos los herejes de sus tierras; al gobernante que se niegue se le excomulga, y si aún lo descuida, sus vasallos quedan libres de su juramento y **su tierra se entrega a católicos** que «exterminen a los herejes». Los católicos que «toman la cruz para el **exterminio de los herejes**» (_ad haereticorum exterminium_) reciben la misma **indulgencia** que los cruzados a Tierra Santa.
