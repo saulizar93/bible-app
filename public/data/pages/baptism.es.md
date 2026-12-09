@@ -293,6 +293,13 @@ A mediados del siglo III surgió una gran controversia sobre las personas bautiz
 
 > «…el nombre de Cristo es de gran provecho para la fe y la santificación del bautismo; de modo que **cualquiera que sea bautizado en el nombre de Cristo**, en cualquier lugar, obtiene inmediatamente la gracia de Cristo». (Firmiliano, _Carta a Cipriano_ [Cipriano, _Carta_ 74/75], 18)
 
+Las cartas del mismo Esteban se perdieron; conocemos su postura solo por los hombres que lo combatieron. En todos los relatos su razón es la misma: **el nombre de Jesucristo**:
+
+- Sus propias palabras, citadas por Cipriano: «Si alguno, pues, viene a vosotros de cualquier herejía, no se innove nada fuera de lo que se ha transmitido, es decir, que se le impongan las manos para penitencia» (Cipriano, _Carta_ 73 [74], a Pompeyo, 1). Esteban no volvía a bautizar a esos convertidos; se los recibía con la imposición de manos.
+- Cipriano resume el razonamiento del lado de Esteban: atribuyen «el efecto del bautismo a **la majestad del nombre**, de modo que los que son bautizados en cualquier lugar y de cualquier manera **en el nombre de Jesucristo**» quedan renovados y santificados (_Carta_ 73 [74], 5).
+
+Esteban aceptaba incluso el bautismo de grupos fuera de la iglesia, porque creía que el poder estaba en el **nombre** pronunciado sobre la persona, no en quien lo pronunciaba. En nada de lo que se conserva de la controversia apela Esteban a la fórmula triple; todo su argumento descansa en el nombre de Cristo. No podemos probar con estos textos qué palabras pronunciaba el mismo Esteban cuando bautizaba, pero sería extraño que el obispo de Roma defendiera con tanta firmeza un bautismo que su propia iglesia no conocía. Por lo menos, en el año 256 la iglesia de Roma reconocía el bautismo **en el nombre de Jesús** como verdadero bautismo, y lo defendía por el poder de ese nombre.
+
 ### Cipriano de Cartago (hacia 256)
 
 Cipriano se opuso a Esteban, y su carta muestra lo que la gente hacía:
@@ -302,6 +309,8 @@ Cipriano se opuso a Esteban, y su carta muestra lo que la gente hacía:
 Cipriano no podía entender por qué los apóstoles habían bautizado en el nombre de Jesús, porque creía que el bautismo tenía que hacerse con los tres títulos. Así que le dio otra explicación a Hechos 2:38: Pedro mencionó a Jesucristo, dice, «no como si se debiera omitir al Padre, sino para que también el Hijo se uniera al Padre», porque Pedro hablaba a **judíos**, que ya tenían al Padre (17). En cambio, dice, Cristo mandó que los **gentiles** fueran bautizados «en la Trinidad plena y unida» (18).
 
 Pero Hechos refuta a Cipriano. El nombre de Jesús no era solo para los judíos: **samaritanos** (Hechos 8:16), **gentiles** (Hechos 10:48) y **discípulos de Juan** en una ciudad griega (Hechos 19:5) fueron todos bautizados en el nombre de Jesús, y los discípulos de Éfeso fueron bautizados **otra vez** en ese nombre. La explicación de Cipriano fue inventada para que Hechos encajara con la fórmula de su propia época.
+
+Y no solo Hechos. Pablo escribió a iglesias **gentiles** en los mismos términos: «todos los que habéis sido bautizados **en Cristo**, de Cristo estáis revestidos» (Gálatas 3:27); «todos los que hemos sido bautizados **en Cristo Jesús**, hemos sido bautizados en su muerte» (Romanos 6:3); y a los griegos de Corinto: «¿O fuisteis bautizados en el nombre de Pablo?» (1 Corintios 1:13), dando por hecho que habían sido bautizados en el nombre del que fue crucificado por ellos.
 
 ### Tratado sobre el rebautismo (hacia 256)
 
@@ -381,7 +390,7 @@ En la iglesia del Nuevo Testamento hay un solo bautismo (Efesios 4:5): los creye
 - Robin Johnston y Lee Ann Alexander, eds., _Apostolic Study Bible: King James Version_ (Word Aflame Press, 2014), 1653–1654.
 - _El Pastor de Hermas_; _Epístola de Bernabé_; _La Didajé_ (_Ante-Nicene Fathers_, vols. 1, 2, 7).
 - _Hechos de Pablo y Tecla_; _Hechos de Pedro_ (M. R. James, _The Apocryphal New Testament_, 1924).
-- Cipriano, _Cartas_ 64 [58], 72 [73], 75 [69]; Firmiliano, _Carta a Cipriano_; _Tratado sobre el rebautismo_ (_Ante-Nicene Fathers_, vol. 5).
+- Cipriano, _Cartas_ 64 [58], 72 [73], 73 [74], 75 [69]; Firmiliano, _Carta a Cipriano_; _Tratado sobre el rebautismo_ (_Ante-Nicene Fathers_, vol. 5).
 - Macario de Magnesia, _Apocrítico_ 4.19, la objeción del filósofo pagano sobre 1 Corintios 6:11 (que generalmente se identifica con Porfirio, _Contra los cristianos_); en inglés en T. W. Crafer, _The Apocriticus of Macarius Magnes_ (SPCK, 1919), p. 138, donde las mismas palabras dicen "calling on the name of Christ" («invocando el nombre de Cristo»).
 - Tertuliano, _Sobre el bautismo_ 18; _Contra Práxeas_ 26 (_Ante-Nicene Fathers_, vol. 3).
 - Eusebio, _Historia eclesiástica_ 6.43; Ambrosio, _Sobre el Espíritu Santo_ 1.3 (_Nicene and Post-Nicene Fathers_, 2.ª serie).

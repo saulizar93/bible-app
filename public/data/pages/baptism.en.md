@@ -293,6 +293,13 @@ In the middle of the third century a great controversy arose over people baptize
 
 > "…the name of Christ is of great advantage to faith and the sanctification of baptism; so that whosoever is anywhere so-ever **baptized in the name of Christ**, immediately obtains the grace of Christ." (Firmilian, _Letter to Cyprian_ [Cyprian, _Letter_ 74/75], 18)
 
+Stephen's own letters are lost; we know his position only from the men who fought him. In every report his reason is the same — **the name of Jesus Christ**:
+
+- His own words, quoted by Cyprian: "If any one, therefore, come to you from any heresy whatever, let nothing be innovated (or done) which has not been handed down, to wit, that hands be imposed on him for repentance" (Cyprian, _Letter_ 73 [74], to Pompey, 1). Stephen did not baptize such converts again; they were received with the laying on of hands.
+- Cyprian sums up the reasoning of Stephen's side: they "attribute the effect of baptism to **the majesty of the name**, so that they who are baptized anywhere and anyhow, **in the name of Jesus Christ**," are renewed and sanctified (_Letter_ 73 [74], 5).
+
+Stephen accepted even the baptism of groups outside the church, because he believed the power was in the **name** spoken over the person, not in the one who spoke it. Nowhere in what survives of the controversy does Stephen appeal to the threefold formula; his whole case rests on the name of Christ. We cannot prove from these texts which words Stephen himself spoke when he baptized, but it would be strange for the bishop of Rome to defend so firmly a baptism his own church did not know. At the least, in 256 the church of Rome recognized baptism **in the name of Jesus** as true baptism, and defended it because of the power of that name.
+
 ### Cyprian of Carthage (c. 256)
 
 Cyprian opposed Stephen, and his letter shows what people were doing:
@@ -302,6 +309,8 @@ Cyprian opposed Stephen, and his letter shows what people were doing:
 Cyprian could not understand why the apostles had baptized in the name of Jesus, because he believed baptism had to be in the threefold titles. So he explained Acts 2:38 away: Peter mentioned Jesus Christ, he says, "not as though the Father should be omitted, but that the Son also might be joined to the Father" — because Peter was speaking to **Jews**, who already had the Father (17). Then, he says, Christ commanded the **Gentiles** to be baptized "in the full and united Trinity" (18).
 
 But Acts refutes Cyprian. The name of Jesus was not only for Jews: **Samaritans** (Acts 8:16), **Gentiles** (Acts 10:48) and **disciples of John** in a Greek city (Acts 19:5) were all baptized in the name of Jesus — and the disciples at Ephesus were baptized **again** in that name. Cyprian's explanation was invented to make Acts fit the formula of his own day.
+
+And it was not only Acts. Paul wrote to **Gentile** churches in the same terms: "as many of you as have been baptized **into Christ** have put on Christ" (Galatians 3:27); "so many of us as were baptized **into Jesus Christ** were baptized into his death" (Romans 6:3); and to the Greeks of Corinth, "were ye baptized in the name of Paul?" (1 Corinthians 1:13), assuming they had been baptized in the name of the One crucified for them.
 
 ### A Treatise on Rebaptism (c. 256)
 
@@ -381,7 +390,7 @@ In the New Testament church there is one baptism (Ephesians 4:5): believers who 
 - Robin Johnston and Lee Ann Alexander, eds., _Apostolic Study Bible: King James Version_ (Word Aflame Press, 2014), 1653–1654.
 - _The Shepherd of Hermas_; _Epistle of Barnabas_; _The Didache_ (_Ante-Nicene Fathers_, vols. 1, 2, 7).
 - _Acts of Paul and Thecla_; _Acts of Peter_ (M. R. James, _The Apocryphal New Testament_, 1924).
-- Cyprian, _Letters_ 64 [58], 72 [73], 75 [69]; Firmilian, _Letter to Cyprian_; _A Treatise on Rebaptism_ (_Ante-Nicene Fathers_, vol. 5).
+- Cyprian, _Letters_ 64 [58], 72 [73], 73 [74], 75 [69]; Firmilian, _Letter to Cyprian_; _A Treatise on Rebaptism_ (_Ante-Nicene Fathers_, vol. 5).
 - Macarius Magnes, _Apocriticus_ 4.19, the pagan philosopher's objection on 1 Corinthians 6:11 (generally identified with Porphyry, _Against the Christians_); English in T. W. Crafer, _The Apocriticus of Macarius Magnes_ (SPCK, 1919), p. 138, where the same words read "calling on the name of Christ"; the wording quoted above is a more recent rendering of the same Greek.
 - Tertullian, _On Baptism_ 18; _Against Praxeas_ 26 (_Ante-Nicene Fathers_, vol. 3).
 - Eusebius, _Church History_ 6.43; Ambrose, _On the Holy Spirit_ 1.3 (_Nicene and Post-Nicene Fathers_, 2nd series).
