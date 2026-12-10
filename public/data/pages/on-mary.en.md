@@ -297,7 +297,7 @@ When the War of Independence began on 16 September 1810, the priest **Miguel Hid
 
 ## The image and the cloth
 
-- The cloth is about **1.7 metres** tall and just over a metre wide, made of two pieces sewn together. A _tilma_ was a cloak tied at the shoulder; on an Indian man of the sixteenth century, typically about 1.6 metres tall, a cloak of that length would have dragged on the ground.
+- The cloth is about **1.7 meters** tall today and just over a metre wide, made of two pieces sewn together. But it was once **longer**: it has been trimmed on all sides over the centuries to fit new frames, and in **1766 alone 51 centimetres were cut off** (Jeanette Favrot Peterson, "Creating the Virgin of Guadalupe," _The Americas_ 61:4, 2005), so before that it measured about **2.2 metres**. A _tilma_ was a cloak tied at the shoulder; on an Indian man of the sixteenth century, typically about 1.6 metres tall, a cloak of that length would have trailed more than half a metre on the ground.
 - The image has been **retouched**. Infrared photographs taken in 1979 by the biologist **Philip Callahan**, who believed the face was inexplicable, showed that the **moon, the angel, the gold rays, the stars and the border** were painted on later by human hands, and that this added paint had cracked and flaked. The **crown** visible in older copies has disappeared; it was removed at the end of the nineteenth century.
 - In 1996 the abbot of the Basilica of Guadalupe himself, **Guillermo Schulenburg**, who had been in charge of the shrine for over thirty years, said in an interview that Juan Diego was "a symbol, not a reality," and that canonizing him would be "recognition of a cult," not of "the physical, real existence of a person." He was forced to resign. Juan Diego was canonized anyway in 2002.
 
@@ -361,30 +361,30 @@ When a doctrine has to be supported by forged letters from the apostolic age, it
 
 The Marian cult did not come from the apostles fully formed. It grew, century by century:
 
-| Date | Development |
-|---|---|
-| c. 150 | _Protoevangelium of James_: Mary's birth, childhood, and perpetual virginity invented |
-| c. 375 | Epiphanius condemns the Collyridians for offering worship to Mary |
-| 3rd-6th cent. | _Sub tuum praesidium_, the first known prayer to Mary (the papyrus is dated anywhere from the 3rd to the 6th century) |
-| 431 | Ephesus: _Theotokos_ |
-| late 5th cent. | First _Transitus_ (assumption) stories |
-| 6th cent. | "Maria Regina": Mary painted as a crowned queen in Santa Maria Antiqua, Rome |
-| 553 | Constantinople II calls Mary "ever-virgin" |
-| c. 600 | Emperor Maurice fixes the feast of the Dormition on 15 August |
-| 649 | Lateran Synod defines perpetual virginity |
-| 11th cent. | _Salve Regina_: "Hail, holy Queen… our life, our sweetness and our hope" |
-| 12th cent. | Bernard of Clairvaux calls Mary the "aqueduct" of grace, yet opposes the Immaculate Conception |
-| 13th cent. | Legend that the rosary was given to St. Dominic |
-| 1476 | Sixtus IV approves the feast of the Immaculate Conception |
-| 1568 | The second half of the Hail Mary ("Holy Mary, Mother of God, pray for us sinners…") made official in the Roman Breviary |
-| c. 1712 | Louis de Montfort, _True Devotion_: consecration as Mary's "slaves" |
-| 1854 | Pius IX defines the Immaculate Conception |
-| 1891 | Leo XIII: "no man goeth to Christ but by His Mother" |
-| 1917 | Fátima: "God wishes to establish in the world devotion to my Immaculate Heart" |
-| 1950 | Pius XII defines the Assumption |
-| 1954 | Pius XII institutes the feast of Mary's Queenship (_Ad Caeli Reginam_) |
-| 1964 | Paul VI proclaims Mary "Mother of the Church" |
-| 2025 | The Vatican has to restrain the push to make her "Co-redemptrix" |
+| Date           | Development                                                                                                             |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| c. 150         | _Protoevangelium of James_: Mary's birth, childhood, and perpetual virginity invented                                   |
+| c. 375         | Epiphanius condemns the Collyridians for offering worship to Mary                                                       |
+| 3rd-6th cent.  | _Sub tuum praesidium_, the first known prayer to Mary (the papyrus is dated anywhere from the 3rd to the 6th century)   |
+| 431            | Ephesus: _Theotokos_                                                                                                    |
+| late 5th cent. | First _Transitus_ (assumption) stories                                                                                  |
+| 6th cent.      | "Maria Regina": Mary painted as a crowned queen in Santa Maria Antiqua, Rome                                            |
+| 553            | Constantinople II calls Mary "ever-virgin"                                                                              |
+| c. 600         | Emperor Maurice fixes the feast of the Dormition on 15 August                                                           |
+| 649            | Lateran Synod defines perpetual virginity                                                                               |
+| 11th cent.     | _Salve Regina_: "Hail, holy Queen… our life, our sweetness and our hope"                                                |
+| 12th cent.     | Bernard of Clairvaux calls Mary the "aqueduct" of grace, yet opposes the Immaculate Conception                          |
+| 13th cent.     | Legend that the rosary was given to St. Dominic                                                                         |
+| 1476           | Sixtus IV approves the feast of the Immaculate Conception                                                               |
+| 1568           | The second half of the Hail Mary ("Holy Mary, Mother of God, pray for us sinners…") made official in the Roman Breviary |
+| c. 1712        | Louis de Montfort, _True Devotion_: consecration as Mary's "slaves"                                                     |
+| 1854           | Pius IX defines the Immaculate Conception                                                                               |
+| 1891           | Leo XIII: "no man goeth to Christ but by His Mother"                                                                    |
+| 1917           | Fátima: "God wishes to establish in the world devotion to my Immaculate Heart"                                          |
+| 1950           | Pius XII defines the Assumption                                                                                         |
+| 1954           | Pius XII institutes the feast of Mary's Queenship (_Ad Caeli Reginam_)                                                  |
+| 1964           | Paul VI proclaims Mary "Mother of the Church"                                                                           |
+| 2025           | The Vatican has to restrain the push to make her "Co-redemptrix"                                                        |
 
 Warner also notes how Mary absorbed the titles of the goddesses she replaced. "Queen of Heaven" was a title of Ishtar, Astarte and Isis. "Star of the Sea" (_Stella Maris_), a title of Isis, came to Mary by a copying error: Jerome had explained the name Miriam as _stilla maris_, "a drop of the sea," and later scribes wrote _stella maris_, "star of the sea." The images of Isis nursing Horus became images of the Madonna and Child.
 
@@ -392,7 +392,7 @@ Warner also notes how Mary absorbed the titles of the goddesses she replaced. "Q
 
 The Mary of the Bible is a woman to admire and imitate: she believed the word of God, said "be it unto me according to thy word," magnified the Lord and not herself, called God her Saviour, kept the Law, raised a family, followed her Son to the cross, and was filled with the Holy Ghost with the rest of the church. She never asked anyone to pray to her. Her last recorded words to others were "Whatsoever he saith unto you, do it."
 
-The Mary of Rome is a different person: sinless, ever-virgin, crowned Queen of Heaven, dispenser of graces, the one through whom we must go to reach Christ. Every step of that picture was added after the apostles: from an apocryphal novel, a council won with gold, forged letters, the visions of monks and nuns, and the needs of nations and armies. The real Mary would be grieved to see her name used to take glory from her Son. When Peter was offered worship, he said "Stand up; I myself also am a man" (Acts 10:26). When John fell at an angel's feet, the angel said "See thou do it not… worship God" (Revelation 19:10). Mary would say the same.
+The Mary of Rome is a different person: sinless, ever-virgin, crowned Queen of Heaven, dispenser of graces, the one through whom we must go to reach Christ. Every step of that picture was added after the apostles: from an apocryphal novel, a council won with gold, forged letters, the visions of monks and nuns, and the needs of nations and armies. The real Mary would be grieved to see her name used to take glory from her Son. When Cornelius "fell down at his feet, and worshipped him," Peter lifted him up and said "Stand up; I myself also am a man" (Acts 10:25-26). "Worship" here is not a complicated ritual: the Greek word, _proskyneō_ (G4352), means to **bow down** before someone, to kneel or lie face down as a sign of high honor. Cornelius did not offer Peter a sacrifice or call him God; he only knelt at his feet, and Peter would not allow even that. When John "fell at his feet to worship him," the angel said "See thou do it not: I am thy fellowservant… worship God" (Revelation 19:10). If an apostle and an angel refused to let anyone bow before them, Mary would refuse the bowing, kneeling and prayers offered before her images today.
 
 > **Luke 1:46-47:** "And Mary said, My soul doth magnify the Lord, And my spirit hath rejoiced in God my Saviour."
 
@@ -403,6 +403,7 @@ The Mary of Rome is a different person: sinless, ever-virgin, crowned Queen of H
 # Sources
 
 - _Catechism of the Catholic Church_ (2nd ed., 1997), 487-511, 963-975; Pius IX, _Ineffabilis Deus_ (1854); Pius XII, _Munificentissimus Deus_ (1950) and _Ad Caeli Reginam_ (1954); Leo XIII, _Octobri Mense_ (1891); Dicastery for the Doctrine of the Faith, _Mater Populi Fidelis_ (2025); Vatican II, _Lumen Gentium_ 62.
+- Jeanette Favrot Peterson, "Creating the Virgin of Guadalupe: The Cloth, the Artist, and Sources in Sixteenth-Century New Spain," _The Americas_ 61, no. 4 (2005): 571–610.
 - Thomas Aquinas, _Summa Theologiae_ II-II, q. 103, a. 4; III, q. 27, a. 2; Bernard of Clairvaux, Letter 174; Louis de Montfort, _True Devotion to Mary_.
 - Origen, _Homilies on Luke_ 17 and _Commentary on Matthew_ 10.17; Basil, Letter 260 and _Homily on the Holy Generation of Christ_; John Chrysostom, _Homilies on Matthew_ 44; Tertullian, _On the Flesh of Christ_ 7; Eusebius, _Church History_ 2.23, 4.22 (Hegesippus); Epiphanius, _Panarion_ 78-79; Jerome, _Against Helvidius_; Irenaeus, _Against Heresies_ 5.5.1; Sedulius, _Carmen Paschale_ 2.
 - _The Protoevangelium of James_; the spurious Epistles of Ignatius (_Ante-Nicene Fathers_, vol. 1); _Decretum Gelasianum_; Mishnah _Yevamot_ 6:6.

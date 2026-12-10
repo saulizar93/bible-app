@@ -297,7 +297,7 @@ Cuando comenzó la Guerra de Independencia el 16 de septiembre de 1810, el cura 
 
 ## La imagen y la tela
 
-- La tela mide alrededor de **1.7 metros** de alto y poco más de un metro de ancho, hecha de dos piezas cosidas. Una tilma era un manto anudado al hombro; en un indígena del siglo XVI, que medía típicamente alrededor de 1.6 metros, un manto de ese largo habría arrastrado por el suelo.
+- La tela mide hoy alrededor de **1.7 metros** de alto y poco más de un metro de ancho, hecha de dos piezas cosidas. Pero antes era **más larga**: a lo largo de los siglos se ha recortado por todos los lados para ajustarla a marcos nuevos, y **solo en 1766 se le cortaron 51 centímetros** (Jeanette Favrot Peterson, «Creating the Virgin of Guadalupe», _The Americas_ 61:4, 2005), así que antes de eso medía alrededor de **2.2 metros**. Una tilma era un manto anudado al hombro; en un indígena del siglo XVI, que medía típicamente alrededor de 1.6 metros, un manto de ese largo habría arrastrado más de medio metro por el suelo.
 - La imagen ha sido **retocada**. Las fotografías infrarrojas tomadas en 1979 por el biólogo **Philip Callahan**, que creía que el rostro era inexplicable, mostraron que **la luna, el ángel, los rayos dorados, las estrellas y el borde** fueron pintados después por manos humanas, y que esa pintura añadida se había agrietado y descascarado. La **corona** que se ve en copias antiguas ha desaparecido; fue quitada a fines del siglo XIX.
 - En 1996 el propio abad de la Basílica de Guadalupe, **Guillermo Schulenburg**, que había estado a cargo del santuario por más de treinta años, dijo en una entrevista que Juan Diego era «un símbolo, no una realidad», y que canonizarlo sería «el reconocimiento de un culto», no de «la existencia física y real de una persona». Fue obligado a renunciar. Juan Diego fue canonizado de todos modos en 2002.
 
@@ -327,7 +327,7 @@ Los primeros relatos de la asunción, los textos del _Transitus Mariae_ («Trán
 
 ## Los Padres nombran a los llevados al cielo, pero no a María
 
-Los primeros escritores hablan con frecuencia de los que Dios llevó en cuerpo: **Enoc** y **Elías** (Ireneo, _Contra las herejías_ 5.5.1; Tertuliano, _Sobre el alma_ 50; Hipólito). Nunca añaden a María. Un dogma que todo católico debe creer so pena de perder la fe no tiene base en la Escritura ni en los primeros cuatro siglos de la tradición.
+Los primeros escritores hablan con frecuencia de los que Dios llevó en cuerpo: **Enoc** y **Elías** (Ireneo, _Contra las herejías_ 5.5.1; Tertuliano, _Sobre el alma_ 50; Hipólito). Nunca añaden a María. Un dogma que todo católico está obligado a creer, bajo pena de perder la fe, no tiene fundamento en las Escrituras ni en los primeros cuatro siglos de la tradición cristiana.
 
 # 12. Por qué los Padres creyeron en la virginidad perpetua
 
@@ -361,30 +361,30 @@ Cuando una doctrina tiene que sostenerse con cartas falsificadas de la época ap
 
 El culto mariano no vino de los apóstoles ya formado. Creció, siglo tras siglo:
 
-| Fecha | Desarrollo |
-|---|---|
-| c. 150 | _Protoevangelio de Santiago_: se inventan el nacimiento, la niñez y la virginidad perpetua de María |
-| c. 375 | Epifanio condena a las coliridianas por adorar a María |
-| siglos III-VI | _Sub tuum praesidium_, la primera oración conocida a María (el papiro se fecha entre los siglos III y VI) |
-| 431 | Éfeso: _Theotokos_ |
-| fines del s. V | Primeros relatos del _Transitus_ (asunción) |
-| siglo VI | «Maria Regina»: María pintada como reina coronada en Santa María Antigua, Roma |
-| 553 | Constantinopla II llama a María «siempre virgen» |
-| c. 600 | El emperador Mauricio fija la fiesta de la Dormición el 15 de agosto |
-| 649 | El Sínodo de Letrán define la virginidad perpetua |
-| siglo XI | _Salve Regina_: «Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra» |
-| siglo XII | Bernardo de Claraval llama a María el «acueducto» de la gracia, pero se opone a la Inmaculada Concepción |
-| siglo XIII | Leyenda de que el rosario fue dado a santo Domingo |
-| 1476 | Sixto IV aprueba la fiesta de la Inmaculada Concepción |
-| 1568 | La segunda mitad del Avemaría («Santa María, Madre de Dios, ruega por nosotros pecadores…») se hace oficial en el Breviario romano |
-| c. 1712 | Luis de Montfort, _Verdadera devoción_: consagración como «esclavos» de María |
-| 1854 | Pío IX define la Inmaculada Concepción |
-| 1891 | León XIII: «nadie va a Cristo sino por su Madre» |
-| 1917 | Fátima: «Dios quiere establecer en el mundo la devoción a mi Inmaculado Corazón» |
-| 1950 | Pío XII define la Asunción |
-| 1954 | Pío XII instituye la fiesta de María Reina (_Ad Caeli Reginam_) |
-| 1964 | Pablo VI proclama a María «Madre de la Iglesia» |
-| 2025 | El Vaticano tiene que frenar el impulso de llamarla «Corredentora» |
+| Fecha          | Desarrollo                                                                                                                         |
+| -------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| c. 150         | _Protoevangelio de Santiago_: se inventan el nacimiento, la niñez y la virginidad perpetua de María                                |
+| c. 375         | Epifanio condena a las coliridianas por adorar a María                                                                             |
+| siglos III-VI  | _Sub tuum praesidium_, la primera oración conocida a María (el papiro se fecha entre los siglos III y VI)                          |
+| 431            | Éfeso: _Theotokos_                                                                                                                 |
+| fines del s. V | Primeros relatos del _Transitus_ (asunción)                                                                                        |
+| siglo VI       | «Maria Regina»: María pintada como reina coronada en Santa María Antigua, Roma                                                     |
+| 553            | Constantinopla II llama a María «siempre virgen»                                                                                   |
+| c. 600         | El emperador Mauricio fija la fiesta de la Dormición el 15 de agosto                                                               |
+| 649            | El Sínodo de Letrán define la virginidad perpetua                                                                                  |
+| siglo XI       | _Salve Regina_: «Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra»                                  |
+| siglo XII      | Bernardo de Claraval llama a María el «acueducto» de la gracia, pero se opone a la Inmaculada Concepción                           |
+| siglo XIII     | Leyenda de que el rosario fue dado a santo Domingo                                                                                 |
+| 1476           | Sixto IV aprueba la fiesta de la Inmaculada Concepción                                                                             |
+| 1568           | La segunda mitad del Avemaría («Santa María, Madre de Dios, ruega por nosotros pecadores…») se hace oficial en el Breviario romano |
+| c. 1712        | Luis de Montfort, _Verdadera devoción_: consagración como «esclavos» de María                                                      |
+| 1854           | Pío IX define la Inmaculada Concepción                                                                                             |
+| 1891           | León XIII: «nadie va a Cristo sino por su Madre»                                                                                   |
+| 1917           | Fátima: «Dios quiere establecer en el mundo la devoción a mi Inmaculado Corazón»                                                   |
+| 1950           | Pío XII define la Asunción                                                                                                         |
+| 1954           | Pío XII instituye la fiesta de María Reina (_Ad Caeli Reginam_)                                                                    |
+| 1964           | Pablo VI proclama a María «Madre de la Iglesia»                                                                                    |
+| 2025           | El Vaticano tiene que frenar el impulso de llamarla «Corredentora»                                                                 |
 
 Warner también señala cómo María absorbió los títulos de las diosas a las que reemplazó. «Reina del cielo» era un título de Ishtar, Astarté e Isis. «Estrella del mar» (_Stella Maris_), un título de Isis, llegó a María por un error de copia: Jerónimo había explicado el nombre Miriam como _stilla maris_, «una gota del mar», y copistas posteriores escribieron _stella maris_, «estrella del mar». Las imágenes de Isis amamantando a Horus se volvieron imágenes de la Virgen con el Niño.
 
@@ -392,7 +392,7 @@ Warner también señala cómo María absorbió los títulos de las diosas a las 
 
 La María de la Biblia es una mujer para admirar e imitar: creyó la palabra de Dios, dijo «hágase a mí conforme a tu palabra», engrandeció al Señor y no a sí misma, llamó a Dios su Salvador, guardó la Ley, crió una familia, siguió a su Hijo hasta la cruz, y fue llena del Espíritu Santo con el resto de la iglesia. Nunca pidió a nadie que le orara. Sus últimas palabras registradas a otros fueron «Haced todo lo que Él os dijere».
 
-La María de Roma es otra persona: sin pecado, siempre virgen, coronada Reina del cielo, dispensadora de gracias, aquella por medio de quien hay que pasar para llegar a Cristo. Cada trazo de ese retrato se añadió después de los apóstoles: de una novela apócrifa, un concilio ganado con oro, cartas falsificadas, las visiones de monjes y monjas, y las necesidades de naciones y ejércitos. La verdadera María se entristecería al ver su nombre usado para quitarle la gloria a su Hijo. Cuando le ofrecieron adoración a Pedro, dijo «Levántate; yo mismo también soy hombre» (Hechos 10:26). Cuando Juan cayó a los pies de un ángel, el ángel le dijo «Mira, no lo hagas… Adora a Dios» (Apocalipsis 19:10). María diría lo mismo.
+La María de Roma es otra persona: sin pecado, siempre virgen, coronada Reina del cielo, dispensadora de gracias, aquella por medio de quien hay que pasar para llegar a Cristo. Cada trazo de ese retrato se añadió después de los apóstoles: de una novela apócrifa, un concilio ganado con oro, cartas falsificadas, las visiones de monjes y monjas, y las necesidades de naciones y ejércitos. La verdadera María se entristecería al ver su nombre usado para quitarle la gloria a su Hijo. Cuando Cornelio, «postrándose a sus pies, le adoró», Pedro lo levantó y le dijo «Levántate; yo mismo también soy hombre» (Hechos 10:25-26). «Adorar» aquí no es un ritual complicado: la palabra griega, _proskyneō_ (G4352), significa **inclinarse** ante alguien, arrodillarse o postrarse rostro en tierra en señal de gran honra. Cornelio no le ofreció a Pedro un sacrificio ni lo llamó Dios; solo se arrodilló a sus pies, y Pedro no permitió ni siquiera eso. Cuando Juan «se postró a sus pies para adorarle», el ángel le dijo «Mira, no lo hagas; yo soy consiervo tuyo… Adora a Dios» (Apocalipsis 19:10). Si un apóstol y un ángel no permitieron que nadie se inclinara ante ellos, María rechazaría las inclinaciones, las genuflexiones y las oraciones que hoy se ofrecen ante sus imágenes.
 
 > **Lucas 1:46-47:** «Entonces María dijo: Mi alma engrandece al Señor; y mi espíritu se regocijó en Dios mi Salvador;»
 
@@ -403,6 +403,7 @@ La María de Roma es otra persona: sin pecado, siempre virgen, coronada Reina de
 # Fuentes
 
 - _Catecismo de la Iglesia Católica_ (2.ª ed., 1997), 487-511, 963-975; Pío IX, _Ineffabilis Deus_ (1854); Pío XII, _Munificentissimus Deus_ (1950) y _Ad Caeli Reginam_ (1954); León XIII, _Octobri Mense_ (1891); Dicasterio para la Doctrina de la Fe, _Mater Populi Fidelis_ (2025); Vaticano II, _Lumen Gentium_ 62.
+- Jeanette Favrot Peterson, «Creating the Virgin of Guadalupe: The Cloth, the Artist, and Sources in Sixteenth-Century New Spain», _The Americas_ 61, n.º 4 (2005): 571–610.
 - Tomás de Aquino, _Suma Teológica_ II-II, c. 103, a. 4; III, c. 27, a. 2; Bernardo de Claraval, Carta 174; Luis María Grignion de Montfort, _Tratado de la verdadera devoción a la Santísima Virgen_.
 - Orígenes, _Homilías sobre Lucas_ 17 y _Comentario a Mateo_ 10.17; Basilio, Carta 260 y _Homilía sobre la santa generación de Cristo_; Juan Crisóstomo, _Homilías sobre Mateo_ 44; Tertuliano, _Sobre la carne de Cristo_ 7; Eusebio, _Historia eclesiástica_ 2.23, 4.22 (Hegesipo); Epifanio, _Panarion_ 78-79; Jerónimo, _Contra Helvidio_; Ireneo, _Contra las herejías_ 5.5.1; Sedulio, _Carmen Paschale_ 2.
 - _El Protoevangelio de Santiago_; las epístolas espurias de Ignacio (_Ante-Nicene Fathers_, vol. 1); _Decretum Gelasianum_; Misná _Yevamot_ 6:6.
