@@ -43,19 +43,21 @@ De la misma manera, el mal no tiene existencia propia. Es lo que queda cuando se
 
 > **1 Juan 1:5:** «Y este es el mensaje que oímos de Él, y os anunciamos; que Dios es luz, y en Él no hay ningunas tinieblas.»
 
-En esta vida solo probamos lo que es el mal, porque Dios todavía lo detiene y su pueblo todavía es «la sal de la tierra». Imagine el mundo cuando Dios se retire por completo. Los que lo rechazan reciben exactamente lo que pidieron: **la separación de Dios**. Jesús lo describió como un fuego que nunca se apaga y un gusano que nunca muere, probablemente debido a la gran cantidad de combustible que se está suministrando al infierno.
+El cielo es donde solo existe el bien, porque Dios está allí y «toda buena dádiva y todo don perfecto desciende de lo alto» (Santiago 1:17); en el cielo «no entrará… ninguna cosa inmunda» (Apocalipsis 21:27). El infierno es donde solo existe el mal, porque Dios no está allí. La tierra es el lugar intermedio, donde probamos un poco de ambos, para que tomemos nuestra decisión eterna: vivir en el bien, permaneciendo en Dios, o vivir en el mal, completamente separados de Él. «Os he puesto delante la vida y la muerte, la bendición y la maldición. Escoge, pues, la vida» (Deuteronomio 30:19).
 
-> **Mateo 5:13-14:** «Vosotros sois la sal de la tierra; pero si la sal pierde su sabor, ¿con qué será salada? No sirve más para nada, sino para ser echada fuera y ser hollada por los hombres. Vosotros sois la luz del mundo. Una ciudad asentada sobre un monte no se puede esconder.»
+En esta vida solo probamos un poco de lo que es el mal, porque Dios todavía lo detiene y su pueblo todavía es «la sal de la tierra». Imagine el mundo cuando Dios se retire por completo. Los que lo rechazan reciben exactamente lo que escogieron: **la separación de Dios**, «eterna destrucción de la presencia del Señor» (2 Tesalonicenses 1:9). Jesús lo describió como un fuego que nunca se apaga y un gusano que nunca muere, probablemente debido a la gran cantidad de combustible que se está suministrando al infierno.
+
+> **Mateo 5:13-14:** «**Vosotros sois la sal de la tierra**; pero si la sal pierde su sabor, ¿con qué será salada? No sirve más para nada, sino para ser echada fuera y ser hollada por los hombres. Vosotros sois la luz del mundo. Una ciudad asentada sobre un monte no se puede esconder.»
 
 > **2 Tesalonicenses 1:8-9 (BSB):** «en fuego llameante, infligiendo venganza sobre aquellos que no conocen a Dios y no obedecen el evangelio de nuestro Señor Jesús. Ellos sufrirán la pena de destrucción eterna, **separados** de la presencia del Señor y de la gloria de su poder,»
 
-> **Mateo 25:41:** «Entonces dirá también a los de la izquierda: Apartaos de mí, malditos, al fuego eterno preparado para el diablo y sus ángeles.»
+> **Mateo 25:41:** «Entonces dirá también a los de la izquierda: Apartaos de mí, malditos, al **fuego eterno** preparado para el diablo y sus ángeles.»
 
-> **Mateo 25:46:** «E irán estos al castigo eterno, y los justos a la vida eterna.»
+> **Mateo 25:46:** «E irán estos al **castigo eterno**, y los justos a la vida eterna.»
 
-> **Marcos 9:43-48:** «Y si tu mano te es ocasión de caer, córtala; mejor te es entrar en la vida manco, que teniendo dos manos ir al infierno, al fuego que nunca será apagado; donde el gusano de ellos no muere, y el fuego nunca se apaga. Y si tu pie te es ocasión de caer, córtalo; mejor te es entrar en la vida cojo, que teniendo dos pies ser echado en el infierno, al fuego que nunca será apagado, donde el gusano de ellos no muere, y el fuego nunca se apaga. Y si tu ojo te es ocasión de caer, sácalo; mejor te es entrar al reino de Dios con un ojo, que teniendo dos ojos ser echado al fuego del infierno, donde el gusano de ellos no muere, y el fuego nunca se apaga.»
+> **Marcos 9:43-48:** «Y si tu mano te es ocasión de caer, córtala; mejor te es entrar en la vida manco, que teniendo dos manos ir al infierno, al fuego que nunca será apagado; donde el gusano de ellos no muere, y el fuego nunca se apaga. Y si tu pie te es ocasión de caer, córtalo; mejor te es entrar en la vida cojo, que teniendo dos pies ser echado en el infierno, al fuego que nunca será apagado, **donde el gusano de ellos no muere, y el fuego nunca se apaga**. Y si tu ojo te es ocasión de caer, sácalo; mejor te es entrar al reino de Dios con un ojo, que teniendo dos ojos ser echado al fuego del infierno, donde el gusano de ellos no muere, y el fuego nunca se apaga.»
 
-> **Mateo 8:12:** «Mas los hijos del reino serán echados a las tinieblas de afuera; allí será el lloro y el crujir de dientes.»
+> **Mateo 8:12:** «Mas los hijos del reino serán echados a las **tinieblas de afuera**; allí será el lloro y el crujir de dientes.»
 
 # 3. Nadie se salva por obras
 

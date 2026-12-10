@@ -41,21 +41,23 @@ Evil is not a thing God created; it is the absence of good — what remains wher
 
 In the same way, evil has no existence of its own. It is what is left when goodness, which comes from God, is taken away. That is why Scripture says "God is light, and in him is no darkness at all," and why Jesus calls the place of the lost "outer darkness": it is the place furthest from the Light.
 
-> **1 John 1:5:** "This then is the message which we have heard of him, and declare unto you, that God is light, and in him is no darkness at all."
+> **1 John 1:5:** "This then is the message which we have heard of him, and declare unto you, that **God is light**, and in him is no darkness at all."
 
-In this life we only taste what evil is, because God still restrains it, and His people are still "the salt of the earth." Imagine the world when God withdraws completely. Those who reject Him receive exactly what they asked for: **separation from God**. Jesus described it as a fire that is never quenched and a worm that never dies, probably because of how much fuel is being fed into hell.
+Heaven is where only good exists, because God is there and "every good gift and every perfect gift is from above" (James 1:17); nothing that defiles will ever enter it (Revelation 21:27). Hell is where only evil exists, because God is not there. Earth is the place in between, where we get a taste of both, so we can make our eternal decision: to live in goodness, abiding in God, or to live in evil, completely separated from Him. "I have set before you life and death, blessing and cursing: therefore choose life" (Deuteronomy 30:19).
 
-> **Matthew 5:13-14:** "Ye are the salt of the earth: but if the salt have lost his savour, wherewith shall it be salted? it is thenceforth good for nothing, but to be cast out, and to be trodden under foot of men. Ye are the light of the world. A city that is set on an hill cannot be hid."
+In this life we only get a taste of what evil is, because God still restrains it, and His people are still "the salt of the earth." Imagine the world when God withdraws completely. Those who reject Him receive exactly what they chose: **separation from God**, "everlasting destruction from the presence of the Lord" (2 Thessalonians 1:9). Jesus described it as a fire that is never quenched and a worm that never dies, probably because of how much fuel is being fed into hell.
+
+> **Matthew 5:13-14:** "**Ye are the salt of the earth**: but if the salt have lost his savour, wherewith shall it be salted? it is thenceforth good for nothing, but to be cast out, and to be trodden under foot of men. Ye are the light of the world. A city that is set on an hill cannot be hid."
 
 > **2 Thessalonians 1:8-9 (BSB):** "in blazing fire, inflicting vengeance on those who do not know God and do not obey the gospel of our Lord Jesus. They will suffer the penalty of eternal destruction, **separated** from the presence of the Lord and the glory of His might,"
 
-> **Matthew 25:41:** "Then shall he say also unto them on the left hand, Depart from me, ye cursed, into everlasting fire, prepared for the devil and his angels:"
+> **Matthew 25:41:** "Then shall he say also unto them on the left hand, Depart from me, ye cursed, into **everlasting fire**, prepared for the devil and his angels:"
 
-> **Matthew 25:46:** "And these shall go away into everlasting punishment: but the righteous into life eternal."
+> **Matthew 25:46:** "And these shall go away into **everlasting punishment**: but the righteous into life eternal."
 
-> **Mark 9:43-48:** "And if thy hand offend thee, cut it off: it is better for thee to enter into life maimed, than having two hands to go into hell, into the fire that never shall be quenched: Where their worm dieth not, and the fire is not quenched. And if thy foot offend thee, cut it off: it is better for thee to enter halt into life, than having two feet to be cast into hell, into the fire that never shall be quenched: Where their worm dieth not, and the fire is not quenched. And if thine eye offend thee, pluck it out: it is better for thee to enter into the kingdom of God with one eye, than having two eyes to be cast into hell fire: Where their worm dieth not, and the fire is not quenched."
+> **Mark 9:43-48:** "And if thy hand offend thee, cut it off: it is better for thee to enter into life maimed, than having two hands to go into hell, into the fire that never shall be quenched: Where their worm dieth not, and the fire is not quenched. And if thy foot offend thee, cut it off: it is better for thee to enter halt into life, than having two feet to be cast into hell, into the fire that never shall be quenched: **Where their worm dieth not, and the fire is not quenched**. And if thine eye offend thee, pluck it out: it is better for thee to enter into the kingdom of God with one eye, than having two eyes to be cast into hell fire: Where their worm dieth not, and the fire is not quenched."
 
-> **Matthew 8:12:** "But the children of the kingdom shall be cast out into outer darkness: there shall be weeping and gnashing of teeth."
+> **Matthew 8:12:** "But the children of the kingdom shall be cast out into **outer darkness**: there shall be weeping and gnashing of teeth."
 
 # 3. No one is saved by works
 
