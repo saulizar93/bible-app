@@ -188,7 +188,20 @@ Everything in and on the ark points to **Jesus**:
 
 Mary carried Jesus for nine months. Jesus carries the presence of God forever. God even said the day would come when the ark would no longer be remembered:
 
-> **Jeremiah 3:16:** "And it shall come to pass, when ye be multiplied and increased in the land, in those days, saith the LORD, they shall say no more, The ark of the covenant of the LORD: neither shall it come to mind: neither shall they remember it; neither shall they visit it; neither shall that be done any more."
+> **Jeremiah 3:16:** "And it shall come to pass, when ye be multiplied and increased in the land, in those days, saith the LORD, they shall say no more, **The ark** of the covenant of the LORD: **neither shall it come to mind**: **neither shall they remember it**; **neither shall they visit it**; **neither shall that be done any more**."
+
+## The baby leaped because of Jesus, not because of Mary
+
+Another part of the "new Ark" argument is the leaping. When Elizabeth heard Mary's greeting, "the babe leaped in her womb" (Luke 1:41, 44), and Catholic apologists compare it with David "leaping and dancing before the LORD" as the ark came into Jerusalem (2 Samuel 6:16). So, they say, John leaped before Mary as David leaped before the ark.
+
+But the text itself says why John leaped, and it was not Mary:
+
+- **John was filled with the Spirit because of his mission, not because of Mary.** Before Mary ever came, the angel had promised that John "shall be filled with the Holy Ghost, even from his mother's womb" (Luke 1:15), because he was sent to prepare the way of the Lord. The one he leaped for is the one he would later point to: "Behold the Lamb of God, which taketh away the sin of the world" (John 1:29). And his whole ministry was summed up in his own words: "He must increase, but I must decrease" (John 3:30).
+- **Elizabeth tells us whom the joy was for.** She calls Mary "**the mother of my Lord**" (1:43): her joy is that her **Lord** has come. She blesses "the fruit of thy womb" (1:42), and when she blesses Mary herself, it is for her faith: "blessed is she that **believed**" (1:45).
+- **Luke does not even use David's word.** In the Greek Old Testament David is "dancing" (_orcheomai_, _anakrouomai_); Luke's word for the baby is _skirtaō_, "to leap, to kick," the word used of Jacob and Esau struggling in Rebekah's womb (Genesis 25:22), of calves let out of the stall (Malachi 4:2), and of persecuted believers who "leap for joy" (Luke 6:23). It is the ordinary word for a baby moving in the womb, not an echo of 2 Samuel 6.
+- **Even David danced "before the LORD"** (2 Samuel 6:14, 16), not before a box. If the scene is a picture of anything, the leaping is for the LORD who was present, and in Luke 1 the LORD present is Jesus in Mary's womb.
+
+And the parallel breaks down in the very scene it borrows. John leaped **for joy**; David, when the ark came near, was **afraid** of it and would not take it home (see the next subsection).
 
 ## The verse they quote is about the ark killing a man
 

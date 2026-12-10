@@ -188,7 +188,20 @@ Todo lo que había en el arca y sobre ella apunta a **Jesús**:
 
 María llevó a Jesús nueve meses. Jesús lleva la presencia de Dios para siempre. Dios incluso dijo que vendría el día en que ya no se recordaría el arca:
 
-> **Jeremías 3:16:** «Y acontecerá, que cuando os multiplicareis y creciereis en la tierra, en aquellos días, dice Jehová, no se dirá más: El arca del pacto de Jehová; ni vendrá al pensamiento, ni se acordarán de ella, ni la visitarán, ni la volverán a hacer.»
+> **Jeremías 3:16:** «Y acontecerá, que cuando os multiplicareis y creciereis en la tierra, en aquellos días, dice Jehová, no se dirá más: **El arca** del pacto de Jehová; **ni vendrá al pensamiento**, **ni se acordarán de ella**, **ni la visitarán**, **ni la volverán a hacer**.»
+
+## El niño saltó por Jesús, no por María
+
+Otra parte del argumento del «Arca nueva» es el salto. Cuando Elisabet oyó el saludo de María, «la criatura saltó en su vientre» (Lucas 1:41, 44), y los apologistas católicos lo comparan con David «saltando y danzando delante de Jehová» cuando el arca entraba en Jerusalén (2 Samuel 6:16). Así, dicen, Juan saltó ante María como David saltó ante el arca.
+
+Pero el texto mismo dice por qué saltó Juan, y no fue por María:
+
+- **Juan fue lleno del Espíritu por su misión, no por María.** Antes de que María llegara, el ángel ya había prometido que Juan «será lleno del Espíritu Santo, aun desde el vientre de su madre» (Lucas 1:15), porque era enviado a preparar el camino del Señor. Aquel por quien saltó es aquel a quien después señalaría: «He aquí el Cordero de Dios, que quita el pecado del mundo» (Juan 1:29). Y todo su ministerio se resume en sus propias palabras: «Es necesario que Él crezca, y que yo mengüe» (Juan 3:30).
+- **Elisabet nos dice para quién era la alegría.** Llama a María «**la madre de mi Señor**» (1:43): su alegría es que su **Señor** ha venido. Bendice «el fruto de tu vientre» (1:42), y cuando bendice a María misma, es por su fe: «bienaventurada la que **creyó**» (1:45).
+- **Lucas ni siquiera usa la palabra de David.** En el Antiguo Testamento griego David está «danzando» (_orcheomai_, _anakrouomai_); la palabra de Lucas para el niño es _skirtaō_, «saltar, patalear», la que se usa de Jacob y Esaú que luchaban en el vientre de Rebeca (Génesis 25:22), de los becerros sueltos de la manada (Malaquías 4:2) y de los creyentes perseguidos que «saltan de gozo» (Lucas 6:23). Es la palabra común para un bebé que se mueve en el vientre, no un eco de 2 Samuel 6.
+- **Aun David danzaba «delante de Jehová»** (2 Samuel 6:14, 16), no delante de un cofre. Si la escena es figura de algo, el salto es por el SEÑOR que estaba presente, y en Lucas 1 el Señor presente es Jesús en el vientre de María.
+
+Y el paralelo se rompe en la misma escena que toma prestada. Juan saltó **de alegría**; David, cuando el arca se acercó, le tuvo **miedo** y no quiso llevarla a su casa (véase la subsección siguiente).
 
 ## El versículo que citan trata del arca matando a un hombre
 
