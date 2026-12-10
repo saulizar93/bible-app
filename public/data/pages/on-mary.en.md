@@ -168,7 +168,7 @@ Catholic apologists say Mary is the "new Ark of the Covenant," because she carri
 
 Everything in and on the ark points to **Jesus**:
 
-- The ark held the **tablets of the Law**; Jesus is the **Word** made flesh.
+- The ark held the **tablets of the Law**; Jesus is the **Word** that gave us that Law, and then came Himself to fulfill it to perfection.
 - It held the **manna**; Jesus is the **bread of life**.
 - It held **Aaron's rod** that budded; Jesus is our **High Priest**, raised from the dead.
 - Its lid was the **mercy seat** (ἱλαστήριον, _hilastērion_), where the blood was sprinkled; Paul uses the very same word for **Christ**, "whom God hath set forth to be a **propitiation**" (ἱλαστήριον).

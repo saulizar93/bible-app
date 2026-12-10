@@ -168,7 +168,7 @@ Los apologistas católicos dicen que María es la «nueva arca del pacto», porq
 
 Todo lo que había en el arca y sobre ella apunta a **Jesús**:
 
-- El arca guardaba las **tablas de la Ley**; Jesús es el **Verbo** hecho carne.
+- El arca guardaba las **tablas de la Ley**; Jesús es el **Verbo** que nos dio esa Ley, y luego vino Él mismo para cumplirla a la perfección.
 - Guardaba el **maná**; Jesús es el **pan de vida**.
 - Guardaba la **vara de Aarón** que reverdeció; Jesús es nuestro **Sumo Sacerdote**, resucitado de los muertos.
 - Su tapa era el **propiciatorio** (ἱλαστήριον, _hilastḗrion_), donde se rociaba la sangre; Pablo usa la misma palabra para **Cristo**, «a quien Dios ha puesto en **propiciación**» (ἱλαστήριον).
