@@ -28,6 +28,22 @@ Paul says God "hath made us accepted" (ἐχαρίτωσεν, _echaritōsen_) in
 
 Nobody concludes that this "graced man" was conceived without sin or never sinned. The word means that God has shown favour; it says nothing about sinlessness. Mary was favoured because God chose her for an immense privilege, not because she was different in nature from other believers. When the angel explains the greeting, he says: "thou hast found **favour** with God" (Luke 1:30), the same thing said of Noah (Genesis 6:8).
 
+## "Blessed among women," like other women of the Bible
+
+Catholics often point to "blessed art thou among women" (Luke 1:28, 42) and "all generations shall call me blessed" (1:48) as if these words set Mary above every creature and justified prayers, feasts and devotions to her. But Scripture says the same of other women, and no one builds a cult on them:
+
+- **Jael**: "Blessed above women shall Jael the wife of Heber the Kenite be, blessed shall she be above women in the tent" (Judges 5:24). The same blessing, said by the prophetess Deborah, of a woman who killed Sisera with a tent peg.
+- **Judith**, in a book Catholics accept as Scripture: "Blessed art thou, O daughter, by the Lord the most high God, above all women upon the earth" (Judith 13:23 Douay; 13:18 in modern Bibles). Even stronger words than Elizabeth's, yet no one prays to Judith.
+- **Leah**: "Happy am I, for the daughters will call me blessed" (Genesis 30:13), the very words of Mary's "all generations shall call me blessed."
+- **The virtuous woman**: "Her children arise up, and call her blessed" (Proverbs 31:28).
+- **Ruth**: "Blessed be thou of the LORD, my daughter" (Ruth 3:10).
+
+To be "blessed among women" means that God has honoured a woman with a great work. Mary's work was the greatest, to be the mother of the Messiah, and she is rightly called blessed; but the words themselves no more make her an object of veneration than they make Jael or Judith one. Jesus Himself rejected veneration towards Mary and redirected it towards every believer: "Yea rather, blessed are they that hear the word of God, and keep it" (Luke 11:28; see section 4).
+
+And in the **Critical Text**, the Greek text behind most modern translations, the words "blessed art thou among women" are not in the angel's greeting at all (Luke 1:28); they remain only on Elizabeth's lips (1:42). So many modern Catholic Bibles read only "Hail, favored one! The Lord is with you" (New American Bible, Revised Edition), without the phrase that the "Hail Mary" takes from the angel.
+
+> **Luke 11:27-28:** "And it came to pass, as he spake these things, a certain woman of the company lifted up her voice, and said unto him, Blessed is the womb that bare thee, and the paps which thou hast sucked. But he said, Yea **rather**, blessed are they that hear the word of God, and keep it."
+
 # 2. Mary needed a Saviour
 
 Scripture says "all have sinned" and makes no exception. Mary herself rejoiced in God "my **Saviour**." A sinless person does not need a Saviour.

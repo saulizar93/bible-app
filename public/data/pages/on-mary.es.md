@@ -28,6 +28,22 @@ Pablo dice que Dios «nos hizo aceptos» (ἐχαρίτωσεν, _ejarítōsen_)
 
 Nadie concluye que ese «hombre agraciado» fue concebido sin pecado o nunca pecó. La palabra significa que Dios ha mostrado favor; no dice nada de no tener pecado. María fue favorecida porque Dios la escogió para un privilegio inmenso, no porque fuera de una naturaleza distinta a la de los demás creyentes. Cuando el ángel explica el saludo, dice: «has hallado **gracia** delante de Dios» (Lucas 1:30), lo mismo que se dice de Noé (Génesis 6:8).
 
+## «Bendita entre las mujeres», como otras mujeres de la Biblia
+
+Los católicos suelen señalar «bendita tú entre las mujeres» (Lucas 1:28, 42) y «me dirán bienaventurada todas las generaciones» (1:48) como si estas palabras pusieran a María por encima de toda criatura y justificaran oraciones, fiestas y devociones a ella. Pero la Escritura dice lo mismo de otras mujeres, y nadie construye un culto sobre ellas:
+
+- **Jael**: «Bendita sea entre las mujeres Jael, esposa de Heber el cineo; sobre las mujeres bendita sea en la tienda» (Jueces 5:24). La misma bendición, dicha por la profetisa Débora, de una mujer que mató a Sísara con una estaca.
+- **Judit**, en un libro que los católicos aceptan como Escritura: «Bendita eres tú, hija, del Señor Dios altísimo, sobre todas las mujeres de la tierra» (Judit 13:23 en la Vulgata; 13:18 en las Biblias modernas). Palabras aún más fuertes que las de Elisabet, y sin embargo nadie le reza a Judit.
+- **Lea**: «¡Qué dicha la mía! porque las mujeres me dirán bienaventurada» (Génesis 30:13), las mismas palabras del «me dirán bienaventurada todas las generaciones» de María.
+- **La mujer virtuosa**: «Se levantan sus hijos, y la llaman bienaventurada» (Proverbios 31:28).
+- **Rut**: «Bendita seas tú de Jehová, hija mía» (Rut 3:10).
+
+Ser «bendita entre las mujeres» significa que Dios ha honrado a una mujer con una gran obra. La obra de María fue la más grande, ser la madre del Mesías, y con razón se la llama bendita; pero las palabras mismas no la hacen objeto de veneración más de lo que hacen a Jael o a Judit. Jesús mismo rechazó la veneración hacia María y la redirigió hacia todo creyente: «Antes bienaventurados los que oyen la palabra de Dios, y la guardan» (Lucas 11:28; véase la sección 4).
+
+Y en el **Texto Crítico**, el texto griego detrás de la mayoría de las traducciones modernas, las palabras «bendita tú entre las mujeres» no están en el saludo del ángel (Lucas 1:28); quedan solo en labios de Elisabet (1:42). Por eso muchas Biblias católicas modernas dicen solamente «Alégrate, llena de gracia, el Señor está contigo» (Biblia de Jerusalén), sin la frase que el «Ave María» toma del ángel.
+
+> **Lucas 11:27-28:** «Y aconteció que diciendo estas cosas, una mujer de entre la multitud, levantando la voz, le dijo: Bienaventurado el vientre que te trajo, y los pechos que mamaste. Y Él dijo: Antes bienaventurados los que oyen la palabra de Dios, y la guardan.».
+
 # 2. María necesitaba un Salvador
 
 La Escritura dice que «todos pecaron» y no hace ninguna excepción. María misma se regocijó en «Dios mi **Salvador**». Una persona sin pecado no necesita Salvador.
