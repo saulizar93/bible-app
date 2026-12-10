@@ -14,19 +14,23 @@ Mary herself pointed away from herself:
 
 # 1. "Highly favoured," like every believer
 
-The angel greeted Mary with the Greek word **κεχαριτωμένη** (_kecharitōmenē_), "highly favoured" or "graced." The Latin Vulgate rendered it _gratia plena_, "full of grace," and on that rendering Rome builds the idea that Mary was filled with grace from her conception and never sinned.
+The angel greeted Mary with the Greek word **κεχαριτωμένη** (_kecharitōmenē_), "highly favoured" or "graced." The Latin Vulgate rendered it _gratia plena_, "full of grace," and on that rendering Rome builds the idea that Mary was filled with grace from her conception and never sinned sicne a person "full" of grace cannot have sin.
 
 But the word is a form of the verb **χαριτόω** (_charitoō_), "to grace, to show favour," and it is used only one other time in the New Testament, of **every believer**:
 
-> **Luke 1:28:** "And the angel came in unto her, and said, Hail, thou that art highly favoured, the Lord is with thee: blessed art thou among women."
+> **Luke 1:28:** "And the angel came in unto her, and said, Hail, thou that art **highly favoured** (_charitóō_), the Lord is with thee: blessed art thou among women."
 
-> **Ephesians 1:6:** "To the praise of the glory of his grace, wherein he hath made us accepted in the beloved."
+> **Ephesians 1:6:** "To the praise of the glory of his **grace** (_cháris_), wherein he hath made us **accepted** (_charitóō_) in the beloved."
 
-Paul says God "hath made us accepted" (ἐχαρίτωσεν, _echaritōsen_) in the Beloved: the same grace, given to the whole church. And the exact same participle, κεχαριτωμένος, appears in the Greek of Sirach, a book Catholics themselves accept as Scripture:
+Paul says God "hath made us accepted" (ἐχαρίτωσεν, _echaritōsen_) in the Beloved: the same grace, given to the whole church.
+
+Catholic apologists answer that Luke's form is special. Κεχαριτωμένη (_kecharitōmenē_) is a **perfect passive participle**: _perfect_, an action completed in the past whose result continues; _passive_, done to her by God. So, they argue, the angel says Mary had already been **completely and permanently graced**, from the first moment of her existence, and that this points to her Immaculate Conception and a life without sin.
+
+But the very same form, perfect, passive, participle, appears in the Greek of Sirach, a book Catholics themselves accept as Scripture. The only difference is that it is **masculine** (κεχαριτωμένος, here in the dative, κεχαριτωμένῳ) instead of feminine:
 
 > **Sirach 18:17:** "Lo, is not a word better than a gift? but both are with a **gracious** man." (KJV 1611 Apocrypha; Greek: ἀνδρὶ **κεχαριτωμένῳ**)
 
-Nobody concludes that this "graced man" was conceived without sin or never sinned. The word means that God has shown favour; it says nothing about sinlessness. Mary was favoured because God chose her for an immense privilege, not because she was different in nature from other believers. When the angel explains the greeting, he says: "thou hast found **favour** with God" (Luke 1:30), the same thing said of Noah (Genesis 6:8).
+Nobody concludes that this "graced man" was conceived without sin or never sinned, though his participle is the same tense, the same voice and the same mood as Mary's. A perfect tense says that the favour was given and still stands; it does not say **when** it began (not "from conception"), or that it was **full**, or that it kept anyone from sin. The word means that God has shown favour; it says nothing about sinlessness. Mary was favoured because God chose her for an immense privilege, not because she was different in nature from other believers. When the angel explains the greeting, he says: "thou hast found **favour** with God" (Luke 1:30), the same thing said of Noah (Genesis 6:8).
 
 ## "Blessed among women," like other women of the Bible
 

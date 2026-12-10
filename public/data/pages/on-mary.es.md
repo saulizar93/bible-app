@@ -14,19 +14,23 @@ María misma señaló lejos de sí:
 
 # 1. «Muy favorecida», como todo creyente
 
-El ángel saludó a María con la palabra griega **κεχαριτωμένη** (_kejaritōménē_), «muy favorecida» o «agraciada». La Vulgata latina la tradujo _gratia plena_, «llena de gracia», y sobre esa traducción Roma construye la idea de que María fue llena de gracia desde su concepción y nunca pecó.
+El ángel saludó a María con la palabra griega **κεχαριτωμένη** (_kejaritōménē_), «muy favorecida» o «agraciada». La Vulgata latina la tradujo _gratia plena_, «llena de gracia», y sobre esa traducción Roma construye la idea de que María fue llena de gracia desde su concepción y nunca pecó, ya que una persona "llena" de gracia no puede tener pecado.
 
 Pero la palabra es una forma del verbo **χαριτόω** (_jaritóō_), «agraciar, mostrar favor», que se usa solo una vez más en el Nuevo Testamento, y de **todo creyente**:
 
-> **Lucas 1:28:** «Y entrando el ángel a donde ella estaba, dijo: ¡Salve, muy favorecida! El Señor es contigo; bendita tú entre las mujeres.»
+> **Lucas 1:28:** «Y entrando el ángel a donde ella estaba, dijo: ¡Salve, **muy favorecida** (_jaritóō_)! El Señor es contigo; bendita tú entre las mujeres.»
 
-> **Efesios 1:6:** «para alabanza de la gloria de su gracia, en la cual nos hizo aceptos en el Amado,»
+> **Efesios 1:6:** «para alabanza de la gloria de su **gracia** (_járis_), en la cual nos hizo **aceptos** (_jaritóō_) en el Amado,»
 
-Pablo dice que Dios «nos hizo aceptos» (ἐχαρίτωσεν, _ejarítōsen_) en el Amado: la misma gracia, dada a toda la iglesia. Y el mismo participio, κεχαριτωμένος, aparece en el griego del Eclesiástico (Sirácida), un libro que los católicos mismos aceptan como Escritura:
+Pablo dice que Dios «nos hizo aceptos» (ἐχαρίτωσεν, _ejarítōsen_) en el Amado: la misma gracia, dada a toda la iglesia.
+
+Los apologistas católicos responden que la forma de Lucas es especial. Κεχαριτωμένη (_kejaritōménē_) es un **participio perfecto pasivo**: _perfecto_, una acción terminada en el pasado cuyo resultado continúa; _pasivo_, hecha en ella por Dios. Así, argumentan, el ángel dice que María ya había sido **agraciada completa y permanentemente**, desde el primer momento de su existencia, y que esto apunta a su inmaculada concepción y a una vida sin pecado.
+
+Pero esa misma forma, perfecto, pasivo, participio, aparece en el griego del Eclesiástico (Sirácida), un libro que los católicos mismos aceptan como Escritura. La única diferencia es que está en **masculino** (κεχαριτωμένος, aquí en dativo, κεχαριτωμένῳ) en lugar de femenino:
 
 > **Eclesiástico 18:17:** «¿No vale más una palabra que una dádiva? Pero ambas se hallan en el hombre **agraciado**». (Traducido del griego: ἀνδρὶ **κεχαριτωμένῳ**)
 
-Nadie concluye que ese «hombre agraciado» fue concebido sin pecado o nunca pecó. La palabra significa que Dios ha mostrado favor; no dice nada de no tener pecado. María fue favorecida porque Dios la escogió para un privilegio inmenso, no porque fuera de una naturaleza distinta a la de los demás creyentes. Cuando el ángel explica el saludo, dice: «has hallado **gracia** delante de Dios» (Lucas 1:30), lo mismo que se dice de Noé (Génesis 6:8).
+Nadie concluye que ese «hombre agraciado» fue concebido sin pecado o nunca pecó, aunque su participio tiene el mismo tiempo, la misma voz y el mismo modo que el de María. Un tiempo perfecto dice que el favor fue dado y sigue en pie; no dice **cuándo** comenzó (no «desde la concepción»), ni que fuera **pleno**, ni que librara a nadie del pecado. La palabra significa que Dios ha mostrado favor; no dice nada de no tener pecado. María fue favorecida porque Dios la escogió para un privilegio inmenso, no porque fuera de una naturaleza distinta a la de los demás creyentes. Cuando el ángel explica el saludo, dice: «has hallado **gracia** delante de Dios» (Lucas 1:30), lo mismo que se dice de Noé (Génesis 6:8).
 
 ## «Bendita entre las mujeres», como otras mujeres de la Biblia
 
