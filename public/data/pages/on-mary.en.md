@@ -106,6 +106,8 @@ The first explanation for the brothers, from the apocryphal _Protoevangelium of 
 
 Augustine argued that Mary's question, "How shall this be, seeing I know not a man?" (Luke 1:34), showed she had vowed perpetual virginity. But she was **betrothed**, about to be married. First-century Jews regarded marriage and children as a duty from Genesis 1:28 ("A man shall not abstain from procreation unless he already has children," Mishnah _Yevamot_ 6:6). Some Essene men lived celibate, but they did not marry. There is no example in Jewish life of a woman who vowed virginity and then got married; under the Law, a husband could cancel such a vow on the day he heard it (Numbers 30:6-8). Mary's question was about the present: she was still a virgin, and the angel spoke of a conception about to happen.
 
+Some Catholic translations have written the vow into the verse. The Spanish Catholic Bible of **Félix Torres Amat** (1823–1825), one of the Bibles in this app, makes Mary say: "¿Cómo ha de ser eso? Pues yo no conozco **ni jamás conoceré** varón alguno" — "How shall this be? For I know not, **and never shall know**, any man." The words "and never shall know" are not in the Greek. The vow of virginity is not in the text; Torres Amat had to add it. By the time of the Straubinger Catholic Bible of 1951, the text was translated correctly, but it wasn't until the Biblia Latinoamericana of 1971 that Spanish speaking Catholics had widespread access to Scripture (still corrupted, but much less so. See the "Bible Manipulations" page).
+
 ## A sexless marriage would have disobeyed God's word
 
 Paul teaches that husband and wife must not "defraud" one another, except "with consent for a time," and then come together again "that Satan tempt you not." A lifelong refusal is exactly what he forbids. If the Catholic claim were true, Mary and Joseph would have lived their whole marriage in disobedience to the teaching of Scripture. The Bible does not say that; it says Joseph "knew her not **till**."
@@ -114,7 +116,7 @@ Paul teaches that husband and wife must not "defraud" one another, except "with 
 
 # 4. Nobody in the Bible prayed to Mary
 
-Mary appears in the Gospels and once in Acts. She is never prayed to, never asked to intercede, never venerated, and never mentioned by name in a single epistle. Paul refers to her once, as "a woman" (Galatians 4:4). Her last appearance is in Acts 1:14, where she is **praying with** the disciples, one believer among about 120, waiting like everyone else to be filled with the Holy Spirit:
+Mary appears in the Gospels and once in Acts. She is never prayed to, never asked to intercede, never venerated (one woman tried and Jesus shut it down in Luke 11:27-28), and never mentioned by name in a single epistle. Paul refers to her once, as "a woman" (Galatians 4:4). Her last appearance is in Acts 1:14, where she is **praying with** the disciples, one believer among about 120, waiting like everyone else to be filled with the Holy Spirit:
 
 > **Acts 1:14:** "These all continued with one accord in prayer and supplication, with the women, and Mary the mother of Jesus, and with his brethren."
 
@@ -136,7 +138,7 @@ When His mother and brothers came to take Him home, believing He was "beside him
 
 > **Mark 3:31-35:** "There came then his brethren and his mother, and, standing without, sent unto him, calling him. And the multitude sat about him, and they said unto him, Behold, thy mother and thy brethren without seek for thee. And he answered them, saying, Who is my mother, or my brethren? And he looked round about on them which sat about him, and said, Behold my mother and my brethren! For whosoever shall do the will of God, the same is my brother, and my sister, and mother."
 
-At Cana and again in the temple, Jesus made clear that His mother did not direct His mission: "Wist ye not that I must be about my Father's business?" (Luke 2:49), "Woman, what have I to do with thee? mine hour is not yet come" (John 2:4). On the cross He gave her into the care of John, a believing disciple, because at that time His brothers did not believe in Him (John 7:5; 19:26-27).
+At Cana and again in the temple, Jesus made clear that His mother did not direct His mission: "Wist ye not that I must be about my Father's business?" (Luke 2:49), "Woman, what have I to do with thee? mine hour is not yet come" (John 2:4). On the cross He gave her into the care of John, a believing disciple, because at that time His brothers did not believe in Him: "For neither did his brethren believe in him" (John 7:5); earlier His own family had even gone out "to lay hold on him: for they said, He is beside himself" (Mark 3:21). And His brothers were **not at the cross**. The Gospels name who stood there, His mother, her sister, Mary the wife of Cleophas, Mary Magdalene and the disciple whom He loved (John 19:25-26), and the other women watching from afar (Mark 15:40), but no brother of Jesus. So the Lord gave His mother to the believer who was standing beside her, and "from that hour that disciple took her unto his own home" (John 19:27). His brothers came to faith only later: the risen Lord "was seen of James" (1 Corinthians 15:7), and after the ascension "his brethren" are found praying with the disciples and with Mary (Acts 1:14).
 
 ## Cana is not heavenly intercession
 
