@@ -167,7 +167,9 @@ A Christian is a **disciple** (_mathētēs_, a learner) of Christ. Jesus told Hi
 
 # 9. Believe, repent, be baptized in His name
 
-The gospel calls us to believe in the sacrifice of Jesus, to repent, and to be baptized in His name for the remission of sins. Baptism is where, by faith, we "put on Christ" (Galatians 3:27) for justification before the Father (Romans 5:1), we are buried with Him and rise to walk in newness of life. It is not our work, but our "faith in the power of God" (Colossians 2:12 BSB) that saves us in the only name given to men under heaven by which we must be saved (Acts 4:12).
+The gospel calls us to believe in the sacrifice of Jesus, to repent, and to be baptized in His name for the remission of sins. Baptism is where, by faith, we "put on Christ" (Galatians 3:27) for justification before the Father (Romans 5:1), we are buried with Him and rise to walk in newness of life. We are not saved by our own works: "Not by works of righteousness which we have done, but according to his mercy he saved us, by the washing of regeneration" (Titus 3:5). Baptism is not something we do to earn salvation; in it we receive by faith what **Christ** has already done. We are "buried with him in baptism," and raised with Him "through your **faith in the power of God**, who raised Him from the dead" (Colossians 2:12 BSB). The saving power is in His sacrifice, not in our performance.
+
+And that faith is faith in a **name**. "Neither is there salvation in any other: for there is **none other name** under heaven given among men, whereby we must be saved" (Acts 4:12), and that name is **Jesus**. "Through his name whosoever believeth in him shall receive remission of sins" (Acts 10:43); these things are written "that believing ye might have life **through his name**" (John 20:31). When Peter healed the lame man, he explained: "his name through **faith in his name** hath made this man strong" (Acts 3:16). That is why the apostles baptized "in the name of Jesus Christ for the remission of sins" (Acts 2:38): calling on His name in baptism is an act of faith in Him and in what He did.
 
 > **Acts 2:38:** "Then Peter said unto them, Repent, and be baptized every one of you **in the name of Jesus Christ for the remission of sins**, and ye shall receive the gift of the Holy Ghost."
 
@@ -181,15 +183,15 @@ The gospel calls us to believe in the sacrifice of Jesus, to repent, and to be b
 
 > **Philipians 3:9:** "And be found in him, not having mine own righteousness, which is of the law, but that which is **through** the faith of **Christ**, the **righteousness** which is of God **by faith**"
 
-> **Mark 16:16:** "He that believeth and is baptized shall be saved; but he that believeth not shall be damned."
+> **Mark 16:16:** "He that **believeth and is baptized** shall be saved; but he that believeth not shall be damned."
 
-> **Romans 6:3-4:** "Know ye not, that so many of us as were baptized into Jesus Christ were baptized into his death? Therefore we are buried with him by baptism into death: that like as Christ was raised up from the dead by the glory of the Father, even so we also should walk in newness of life."
+> **Romans 6:3-4:** "Know ye not, that so many of us as were baptized into Jesus Christ were baptized into his death? Therefore **we are buried** with him by baptism into death: that like as Christ was raised up from the dead by the glory of the Father, even so we also should walk in newness of life."
 
-> **Colossians 2:12 (BSB):** "And having been buried with Him in baptism, you were raised with Him through your faith in the power of God, who raised Him from the dead."
+> **Colossians 2:12 (BSB):** "And having been **buried with Him in baptism**, you were raised with Him **through your faith in the power of God**, who raised Him from the dead."
 
-> **1 Peter 3:21:** "The like figure whereunto even baptism doth also now save us (not the putting away of the filth of the flesh, but the answer of a good conscience toward God,) by the resurrection of Jesus Christ:"
+> **1 Peter 3:21:** "The like figure whereunto even **baptism doth also now save us** (not the putting away of the filth of the flesh, but the answer of **a good conscience toward God**,) by the resurrection of Jesus Christ:"
 
-> **Acts 4:12:** "Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved."
+> **Acts 4:12:** "Neither is there salvation in any other: for there is **none other name** under heaven **given among men**, whereby we must be saved."
 
 ### "For" the remission of sins — not "because of"
 

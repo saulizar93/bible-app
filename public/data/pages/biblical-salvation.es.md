@@ -167,7 +167,9 @@ Un cristiano es un **discípulo** (_mathētēs_, el que aprende) de Cristo. Jes�
 
 # 9. Creer, arrepentirse, bautizarse en su nombre
 
-El evangelio nos llama a creer en el sacrificio de Jesús, a arrepentirnos y a ser bautizados en su nombre para la remisión de los pecados. En el bautismo, por medio de la fe, nos «revestimos de Cristo» (Gálatas 3:27) para nuestra justificación ante el Padre (Romanos 5:1); somos sepultados con Él y resucitamos para andar en una vida nueva. No es por obra nuestra, sino por nuestra «fe en el poder de Dios» (Colosenses 2:12) lo que nos salva, en el único nombre dado a los hombres bajo el cielo por el cual debemos ser salvos (Hechos 4:12).
+El evangelio nos llama a creer en el sacrificio de Jesús, a arrepentirnos y a ser bautizados en su nombre para la remisión de los pecados. En el bautismo, por medio de la fe, nos «revestimos de Cristo» (Gálatas 3:27) para nuestra justificación ante el Padre (Romanos 5:1); somos sepultados con Él y resucitamos para andar en una vida nueva. No somos salvos por nuestras propias obras: «nos salvó, no por obras de justicia que nosotros hayamos hecho, sino por su misericordia, por el lavamiento de la regeneración» (Tito 3:5). El bautismo no es algo que hacemos para ganar la salvación; en él recibimos por la fe lo que **Cristo** ya hizo. Somos «sepultados con Él en el bautismo», y resucitados con Él «mediante la **fe en el poder de Dios** que le levantó de los muertos» (Colosenses 2:12). El poder que salva está en su sacrificio, no en lo que nosotros hacemos.
+
+Y esa fe es fe en un **nombre**. «Y en ningún otro hay salvación; porque **no hay otro nombre** bajo del cielo, dado a los hombres, en que debamos ser salvos» (Hechos 4:12), y ese nombre es **Jesús**. «Todos los que en Él creyeren recibirán remisión de pecados **por su nombre**» (Hechos 10:43); estas cosas se han escrito «para que creyendo, tengáis vida **en su nombre**» (Juan 20:31). Cuando Pedro sanó al cojo, explicó: «por la **fe en su nombre**, a este, que vosotros veis y conocéis, en su nombre le ha confirmado» (Hechos 3:16). Por eso los apóstoles bautizaban «en el nombre de Jesucristo para remisión de pecados» (Hechos 2:38): invocar su nombre en el bautismo es un acto de fe en Él y en lo que Él hizo.
 
 > **Hechos 2:38:** «Entonces Pedro les dijo: Arrepentíos, y bautícese cada uno de vosotros **en el nombre de Jesucristo para remisión de pecados**; y recibiréis el don del Espíritu Santo.»
 
@@ -183,13 +185,13 @@ El evangelio nos llama a creer en el sacrificio de Jesús, a arrepentirnos y a s
 
 > **Marcos 16:16:** «El que creyere y fuere bautizado, será salvo; mas el que no creyere, será condenado.»
 
-> **Romanos 6:3-4:** «¿O no sabéis que todos los que hemos sido bautizados en Cristo Jesús, hemos sido bautizados en su muerte? Porque somos sepultados con Él en la muerte por el bautismo; para que como Cristo resucitó de los muertos por la gloria del Padre, así también nosotros andemos en novedad de vida.»
+> **Romanos 6:3-4:** «¿O no sabéis que todos los que hemos sido bautizados en Cristo Jesús, hemos sido bautizados en su muerte? Porque somos **sepultados con Él en la muerte por el bautismo**; para que como Cristo resucitó de los muertos por la gloria del Padre, así también nosotros andemos en novedad de vida.»
 
-> **Colosenses 2:12:** «Sepultados con Él en el bautismo, en el cual también sois resucitados con Él, mediante la fe en el poder de Dios que le levantó de los muertos.»
+> **Colosenses 2:12:** «**Sepultados con Él en el bautismo**, en el cual también sois resucitados con Él, mediante la fe en el poder de Dios que le levantó de los muertos.»
 
-> **1 Pedro 3:21:** «A la figura de lo cual el bautismo que ahora corresponde nos salva (no quitando las inmundicias de la carne, sino como testimonio de una buena conciencia delante de Dios) por la resurrección de Jesucristo,»
+> **1 Pedro 3:21:** «A la figura de lo cual **el bautismo** que ahora corresponde **nos salva** (no quitando las inmundicias de la carne, sino como testimonio de **una buena conciencia delante de Dios**) por la resurrección de Jesucristo,»
 
-> **Hechos 4:12:** «Y en ningún otro hay salvación; porque no hay otro nombre bajo del cielo, dado a los hombres, en que debamos ser salvos.»
+> **Hechos 4:12:** «Y en ningún otro hay salvación; porque **no hay otro nombre** bajo del cielo, **dado a los hombres**, en que debamos ser salvos.»
 
 ### «Para» perdón de los pecados, no «a causa de»
 
