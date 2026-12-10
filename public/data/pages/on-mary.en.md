@@ -146,7 +146,7 @@ Catholics point to the wedding at Cana as proof that Mary intercedes: she told J
 
 # 5. God has no mother
 
-Ephesus called Mary _Theotokos_, "God-bearer," and the West rendered it "Mother of God." The council's concern was right: the child born of Mary was not a mere man but **God manifest in the flesh**. But "Mother of God," taken as it sounds, says that God had a beginning from a woman. God is an eternal **Spirit**, without beginning; He did not come from Mary. What Mary conceived and bore was the **Son**, the holy human child "called the Son of God," in whom the fullness of the Godhead dwelt bodily:
+Ephesus called Mary _Theotokos_, "God-bearer," and the West rendered it "Mother of God." The council's concern was right: the child born of Mary was not a mere man but **God manifest in the flesh**. But "Mother of God," taken as it sounds, says that God had a beginning from a woman. God is an eternal **Spirit**, without beginning; He did not come from Mary. What Mary conceived and bore was the **Son**: Christ, "the image of the invisible God" (Colossians 1:15), "the Lamb of God" (John 1:29), the holy child "called the Son of God" (Luke 1:35). She gave birth to the Son, **not to God Himself**. The Godhead did not begin in her womb; it **dwelt in** the Son she bore: "in him dwelleth all the fulness of the Godhead bodily." And God remained a Spirit after the Son was born: it was Jesus, speaking in His own human body, who said "God is a Spirit" (John 4:24). So "God was in Christ" (2 Corinthians 5:19): the eternal Spirit dwelt in the Son. Mary bore the Son, the temple in whom God dwelt, not the eternal Spirit who dwelt in Him:
 
 > **John 4:24:** "God is a Spirit: and they that worship him must worship him in spirit and in truth."
 
