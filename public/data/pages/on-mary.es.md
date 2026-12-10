@@ -238,7 +238,7 @@ El concilio se reunió en **Éfeso**, la ciudad de «la gran diosa Diana» (Arte
 
 Roma dice que no adora a María; le da _hiperdulía_, una «veneración superior», por encima de la _dulía_ que se da a los santos pero por debajo de la _latría_ que se da a Dios (Tomás de Aquino, _Suma_ II-II, c. 103, a. 4). Pero **δουλεία** (_duleía_) significa **el servicio de un esclavo**: un δοῦλος es un esclavo. «Hiperdulía» significa literalmente «súper-esclavitud». Y la Escritura usa el verbo **δουλεύω** para el servicio que se debe a Dios, y para el servicio que los paganos daban a sus ídolos:
 
-> **Mateo 6:24:** «Ninguno puede servir a dos señores; porque o aborrecerá al uno, y amará al otro; o apreciará al uno, y menospreciará al otro. No podéis servir a Dios y a las riquezas.»
+> **Mateo 6:24:** «Ninguno puede **servir** (_douleúō_) a dos señores; porque o aborrecerá al uno, y amará al otro; o apreciará al uno, y menospreciará al otro. No podéis **servir** (_douleúō_) a Dios y a las riquezas.»
 
 > **Gálatas 4:8-9:** «Mas entonces, no conociendo a Dios, servíais a los que por naturaleza no son dioses. Mas ahora, conociendo a Dios, o más bien, siendo conocidos por Dios, ¿cómo es que os volvéis de nuevo a los débiles y pobres rudimentos, a los cuales os queréis volver a esclavizar?»
 

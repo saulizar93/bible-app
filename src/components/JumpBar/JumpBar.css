@@ -200,7 +200,7 @@
   height: 40px;
   padding: 0 34px 0 38px;
   font: inherit;
-  font-size: 16px;
+  font-size: 16px; /* keep at 16px or more: smaller text makes iOS zoom in on focus */
   background: color-mix(in srgb, var(--fg) 4%, transparent);
   color: var(--fg);
   border: 1px solid var(--line);

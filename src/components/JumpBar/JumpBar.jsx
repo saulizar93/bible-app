@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, useMemo } from "react";
+import { flushSync } from "react-dom";
 import BookPicker from "../BookPicker/BookPicker.jsx";
 import BookFilterChart from "../BookFilterChart/BookFilterChart.jsx";
 import MainMenu from "../MainMenu/MainMenu.jsx";
@@ -284,7 +285,12 @@ export default function JumpBar({
             type="button"
             className="search-trigger"
             onClick={() => {
-              setSearchOpen(true);
+              // Render the panel now and focus its field inside this tap: phones
+              // (iOS Safari especially) only open the keyboard for a focus() made
+              // during the tap itself, not from a timer afterwards. The field's
+              // 16px font keeps iOS from zooming in when it gets focus.
+              flushSync(() => setSearchOpen(true));
+              searchInputRef.current?.focus({ preventScroll: true });
               onOpenChange(true);
             }}
             aria-label={t.searchAria}
