@@ -220,7 +220,7 @@ Around 375, **Epiphanius of Salamis** described a group of women in Arabia, the 
 
 > "O Jesus, son of Mary! Didst thou say unto mankind: Take me and my mother for two gods beside Allah?" (Qur'an 5:116)
 
-Muhammad was wrong about the Trinity. But he was describing what he saw Christians doing.
+Muhammad was wrong about the Trinity. But he was describing what he saw Catholics doing: worshipping Mary.
 
 ## Ephesus, 431: politics, gold and the city of Artemis
 

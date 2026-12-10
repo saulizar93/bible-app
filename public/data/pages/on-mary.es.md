@@ -212,7 +212,7 @@ El Nuevo Testamento, la _Didajé_, Clemente de Roma, Ignacio, Policarpo y la _Ep
 
 ## El siglo II: una novela apócrifa
 
-Casi todas las creencias marianas posteriores aparecen primero en el **Protoevangelio de Santiago** (hacia 150), un libro anónimo que falsamente reclama a Santiago como autor: el nacimiento de María de Joaquín y Ana, su niñez en el templo, José como un viudo anciano con hijos, y una partera que examina a María después del parto y la encuentra todavía virgen. La iglesia nunca lo aceptó como Escritura, y el _Decreto gelasiano_ lo puso entre los apócrifos rechazados.
+Casi todas las creencias marianas posteriores aparecen primero en el **Protoevangelio de Santiago** (hacia 150), un libro anónimo que falsamente reclama a Santiago (Jacobo) como autor: el nacimiento de María de Joaquín y Ana, su niñez en el templo, José como un viudo anciano con hijos, y una partera que examina a María después del parto y la encuentra todavía virgen. La iglesia nunca lo aceptó como Escritura, y el _Decreto gelasiano_ lo puso entre los apócrifos rechazados.
 
 ## El siglo IV: los primeros adoradores de María fueron llamados herejes
 
@@ -220,7 +220,7 @@ Hacia 375, **Epifanio de Salamina** describió a un grupo de mujeres en Arabia, 
 
 > «¡Oh Jesús, hijo de María! ¿Dijiste tú a los hombres: Tomadme a mí y a mi madre por dos dioses además de Alá?» (Corán 5:116)
 
-Mahoma estaba equivocado sobre la Trinidad. Pero describía lo que veía hacer a los cristianos.
+Mahoma estaba equivocado sobre la Trinidad. Pero describía lo que veía hacer a los católicos: adorar a María.
 
 ## Éfeso, 431: política, oro y la ciudad de Artemisa
 
