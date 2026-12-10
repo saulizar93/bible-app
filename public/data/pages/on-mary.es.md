@@ -102,6 +102,20 @@ La primera explicación de los hermanos, del apócrifo _Protoevangelio de Santia
 
 **Jerónimo** (383) propuso en cambio que los «hermanos» eran primos. Pero el griego tiene una palabra para primo, ἀνεψιός (_anepsiós_), y el Nuevo Testamento la usa (Colosenses 4:10). Nunca la usa de los hermanos de Jesús. **Hegesipo**, un cristiano judío del siglo II, mantuvo separadas las dos palabras: llama a Jacobo «**el hermano del Señor**», pero a Simeón, hijo de Cleofás, «**primo** del Señor» (Eusebio, _Historia eclesiástica_ 2.23; 4.22). **Tertuliano** (hacia 207) sencillamente entendió a los hermanos como hijos de María (_Sobre la carne de Cristo_ 7). En los Evangelios, vienen con María, viven con María, y se nombran con María: «su madre y sus hermanos».
 
+**Pablo y Lucas conocían las palabras, y eligieron «hermano».** Los dos escritores tenían las palabras para «primo» y «pariente» y las usaron, pero para los hermanos de Jesús siempre escribieron ἀδελφός (_adelphos_), «hermano»:
+
+- **Pablo** llama a Marcos «el primo de Bernabé», ἀνεψιός, un **primo** (Colosenses 4:10 BSB), y llama a Andrónico y a Junia «mis **parientes**», συγγενεῖς (_syngeneis_, Romanos 16:7; también 9:3). Pero llama a Jacobo «**el hermano del Señor**», ἀδελφόν (Gálatas 1:19), y habla de «los **hermanos** del Señor», ἀδελφοί (1 Corintios 9:5).
+- **Lucas** llama a Elisabet «**prima**» de María, συγγενίς, una pariente (Lucas 1:36); habla de los «**parientes**» de Elisabet (1:58) y de los «**parientes**» entre los que María y José buscaron al niño Jesús (2:44), ambos συγγενεῖς. Pero cuando la familia de Jesús viene a verlo, es «su madre y sus **hermanos**», ἀδελφοί (Lucas 8:19-20), y en Hechos, «María la madre de Jesús, y… sus **hermanos**» (Hechos 1:14).
+
+Si hubieran sido primos o parientes, Pablo y Lucas tenían las palabras justas a la mano, y las usaron para otros. A estos hombres los llamaron hermanos.
+
+**Torres Amat cambió la palabra.** La Biblia católica española de Félix Torres Amat (1823–1825), una de las Biblias de esta aplicación, casi nunca deja que el lector vea «hermanos». Donde el griego dice ἀδελφοί, escribe «**parientes**» o «**primo hermano**»:
+
+- Mateo 12:46-47; 13:55; Lucas 8:19-20; Juan 2:12; 7:3, 10; Hechos 1:14: «su madre y sus **parientes**», «¿No son sus **parientes** Santiago, José, Simón y Judas?».
+- Marcos 6:3: «hijo de María, **primo hermano** de Santiago, y de José, y de Judas, y de Simón? ¿Y sus **primas hermanas** no moran aquí?».
+- Gálatas 1:19: «Santiago, el **primo hermano** del Señor»; 1 Corintios 9:5: «los **parientes** del Señor».
+- Juan 7:5: «Porque aún **muchos de** sus parientes no creían en Él», añadiendo «muchos de», como si algunos creyeran, donde el griego dice «ni aun sus hermanos creían en Él».
+
 ## Ningún voto de virginidad
 
 Agustín argumentó que la pregunta de María, «¿Cómo será esto? pues no conozco varón» (Lucas 1:34), mostraba que había hecho voto de virginidad perpetua. Pero ella estaba **desposada**, a punto de casarse. Los judíos del siglo I consideraban el matrimonio y los hijos un deber según Génesis 1:28 («Un hombre no debe abstenerse de procrear a menos que ya tenga hijos», Misná _Yevamot_ 6:6). Algunos esenios vivían célibes, pero no se casaban. No hay ningún ejemplo en la vida judía de una mujer que hiciera voto de virginidad y luego se casara; según la Ley, el marido podía anular tal voto el día que lo oyera (Números 30:6-8). La pregunta de María era sobre el presente: todavía era virgen, y el ángel hablaba de una concepción que estaba por suceder.

@@ -102,6 +102,20 @@ The first explanation for the brothers, from the apocryphal _Protoevangelium of 
 
 **Jerome** (383) proposed instead that the "brothers" were cousins. But Greek has a word for cousin, ἀνεψιός (_anepsios_), and the New Testament uses it (Colossians 4:10). It never uses it of Jesus' brothers. **Hegesippus**, a second-century Jewish Christian, kept the two words apart: he calls James "**the brother of the Lord**," but calls Symeon, son of Clopas, "**a cousin** of the Lord" (Eusebius, _Church History_ 2.23; 4.22). **Tertullian** (about 207) simply took the brothers as Mary's sons (_On the Flesh of Christ_ 7). In the Gospels, they come with Mary, live with Mary, and are named with Mary as "his mother, and his brethren."
 
+**Paul and Luke knew the words, and chose "brother."** Both writers had the words for "cousin" and "relative" and used them, yet for Jesus' brothers they always wrote ἀδελφός (_adelphos_), "brother":
+
+- **Paul** calls Mark "the cousin of Barnabas," ἀνεψιός, a **cousin** (Colossians 4:10 BSB), and calls Andronicus and Junia "my **kinsmen**," συγγενεῖς (_syngeneis_, Romans 16:7; also 9:3). But he calls James "**the Lord's brother**," ἀδελφόν (Galatians 1:19), and speaks of "the **brethren** of the Lord," ἀδελφοί (1 Corinthians 9:5).
+- **Luke** calls Elizabeth Mary's "**cousin**," συγγενίς, a relative (Luke 1:36); he speaks of Elizabeth's "**cousins**" (1:58) and of the "**kinsfolk**" among whom Mary and Joseph looked for the boy Jesus (2:44), both συγγενεῖς. But when Jesus' family comes to see Him, it is "his mother and his **brethren**," ἀδελφοί (Luke 8:19-20), and in Acts, "Mary the mother of Jesus, and … his **brethren**" (Acts 1:14).
+
+If they had been cousins or relatives, Paul and Luke had the right words ready, and they used them for others. They called these men brothers.
+
+**Torres Amat changed the word.** Félix Torres Amat's Spanish Catholic Bible (1823–1825), one of the Bibles in this app, rarely lets the reader see "brothers." Where the Greek has ἀδελφοί, it writes "**parientes**" (relatives) or "**primo hermano**" (first cousin):
+
+- Matthew 12:46-47; 13:55; Luke 8:19-20; John 2:12; 7:3, 10; Acts 1:14: "su madre y sus **parientes**," "¿No son sus **parientes** Santiago, José, Simón y Judas?"
+- Mark 6:3: "hijo de María, **primo hermano** de Santiago, y de José, y de Judas, y de Simón? ¿Y sus **primas hermanas** no moran aquí?"
+- Galatians 1:19: "Santiago, el **primo hermano** del Señor"; 1 Corinthians 9:5: "los **parientes** del Señor."
+- John 7:5: "Porque aún **muchos de** sus parientes no creían en Él," adding "many of," as if some of them believed, where the Greek says "neither did his brethren believe in him."
+
 ## No vow of virginity
 
 Augustine argued that Mary's question, "How shall this be, seeing I know not a man?" (Luke 1:34), showed she had vowed perpetual virginity. But she was **betrothed**, about to be married. First-century Jews regarded marriage and children as a duty from Genesis 1:28 ("A man shall not abstain from procreation unless he already has children," Mishnah _Yevamot_ 6:6). Some Essene men lived celibate, but they did not marry. There is no example in Jewish life of a woman who vowed virginity and then got married; under the Law, a husband could cancel such a vow on the day he heard it (Numbers 30:6-8). Mary's question was about the present: she was still a virgin, and the angel spoke of a conception about to happen.
