@@ -472,13 +472,13 @@ This is not limited to one politician. A "gospel" in which all religions lead to
 
 Scripture's answer is that Jesus is **the** way, not one of many, and that whoever has not the Son has not life. A gospel that tells people they are fine as they are, and that every path leads to God, is not good news; it is a lie that leaves them in their sins.
 
-> **John 3:36:** "He that believeth on the Son hath everlasting life: and he that believeth not the Son shall not see life; but the wrath of God abideth on him."
+> **John 3:36:** "He that believeth on the Son hath everlasting life: and **he that believeth not the Son shall not see life**; but the wrath of God abideth on him."
 
-> **1 John 5:11-12:** "And this is the record, that God hath given to us eternal life, and this life is in his Son. He that hath the Son hath life; and he that hath not the Son of God hath not life."
+> **1 John 5:11-12:** "And this is the record, that God hath given to us eternal life, and this life is in his Son. He that hath the Son hath life; and **he that hath not the Son of God hath not life**."
 
-> **2 Corinthians 11:3-4:** "But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ. For if he that cometh preacheth another Jesus, whom we have not preached, or if ye receive another spirit, which ye have not received, or another gospel, which ye have not accepted, ye might well bear with him."
+> **2 Corinthians 11:3-4:** "But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so **your minds should be corrupted** from the simplicity that is in Christ. For if he that cometh preacheth another Jesus, whom we have not preached, or **if ye receive** another spirit, which ye have not received, or **another gospel**, which ye have not accepted, ye might well bear with him."
 
-> **2 Timothy 4:3-4:** "For the time will come when they will not endure sound doctrine; but after their own lusts shall they heap to themselves teachers, having itching ears; And they shall turn away their ears from the truth, and shall be turned unto fables."
+> **2 Timothy 4:3-4:** "For the time will come when they will not endure sound doctrine; but after their own lusts shall they heap to themselves teachers, having itching ears; And they shall **turn away their ears from the truth**, and shall be turned unto fables."
 
 # 8. Where the Republican side departs from Scripture
 

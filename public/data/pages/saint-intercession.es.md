@@ -365,11 +365,15 @@ La pregunta no es si lo llamamos adoración, sino a quién tratamos como nuestro
 
 Juan el Bautista, el mayor de los profetas, entendió su lugar: «Es necesario que Él crezca, y que yo mengüe». Pablo temía que las mentes de la iglesia fueran corrompidas, apartándose «de la simplicidad que es en Cristo», y quería que los creyentes estuvieran al servicio del Señor «sin impedimento». Cualquier santo, por honrado que sea, que se interponga entre el creyente y Cristo es precisamente ese impedimento.
 
-> **Juan 3:28-30:** «Vosotros mismos me sois testigos de que dije: Yo no soy el Cristo, sino que soy enviado delante de Él. El que tiene la esposa, es el esposo, mas el amigo del esposo, que está en pie y le oye, se goza grandemente de la voz del esposo. Así pues, este mi gozo es cumplido. Es necesario que Él crezca, y que yo mengüe.»
+> **Juan 3:28-30:** «Vosotros mismos me sois testigos de que dije: Yo no soy el Cristo, sino que soy enviado delante de Él. El que tiene la esposa, es el esposo, mas el amigo del esposo, que está en pie y le oye, se goza grandemente de la voz del esposo. Así pues, este mi gozo es cumplido. **Es necesario que Él crezca, y que yo mengüe**.»
 
-> **2 Corintios 11:2-3:** «Porque os celo con celo de Dios; porque os he desposado a un esposo, para presentaros como una virgen pura a Cristo. Mas temo que en alguna manera, como la serpiente engañó a Eva con su astucia, así sean corrompidas vuestras mentes, de la simplicidad que es en Cristo.»
+> **2 Corintios 11:2-3:** «Porque os celo con celo de Dios; porque os he desposado a un esposo, para presentaros como una virgen pura a Cristo. Mas temo que en alguna manera, como la serpiente engañó a Eva con su astucia, así sean corrompidas vuestras mentes, **de la simplicidad** que es en Cristo.»
 
-> **1 Corintios 7:35:** «Y esto digo para vuestro provecho; no para tenderos lazo, sino para lo honesto y decente, y para que sin impedimento os acerquéis al Señor.»
+> **2 Corintios 11:2-3 (BSB):** «Siento por ustedes un celo divino. Pues los he desposado con un solo esposo, para presentarlos ante Cristo como una virgen pura. Sin embargo, temo que, así como la serpiente engañó a Eva con su astucia, sus mentes sean desviadas de su **devoción sencilla y pura a Cristo**».
+
+> **1 Corintios 7:35:** «Y esto digo para vuestro provecho; no para tenderos lazo, sino para lo honesto y decente, y para que **sin impedimento** os acerquéis al Señor.»
+
+> **1 Corintios 7:35 (BSB):** «Digo esto para su propio bien, no para imponerles restricciones, sino para promover el debido decoro y una **devoción sin reservas** al Señor».
 
 # Conclusión
 

@@ -472,13 +472,13 @@ Esto no se limita a un político. Un «evangelio» en el que todas las religione
 
 La respuesta de la Escritura es que Jesús es **el** camino, no uno de muchos, y que el que no tiene al Hijo no tiene la vida. Un evangelio que dice a la gente que está bien tal como está, y que todo camino lleva a Dios, no es buena noticia; es una mentira que la deja en sus pecados.
 
-> **Juan 3:36:** «El que cree en el Hijo tiene vida eterna; mas el que es incrédulo al Hijo no verá la vida, sino que la ira de Dios está sobre él.»
+> **Juan 3:36:** «El que cree en el Hijo tiene vida eterna; **mas el que es incrédulo al Hijo no verá la vida**, sino que la ira de Dios está sobre él.»
 
-> **1 Juan 5:11-12:** «Y este es el testimonio: Que Dios nos ha dado vida eterna; y esta vida está en su Hijo. El que tiene al Hijo, tiene la vida; el que no tiene al Hijo de Dios, no tiene la vida.»
+> **1 Juan 5:11-12:** «Y este es el testimonio: Que Dios nos ha dado vida eterna; y esta vida está en su Hijo. El que tiene al Hijo, tiene la vida; **el que no tiene al Hijo de Dios, no tiene la vida**.»
 
-> **2 Corintios 11:3-4:** «Mas temo que en alguna manera, como la serpiente engañó a Eva con su astucia, así sean corrompidas vuestras mentes, de la simplicidad que es en Cristo. Porque si alguno viene y predica otro Jesús que el que os hemos predicado, o recibís otro espíritu del que habéis recibido, u otro evangelio del que habéis aceptado, bien lo toleráis.»
+> **2 Corintios 11:3-4:** «Mas temo que en alguna manera, como la serpiente engañó a Eva con su astucia, **así sean corrompidas vuestras mentes**, de la simplicidad que es en Cristo. Porque si alguno viene y predica otro Jesús que el que os hemos predicado, **o recibís** otro espíritu del que habéis recibido, u **otro evangelio** del que habéis aceptado, bien lo toleráis.»
 
-> **2 Timoteo 4:3-4:** «Porque vendrá tiempo cuando no sufrirán la sana doctrina; antes, teniendo comezón de oír, se amontonarán maestros conforme a sus propias concupiscencias, y apartarán de la verdad sus oídos y se volverán a las fábulas.»
+> **2 Timoteo 4:3-4:** «Porque vendrá tiempo cuando no sufrirán la sana doctrina; antes, teniendo comezón de oír, se amontonarán maestros conforme a sus propias concupiscencias, y **apartarán de la verdad sus oídos** y se volverán a las fábulas.»
 
 # 8. Donde el lado republicano se aparta de la Escritura
 

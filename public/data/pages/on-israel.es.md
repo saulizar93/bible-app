@@ -36,7 +36,7 @@ En Romanos 9–11 Pablo se hace la misma pregunta de esta página. Su respuesta 
 
 ## Injertados, no reemplazantes
 
-La imagen de Pablo es un solo olivo. La raíz son los patriarcas y las promesas de Israel. Algunas ramas naturales fueron desgajadas por su incredulidad; los creyentes gentiles, «olivo silvestre», fueron injertados **entre** las ramas que quedaron y ahora participan de la raíz. El gentil no se convierte en el árbol ni sustenta la raíz: la raíz lo sustenta a él. Pablo advierte a los gentiles contra el mismo orgullo en que después se convirtió la teología del reemplazo: «no te jactes contra las ramas».
+La imagen de Pablo es un solo olivo. La raíz son los patriarcas y las promesas de Israel. Algunas ramas naturales fueron desgajadas (arrancadas, rotas o separadas) por su incredulidad; los creyentes gentiles, «olivo silvestre», fueron injertados **entre** las ramas que quedaron y ahora participan de la raíz. El gentil no se convierte en el árbol ni sustenta la raíz: la raíz lo sustenta a él. Pablo advierte a los gentiles contra el mismo orgullo en que después se convirtió la teología del reemplazo: «no te jactes contra las ramas».
 
 > **Romanos 11:16-18:** «Porque si el primer fruto es santo, también lo es la masa, y si la raíz es santa, también lo son las ramas. Y si algunas de las ramas fueron quebradas, y tú, siendo olivo silvestre fuiste injertado entre ellas, y fuiste hecho partícipe con ellas de la raíz y de la savia del olivo; no te jactes contra las ramas. Y si te jactas, sabe que no sustentas tú a la raíz, sino la raíz a ti.»
 
@@ -167,17 +167,17 @@ En conjunto, la iglesia imperial prohibió el bautismo de una sola inmersión en
 
 ## Concilios de la iglesia
 
-| Concilio | Decreto |
-| --- | --- |
-| Elvira (c. 306) | Las jóvenes cristianas no pueden casarse con judíos (canon 16); prohibido comer con judíos (canon 50) |
-| Laodicea (c. 363) | Descansar en el sábado es anatema (canon 29) |
-| Clermont (535) | Los judíos no pueden ser jueces de cristianos |
-| III de Orleans (538) | Los judíos no pueden salir a las calles durante la Semana Santa |
-| III de Toledo (589) | Los judíos no pueden ocupar cargos públicos ni tener esposas o esclavos cristianos (canon 14) |
-| III de Letrán (1179) | Los judíos no pueden tener sirvientes cristianos; se excomulga a los cristianos que vivan con ellos (canon 26) |
-| IV de Letrán (1215) | Los judíos deben llevar **ropa distintiva** (canon 68); no pueden salir en público en Semana Santa (68); no pueden ocupar **cargos públicos** (69) |
-| Breslau (1267) | Los judíos deben vivir en barrios separados (guetos) |
-| Basilea (1434) | Judíos obligados a oír sermones de conversión; excluidos de los grados universitarios |
+| Concilio                                   | Decreto                                                                                                                                                                                                                    |
+| ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Elvira (c. 306)                            | Las jóvenes cristianas no pueden casarse con judíos (canon 16); prohibido comer con judíos (canon 50)                                                                                                                      |
+| Laodicea (c. 363)                          | Descansar en el sábado es anatema (canon 29)                                                                                                                                                                               |
+| Clermont (535)                             | Los judíos no pueden ser jueces de cristianos                                                                                                                                                                              |
+| III de Orleans (538)                       | Los judíos no pueden salir a las calles durante la Semana Santa                                                                                                                                                            |
+| III de Toledo (589)                        | Los judíos no pueden ocupar cargos públicos ni tener esposas o esclavos cristianos (canon 14)                                                                                                                              |
+| III de Letrán (1179)                       | Los judíos no pueden tener sirvientes cristianos; se excomulga a los cristianos que vivan con ellos (canon 26)                                                                                                             |
+| IV de Letrán (1215)                        | Los judíos deben llevar **ropa distintiva** (canon 68); no pueden salir en público en Semana Santa (68); no pueden ocupar **cargos públicos** (69)                                                                         |
+| Breslau (1267)                             | Los judíos deben vivir en barrios separados (guetos)                                                                                                                                                                       |
+| Basilea (1434)                             | Judíos obligados a oír sermones de conversión; excluidos de los grados universitarios                                                                                                                                      |
 | Papa Pablo IV, _Cum nimis absurdum_ (1555) | Los judíos de los Estados Pontificios confinados en un **gueto** amurallado con una sola puerta, una sinagoga por ciudad y un sombrero amarillo, porque Dios los había condenado a «**servidumbre perpetua**» por su culpa |
 
 El derecho medieval llamó además a los judíos _servi camerae_, «siervos de la cámara real» (emperador Federico II, 1236), propiedad del rey. Y el Concilio de Florencia (1442) declaró que quien guarde las observancias mosaicas después del evangelio no puede ser salvo (_Cantate Domino_). Hasta 1959 la liturgia romana del Viernes Santo oraba «por los pérfidos judíos» (_pro perfidis Judaeis_), y durante siglos (hasta 1955) la congregación no se arrodillaba solo en esa oración, aunque sí en todas las demás.
@@ -186,14 +186,14 @@ El derecho medieval llamó además a los judíos _servi camerae_, «siervos de l
 
 El historiador Raul Hilberg (_La destrucción de los judíos europeos_, 1961) puso cánones de la iglesia junto a leyes nazis; en resumen:
 
-| Ley de la iglesia | Medida nazi |
-| --- | --- |
-| Prohibición de matrimonios mixtos, Elvira 306 | Ley para la protección de la sangre alemana, 1935 |
-| Prohibición de cargos públicos, Clermont 535 | Ley para la restauración del funcionariado, 1933 |
+| Ley de la iglesia                                | Medida nazi                                          |
+| ------------------------------------------------ | ---------------------------------------------------- |
+| Prohibición de matrimonios mixtos, Elvira 306    | Ley para la protección de la sangre alemana, 1935    |
+| Prohibición de cargos públicos, Clermont 535     | Ley para la restauración del funcionariado, 1933     |
 | Fuera de las calles en Semana Santa, Orleans 538 | Judíos excluidos de las calles en ciertos días, 1938 |
-| Quema del Talmud, París 1242 | Quemas de libros, 1933 |
-| Distintivo obligatorio, Letrán IV 1215 | La estrella amarilla, 1941 |
-| Guetos obligatorios, Breslau 1267 | Guetos ordenados por Heydrich, 1939 |
+| Quema del Talmud, París 1242                     | Quemas de libros, 1933                               |
+| Distintivo obligatorio, Letrán IV 1215           | La estrella amarilla, 1941                           |
+| Guetos obligatorios, Breslau 1267                | Guetos ordenados por Heydrich, 1939                  |
 
 Los nazis no necesitaban la teología de la Iglesia, pero encontraron sus leyes ya escritas.
 

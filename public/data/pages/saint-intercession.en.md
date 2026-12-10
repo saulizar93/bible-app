@@ -365,11 +365,15 @@ The question is not whether we call it worship but whom we treat as our **Saviou
 
 John the Baptist, the greatest of the prophets, understood his place: "He must increase, but I must decrease." Paul feared that the church's devotion might be drawn away from "the simplicity that is in Christ," and wanted believers to "attend upon the Lord without distraction." Any saint, however honored, who stands between the believer and Christ is exactly that distraction.
 
-> **John 3:28-30:** "Ye yourselves bear me witness, that I said, I am not the Christ, but that I am sent before him. He that hath the bride is the bridegroom: but the friend of the bridegroom, which standeth and heareth him, rejoiceth greatly because of the bridegroom’s voice: this my joy therefore is fulfilled. He must increase, but I must decrease."
+> **John 3:28-30:** "Ye yourselves bear me witness, that I said, I am not the Christ, but that I am sent before him. He that hath the bride is the bridegroom: but the friend of the bridegroom, which standeth and heareth him, rejoiceth greatly because of the bridegroom’s voice: this my joy therefore is fulfilled. **He must increase, but I must decrease**."
 
-> **2 Corinthians 11:2-3:** "For I am jealous over you with godly jealousy: for I have espoused you to one husband, that I may present you as a chaste virgin to Christ. But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ."
+> **2 Corinthians 11:2-3:** "For I am jealous over you with godly jealousy: for I have espoused you to one husband, that I may present you as a chaste virgin to Christ. But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from **the simplicity that is in Christ**."
 
-> **1 Corinthians 7:35:** "And this I speak for your own profit; not that I may cast a snare upon you, but for that which is comely, and that ye may attend upon the Lord without distraction."
+> **2 Corinthians 11:2-3 (BSB):** "I am jealous for you with a godly jealousy. For I promised you to one husband, to present you as a pure virgin to Christ. I am afraid, however, that just as Eve was deceived by the serpent’s cunning, your minds may be led astray from your **simple and pure devotion to Christ**."
+
+> **1 Corinthians 7:35:** "And this I speak for your own profit; not that I may cast a snare upon you, but for that which is comely, and that ye may attend upon the Lord **without distraction**."
+
+> **1 Corinthians 7:35 (BSB):** "I am saying this for your own good, not to restrict you, but in order to promote proper decorum and **undivided devotion** to the Lord."
 
 # Conclusion
 
