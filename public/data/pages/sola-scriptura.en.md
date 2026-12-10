@@ -174,7 +174,7 @@ Paul said his writings are "the commandments of the Lord" and ordered them to be
 
 > **Luke 10:7:** "And in the same house remain, eating and drinking such things as they give: for the labourer is worthy of his hire. Go not from house to house."
 
-The written Word is enough for salvation. John wrote "that ye might believe… and that believing ye might have life through his name"; Luke wrote so that we "might know the certainty"; and the last book of the Bible blesses whoever reads it and warns against adding to it.
+The written Word is enough for salvation. John wrote "that ye might believe… and that believing ye might have life through his name"; Luke wrote so that we "might know the certainty"; Paul says the holy scriptures "are able to make thee wise unto salvation through faith which is in Christ Jesus" (2 Timothy 3:15); and the last book of the Bible blesses whoever reads it and warns against adding to it.
 
 > **John 20:30-31:** "And many other signs truly did Jesus in the presence of his disciples, which are not written in this book: But these are written, that ye might believe that Jesus is the Christ, the Son of God; and that believing ye might have life through his name."
 

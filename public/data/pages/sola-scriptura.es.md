@@ -174,7 +174,7 @@ Pablo dijo que sus escritos son «mandamientos del Señor» y ordenó que se ley
 
 > **Lucas 10:7:** «Y posad en aquella misma casa, comiendo y bebiendo lo que os dieren; porque el obrero digno es de su salario. No os paséis de casa en casa.»
 
-La Palabra escrita basta para la salvación. Juan escribió «para que creáis… y para que creyendo, tengáis vida en su nombre»; Lucas escribió para que conozcamos «la certeza»; y el último libro de la Biblia bendice al que lo lee y advierte contra añadirle algo.
+La Palabra escrita basta para la salvación. Juan escribió «para que creáis… y para que creyendo, tengáis vida en su nombre»; Lucas escribió para que conozcamos «la certeza»; Pablo dice que las Sagradas Escrituras «te pueden hacer sabio para la salvación por la fe que es en Cristo Jesús» (2 Timoteo 3:15); y el último libro de la Biblia bendice al que lo lee y advierte contra añadirle algo.
 
 > **Juan 20:30-31:** «Y ciertamente muchas otras señales hizo Jesús en presencia de sus discípulos, las cuales no están escritas en este libro. Pero estas se han escrito, para que creáis que Jesús es el Cristo, el Hijo de Dios; y para que creyendo, tengáis vida en su nombre.»
 
