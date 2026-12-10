@@ -1569,7 +1569,11 @@
     "notes": {}
   },
   "msb-strong": {
-    "tags": {},
+    "tags": {
+      "Ephesians 1:6": {
+        "He has bestowed favor upon": "He has bestowed favor upon|G5487"
+      }
+    },
     "notes": {}
   },
   "lsv-strong": {
@@ -1628,6 +1632,9 @@
       },
       "Hechos 19:39": {
         "otra cosa, en legítima asamblea se puede decidir.": "otra cosa,|G2087 en|G1722 legítima|G1772 asamblea|G1577 se puede decidir.|G1956"
+      },
+      "Efesios 1:6": {
+        "en la cual nos hizo aceptos en el Amado,": "en|G1722 la cual|G3739 nos|G1473 hizo aceptos|G5487 en|G1722 el Amado,|G25"
       }
     },
     "notas": {}
@@ -1660,6 +1667,9 @@
       },
       "Hechos 19:39": {
         "otra cosa, en legítima asamblea se pueda decidir.": "otra cosa,|G2087 en|G1722 legítima|G1772 asamblea|G1577 se pueda decidir.|G1956"
+      },
+      "Efesios 1:6": {
+        "con la cual nos hizo aceptos en el Amado:": "con|G1722 la cual|G3739 nos|G1473 hizo aceptos|G5487 en|G1722 el Amado:|G25"
       }
     },
     "notas": {}
@@ -1702,6 +1712,10 @@
       },
       "Hechos 19:39": {
         "Y si algo más pretendéis, esto se resolverá en una asamblea legal;": "Y|G1161 si|G1487 algo|G5100 más|G2087 pretendéis,|G1934 esto se resolverá|G1956 en|G1722 una asamblea|G1577 legal;|G1772"
+      },
+      "Efesios 1:6": {
+        "para celebrar la gloria": "para|G1519 celebrar|G1868 la gloria|G1391",
+        "con la cual nos favoreció en el Amado.": "con|G1722 la cual|G3739 nos|G1473 favoreció|G5487 en|G1722 el Amado.|G25"
       }
     },
     "notas": {}
