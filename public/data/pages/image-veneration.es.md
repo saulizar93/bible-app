@@ -165,6 +165,8 @@ La teología católica y ortodoxa dice que se puede dar _proskýnesis_ (inclinar
 
 > **Apocalipsis 22:8-9:** «…me postré para adorar a los pies del ángel que me mostraba estas cosas. Y él me dijo: **Mira que no lo hagas**; porque yo soy consiervo tuyo… **Adora a Dios**». (también Apocalipsis 19:10)
 
+**Qué significa «adorar» aquí.** En la Biblia, «adorar» no es una ceremonia religiosa complicada. La palabra griega, προσκυνέω (_proskyneō_, G4352), y la hebrea que está detrás, הִשְׁתַּחֲוָה (_hishtajavá_, H7812), significan simplemente **inclinarse**, arrodillarse o postrarse rostro en tierra ante alguien en señal de gran honra. La misma palabra se usa cuando Abraham «se inclinó al pueblo de aquella tierra» (Génesis 23:7), cuando Jacob «se inclinó a tierra siete veces» ante Esaú (Génesis 33:3), y cuando un deudor, «postrado», rogaba a su señor (Mateo 18:26). Cuando el diablo le pidió a Jesús «si te postras y me adoras», Jesús respondió: «Al Señor tu Dios adorarás, y **a Él sólo** servirás» (Mateo 4:9-10). Inclinarse en honra religiosa pertenece solo a Dios. Cornelio no le ofreció a Pedro un sacrificio ni lo llamó Dios; solo se arrodilló a sus pies. Y aun así Pedro no permitió ni siquiera eso.
+
 Si un apóstol y un ángel en persona no aceptaron que alguien se postrara ante ellos, ¡cuánto menos una pintura de ellos!
 
 ### Fe, no vista

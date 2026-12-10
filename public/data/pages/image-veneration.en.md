@@ -165,6 +165,8 @@ Catholic and Orthodox theology says one may give _proskynesis_ (bowing, "venerat
 
 > **Revelation 22:8-9:** "I fell down to worship before the feet of the angel… Then saith he unto me, **See thou do it not**: for I am thy fellowservant… **worship God**." (also Revelation 19:10)
 
+**What "worship" means here.** In the Bible, "worship" is not a complicated religious ceremony. The Greek word, προσκυνέω (_proskyneō_, G4352), and the Hebrew behind it, הִשְׁתַּחֲוָה (_hishtachavah_, H7812), mean simply to **bow down**, to kneel or fall on one's face before someone as a sign of high honor. The same word is used when Abraham "bowed himself to the people of the land" (Genesis 23:7), when Jacob "bowed himself to the ground seven times" before Esau (Genesis 33:3), and when a debtor "fell down, and worshipped" his master (Matthew 18:26). When the devil asked Jesus to "fall down and worship me," Jesus answered: "Thou shalt worship the Lord thy God, and **him only** shalt thou serve" (Matthew 4:9-10). Bowing in religious honor belongs to God alone. Cornelius did not offer Peter a sacrifice or call him God; he only knelt at his feet. Yet Peter would not allow even that.
+
 If an apostle and an angel in person would not accept a bow, how much less a painting of them?
 
 ### Faith, not sight
