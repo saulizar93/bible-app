@@ -1010,3 +1010,4 @@
 - 2026-12-09: sola-scriptura page (EN/ES), John 21:25 bullet: added 2 Tim 3:15-17 (wise unto salvation, throughly furnished), written in Paul's last letter (2 Tim 4:6) when the OT was complete and most of the NT written, with 1 Tim 5:18 (Deut 25:4 + Luke 10:7 as 'the scripture'); so the completed Bible is no less sufficient. KJV/RVG checked.
 - 2026-12-09: sola-scriptura page (EN/ES), John 21:25 bullet: John speaks of what Jesus did (works, miracles), not unwritten teachings, shown by John 20:30 ('many other signs… not written in this book'). KJV/RVG checked.
 - 2026-12-09: sola-scriptura page (EN/ES), 'The written Word is enough for salvation' paragraph: added 2 Tim 3:15 ('wise unto salvation').
+- 2026-12-09: sola-scriptura page (EN/ES): the 'about to die… preach the Word' line now first adds 2 Tim 3:14-15 (continue in what you learned; the Scriptures known from childhood, able to make wise unto salvation) instead of a bishop of Rome.
