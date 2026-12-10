@@ -68,9 +68,11 @@ Heber C. Kimball and Orson Pratt taught the same. The Church today does not offi
 
 In Latter-day Saint teaching, every person lived before birth as a spirit child of Heavenly Father and a Heavenly Mother. Jesus was the firstborn of these spirit children, and **Lucifer was another**; in the pre-mortal council, the two presented competing plans, and Lucifer rebelled when the Father chose Jesus' (Moses 4:1-4; Abraham 3:27-28). So Jesus, Lucifer and every human being are spirit siblings.
 
-Biblical Jesus is a lot more than that. In the man born of Mary, conceived by the Holy Spirit (Matthew 1:20) dwells the same God of the Old Testament in the flesh (Colossians 2:9-10).
+Biblical Jesus is a lot more than that. In the man born of Mary, conceived by the Holy Spirit (Matthew 1:20) dwells the same God of the Old Testament in the flesh (Colossians 2:9-10; 2 Corinthians 5:19).
 
-> **Colossians 2:9:** "For in him dwelleth all the fulness of the Godhead bodily."
+> **Colossians 2:9-10:** "For in him dwelleth **all the fulness of the Godhead** bodily. And ye are **complete in him**, which is the head of all principality and power"
+
+> **2 Corinthians 5:19:** "To wit, that **God was in Christ**, reconciling the world unto himself, not imputing their trespasses unto them; and hath committed unto us the word of reconciliation."
 
 Isaiah speaks of preparing the way of YHWH, Israel's God. Matthew applies this prophecy to John the Baptist's preparation for Jesus' ministry.
 

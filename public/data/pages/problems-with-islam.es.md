@@ -231,7 +231,7 @@ Sahla se quejó de que Salim, un hombre adulto que se había criado en su casa, 
 
 # Conclusión
 
-El cristianismo descansa en hechos públicos, en muchos testigos oculares que murieron por lo que vieron, y en documentos escritos en vida de ellos. El islam descansa en la experiencia privada de un solo hombre, que él mismo temió al principio que viniera de un demonio; en un libro que confirma las Escrituras y luego las contradice; en relatos escritos dos siglos después; y en un texto cuyas propias fuentes describen versos perdidos, copias quemadas y una hoja comida. El Corán niega la cruz que afirma cada testigo del siglo I.
+El cristianismo esta basado en hechos públicos, en muchos testigos oculares que murieron por lo que vieron, y en documentos escritos en vida de ellos. El islam esta basado en la experiencia privada de un solo hombre, que él mismo temió al principio que viniera de un demonio; en un libro que confirma las Escrituras y luego las contradice; en historias de Jesús escritas 600 años después de los eventos de Jesús; en biografías de Mahoma escritos de dos a tres siglos después de que viviera; y en un texto cuyas propias fuentes describen versos perdidos, copias quemadas y una hoja comida. El Corán niega la cruz que afirma cada testigo, cristiano y no cristiano, del siglo I.
 
 Jesús no señaló a un profeta futuro. Él dijo:
 

@@ -231,7 +231,7 @@ Sahla complained that Salim, a grown man who had been raised in her house, still
 
 # Conclusion
 
-Christianity rests on public events, many eyewitnesses who died for what they saw, and documents written within their lifetimes. Islam rests on one man's private experience, which he himself first feared came from a demon; on a book that confirms the Scriptures it then contradicts; on reports written two centuries later; and on a text whose own sources describe lost verses, burned copies and an eaten page. The Qur'an denies the cross that every first-century witness affirms.
+Christianity rests on public events, many eyewitnesses who died for what they saw, and documents written within their lifetimes. Islam rests on one man's private experience, which he himself first feared came from a demon; on a book that confirms the Scriptures it then contradicts; on writings about Jesus 600 years after Jesus lived; on biographies of Muhammad written two to three centuries after he died; and on a text whose own sources describe lost verses, burned copies and an eaten page. The Qur'an denies the cross that every first-century witness, Christian & non-Christian, affirms.
 
 Jesus did not point to a future prophet. He said:
 

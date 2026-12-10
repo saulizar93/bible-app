@@ -68,9 +68,11 @@ Heber C. Kimball y Orson Pratt enseñaron lo mismo. La Iglesia hoy no explica of
 
 Según la enseñanza de los Santos de los Últimos Días, toda persona vivió antes de nacer como hijo espiritual de un Padre Celestial y una Madre Celestial. Jesús fue el primogénito de esos hijos espirituales, y **Lucifer fue otro**; en el concilio premortal, los dos presentaron planes en competencia, y Lucifer se rebeló cuando el Padre escogió el de Jesús (Moisés 4:1-4; Abraham 3:27-28). Así que Jesús, Lucifer y todo ser humano son hermanos espirituales.
 
-El Jesús bíblico es mucho más que eso. En el hombre nacido de María, concebido por el Espíritu Santo (Mateo 1:20), habita en carne propia el mismo Dios del Antiguo Testamento (Colosenses 2:9-10).
+El Jesús bíblico es mucho más que eso. En el hombre nacido de María, concebido por el Espíritu Santo (Mateo 1:20), habita en carne propia el mismo Dios del Antiguo Testamento (Colosenses 2:9-10; 2 Corintios 5:19).
 
-> **Colosenses 2:9:** «Porque en él habita corporalmente toda la plenitud de la Deidad».
+> **Colosenses 2:9-10:** «Porque en él habita corporalmente **toda** la plenitud de **la Deidad**, y vosotros estáis **completos en Él**, el cual es la cabeza de todo principado y potestad.».
+
+> **2 Corintios 5:19:** «De manera que **Dios estaba en Cristo** reconciliando consigo al mundo, no imputándole sus pecados, y nos encomendó a nosotros la palabra de la reconciliación».
 
 Isaías habla de preparar el camino de YHWH, el Dios de Israel. Mateo aplica esta profecía a la labor de Juan el Bautista preparando el camino para el ministerio de Jesús.
 
