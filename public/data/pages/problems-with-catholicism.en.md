@@ -12,11 +12,15 @@ Many Catholics love Jesus sincerely. The question is not their sincerity but whe
 
 The main text for the papacy is Matthew 16:18. Catholic apologists explain that Jesus spoke Aramaic, in which "Peter" and "rock" are the same word, _Kepha_. But the Holy Spirit gave us the Gospel in Greek, and Matthew wrote two different words: "thou art **Petros**, and upon this **petra** I will build my church." _Petros_ is a masculine name meaning "a stone"; _petra_ is the feminine word for rock, bedrock. The Greek Old Testament (the Septuagint, LXX) shows what a _petros_ was: in 2 Maccabees 1:16 the priests "threw stones" (_petrous_) down through a hidden door in the roof and struck down the king's commander, and in 2 Maccabees 4:41 the crowd "caught stones" (_petrous_) and clubs to throw at Lysimachus's men. A _petros_ is a stone you can pick up and throw, not the bedrock a house is built on. The Bible calls Christ the _petra_: the "rock of offence" (Romans 9:33; 1 Peter 2:8), "and that Rock was Christ" (1 Corinthians 10:4). In the Old Testament God is the Rock (Hebrew _tsur_), and there is no other:
 
-> **Isaiah 44:8:** "Fear ye not, neither be afraid: have not I told thee from that time, and have declared it? ye are even my witnesses. Is there a God beside me? yea, there is no God; I know not any."
+> **Isaiah 44:8 (BSB):** "You are My witnesses! Is there any God but Me? There is **no other Rock**; I know not one."
 
-> **1 Corinthians 3:11:** "For other foundation can no man lay than that is laid, which is Jesus Christ."
+> **2 Samuel 22:32:** "For who is God, save the LORD? and who is **a rock**, save our God?"
 
-> **1 Peter 2:5-7:** "Ye also, as lively stones, are built up a spiritual house, an holy priesthood, to offer up spiritual sacrifices, acceptable to God by Jesus Christ. Wherefore also it is contained in the scripture, Behold, I lay in Sion a chief corner stone, elect, precious: and he that believeth on him shall not be confounded. Unto you therefore which believe he is precious: but unto them which be disobedient, the stone which the builders disallowed, the same is made the head of the corner,"
+> **Psalms 62:2:** "He **only** is **my rock** and my salvation; he is my defence; I shall not be greatly moved."
+
+> **1 Corinthians 3:11:** "For other **foundation** can no man lay than that is laid, which is Jesus Christ."
+
+> **1 Peter 2:5-7:** "Ye also, as **lively stones**, are built up a spiritual house, an holy priesthood, to offer up spiritual sacrifices, acceptable to God by Jesus Christ. Wherefore also it is contained in the scripture, Behold, I lay in Sion a **chief corner stone**, elect, precious: and he that believeth on him shall not be confounded. Unto you therefore which believe he is precious: but unto them which be disobedient, the stone which the builders disallowed, the same is made the head of the corner,"
 
 - **The foundation belongs to all the apostles.** The church is "built upon the foundation of the apostles and prophets, Jesus Christ himself being the chief corner stone" (Ephesians 2:20), and the New Jerusalem has twelve foundations with the names of the twelve apostles (Revelation 21:14) — not one.
 - **The same Peter, five verses later,** is told "Get thee behind me, Satan: **thou art an offence unto me**" (Matthew 16:23). The Greek word is _skandalon_, a stumbling block: a stone in the path that trips the one who walks. Christ is the _petra_ on which the church is built; in the same chapter Peter is a stumbling block in Christ's way. He cannot be the foundation rock that Scripture reserves for Christ. The promise that the gates of hell will not prevail rests on Christ, not on the man.
