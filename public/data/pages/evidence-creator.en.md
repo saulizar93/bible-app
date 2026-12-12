@@ -147,7 +147,17 @@ Darwinian evolution needs change that **adds up**: small steps, kept and stacked
 
 Biologists call this "fluctuating selection" and "phenotypic plasticity," and they agree it happens. But that is the point: what we actually **observe** is variation that moves within limits and often returns to where it started, and a **pre-built capacity** to change color, size or shape on cue. A switch that turns on a white coat when the days get short, or a beak that is reshaped for each season, is not an accident being slowly improved; it is a feature, and features point to a designer. What the theory needs, and what has never been observed, is the steady gain of new genetic information that builds new organs and new kinds of creatures.
 
-# 11. The moral law
+# 11. How old is the earth?
+
+The evidence on this page does not depend on the age of the earth. Whether it is thousands, millions or billions of years old, the universe still had a beginning, it is still finely tuned, and life still runs on coded information. Christians who believe the Bible hold different views on **how** God created; they agree on **who** created.
+
+**A young earth that looks old.** The earth may look old without having existed for that long. God created Adam as a grown man, not a baby, and the first trees already bearing fruit (Genesis 1:12). At Cana, Jesus turned water into wine in a moment, and the governor of the feast called it "the good wine" (John 2:9-10); wine is grape juice that has gone through time and fermentation, yet this wine had a history it never lived. In the same way, God could have made a mature world, with the appearance of age, in six days: "For in six days the LORD made heaven and earth, the sea, and all that in them is" (Exodus 20:11).
+
+**An old earth, with evolution under God's control.** Or God may have worked over long ages through a process He designed and guided, and Adam and Eve would be the first humans into whom God breathed a spiritual soul, when He had prepared their bodies: "And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul" (Genesis 2:7). This view, often called **theistic evolution**, is the position of **Francis S. Collins**, the geneticist who led the Human Genome Project, in _The Language of God: A Scientist Presents Evidence for Belief_ (2006), where he calls it "BioLogos." Collins himself rejects the "appearance of age" view, because he believes it would make God a deceiver; those who hold it answer that God did not hide anything, since He told us plainly that He made it in six days.
+
+Either way, the conclusion is the same: the world did not make itself. "Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear" (Hebrews 11:3).
+
+# 12. The moral law
 
 Every human being knows that some things are really wrong — torturing a child for fun, betraying a friend, cruelty to the weak — and not just because we dislike them. We feel the pull of "ought," and we expect others to feel it too. Even someone who says there is no right or wrong will complain the moment someone steals from him.
 
@@ -159,7 +169,7 @@ Lewis described how this argument turned him around. As an atheist, his main obj
 
 And every person also knows the other half of the story: we break that law. A little child learns to lie without being taught. Every human institution, sooner or later, is corrupted. We are not only creatures who know right from wrong; we are sinners who need forgiveness.
 
-# 12. The mind that reasons
+# 13. The mind that reasons
 
 If the universe is only matter in motion, then your thoughts are only chemical reactions in a brain that evolved to survive, not to find truth. But then why should you trust **any** of your thoughts — including the thought that atheism is true?
 
@@ -171,7 +181,7 @@ The fact that we can reason, do mathematics, discover the laws of nature, and as
 
 > **Acts 17:24-28:** "God that made the world and all things therein, seeing that he is Lord of heaven and earth, dwelleth not in temples made with hands; Neither is worshipped with men’s hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things; And hath made of one blood all nations of men for to dwell on all the face of the earth, and hath determined the times before appointed, and the bounds of their habitation; That they should seek the Lord, if haply they might feel after him, and find him, though he be not far from every one of us: For in him we live, and move, and have our being; as certain also of your own poets have said, For we are also his offspring."
 
-# 13. Putting it together
+# 14. Putting it together
 
 | Evidence                                                   | What it points to                                 |
 | ---------------------------------------------------------- | ------------------------------------------------- |
@@ -195,6 +205,7 @@ No single line of evidence forces anyone to believe. But together they form a po
 
 # Sources
 
+- Francis S. Collins, _The Language of God: A Scientist Presents Evidence for Belief_ (Free Press, 2006).
 - Lee Strobel, _The Case for a Creator_ (Zondervan, 2004).
 - Alexander Vilenkin, _Many Worlds in One_ (2006); A. Borde, A. Guth and A. Vilenkin, "Inflationary Spacetimes Are Incomplete in Past Directions," _Physical Review Letters_ 90 (2003).
 - Robert Jastrow, _God and the Astronomers_ (1978).

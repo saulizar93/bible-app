@@ -147,7 +147,17 @@ La evolución darwiniana necesita cambios que **se acumulen**: pasos pequeños, 
 
 Los biólogos llaman a esto «selección fluctuante» y «plasticidad fenotípica», y reconocen que ocurre. Pero ese es precisamente el punto: lo que de verdad **observamos** es una variación que se mueve dentro de límites y a menudo vuelve a donde empezó, y una **capacidad ya incorporada** para cambiar de color, tamaño o forma cuando hace falta. Un interruptor que pone un pelaje blanco cuando los días se acortan, o un pico que se reforma en cada estación, no es un accidente que se va mejorando poco a poco; es una función, y las funciones apuntan a un diseñador. Lo que la teoría necesita, y nunca se ha observado, es la ganancia constante de nueva información genética que construya órganos nuevos y nuevas clases de criaturas.
 
-# 11. La ley moral
+# 11. ¿Qué edad tiene la tierra?
+
+La evidencia de esta página no depende de la edad de la tierra. Ya sea que tenga miles, millones o miles de millones de años, el universo de todos modos tuvo un principio, de todos modos está finamente ajustado, y la vida de todos modos funciona con información codificada. Los cristianos que creen en la Biblia tienen distintas opiniones sobre **cómo** creó Dios; están de acuerdo en **quién** creó.
+
+**Una tierra joven que parece antigua.** La tierra puede parecer antigua sin haber existido tanto tiempo. Dios creó a Adán como un hombre adulto, no como un bebé, y los primeros árboles ya daban fruto (Génesis 1:12). En Caná, Jesús convirtió el agua en vino en un momento, y el maestresala lo llamó «el buen vino» (Juan 2:9-10); el vino es jugo de uva que ha pasado por el tiempo y la fermentación, y sin embargo este vino tenía una historia que nunca vivió. De la misma manera, Dios pudo haber hecho un mundo maduro, con apariencia de antigüedad, en seis días: «Porque en seis días hizo Jehová el cielo y la tierra, el mar y todas las cosas que en ellos hay» (Éxodo 20:11).
+
+**Una tierra antigua, con una evolución bajo el control de Dios.** O Dios pudo haber obrado a lo largo de largas edades por medio de un proceso que Él diseñó y guio, y Adán y Eva serían los primeros seres humanos en quienes Dios sopló un alma espiritual, cuando ya había preparado sus cuerpos: «Formó, pues, Jehová Dios al hombre del polvo de la tierra, y sopló en su nariz aliento de vida; y fue el hombre un alma viviente» (Génesis 2:7). Esta postura, llamada a menudo **evolución teísta**, es la de **Francis S. Collins**, el genetista que dirigió el Proyecto Genoma Humano, en _The Language of God: A Scientist Presents Evidence for Belief_ (2006; en español, _¿Cómo habla Dios?_), donde la llama «BioLogos». Collins mismo rechaza la postura de la «apariencia de antigüedad», porque cree que haría de Dios un engañador; quienes la sostienen responden que Dios no escondió nada, pues nos dijo claramente que lo hizo en seis días.
+
+De cualquier manera, la conclusión es la misma: el mundo no se hizo a sí mismo. «Por fe entendemos haber sido constituido el universo por la palabra de Dios, de manera que lo que se ve, fue hecho de lo que no se veía» (Hebreos 11:3).
+
+# 12. La ley moral
 
 Todo ser humano sabe que algunas cosas están realmente mal —torturar a un niño por diversión, traicionar a un amigo, la crueldad con el débil—, y no solo porque no nos gustan. Sentimos la fuerza del «deber», y esperamos que los demás también la sientan. Incluso quien dice que no existe el bien ni el mal se quejará en cuanto alguien le robe.
 
@@ -159,7 +169,7 @@ Lewis contó cómo este argumento lo hizo cambiar. Cuando era ateo, su principal
 
 Y toda persona conoce también la otra mitad de la historia: quebrantamos esa ley. Un niño aprende a mentir sin que nadie le enseñe. Toda institución humana, tarde o temprano, se corrompe. No solo somos criaturas que distinguen el bien del mal; somos pecadores que necesitan perdón.
 
-# 12. La mente que razona
+# 13. La mente que razona
 
 Si el universo es solo materia en movimiento, entonces sus pensamientos son solo reacciones químicas en un cerebro que evolucionó para sobrevivir, no para encontrar la verdad. Pero entonces, ¿por qué confiar en **alguno** de sus pensamientos, incluido el pensamiento de que el ateísmo es verdadero?
 
@@ -171,7 +181,7 @@ El hecho de que podamos razonar, hacer matemáticas, descubrir las leyes de la n
 
 > **Hechos 17:24-28:** «El Dios que hizo el mundo y todas las cosas que en él hay; Éste, siendo Señor del cielo y de la tierra, no habita en templos hechos de manos; ni es honrado por manos de hombres, como si necesitase algo; pues Él a todos da vida y aliento, y todas las cosas. Y de una sangre ha hecho todo el linaje de los hombres, para que habiten sobre toda la faz de la tierra; y les ha prefijado el orden de los tiempos, y los términos de su habitación; para que busquen al Señor, si en alguna manera, palpando, le hallen; si bien no está lejos de cada uno de nosotros. Porque en Él vivimos, y nos movemos, y somos; como también algunos de vuestros poetas han dicho: Porque también nosotros somos linaje suyo.»
 
-# 13. Juntándolo todo
+# 14. Juntándolo todo
 
 | Evidencia                                                             | A qué apunta                                                      |
 | --------------------------------------------------------------------- | ----------------------------------------------------------------- |
@@ -195,6 +205,7 @@ Ninguna línea de evidencia, por sí sola, obliga a nadie a creer. Pero juntas f
 
 # Fuentes
 
+- Francis S. Collins, _The Language of God: A Scientist Presents Evidence for Belief_ (Free Press, 2006).
 - Lee Strobel, _El caso del Creador_ (Vida, 2005; orig. _The Case for a Creator_, Zondervan, 2004).
 - Alexander Vilenkin, _Many Worlds in One_ (2006); A. Borde, A. Guth y A. Vilenkin, «Inflationary Spacetimes Are Incomplete in Past Directions», _Physical Review Letters_ 90 (2003).
 - Robert Jastrow, _God and the Astronomers_ (1978).
