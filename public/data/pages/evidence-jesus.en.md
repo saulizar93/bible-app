@@ -142,6 +142,14 @@ Historians trust details that are **embarrassing** to the people who report them
 - **Jesus cries on the cross**, "My God, my God, why hast thou forsaken me?" (Matthew 27:46).
 - **He is executed by crucifixion**, the most shameful death in the Roman world; Deuteronomy 21:23 said, "he that is hanged is accursed of God." No Jew inventing a Messiah would have him crucified.
 
+### A detail John could not have understood
+
+John, who stood at the cross (John 19:26), records something strange:
+
+> **John 19:34-35:** "But one of the soldiers with a spear pierced his side, and forthwith came there out **blood and water**. And he that saw it bare record, and his record is true: and he knoweth that he saith true, that ye might believe."
+
+John did not know modern medicine, and he does not explain the water; he simply insists that he saw it. Today physicians can explain it. After the scourging, the blood loss and hours of labored breathing on the cross, the body goes into shock, and watery fluid collects around the heart (pericardial effusion) and around the lungs (pleural effusion). A spear thrust into the right side would release that clear fluid, along with blood from the heart. This is how the pathologist William Edwards and his colleagues explained it in the _Journal of the American Medical Association_ ("On the Physical Death of Jesus Christ," 1986); other physicians have proposed similar explanations, such as blood that had separated in the chest into a clear serum and dark red cells. Whatever the exact mechanism, "blood and water" is what a modern doctor would expect from that wound, and it shows that Jesus was already dead. A writer inventing a story would not add a detail he could not explain; an eyewitness reporting what he saw would.
+
 # 6. They died for it
 
 People will die for something they **believe** is true, even if it is false. But the apostles were in a unique position: they were not dying for something they had been told; they were dying for something they claimed to have **seen with their own eyes**. Liars make poor martyrs. No one dies for what he knows is a lie, with nothing to gain.
@@ -204,6 +212,7 @@ Jesus is the best-attested figure of the ancient world: friends and enemies, Jew
 
 # Sources
 
+- William D. Edwards, Wesley J. Gabel and Floyd E. Hosmer, "On the Physical Death of Jesus Christ," _JAMA_ 255, no. 11 (1986): 1455–1463.
 - Meir Bar-Ilan, "Illiteracy in the Land of Israel in the First Centuries C.E." (1992); Catherine Hezser, _Jewish Literacy in Roman Palestine_ (Mohr Siebeck, 2001).
 - Lee Strobel, _The Case for Christ_ (Zondervan, 1998; updated 2016).
 - Flavius Josephus, _Antiquities of the Jews_ 18.63-64; 20.200; 4.219. (Reconstruction of the _Testimonium_ following John P. Meier, _A Marginal Jew_, vol. 1, 1991; Agapius' Arabic version in Shlomo Pines, _An Arabic Version of the Testimonium Flavianum_, 1971.)

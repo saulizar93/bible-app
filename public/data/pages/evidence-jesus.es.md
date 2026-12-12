@@ -142,6 +142,14 @@ Los historiadores confían en los detalles que **avergüenzan** a quienes los cu
 - **Jesús clama en la cruz**: «Dios mío, Dios mío, ¿por qué me has abandonado?» (Mateo 27:46).
 - **Es ejecutado por crucifixión**, la muerte más vergonzosa del mundo romano; Deuteronomio 21:23 decía: «maldito por Dios es el colgado». Ningún judío que inventara un Mesías lo habría hecho crucificar.
 
+### Un detalle que Juan no podía entender
+
+Juan, que estuvo junto a la cruz (Juan 19:26), registra algo extraño:
+
+> **Juan 19:34-35:** «Pero uno de los soldados le abrió el costado con una lanza, y al instante salió **sangre y agua**. Y el que lo vio, da testimonio, y su testimonio es verdadero; y él sabe que dice verdad, para que vosotros creáis.»
+
+Juan no sabía medicina moderna, y no explica el agua; solo insiste en que la vio. Hoy los médicos pueden explicarla. Después de los azotes, la pérdida de sangre y las horas de respiración forzada en la cruz, el cuerpo entra en choque, y se acumula líquido acuoso alrededor del corazón (derrame pericárdico) y alrededor de los pulmones (derrame pleural). Una lanza clavada en el costado derecho liberaría ese líquido claro, junto con sangre del corazón. Así lo explicaron el patólogo William Edwards y sus colegas en el _Journal of the American Medical Association_ («On the Physical Death of Jesus Christ», 1986); otros médicos han propuesto explicaciones parecidas, como sangre que en el pecho se había separado en un suero claro y glóbulos rojos oscuros. Sea cual sea el mecanismo exacto, «sangre y agua» es lo que un médico moderno esperaría de esa herida, y muestra que Jesús ya estaba muerto. Un escritor que inventara una historia no añadiría un detalle que no podía explicar; un testigo ocular que contara lo que vio, sí.
+
 # 6. Murieron por ello
 
 Las personas pueden morir por algo que **creen** que es verdad, aunque sea falso. Pero los apóstoles estaban en una posición única: no morían por algo que les habían contado; morían por algo que afirmaban haber **visto con sus propios ojos**. Los mentirosos son malos mártires. Nadie muere por lo que sabe que es mentira, sin nada que ganar.
@@ -204,6 +212,7 @@ Jesús es la figura mejor atestiguada del mundo antiguo: amigos y enemigos, jud�
 
 # Fuentes
 
+- William D. Edwards, Wesley J. Gabel y Floyd E. Hosmer, «On the Physical Death of Jesus Christ», _JAMA_ 255, n.º 11 (1986): 1455–1463.
 - Meir Bar-Ilan, «Illiteracy in the Land of Israel in the First Centuries C.E.» (1992); Catherine Hezser, _Jewish Literacy in Roman Palestine_ (Mohr Siebeck, 2001).
 - Lee Strobel, _El caso de Cristo_ (Vida, 2000; orig. _The Case for Christ_, Zondervan, 1998; ed. actualizada 2016).
 - Flavio Josefo, _Antigüedades de los judíos_ 18.63-64; 20.200; 4.219. (Reconstrucción del _Testimonium_ según John P. Meier, _Un judío marginal_, vol. 1, 1991; versión árabe de Agapio en Shlomo Pines, _An Arabic Version of the Testimonium Flavianum_, 1971.)
