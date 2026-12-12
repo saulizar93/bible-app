@@ -2,7 +2,7 @@
 
 The Roman Catholic Church teaches that it is the one Church founded by Christ, that Christ made Peter the rock and the holder of the keys, and that the bishops of Rome inherit Peter's authority: "the Roman Pontiff, by reason of his office as Vicar of Christ… has full, supreme, and universal power over the whole Church" (_Catechism of the Catholic Church_ 882). Pope Boniface VIII went further: "it is altogether necessary to salvation for every human creature to be subject to the Roman Pontiff" (_Unam Sanctam_, 1302).
 
-This page tests those claims against Scripture and history. Several points are covered in detail on other pages of this app — **Matthew 16:18**, **First Bishops of Rome**, **The One True Church**, **Image veneration**, **Baptism**, **Who gave us the Bible?**, **Deuterocanonical Books** and **Church History** — so here they are summarized and tied together.
+This page tests those claims against Scripture and history. Several points are covered in detail on other pages of this app — **Matthew 16:18**, **First Bishops of Rome**, **The One True Church**, **Image veneration**, **Baptism**, **Who gave us the Bible?**, **On Mary**, **Deuterocanonical Books** and **Church History** — so here they are summarized and tied together.
 
 Many Catholics love Jesus sincerely. The question is not their sincerity but whether these doctrines come from the apostles. The Bereans were praised for checking even an apostle against the Scriptures:
 
@@ -158,7 +158,101 @@ The Church presents each new Marian title as a truth that was always there and o
 
 > **2 Timothy 4:3-4:** "For the time will come when they will not endure sound doctrine; but after their own lusts shall they heap to themselves teachers, having itching ears; And they shall turn away their ears from the truth, and shall be turned unto fables."
 
-# 7. The Bible and the canon
+# 7. The cult of Mary and Guadalupe
+
+This section summarizes the page **On Mary**, where each point is documented with its sources.
+
+### A devotion that grew century by century
+
+The apostles never prayed to Mary, and no letter of the New Testament even mentions her by name. The earliest Christian writings after the New Testament (the _Didache_, Clement of Rome, Ignatius, Polycarp) contain no prayer to her. Almost every later belief about her comes from the **Protoevangelium of James** (about 150), an apocryphal novel the church itself rejected. Around 375, when a group of women in Arabia began offering cakes to Mary, **Epiphanius** condemned them as heretics: "let no one worship Mary" (_Panarion_ 79.7). The title "Mother of God" was imposed at Ephesus (431) after the emperor's court had been showered with gold. Then came the _Salve Regina_, "our life, our sweetness and our hope" (11th century); the second half of the Hail Mary (made official in 1568); the Immaculate Conception (1854); the Assumption (1950); "Mother of the Church" (1964). Each step was an addition; none came from the apostles.
+
+### A Mary for every nation
+
+Every people has received a Mary in its own image, with its own face, skin, dress and miracles: the dark-skinned **Guadalupe** of Mexico, the Black Madonnas of **Częstochowa** (Poland), **Montserrat** and **Guadalupe** of Extremadura (Spain), **Aparecida** (Brazil), **La Negrita** (Costa Rica), **La Vang** (Vietnam), **Akita** (Japan), **Kibeho** (Rwanda), and hundreds more. Each is "Our Lady," each is patroness of her nation, and each has her own shrine, feast and promises. Scripture has one Mary, a Jewish woman of Nazareth. These Marys were made in the desires of men, not revealed by God; they are exactly what Paul described:
+
+> **Romans 1:23, 25:** "And changed the glory of the uncorruptible God into an image made like to corruptible man… Who changed the truth of God into a lie, and worshipped and served the creature more than the Creator, who is blessed for ever. Amen."
+
+### Guadalupe: a story without witnesses
+
+According to the official account, Mary appeared in **1531** to the Indian **Juan Diego** on the hill of **Tepeyac** and printed her image on his cloak. But the first published account appeared **117 years later**, in **1648** (Miguel Sánchez). Bishop **Zumárraga**, who supposedly received the miraculous cloak, wrote letters and books until his death in 1548 and **never mentions** it. No chronicler of the sixteenth century mentions it. The Franciscan **Bernardino de Sahagún** was suspicious of the shrine, because Tepeyac had been the place of the Aztec mother-goddess **Tonantzin**, "our mother," and the Indians still called the Virgin by that name. In **1556** the Franciscan provincial **Francisco de Bustamante** preached publicly that the image had been **painted by an Indian**, Marcos, and in the inquiry that followed, nobody spoke of an apparition. In 1996, the same abbot that guarded the painting in the Basilica of Guadalupe, **Guillermo Schulenburg**, said Juan Diego was "a symbol, not a reality." The Catholic priest and historian **Stafford Poole** concluded that the story cannot be traced to 1531.
+
+### Two Marys at war
+
+On 16 September 1810 the priest **Miguel Hidalgo** began the war of independence by taking a banner of the **Virgin of Guadalupe** from the sanctuary of Atotonilco, and his army marched under it, shouting "Long live the Virgin of Guadalupe, death to bad government!" The Spanish answered with their own Mary: the viceroy had the **Virgin of Los Remedios**, the Virgin of the conquistadors and of the _peninsulares_, brought into the cathedral, dressed as a general, and proclaimed **"Generala"** of the royal army. Mexicans died under one Mary's banner killing Spaniards who fought under another's. If both were the same Mary in heaven, she was fighting against herself. The truth is simpler: neither was Mary of Nazareth. They were national symbols, and each side gave its Mary the cause it already wanted.
+
+### Jesus never encouraged devotion to His mother
+
+When a woman in the crowd blessed the womb that bore Him, Jesus corrected her at once: "Yea rather, blessed are they that hear the word of God, and keep it" (Luke 11:27-28). When His mother and brothers came looking for Him, He pointed to His disciples: "whosoever shall do the will of God, the same is my brother, and my sister, and mother" (Mark 3:35). His spiritual family came first. In the words the Gospels record, He never addresses her as "mother," much less as "our mother": He calls her "**Woman**" (John 2:4; 19:26). On the cross He placed her in the care of John, "and from that hour that disciple took her unto his own home" (John 19:27), because His own brothers did not yet believe in Him (John 7:5). That was a son providing for his widowed mother, not the appointment of a heavenly queen. Mary's last appearance is in Acts 1:14, praying **with** the disciples, one believer among many. And her own instruction to us is the opposite of Marian devotion:
+
+> **John 2:5:** "His mother saith unto the servants, Whatsoever he saith unto you, do it."
+
+### Mary needed a Saviour
+
+Mary called God "**my Saviour**" (Luke 1:47). Forty days after the birth she brought the offering of the Law, "one for the burnt offering, and the other for a **sin offering**: and the priest shall make an atonement for her" (Luke 2:22-24; Leviticus 12:8). Only one man was without sin:
+
+> **Hebrews 4:15:** "For we have not an high priest which cannot be touched with the feeling of our infirmities; but was in all points tempted like as we are, yet without sin."
+
+> **1 Peter 2:22:** "Who did no sin, neither was guile found in his mouth:"
+
+After Pentecost Scripture gives Mary no title, no office and no special treatment. The epistles never mention her by name.
+
+### The baby leaped for Jesus, not for Mary
+
+Catholic apologists say John the Baptist leaped in Elizabeth's womb because of Mary. But the angel had already promised that John would be "filled with the Holy Ghost, even from his mother's womb" (Luke 1:15), because he was sent to prepare the way of the **Lord**. Elizabeth explains her joy: "whence is this to me, that the mother of **my Lord** should come to me?" (Luke 1:43). The joy was for the Lord whom Mary carried. And when Elizabeth blesses Mary herself, it is for her faith: "blessed is she that **believed**" (Luke 1:45).
+
+### The Hail Mary is not a biblical prayer
+
+> "Hail Mary, full of grace, the Lord is with thee; blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+
+The first half sounds like the Bible, because it borrows two greetings: the angel's (Luke 1:28) and Elizabeth's (Luke 1:42). But they were **greetings** spoken to a living woman, face to face, not **prayers** addressed to her. Gabriel was not praying to Mary, and neither was Elizabeth.
+
+Even the borrowed words are not what Luke wrote. **The Bible never calls Mary "full of grace."** The angel's word is a single Greek verb, κεχαριτωμένη (_kecharitōmenē_), "favoured, graced" (the same verb Paul uses of all believers: God "hath made us **accepted**" in the Beloved, Ephesians 1:6). "Full of grace" comes from the Latin Vulgate's _gratia plena_. Even Catholic Answers concedes that "it's not literally 'full of grace.'" When the Greek New Testament really says "full of grace," it uses two words, πλήρης χάριτος (_plērēs charitos_), and it says them of **Jesus**: "the Word was made flesh… **full of grace** and truth" (John 1:14). The only other person called "full of grace" is **Stephen**, in the Critical Text of Acts 6:8: "Stephen, full of grace and power" (the Textus Receptus reads "full of faith and power"); even the Douay-Rheims reads "Stephen, **full of grace** and fortitude." If "full of grace" made someone sinless, it would make Stephen sinless too.
+
+And modern Catholic Bibles no longer support the prayer's wording. The _New American Bible, Revised Edition_, the translation of the U.S. Catholic bishops, reads: "Hail, **favored one**! The Lord is with you." Not "full of grace," and without "blessed art thou among women," which the Critical Text leaves only on Elizabeth's lips (Luke 1:42). The original ecumenical _Revised Standard Version (RSV), also reads "Hail, O **favored one**." The \_Ignatius Catholic Study Bible_ (RSV Second Catholic Edition) modified the original RSV translation to put "Hail, **full of grace**" back into the text; but its own study note on Luke 1:28 admits where the words come from: "The expression _full of grace_ is **rooted in Catholic tradition** and is traced to **St. Jerome's translation** of this verse in the Latin Vulgate." It goes on to call the rendering "fundamentally accurate," yet the admission stands: the words of the Hail Mary come from Jerome's Latin, not from Luke's Greek. The second half, "Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death," is **not in the Bible at all**; it was added in the late Middle Ages and made official in the Roman Breviary of 1568. Using Bible words does not make a prayer biblical: Satan quoted Scripture too (Matthew 4:6). And the rosary repeats this prayer fifty-three times, though Jesus said: "when ye pray, use not vain repetitions, as the heathen do" (Matthew 6:7).
+
+### Pray to God alone
+
+Scripture is full of commands to pray, and every one of them directs prayer to **God**. Not one tells us to pray to Mary, to a saint or to an angel, and no believer in the Bible ever does it:
+
+> **Psalm 50:15:** "And call upon **me** in the day of trouble: I will deliver thee, and thou shalt glorify me."
+
+> **Psalm 65:2:** "O **thou that hearest prayer**, unto thee shall all flesh come."
+
+> **Matthew 6:6, 9:** "But thou, when thou prayest, enter into thy closet, and when thou hast shut thy door, **pray to thy Father** which is in secret… After this manner therefore pray ye: Our Father which art in heaven, Hallowed be thy name."
+
+> **Philippians 4:6:** "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known **unto God**."
+
+> **John 14:14:** "If ye shall **ask** any thing **in my name**, **I** will do it."
+
+God Himself tells us where to turn in the day of trouble: **to Him**. When Cornelius fell at Peter's feet, Peter lifted him up: "Stand up; I myself also am a man" (Acts 10:26). When John fell before an angel, the angel said: "See thou do it not… worship God" (Revelation 22:9).
+
+### One mediator
+
+Rome calls Mary "Mediatrix," and Leo XIII wrote that "no man goeth to Christ but by His Mother" (_Octobri Mense_, 1891). Scripture says there is one mediator, and He is not a woman in heaven but the sinless Man who died for us and lives to intercede for us:
+
+> **1 Timothy 2:5:** "For there is one God, and one mediator between God and men, the man Christ Jesus;"
+
+> **Hebrews 7:25:** "Wherefore he is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them."
+
+### The cult of Mary in Mexico
+
+Every 12 December, millions of pilgrims go to the Basilica of Guadalupe; the Mexico City government counted about 13 million in 2025. Many cover the last stretch **on their knees** as penance or to fulfil a vow (_manda_). At midnight they sing her _Las Mañanitas_, the birthday song. They bring flowers, light candles before her image, sing hymns of praise to her, dance before her, and call her "Queen of Mexico," "Empress of the Americas" and "Mother of all Mexicans." The city once credited her, not God, for the end of a flood and an epidemic. Israel did the same with the "queen of heaven":
+
+> **Jeremiah 7:18:** "The children gather wood, and the fathers kindle the fire, and the women knead their dough, to make cakes to **the queen of heaven**, and to pour out drink offerings unto other gods, that they may provoke me to anger."
+
+> **Jeremiah 44:17:** "But we will certainly do whatsoever thing goeth forth out of our own mouth, to burn incense unto **the queen of heaven**, and to pour out drink offerings unto her, as we have done, we, and our fathers, our kings, and our princes, in the cities of Judah, and in the streets of Jerusalem: for then had we plenty of victuals, and were well, and saw no evil."
+
+Kneeling before an image, lighting candles to it, singing its praises, making vows to it and crediting it with deliverance is exactly what the Scriptures call idolatry, whatever name is given to the image:
+
+> **Exodus 20:4-5:** "Thou shalt not make unto thee any graven image, or any likeness of any thing that is in heaven above, or that is in the earth beneath, or that is in the water under the earth: Thou shalt not bow down thyself to them, nor serve them: for I the LORD thy God am a jealous God…"
+
+> **Isaiah 42:8:** "I am the LORD: that is my name: and my glory will I not give to another, neither my praise to graven images."
+
+> **1 John 5:21:** "Little children, keep yourselves from idols. Amen."
+
+The real Mary of Nazareth was a faithful believer who needed a Saviour, and who pointed everyone away from herself to her Son. The way to honour her is to do what she said: "Whatsoever he saith unto you, do it."
+
+# 8. The Bible and the canon
 
 ### The deuterocanonical books
 
@@ -182,7 +276,7 @@ Catholic catechisms follow Augustine's numbering, which joins "no other gods" an
 
 > **Deuteronomy 4:15-16:** "Take ye therefore good heed unto yourselves; for ye saw no manner of similitude on the day that the LORD spake unto you in Horeb out of the midst of the fire: Lest ye corrupt yourselves, and make you a graven image, the similitude of any figure, the likeness of male or female,"
 
-# 8. Faith and works
+# 9. Faith and works
 
 The Council of Trent declared: "If any one saith, that by **faith alone** the impious is justified… let him be anathema" (Session 6, canon 9). Paul said the opposite:
 
@@ -228,7 +322,7 @@ Jesus gave Peter "the keys of the kingdom of heaven" (Matthew 16:19), and Peter 
 
 # Sources
 
-- _Catechism of the Catholic Church_ (2nd ed., 1997), 499, 816, 881-882, 2084-2132; Boniface VIII, _Unam Sanctam_ (1302); Council of Trent, Session 4 (1546) and Session 6, canons on justification (1547); Vatican II, _Dei Verbum_ (1965); Council of Florence, _Laetentur Caeli_ (1439); International Theological Commission, _The Hope of Salvation for Infants Who Die Without Being Baptised_ (2007); _CCC_ 1476-1479; Clement VI, _Unigenitus Dei Filius_ (1343); Thomas Aquinas, _Summa Theologiae_, Supplement, q. 25, a. 1.
+- _Catechism of the Catholic Church_ (2nd ed., 1997), 499, 816, 881-882, 2084-2132; Boniface VIII, _Unam Sanctam_ (1302); Council of Trent, Session 4 (1546) and Session 6, canons on justification (1547); Vatican II, _Dei Verbum_ (1965); Council of Florence, _Laetentur Caeli_ (1439); Stafford Poole, _Our Lady of Guadalupe: The Origins and Sources of a Mexican National Symbol, 1531-1797_ (1995); Leo XIII, _Octobri Mense_ (1891); Epiphanius, _Panarion_ 79; International Theological Commission, _The Hope of Salvation for Infants Who Die Without Being Baptised_ (2007); _CCC_ 1476-1479; Clement VI, _Unigenitus Dei Filius_ (1343); Thomas Aquinas, _Summa Theologiae_, Supplement, q. 25, a. 1.
 - Origen, _Commentary on Matthew_ 10.17; 12.10-11; Augustine, _Retractations_ 1.21; Jerome, _Against Helvidius_ and prefaces to the Vulgate; Firmilian, _Letter to Cyprian_ (Cyprian, Epistle 74); Bede, _Ecclesiastical History_ 1.30.
 - Canons of Constantinople I (381) and Chalcedon (451); Valentinian III, _Novella_ 17 (445); Siricius, _Letter to Himerius_ (385); _Acts of the Council of Ephesus_, session 3 (431).
 - Lorenzo Valla, _On the Donation of Constantine_ (1440); Eamon Duffy, _Saints and Sinners: A History of the Popes_ (4th ed., 2014).

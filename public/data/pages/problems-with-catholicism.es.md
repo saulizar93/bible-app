@@ -2,7 +2,7 @@
 
 La Iglesia Católica Romana enseña que es la única Iglesia fundada por Cristo, que Cristo hizo a Pedro la roca y el portador de las llaves, y que los obispos de Roma heredan la autoridad de Pedro: «el Romano Pontífice, en razón de su oficio de Vicario de Cristo… tiene sobre la Iglesia potestad plena, suprema y universal» (_Catecismo de la Iglesia Católica_ 882). El papa Bonifacio VIII fue más allá: «es absolutamente necesario para la salvación de toda criatura humana estar sometida al Romano Pontífice» (_Unam Sanctam_, 1302).
 
-Esta página prueba esas afirmaciones con la Escritura y la historia. Varios puntos se tratan en detalle en otras páginas de esta aplicación (**Mateo 16:18**, **Los primeros obispos de Roma**, **La única iglesia verdadera**, **Veneración de imágenes**, **El bautismo**, **¿Quién nos dio la Biblia?**, **Libros deuterocanónicos** e **Historia de la Iglesia**), así que aquí se resumen y se conectan.
+Esta página prueba esas afirmaciones con la Escritura y la historia. Varios puntos se tratan en detalle en otras páginas de esta aplicación (**Mateo 16:18**, **Los primeros obispos de Roma**, **La única iglesia verdadera**, **Veneración de imágenes**, **El bautismo**, **¿Quién nos dio la Biblia?**, **Sobre María**, **Libros deuterocanónicos** e **Historia de la Iglesia**), así que aquí se resumen y se conectan.
 
 Muchos católicos aman sinceramente a Jesús. La pregunta no es su sinceridad, sino si estas doctrinas vienen de los apóstoles. Los de Berea fueron alabados por comprobar con las Escrituras aun lo que decía un apóstol:
 
@@ -158,7 +158,101 @@ La Iglesia presenta cada nuevo título mariano como una verdad que siempre estuv
 
 > **2 Timoteo 4:3-4:** «Porque vendrá tiempo cuando no sufrirán la sana doctrina; antes, teniendo comezón de oír, se amontonarán maestros conforme a sus propias concupiscencias, y apartarán de la verdad sus oídos y se volverán a las fábulas.»
 
-# 7. La Biblia y el canon
+# 7. El culto a María y a Guadalupe
+
+Esta sección resume la página **Sobre María**, donde cada punto está documentado con sus fuentes.
+
+### Una devoción que creció siglo tras siglo
+
+Los apóstoles nunca oraron a María, y ninguna carta del Nuevo Testamento la menciona siquiera por nombre. Los escritos cristianos más antiguos después del Nuevo Testamento (la _Didajé_, Clemente de Roma, Ignacio, Policarpo) no contienen ninguna oración a ella. Casi todas las creencias posteriores sobre ella vienen del **Protoevangelio de Santiago (Jacobo)** (hacia el año 150), una novela apócrifa que la misma iglesia rechazó. Hacia el 375, cuando un grupo de mujeres en Arabia comenzó a ofrecer tortas a María, **Epifanio** las condenó como herejes: «que nadie adore a María» (_Panarion_ 79.7). El título «Madre de Dios» se impuso en Éfeso (431) después de que la corte del emperador fue colmada de oro. Luego vinieron la _Salve_, «vida, dulzura y esperanza nuestra» (siglo XI); la segunda mitad del Ave María (oficial en 1568); la Inmaculada Concepción (1854); la Asunción (1950); «Madre de la Iglesia» (1964). Cada paso fue una añadidura; ninguno vino de los apóstoles.
+
+### Una María para cada nación
+
+Cada pueblo ha recibido una María a su propia imagen, con su propio rostro, piel, vestido y milagros: la **Guadalupe** morena de México, las Vírgenes negras de **Częstochowa** (Polonia), **Montserrat** y **Guadalupe** de Extremadura (España), **Aparecida** (Brasil), **La Negrita** (Costa Rica), **La Vang** (Vietnam), **Akita** (Japón), **Kibeho** (Ruanda), y cientos más. Cada una es «Nuestra Señora», cada una es patrona de su nación, y cada una tiene su propio santuario, fiesta y promesas. La Escritura tiene una sola María, una mujer judía de Nazaret. Estas Marías fueron hechas según los deseos de los hombres, no reveladas por Dios; son exactamente lo que Pablo describió:
+
+> **Romanos 1:23, 25:** «y cambiaron la gloria del Dios incorruptible, en semejanza de imagen de hombre corruptible… ya que cambiaron la verdad de Dios por la mentira, adorando y sirviendo a la criatura antes que al Creador, el cual es bendito por siempre. Amén.»
+
+### Guadalupe: una historia sin testigos
+
+Según el relato oficial, María se apareció en **1531** al indio **Juan Diego** en el cerro del **Tepeyac** e imprimió su imagen en su tilma. Pero el primer relato publicado apareció **117 años después**, en **1648** (Miguel Sánchez). El obispo **Zumárraga**, quien supuestamente recibió la tilma milagrosa, escribió cartas y libros hasta su muerte en 1548 y **nunca lo menciona**. Ningún cronista del siglo XVI lo menciona. El franciscano **Bernardino de Sahagún** desconfiaba del santuario, porque el Tepeyac había sido el lugar de la diosa madre azteca **Tonantzin**, «nuestra madre», y los indios todavía llamaban a la Virgen con ese nombre. En **1556** el provincial franciscano **Francisco de Bustamante** predicó públicamente que la imagen había sido **pintada por un indio**, Marcos, y en la investigación que siguió nadie habló de una aparición. En 1996 el mismo abad que cuidaba la pintura en la Basílica de Guadalupe, **Guillermo Schulenburg**, dijo que Juan Diego era «un símbolo, no una realidad». El sacerdote católico e historiador **Stafford Poole** concluyó que la historia no puede rastrearse hasta 1531.
+
+### Dos Marías en guerra
+
+El 16 de septiembre de 1810 el cura **Miguel Hidalgo** comenzó la guerra de independencia tomando un estandarte de la **Virgen de Guadalupe** del santuario de Atotonilco, y su ejército marchó bajo él gritando: «¡Viva la Virgen de Guadalupe, muera el mal gobierno!». Los españoles respondieron con su propia María: el virrey hizo llevar a la catedral a la **Virgen de los Remedios**, la Virgen de los conquistadores y de los _peninsulares_, vestida de general, y la proclamó **«Generala»** del ejército realista. Mexicanos murieron bajo el estandarte de una María matando a españoles que peleaban bajo el de otra. Si las dos eran la misma María en el cielo, estaba peleando contra sí misma. La verdad es más sencilla: ninguna era María de Nazaret. Eran símbolos nacionales, y cada bando le dio a su María la causa que ya quería.
+
+### Jesús nunca fomentó la devoción a su madre
+
+Cuando una mujer de la multitud bendijo el vientre que lo trajo, Jesús la corrigió de inmediato: «Antes bienaventurados los que oyen la palabra de Dios, y la guardan» (Lucas 11:27-28). Cuando su madre y sus hermanos vinieron a buscarlo, señaló a sus discípulos: «todo aquel que hiciere la voluntad de Dios, ese es mi hermano, y mi hermana, y mi madre» (Marcos 3:35). Su familia espiritual estaba primero. En las palabras que registran los Evangelios, nunca se dirige a ella como «madre», y mucho menos como «nuestra madre»: la llama «**Mujer**» (Juan 2:4; 19:26). En la cruz la puso al cuidado de Juan, «y desde aquella hora el discípulo la recibió en su casa» (Juan 19:27), porque sus propios hermanos todavía no creían en Él (Juan 7:5). Eso fue un hijo que proveía para su madre viuda, no el nombramiento de una reina celestial. La última aparición de María es en Hechos 1:14, orando **con** los discípulos, una creyente entre muchos. Y su propia instrucción para nosotros es lo contrario de la devoción mariana:
+
+> **Juan 2:5:** «Su madre dijo a los siervos: Haced todo lo que Él os dijere.»
+
+### María necesitaba un Salvador
+
+María llamó a Dios «**mi Salvador**» (Lucas 1:47). Cuarenta días después del parto trajo la ofrenda de la Ley, «uno para holocausto, y otro para **ofrenda por el pecado**: y el sacerdote hará expiación por ella» (Lucas 2:22-24; Levítico 12:8). Solo un hombre fue sin pecado:
+
+> **Hebreos 4:15:** «Porque no tenemos un Sumo Sacerdote que no pueda compadecerse de nuestras flaquezas; sino uno que fue tentado en todo como nosotros, pero sin pecado.»
+
+> **1 Pedro 2:22:** «El cual no hizo pecado; ni fue hallado engaño en su boca:»
+
+Después de Pentecostés la Escritura no le da a María ningún título, ningún oficio ni ningún trato especial. Las epístolas nunca la mencionan por nombre.
+
+### La criatura saltó por Jesús, no por María
+
+Los apologistas católicos dicen que Juan el Bautista saltó en el vientre de Elisabet a causa de María. Pero el ángel ya había prometido que Juan sería «lleno del Espíritu Santo, aun desde el vientre de su madre» (Lucas 1:15), porque era enviado a preparar el camino del **Señor**. Elisabet explica su gozo: «¿Y de dónde esto a mí, que la madre de **mi Señor** venga a mí?» (Lucas 1:43). El gozo era por el Señor que María llevaba. Y cuando Elisabet bendice a María misma, es por su fe: «bienaventurada la que **creyó**» (Lucas 1:45).
+
+### El Ave María no es una oración bíblica
+
+> «Dios te salve, María, llena eres de gracia, el Señor es contigo; bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros pecadores, ahora y en la hora de nuestra muerte. Amén.»
+
+La primera mitad suena a la Biblia, porque toma prestados dos saludos: el del ángel (Lucas 1:28) y el de Elisabet (Lucas 1:42). Pero eran **saludos** dirigidos a una mujer viva, cara a cara, no **oraciones** dirigidas a ella. Gabriel no le estaba orando a María, ni tampoco Elisabet.
+
+Ni siquiera las palabras prestadas son lo que Lucas escribió. **La Biblia nunca llama a María «llena de gracia».** La palabra del ángel es un solo verbo griego, κεχαριτωμένη (_kecharitōmenē_), «favorecida, agraciada» (el mismo verbo que Pablo usa de todos los creyentes: Dios «nos hizo aceptos» en el Amado, Efesios 1:6). «Llena de gracia» viene del latín de la Vulgata, _gratia plena_. Hasta el sitio católico Catholic Answers reconoce que «no es literalmente “llena de gracia”». Cuando el Nuevo Testamento griego dice de verdad «lleno de gracia», usa dos palabras, πλήρης χάριτος (_plērēs charitos_), y las dice de **Jesús**: «el Verbo fue hecho carne… **lleno de gracia** y de verdad» (Juan 1:14). La única otra persona llamada «llena de gracia» es **Esteban**, en el Texto Crítico de Hechos 6:8: «Esteban, lleno de gracia y de poder» (el Textus Receptus dice «lleno de fe y de poder»); la Douay-Rheims católica dice «Stephen, **full of grace** and fortitude», y Straubinger «Esteban, **lleno de gracia** y de poder». Si «lleno de gracia» hiciera a alguien sin pecado, haría sin pecado también a Esteban.
+
+Y las Biblias católicas modernas ya no apoyan las palabras de la oración. La _New American Bible, Revised Edition_, la traducción de los obispos católicos de Estados Unidos, dice: «Hail, favored one! The Lord is with you» («¡Salve, **favorecida**! El Señor está contigo»). No «llena de gracia», y sin «bendita tú entre las mujeres», que el Texto Crítico deja solo en labios de Elisabet (Lucas 1:42). La Biblia ecumenica _Revised Standard Version original (RSV) también dice «Hail, O favored one» («Salve, oh **favorecida**»). Pero la \_Ignatius Catholic Study Bible_ (RSV Segunda Edición Católica) modificó la traducción original para poner «Hail, full of grace» en el texto; aunque su propia nota de estudio en Lucas 1:28 admite de dónde vienen esas palabras: «La expresión _llena de gracia_ **tiene sus raíces en la tradición católica** y se remonta a **la traducción de San Jerónimo** de este versículo en la Vulgata latina». Luego la llama «fundamentalmente precisa», pero la admisión queda en pie: las palabras del Ave María vienen del latín de Jerónimo, no del griego de Lucas. La segunda mitad, «Santa María, Madre de Dios, ruega por nosotros pecadores, ahora y en la hora de nuestra muerte», **no está en la Biblia en absoluto**; se añadió a fines de la Edad Media y se hizo oficial en el Breviario Romano de 1568. Usar palabras de la Biblia no hace bíblica una oración: Satanás también citó la Escritura (Mateo 4:6). Y el rosario repite esta oración cincuenta y tres veces, aunque Jesús dijo: «cuando oréis, no uséis vanas repeticiones, como hacen los gentiles» (Mateo 6:7).
+
+### Orar solo a Dios
+
+La Escritura está llena de mandatos de orar, y todos dirigen la oración a **Dios**. Ninguno nos dice que oremos a María, a un santo o a un ángel, y ningún creyente de la Biblia lo hace jamás:
+
+> **Salmos 50:15:** «**Invócame** en el día de la angustia; y te libraré, y tú me honrarás.»
+
+> **Salmos 65:2:** «**Tú** oyes la oración; a ti vendrá toda carne.»
+
+> **Mateo 6:6, 9:** «Mas tú, cuando ores, entra en tu alcoba, y cerrada tu puerta **ora a tu Padre** que está en secreto… Vosotros, pues, oraréis así: Padre nuestro que estás en el cielo, santificado sea tu nombre.»
+
+> **Filipenses 4:6:** «Por nada estéis afanosos, sino sean conocidas vuestras peticiones **delante de Dios** en toda oración y súplica, con acción de gracias.»
+
+> **Juan 14:14:** «Si algo **pidiereis en mi nombre, yo** lo haré.»
+
+Dios mismo nos dice a quién acudir en el día de la angustia: a Él. Cuando Cornelio cayó a los pies de Pedro, Pedro lo levantó: «Levántate; yo mismo también soy hombre» (Hechos 10:26). Cuando Juan se postró ante un ángel, el ángel le dijo: «Mira que no lo hagas… Adora a Dios» (Apocalipsis 22:9).
+
+### Un solo mediador
+
+Roma llama a María «Mediadora», y León XIII escribió que «nadie va a Cristo sino por su Madre» (_Octobri Mense_, 1891). La Escritura dice que hay un solo mediador, y no es una mujer en el cielo, sino el Hombre sin pecado que murió por nosotros y vive para interceder por nosotros:
+
+> **1 Timoteo 2:5:** «Porque hay un solo Dios, y un solo mediador entre Dios y los hombres, Jesucristo hombre;»
+
+> **Hebreos 7:25:** «por lo cual puede también salvar eternamente a los que por Él se acercan a Dios, viviendo siempre para interceder por ellos.»
+
+### El culto a María en México
+
+Cada 12 de diciembre, millones de peregrinos van a la Basílica de Guadalupe; el gobierno de la Ciudad de México contó unos 13 millones en 2025. Muchos recorren el último tramo **de rodillas** como penitencia o para cumplir una promesa. A medianoche le cantan _Las Mañanitas_. Le llevan flores, encienden veladoras ante su imagen, le cantan himnos de alabanza, danzan ante ella, y la llaman «Reina de México», «Emperatriz de las Américas» y «Madre de todos los mexicanos». La ciudad le dio el mérito a ella, no a Dios, por el fin de una inundación y de una epidemia. Israel hizo lo mismo con la «reina del cielo»:
+
+> **Jeremías 7:18:** «Los hijos recogen la leña, y los padres encienden el fuego, y las mujeres amasan la masa, para hacer tortas a **la reina del cielo** y para derramar libaciones a otros dioses y provocarme a ira.»
+
+> **Jeremías 44:17:** «sino que ciertamente pondremos por obra toda palabra que ha salido de nuestra boca, para ofrecer incienso a **la reina del cielo**, derramándole libaciones, como hemos hecho nosotros y nuestros padres, nuestros reyes y nuestros príncipes, en las ciudades de Judá y en las plazas de Jerusalén, y fuimos saciados de pan, y estuvimos alegres, y no vimos mal alguno.»
+
+Arrodillarse ante una imagen, encenderle velas, cantarle alabanzas, hacerle mandas y atribuirle la liberación es exactamente lo que la Escritura llama idolatría, sea cual sea el nombre que se le dé a la imagen:
+
+> **Éxodo 20:4-5:** «No te harás imagen, ni ninguna semejanza de cosa que esté arriba en el cielo, ni abajo en la tierra, ni en las aguas debajo de la tierra. No te inclinarás a ellas, ni las honrarás; porque yo, Jehová tu Dios, soy Dios celoso…»
+
+> **Isaías 42:8:** «Yo soy Jehová; ese es mi nombre; y a otro no daré mi gloria, ni mi alabanza a imágenes talladas.»
+
+> **1 Juan 5:21:** «Hijitos, guardaos de los ídolos. Amén.»
+
+La verdadera María de Nazaret fue una creyente fiel que necesitó un Salvador, y que apartó a todos de sí misma para señalar a su Hijo. La manera de honrarla es hacer lo que ella dijo: «Haced todo lo que Él os dijere».
+
+# 8. La Biblia y el canon
 
 ### Los libros deuterocanónicos
 
@@ -182,7 +276,7 @@ Los catecismos católicos siguen la numeración de Agustín, que une «no tendr�
 
 > **Deuteronomio 4:15-16:** «Guardad, pues, mucho vuestras almas: pues ninguna figura visteis el día que Jehová os habló en Horeb de en medio del fuego; para que no os corrompáis, y hagáis para vosotros escultura, imagen de figura alguna, efigie de varón o hembra,»
 
-# 8. La fe y las obras
+# 9. La fe y las obras
 
 El Concilio de Trento declaró: «Si alguno dijere que el impío se justifica **por la sola fe**… sea anatema» (Sesión 6, canon 9). Pablo dijo lo contrario:
 
@@ -228,7 +322,7 @@ Jesús le dio a Pedro «las llaves del reino del cielo» (Mateo 16:19), y Pedro 
 
 # Fuentes
 
-- _Catecismo de la Iglesia Católica_ (2.ª ed., 1997), 499, 816, 881-882, 2084-2132; Bonifacio VIII, _Unam Sanctam_ (1302); Concilio de Trento, Sesión 4 (1546) y Sesión 6, cánones sobre la justificación (1547); Vaticano II, _Dei Verbum_ (1965); Concilio de Florencia, _Laetentur Caeli_ (1439); Comisión Teológica Internacional, _La esperanza de salvación para los niños que mueren sin bautismo_ (2007); _CIC_ 1476-1479; Clemente VI, _Unigenitus Dei Filius_ (1343); Tomás de Aquino, _Suma Teológica_, Suplemento, c. 25, a. 1.
+- _Catecismo de la Iglesia Católica_ (2.ª ed., 1997), 499, 816, 881-882, 2084-2132; Bonifacio VIII, _Unam Sanctam_ (1302); Concilio de Trento, Sesión 4 (1546) y Sesión 6, cánones sobre la justificación (1547); Vaticano II, _Dei Verbum_ (1965); Concilio de Florencia, _Laetentur Caeli_ (1439); Stafford Poole, _Our Lady of Guadalupe: The Origins and Sources of a Mexican National Symbol, 1531-1797_ (1995); León XIII, _Octobri Mense_ (1891); Epifanio, _Panarion_ 79; Comisión Teológica Internacional, _La esperanza de salvación para los niños que mueren sin bautismo_ (2007); _CIC_ 1476-1479; Clemente VI, _Unigenitus Dei Filius_ (1343); Tomás de Aquino, _Suma Teológica_, Suplemento, c. 25, a. 1.
 - Orígenes, _Comentario a Mateo_ 10.17; 12.10-11; Agustín, _Retractaciones_ 1.21; Jerónimo, _Contra Helvidio_ y prefacios a la Vulgata; Firmiliano, _Carta a Cipriano_ (Cipriano, Epístola 74); Beda, _Historia eclesiástica_ 1.30.
 - Cánones de Constantinopla I (381) y Calcedonia (451); Valentiniano III, _Novela_ 17 (445); Siricio, _Carta a Himerio_ (385); _Actas del Concilio de Éfeso_, sesión 3 (431).
 - Lorenzo Valla, _Sobre la Donación de Constantino_ (1440); Eamon Duffy, _Santos y pecadores: una historia de los papas_ (4.ª ed., 2014).
