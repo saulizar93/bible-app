@@ -124,6 +124,14 @@ Jesus warned against exactly this:
 
 > **Colossians 2:8:** "Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ."
 
+### Transubstantiation and the Jews
+
+Once the host was declared to be Christ Himself, a new accusation was born against the Jews: that they stole consecrated hosts to stab, burn or "crucify" Christ again. As the _Jewish Encyclopedia_ notes, the accusation "arose after Pope Innocent III had recognized (1215) the doctrine of transubstantiation," and it "brought thousands of Jews to the stake." The first recorded case was at **Beelitz**, near Berlin, in **1243**, where Jews were burned on the spot later called the _Judenberg_. In **1298**, a host accusation at **Röttingen** set off the massacres led by a man called **Rintfleisch**, which swept through scores of Jewish communities in Franconia. Others followed at **Deggendorf** (1338), still celebrated there for centuries as a miracle, **Brussels** (1370), **Prague** (1389) and many more. The feast of Corpus Christi, created to honour the host, only made the accusation more dangerous.
+
+And the same council that defined transubstantiation, the Fourth Lateran Council (1215, canon 1), also decreed how Jews were to be treated. Canon 68 ordered that Jews and Muslims "shall be marked off in the eyes of the public from other peoples through the character of their dress," the origin of the Jewish badge in much of Europe, and that "during Holy Week they shall not leave their houses at all except in case of urgent necessity." Canon 69 barred them from public office. The council that made the host into God also made the Jew into a marked man.
+
+Jesus taught the opposite: "Love your enemies, bless them that curse you, do good to them that hate you" (Matthew 5:44). And Paul, speaking of the Jews who rejected the gospel, said: "as touching the election, they are beloved for the fathers' sakes" (Romans 11:28).
+
 # 6. Mary
 
 Catholic teaching holds four Marian dogmas: Mother of God (Ephesus, 431), perpetual virginity ("ever-virgin," Lateran Synod, 649), Immaculate Conception (1854) and bodily Assumption (1950). Only the first rests on Scripture — and it is a statement about **Jesus**, that the child she bore was God manifest in the flesh.

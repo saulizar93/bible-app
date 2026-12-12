@@ -124,6 +124,14 @@ Jesús advirtió precisamente contra esto:
 
 > **Colosenses 2:8:** «Mirad que nadie os engañe por medio de filosofías y vanas sutilezas, según las tradiciones de los hombres, conforme a los rudimentos del mundo, y no según Cristo.»
 
+### La transubstanciación y los judíos
+
+Una vez que se declaró que la hostia era Cristo mismo, nació una nueva acusación contra los judíos: que robaban hostias consagradas para apuñalar, quemar o «crucificar» de nuevo a Cristo. Como señala la _Jewish Encyclopedia_, la acusación «surgió después de que el papa Inocencio III reconoció (1215) la doctrina de la transubstanciación», y «llevó a miles de judíos a la hoguera». El primer caso registrado fue en **Beelitz**, cerca de Berlín, en **1243**, donde se quemó a judíos en el lugar que después se llamó el _Judenberg_. En **1298**, una acusación de hostia en **Röttingen** desató las masacres encabezadas por un hombre llamado **Rintfleisch**, que arrasaron decenas de comunidades judías en Franconia. Siguieron otras en **Deggendorf** (1338), celebrada allí durante siglos como un milagro, **Bruselas** (1370), **Praga** (1389) y muchas más. La fiesta de Corpus Christi, creada para honrar la hostia, solo hizo más peligrosa la acusación.
+
+Y el mismo concilio que definió la transubstanciación, el IV Concilio de Letrán (1215, canon 1), también decretó cómo se debía tratar a los judíos. El canon 68 ordenó que judíos y musulmanes «se distingan a los ojos del público de los demás pueblos por el carácter de su vestido», el origen del distintivo judío en gran parte de Europa, y que «durante la Semana Santa no salgan de sus casas en absoluto, salvo en caso de necesidad urgente». El canon 69 les prohibió los cargos públicos. El concilio que hizo de la hostia un Dios también hizo del judío un hombre marcado.
+
+Jesús enseñó lo contrario: «Amad a vuestros enemigos, bendecid a los que os maldicen, haced bien a los que os aborrecen» (Mateo 5:44). Y Pablo, hablando de los judíos que rechazaron el evangelio, dijo: «en cuanto a la elección, son muy amados por causa de los padres» (Romanos 11:28).
+
 # 6. María
 
 La enseñanza católica sostiene cuatro dogmas marianos: Madre de Dios (Éfeso, 431), virginidad perpetua («siempre virgen», Sínodo de Letrán, 649), Inmaculada Concepción (1854) y Asunción corporal (1950). Solo el primero descansa en la Escritura, y es una afirmación acerca de **Jesús**: que el niño que ella dio a luz era Dios manifestado en carne.
