@@ -1049,3 +1049,4 @@
 - 2026-12-11: problems-with-catholicism (EN/ES): Siricius 385 bullet expanded (full quote, meaning, first decretal, Ephesus 431, Chalcedon 'Peter has spoken through Leo', Gal 2:20, Col 1:27).
 - 2026-12-12: problems-with-catholicism (EN/ES), keys point 3: Peter's honor tied to his confession (Mt 16:16-17), first in order not rank (Acts 8:14; 15:19; Gal 2:11; 1 Pet 5:1; Lk 22:26). KJV/RVG checked.
 - 2026-12-12: problems-with-catholicism (EN/ES), keys point 3: Peter's honor tied to his confession (Mt 16:16-17), first in order not rank (Acts 8:14; 15:19; Gal 2:11; 1 Pet 5:1; Lk 22:26). KJV/RVG checked.
+- 2026-12-12: problems-with-catholicism (EN/ES), Contradictions: new first subsection 'My kingdom is not of this world' (Jn 6:15; Lk 12:14; Mt 20:25-26; 26:52; Jn 18:36 vs Papal States 756-1870, Julius II, Dictatus Papae, Unam Sanctam, tiara, Albigensian Crusade, Ad extirpanda, Vatican state; Acts 3:6; 2 Cor 10:4). Sources updated.
