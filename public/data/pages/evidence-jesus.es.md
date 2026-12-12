@@ -62,7 +62,7 @@ Celso escribió el primer libro entero contra el cristianismo. No negó que Jes�
 
 ### Talo y Flegonte (historiadores, siglos I–II)
 
-Según el escritor cristiano Julio Africano (hacia 220), el historiador Talo intentó explicar **las tinieblas de la crucifixión** como un eclipse de sol, lo cual es imposible en la Pascua, cuando la luna está llena. Africano cita también a Flegonte sobre una gran oscuridad en el reinado de Tiberio. Sus obras se perdieron, pero incluso sus intentos de explicar la oscuridad muestran que se hablaba de ella.
+Según el escritor cristiano Julio Africano (hacia 220), el historiador **Talo**, «en el tercer libro de sus historias», intentó explicar **las tinieblas de la crucifixión** como un eclipse de sol, «sin razón, según me parece», dice Africano, pues un eclipse es imposible en la Pascua, cuando la luna está llena. Africano cita también a **Flegonte** de Tralles, quien registró un gran eclipse de sol en el reinado de Tiberio (Julio Africano, _Cronografía_, fragmento 18, conservado por Jorge Sincelo, _Cronografía_). Orígenes también cita las _Crónicas_ (u _Olimpiadas_) de Flegonte sobre un eclipse y terremotos en tiempos de Tiberio (_Contra Celso_ 2.33; 2.59). Las obras de Talo y Flegonte se perdieron, pero incluso sus intentos de explicar la oscuridad muestran que se hablaba de ella.
 
 ### El Corán (siglo VII)
 
@@ -212,6 +212,7 @@ Jesús es la figura mejor atestiguada del mundo antiguo: amigos y enemigos, jud�
 
 # Fuentes
 
+- Julio Africano, _Cronografía_, fragmento 18 (en Jorge Sincelo, _Cronografía_; en inglés en _Ante-Nicene Fathers_, vol. 6); Orígenes, _Contra Celso_ 2.33, 2.59.
 - William D. Edwards, Wesley J. Gabel y Floyd E. Hosmer, «On the Physical Death of Jesus Christ», _JAMA_ 255, n.º 11 (1986): 1455–1463.
 - Meir Bar-Ilan, «Illiteracy in the Land of Israel in the First Centuries C.E.» (1992); Catherine Hezser, _Jewish Literacy in Roman Palestine_ (Mohr Siebeck, 2001).
 - Lee Strobel, _El caso de Cristo_ (Vida, 2000; orig. _The Case for Christ_, Zondervan, 1998; ed. actualizada 2016).

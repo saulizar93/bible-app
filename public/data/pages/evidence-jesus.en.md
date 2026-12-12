@@ -62,7 +62,7 @@ Celsus wrote the first book-length attack on Christianity. He did not deny that 
 
 ### Thallus and Phlegon (historians, 1st–2nd century)
 
-According to the Christian writer Julius Africanus (c. 220), the historian Thallus tried to explain the **darkness at the crucifixion** as a solar eclipse — which is impossible at Passover, when the moon is full. Africanus also cites Phlegon for a great darkness in the reign of Tiberius. Their works are lost, but even their attempts to explain the darkness away show that it was being discussed.
+According to the Christian writer Julius Africanus (c. 220), the historian **Thallus**, "in the third book of his histories," tried to explain the **darkness at the crucifixion** as a solar eclipse, "unreasonably, as it seems to me," says Africanus, since an eclipse is impossible at Passover, when the moon is full. Africanus also cites **Phlegon** of Tralles, who recorded a great eclipse of the sun in the reign of Tiberius (Julius Africanus, _Chronography_, fragment 18, preserved by George Syncellus, _Chronographia_). Origen also cites Phlegon's _Chronicles_ (or _Olympiads_) for an eclipse and earthquakes in the time of Tiberius (_Against Celsus_ 2.33; 2.59). The works of Thallus and Phlegon are lost, but even their attempts to explain the darkness away show that it was being talked about.
 
 ### The Qur'an (7th century)
 
@@ -212,6 +212,7 @@ Jesus is the best-attested figure of the ancient world: friends and enemies, Jew
 
 # Sources
 
+- Julius Africanus, _Chronography_, fragment 18 (in George Syncellus, _Chronographia_; English in _Ante-Nicene Fathers_, vol. 6); Origen, _Against Celsus_ 2.33, 2.59.
 - William D. Edwards, Wesley J. Gabel and Floyd E. Hosmer, "On the Physical Death of Jesus Christ," _JAMA_ 255, no. 11 (1986): 1455–1463.
 - Meir Bar-Ilan, "Illiteracy in the Land of Israel in the First Centuries C.E." (1992); Catherine Hezser, _Jewish Literacy in Roman Palestine_ (Mohr Siebeck, 2001).
 - Lee Strobel, _The Case for Christ_ (Zondervan, 1998; updated 2016).
