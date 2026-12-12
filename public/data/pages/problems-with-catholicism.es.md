@@ -12,11 +12,19 @@ Muchos católicos aman sinceramente a Jesús. La pregunta no es su sinceridad, s
 
 El texto principal del papado es Mateo 16:18. Los apologistas católicos explican que Jesús hablaba arameo, idioma en el que «Pedro» y «roca» son la misma palabra, _Kefa_. Pero el Espíritu Santo nos dio el Evangelio en griego, y Mateo escribió dos palabras distintas: «tú eres **Petros**, y sobre esta **petra** edificaré mi iglesia». _Petros_ es un nombre masculino que significa «una piedra»; _petra_ es la palabra femenina para roca, roca firme. El Antiguo Testamento griego (la Septuaginta, LXX) muestra lo que era un _petros_: en 2 Macabeos 1:16 los sacerdotes «arrojaron piedras» (_petrous_) por una puerta oculta en el techo y abatieron al comandante del rey, y en 2 Macabeos 4:41 la multitud «tomó piedras» (_petrous_) y garrotes para lanzarlos contra los hombres de Lisímaco. Un _petros_ es una piedra que se puede tomar con la mano y arrojar, no la roca firme sobre la que se edifica una casa. La Biblia llama a Cristo la _petra_: la «roca de caída» (Romanos 9:33; 1 Pedro 2:8), «y la Roca era Cristo» (1 Corintios 10:4). En el Antiguo Testamento Dios es la Roca (en hebreo _tsur_), y no hay otra:
 
+> **Mateo 16:16,18:** «Y respondiendo Simón Pedro, dijo: Tú eres el Cristo, el Hijo del Dios viviente... Y yo también te digo que tú eres Pedro, y sobre **esta roca** edificaré mi iglesia, y las puertas del infierno no prevalecerán contra ella.»
+
 > **Isaías 44:8 (BSB):** «¡Vosotros sois mis testigos! ¿Hay algún Dios fuera de mí? No hay otra **Roca**; no conozco ninguna.»
 
 > **2 Samuel 22:32:** «Porque ¿quién es Dios, sino Jehová? ¿Y quién es **la Roca**, sino nuestro Dios?»
 
 > **Salmos 62:2:** «Sólo Él es **mi Roca** y mi salvación; Él es mi defensa, no seré removido.»
+
+> **Mateo 7:24:** «Cualquiera, pues, que oye estas mis palabras, y las hace, le compararé a un hombre prudente, que edificó su casa sobre una **roca**.»
+
+> **1 Corintios 10:4:** «y todos bebieron la misma bebida espiritual; porque bebían de la Roca espiritual que los seguía, y **la Roca era Cristo**.»
+
+> **Romanos 9:33:** «como está escrito: He aquí pongo en Sión piedra de tropiezo, y **roca** de caída; y todo aquel que en Él creyere no será avergonzado.»
 
 > **1 Corintios 3:11:** «Porque nadie puede poner otro **fundamento** que el que está puesto, el cual es **Jesucristo**.»
 

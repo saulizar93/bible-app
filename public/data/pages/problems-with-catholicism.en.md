@@ -12,11 +12,19 @@ Many Catholics love Jesus sincerely. The question is not their sincerity but whe
 
 The main text for the papacy is Matthew 16:18. Catholic apologists explain that Jesus spoke Aramaic, in which "Peter" and "rock" are the same word, _Kepha_. But the Holy Spirit gave us the Gospel in Greek, and Matthew wrote two different words: "thou art **Petros**, and upon this **petra** I will build my church." _Petros_ is a masculine name meaning "a stone"; _petra_ is the feminine word for rock, bedrock. The Greek Old Testament (the Septuagint, LXX) shows what a _petros_ was: in 2 Maccabees 1:16 the priests "threw stones" (_petrous_) down through a hidden door in the roof and struck down the king's commander, and in 2 Maccabees 4:41 the crowd "caught stones" (_petrous_) and clubs to throw at Lysimachus's men. A _petros_ is a stone you can pick up and throw, not the bedrock a house is built on. The Bible calls Christ the _petra_: the "rock of offence" (Romans 9:33; 1 Peter 2:8), "and that Rock was Christ" (1 Corinthians 10:4). In the Old Testament God is the Rock (Hebrew _tsur_), and there is no other:
 
+> **Matthew 16:16,18:** "And Simon Peter answered and said, Thou art the Christ, the Son of the living God... And I say also unto thee, That thou art Peter, and upon **this rock** I will build my church; and the gates of hell shall not prevail against it."
+
 > **Isaiah 44:8 (BSB):** "You are My witnesses! Is there any God but Me? There is **no other Rock**; I know not one."
 
 > **2 Samuel 22:32:** "For who is God, save the LORD? and who is **a rock**, save our God?"
 
 > **Psalms 62:2:** "He **only** is **my rock** and my salvation; he is my defence; I shall not be greatly moved."
+
+> **Matthew 7:24:** "Therefore whosoever heareth these sayings of mine, and doeth them, I will liken him unto a wise man, which built his house upon a **rock**"
+
+> **1 Corinthians 10:4:** "And did all drink the same spiritual drink: for they drank of that spiritual Rock that followed them: and **that Rock was Christ**."
+
+> **Romans 9:33:** "As it is written, Behold, I lay in Sion a stumblingstone and **rock** of offence: and whosoever believeth on him shall not be ashamed."
 
 > **1 Corinthians 3:11:** "For other **foundation** can no man lay than that is laid, which is Jesus Christ."
 
