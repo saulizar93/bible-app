@@ -82,7 +82,35 @@ Solo con fuentes no cristianas sabemos que Jesús vivió en Judea en el siglo I;
 
 Las pequeñas diferencias entre los Evangelios (¿el manto de Jesús era escarlata o púrpura? ¿cuántos ángeles había en el sepulcro?) son lo que esperamos de testigos **independientes** que cuentan la misma historia desde ángulos distintos. Si los cuatro relatos fueran idénticos palabra por palabra, sospecharíamos que se pusieron de acuerdo.
 
-# 3. Los hechos que aceptan casi todos los historiadores
+# 3. Escrito temprano, no tarde
+
+Comparada con la de otros hombres famosos del mundo antiguo, la vida de Jesús se puso por escrito notablemente pronto después de su muerte.
+
+| Persona | Murió | Principales relatos de su vida que se conservan | Distancia |
+| --- | --- | --- | --- |
+| Alejandro Magno | 323 a.C. | Plutarco (hacia el 100 d.C.) y Arriano (hacia el 130 d.C.) | unos 400–450 años |
+| Tiberio, emperador cuando Jesús fue crucificado | 37 d.C. | Tácito (hacia 116), Suetonio (hacia 121), Dion Casio (hacia 230) | unos 80–190 años |
+| Jesús | hacia 30–33 d.C. | Las cartas de Pablo (hacia 50–60); los cuatro Evangelios (hacia 65–95) | unos 20–60 años |
+
+Los historiadores todavía escriben las vidas de Alejandro y Tiberio a partir de esas fuentes tardías. Y en el caso de Jesús la distancia es aún menor de lo que parece: en 1 Corintios 15:3-7 Pablo repite un resumen del evangelio que él había «recibido» («que Cristo murió por nuestros pecados… que fue sepultado, y que resucitó al tercer día»), que la mayoría de los estudiosos, incluidos los escépticos, fechan pocos años después de la crucifixión. Pablo añade que la mayoría de los quinientos testigos del Cristo resucitado aún vivían: «de los cuales muchos viven aún» (1 Corintios 15:6).
+
+### ¿Por qué no antes?
+
+Algunos preguntan por qué los apóstoles no lo escribieron todo de inmediato. Pero considere la situación:
+
+- **El ministerio fue corto.** Jesús enseñó públicamente unos tres años (Juan menciona tres Pascuas: 2:13; 6:4; 11:55).
+- **La gente no sabía leer.** Los estudios sobre la Palestina romana calculan que solo alrededor del **3%** de la población sabía leer (Meir Bar-Ilan; Catherine Hezser, _Jewish Literacy in Roman Palestine_, 2001). Era una cultura oral, donde la enseñanza se oía, se memorizaba y se repetía; aun las Escrituras se conocían sobre todo al oírlas leer en la sinagoga. Jesús envió a sus apóstoles a **predicar**, y «la fe viene por el oír» (Romanos 10:17). Ir de pueblo en pueblo en persona alcanzaba a mucha más gente que un libro que casi nadie podía leer.
+- **Los testigos oculares vivían.** Mientras a los apóstoles se les podía oír y preguntar en persona, su testimonio vivo era la autoridad.
+
+Pero a medida que los apóstoles envejecían y se acercaban a la muerte, se volvió urgente dejar por escrito la enseñanza apostólica, para que la iglesia la tuviera después de que ellos se fueran. Eso es exactamente lo que dicen:
+
+> **2 Pedro 1:14-15:** «sabiendo que en breve debo dejar mi tabernáculo, como nuestro Señor Jesucristo me ha declarado. También yo procuraré con diligencia, que después de mi muerte, vosotros podáis en todo momento tener memoria de estas cosas.»
+
+> **2 Timoteo 4:6:** «Porque yo ya estoy para ser sacrificado, y el tiempo de mi partida está cercano.»
+
+En esa misma última carta, Pablo le dijo a Timoteo que se aferrara a lo escrito: «Pero persiste tú en lo que has aprendido y te persuadiste… **Toda Escritura es dada por inspiración de Dios**» (2 Timoteo 3:14, 16). Lucas escribió para que Teófilo conociera «la **certeza** de las cosas en las que has sido instruido» (Lucas 1:4), y Juan: «estas se han escrito, para que creáis que Jesús es el Cristo, el Hijo de Dios; y para que creyendo, tengáis vida en su nombre» (Juan 20:31).
+
+# 4. Los hechos que aceptan casi todos los historiadores
 
 Gary Habermas revisó más de 2.000 obras académicas sobre la resurrección escritas desde 1975, por creyentes y escépticos. Un pequeño conjunto de hechos es aceptado por casi todos ellos (los «hechos mínimos»):
 
@@ -104,7 +132,7 @@ Más de quinientos a la vez, «de los cuales muchos viven aún»; es decir: vaya
 
 > **Mateo 28:11-15:** «Y yendo ellas, he aquí unos de la guardia vinieron a la ciudad, y dieron aviso a los príncipes de los sacerdotes de todas las cosas que habían acontecido. Y reuniéndose con los ancianos, y habido consejo, dieron mucho dinero a los soldados, diciendo: Decid: Sus discípulos vinieron de noche, mientras dormíamos, y lo hurtaron. Y si esto llegare a oídos del gobernador, nosotros le persuadiremos, y os haremos seguros. Y ellos tomando el dinero, hicieron como fueron instruidos; y este dicho ha sido divulgado entre los judíos hasta el día de hoy.»
 
-# 4. Detalles que nadie inventaría
+# 5. Detalles que nadie inventaría
 
 Los historiadores confían en los detalles que **avergüenzan** a quienes los cuentan, porque nadie inventa material que perjudique su propia causa:
 
@@ -114,7 +142,7 @@ Los historiadores confían en los detalles que **avergüenzan** a quienes los cu
 - **Jesús clama en la cruz**: «Dios mío, Dios mío, ¿por qué me has abandonado?» (Mateo 27:46).
 - **Es ejecutado por crucifixión**, la muerte más vergonzosa del mundo romano; Deuteronomio 21:23 decía: «maldito por Dios es el colgado». Ningún judío que inventara un Mesías lo habría hecho crucificar.
 
-# 5. Murieron por ello
+# 6. Murieron por ello
 
 Las personas pueden morir por algo que **creen** que es verdad, aunque sea falso. Pero los apóstoles estaban en una posición única: no morían por algo que les habían contado; morían por algo que afirmaban haber **visto con sus propios ojos**. Los mentirosos son malos mártires. Nadie muere por lo que sabe que es mentira, sin nada que ganar.
 
@@ -124,7 +152,7 @@ Las personas pueden morir por algo que **creen** que es verdad, aunque sea falso
 - La tradición antigua dice que la mayoría de los demás apóstoles también murieron mártires, y que Juan murió anciano después de su destierro en Patmos. (_The Fate of the Apostles_, de Sean McDowell, 2015, examina cada tradición y su fiabilidad.)
 - Y Tácito y Plinio describen a cristianos comunes que escogieron ser quemados, crucificados o despedazados por perros antes que negar a Cristo.
 
-# 6. Las explicaciones alternativas fracasan
+# 7. Las explicaciones alternativas fracasan
 
 - **«Los discípulos robaron el cuerpo».** Entonces murieron por lo que sabían que era mentira; y la guardia romana y el sello (Mateo 27:62-66) se interponen.
 - **«Jesús no murió de verdad; se desmayó y revivió».** Los verdugos romanos eran expertos en la muerte; una lanza le atravesó el costado (Juan 19:34). Un hombre medio muerto, azotado y crucificado, no podría mover una gran piedra, vencer a los guardias y convencer a sus seguidores de que había **vencido** a la muerte.
@@ -134,7 +162,7 @@ Las personas pueden morir por algo que **creen** que es verdad, aunque sea falso
 
 Solo una explicación da cuenta de **todos** los hechos: Jesús resucitó de entre los muertos.
 
-# 7. Un efecto que exige una causa
+# 8. Un efecto que exige una causa
 
 Piense en el tamaño del cambio:
 
@@ -154,19 +182,19 @@ Algo enorme ocurrió en Jerusalén hacia el año 30. Los discípulos dijeron qu�
 
 > **1 Corintios 15:20:** «Mas ahora Cristo ha resucitado de los muertos; primicias de los que durmieron es hecho.»
 
-# 8. La profecía
+# 9. La profecía
 
 Siglos antes de Jesús, las Escrituras hebreas describieron el lugar de nacimiento del Mesías, su sufrimiento y muerte por los pecados de otros, y su resurrección:
 
-> **Miqueas 5:2:** «Pero tú, Belén Efrata, aunque eres pequeña entre los millares de Judá, de ti me saldrá el que será Señor en Israel; y sus salidas han sido desde el principio, desde la eternidad.»
+> **Miqueas 5:2:** «Pero tú, Belén Efrata, aunque eres pequeña entre los millares de Judá, **de ti me saldrá el que será Señor en Israel**; y sus salidas han sido desde el principio, desde la eternidad.»
 
-> **Isaías 53:5-6:** «Mas Él herido fue por nuestras transgresiones, molido por nuestros pecados; el castigo de nuestra paz fue sobre Él, y por sus llagas fuimos nosotros curados. Todos nosotros nos descarriamos como ovejas, cada cual se apartó por su camino; mas Jehová cargó en Él el pecado de todos nosotros.»
+> **Isaías 53:4-6:** Ciertamente Él llevó nuestras enfermedades, y **sufrió nuestros dolores**; y nosotros le tuvimos por azotado, por herido de Dios y abatido. Mas **Él herido fue por nuestras transgresiones**, molido **por nuestros pecados**; el castigo de nuestra paz fue sobre Él, y por sus llagas fuimos nosotros curados. Todos nosotros nos descarriamos como ovejas, cada cual se apartó por su camino; mas **Jehová cargó en Él el pecado de todos nosotros**.»
 
-> **Salmos 22:16-18:** «Porque perros me han rodeado, me ha cercado cuadrilla de malignos; horadaron mis manos y mis pies. Contar puedo todos mis huesos; ellos me miran, y me observan. Repartieron entre sí mis vestiduras, y sobre mi ropa echaron suertes.»
+> **Salmos 22:16-18:** «Porque perros me han rodeado, me ha cercado cuadrilla de malignos; **horadaron (_agujerear o perforar_) mis manos y mis pies**. Contar puedo todos mis huesos; ellos me miran, y me observan. Repartieron entre sí mis vestiduras, y **sobre mi ropa echaron suertes**.»
 
-> **Salmos 16:10:** «Porque no dejarás mi alma en el infierno; ni permitirás que tu Santo vea corrupción.»
+> **Salmos 16:10:** «Porque no dejarás mi alma en el infierno; **ni permitirás que tu Santo vea corrupción**.»
 
-El gran rollo de Isaías hallado entre los Rollos del Mar Muerto, copiado más de un siglo antes del nacimiento de Jesús, contiene Isaías 53; así que no pudo haberse escrito después de los hechos.
+El gran rollo de Isaías hallado entre los Rollos del Mar Muerto, copiado más de un siglo **antes** del nacimiento de Jesús, contiene Isaías 53; así que no pudo haberse escrito después de los hechos.
 
 # Conclusión
 
@@ -176,6 +204,7 @@ Jesús es la figura mejor atestiguada del mundo antiguo: amigos y enemigos, jud�
 
 # Fuentes
 
+- Meir Bar-Ilan, «Illiteracy in the Land of Israel in the First Centuries C.E.» (1992); Catherine Hezser, _Jewish Literacy in Roman Palestine_ (Mohr Siebeck, 2001).
 - Lee Strobel, _El caso de Cristo_ (Vida, 2000; orig. _The Case for Christ_, Zondervan, 1998; ed. actualizada 2016).
 - Flavio Josefo, _Antigüedades de los judíos_ 18.63-64; 20.200; 4.219. (Reconstrucción del _Testimonium_ según John P. Meier, _Un judío marginal_, vol. 1, 1991; versión árabe de Agapio en Shlomo Pines, _An Arabic Version of the Testimonium Flavianum_, 1971.)
 - Tácito, _Anales_ 15.44; Plinio el Joven, _Cartas_ 10.96; Suetonio, _Claudio_ 25.4 y _Nerón_ 16; Luciano, _La muerte de Peregrino_ 11-13; Orígenes, _Contra Celso_; Mara bar Serapión, _Carta a su hijo_ (British Library Add. MS 14658); Talmud de Babilonia, _Sanedrín_ 43a.

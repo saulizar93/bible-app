@@ -82,7 +82,35 @@ From non-Christian sources alone we know that Jesus lived in Judea in the first 
 
 The small differences between the Gospels (was Jesus' robe scarlet or purple? how many angels at the tomb?) are what we expect from **independent** witnesses telling the same story from different angles. If the four accounts were identical word for word, we would suspect collusion.
 
-# 3. The facts that almost all historians accept
+# 3. Written early, not late
+
+Compared with other famous men of the ancient world, Jesus' life was written down remarkably soon after His death.
+
+| Person | Died | Main surviving accounts of his life | Gap |
+| --- | --- | --- | --- |
+| Alexander the Great | 323 B.C. | Plutarch (c. A.D. 100) and Arrian (c. A.D. 130) | about 400–450 years |
+| Tiberius, emperor when Jesus was crucified | A.D. 37 | Tacitus (c. 116), Suetonius (c. 121), Cassius Dio (c. 230) | about 80–190 years |
+| Jesus | c. A.D. 30–33 | Paul's letters (c. 50–60); the four Gospels (c. 65–95) | about 20–60 years |
+
+Historians still write the lives of Alexander and Tiberius from those later sources. And for Jesus the gap is even smaller than it looks: in 1 Corinthians 15:3-7 Paul repeats a summary of the gospel that he had "received" ("that Christ died for our sins… that he was buried, and that he rose again the third day"), which most scholars, including skeptics, date to within a few years of the crucifixion. Paul adds that most of the five hundred witnesses of the risen Christ were still alive: "of whom the greater part remain unto this present" (1 Corinthians 15:6).
+
+### Why not sooner?
+
+Some ask why the apostles did not write everything down at once. But consider the situation:
+
+- **The ministry was short.** Jesus taught publicly for about three years (John mentions three Passovers: 2:13; 6:4; 11:55).
+- **The people could not read.** Studies of Roman Palestine estimate that only about **3%** of the population was literate (Meir Bar-Ilan; Catherine Hezser, _Jewish Literacy in Roman Palestine_, 2001). It was an oral culture, where teaching was heard, memorized and repeated; even the Scriptures were known mainly by hearing them read in the synagogue. Jesus sent His apostles to **preach**, and "faith cometh by hearing" (Romans 10:17). Going from town to town in person reached far more people than a book that almost no one could read.
+- **The eyewitnesses were alive.** While the apostles could be heard and questioned in person, their living testimony was the authority.
+
+But as the apostles grew old and faced death, it became urgent to leave the apostolic teaching in writing, so the church would have it after they were gone. That is exactly what they say:
+
+> **2 Peter 1:14-15:** "Knowing that shortly I must put off this my tabernacle, even as our Lord Jesus Christ hath shewed me. Moreover I will endeavour that ye may be able after my decease to have these things always in remembrance."
+
+> **2 Timothy 4:6:** "For I am now ready to be offered, and the time of my departure is at hand."
+
+In that same last letter, Paul told Timothy to hold on to what was written: "But continue thou in the things which thou hast learned and hast been assured of… **All scripture is given by inspiration of God**" (2 Timothy 3:14, 16). Luke wrote so that Theophilus "mightest know the **certainty** of those things, wherein thou hast been instructed" (Luke 1:4), and John: "these are written, that ye might believe that Jesus is the Christ, the Son of God; and that believing ye might have life through his name" (John 20:31).
+
+# 4. The facts that almost all historians accept
 
 Gary Habermas surveyed more than 2,000 scholarly works on the resurrection written since 1975, by believers and skeptics alike. A small set of facts is accepted by nearly all of them (the "minimal facts"):
 
@@ -104,7 +132,7 @@ More than five hundred people at once, "of whom the greater part remain unto thi
 
 > **Matthew 28:11-15:** "Now when they were going, behold, some of the watch came into the city, and shewed unto the chief priests all the things that were done. And when they were assembled with the elders, and had taken counsel, they gave large money unto the soldiers, Saying, Say ye, His disciples came by night, and stole him away while we slept. And if this come to the governor’s ears, we will persuade him, and secure you. So they took the money, and did as they were taught: and this saying is commonly reported among the Jews until this day."
 
-# 4. Details no one would invent
+# 5. Details no one would invent
 
 Historians trust details that are **embarrassing** to the people who report them, because no one invents material that hurts their own cause:
 
@@ -114,7 +142,7 @@ Historians trust details that are **embarrassing** to the people who report them
 - **Jesus cries on the cross**, "My God, my God, why hast thou forsaken me?" (Matthew 27:46).
 - **He is executed by crucifixion**, the most shameful death in the Roman world; Deuteronomy 21:23 said, "he that is hanged is accursed of God." No Jew inventing a Messiah would have him crucified.
 
-# 5. They died for it
+# 6. They died for it
 
 People will die for something they **believe** is true, even if it is false. But the apostles were in a unique position: they were not dying for something they had been told; they were dying for something they claimed to have **seen with their own eyes**. Liars make poor martyrs. No one dies for what he knows is a lie, with nothing to gain.
 
@@ -124,7 +152,7 @@ People will die for something they **believe** is true, even if it is false. But
 - Ancient tradition says that most of the other apostles also died as martyrs, and that John died old after exile on Patmos. (Sean McDowell's _The Fate of the Apostles_, 2015, examines each tradition and its reliability.)
 - And Tacitus and Pliny describe ordinary Christians who chose to be burned, crucified or torn by dogs rather than deny Christ.
 
-# 6. The alternative explanations fail
+# 7. The alternative explanations fail
 
 - **"The disciples stole the body."** Then they died for what they knew was a lie — and the Roman guard and seal (Matthew 27:62-66) stand in the way.
 - **"Jesus did not really die; he fainted and revived."** Roman executioners were experts in death; a spear was thrust into his side (John 19:34). A half-dead man, whipped and crucified, could not move a great stone, overpower guards, and convince his followers that he had **conquered** death.
@@ -134,7 +162,7 @@ People will die for something they **believe** is true, even if it is false. But
 
 Only one explanation accounts for **all** the facts: Jesus rose from the dead.
 
-# 7. An effect that demands a cause
+# 8. An effect that demands a cause
 
 Think of the size of the change:
 
@@ -154,19 +182,19 @@ Something enormous happened in Jerusalem around A.D. 30. The disciples said what
 
 > **1 Corinthians 15:20:** "But now is Christ risen from the dead, and become the firstfruits of them that slept."
 
-# 8. Prophecy
+# 9. Prophecy
 
 Centuries before Jesus, the Hebrew Scriptures described the Messiah's birthplace, his suffering and death for the sins of others, and his resurrection:
 
-> **Micah 5:2:** "But thou, Beth-lehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting."
+> **Micah 5:2:** "But thou, Beth-lehem Ephratah, though thou be little among the thousands of Judah, yet **out of thee shall he come forth unto me that is to be ruler in Israel**; whose goings forth have been from of old, from everlasting."
 
-> **Isaiah 53:5-6:** "But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed. All we like sheep have gone astray; we have turned every one to his own way; and the LORD hath laid on him the iniquity of us all."
+> **Isaiah 53:4-6:** "Surely **he hath borne our griefs**, and carried our sorrows: yet we did esteem him stricken, smitten of God, and afflicted. But **he was wounded for our transgressions**, he was **bruised for our iniquities**: the chastisement of our peace was upon him; and with his stripes we are healed. All we like sheep have gone astray; we have turned every one to his own way; and **the LORD hath laid on him the iniquity of us all**."
 
-> **Psalm 22:16-18:** "For dogs have compassed me: the assembly of the wicked have inclosed me: they pierced my hands and my feet. I may tell all my bones: they look and stare upon me. They part my garments among them, and cast lots upon my vesture."
+> **Psalm 22:16-18:** "For dogs have compassed me: the assembly of the wicked have inclosed me: **they pierced my hands and my feet**. I may tell all my bones: they look and stare upon me. They part my garments among them, and **cast lots upon my vesture**."
 
-> **Psalm 16:10:** "For thou wilt not leave my soul in hell; neither wilt thou suffer thine Holy One to see corruption."
+> **Psalm 16:10:** "For thou wilt not leave my soul in hell; **neither wilt thou suffer thine Holy One to see corruption**."
 
-The Great Isaiah Scroll found among the Dead Sea Scrolls, copied more than a century before Jesus was born, contains Isaiah 53 — so it cannot have been written after the fact.
+The Great Isaiah Scroll found among the Dead Sea Scrolls, copied more than a century **before** Jesus was born, contains Isaiah 53 — so it cannot have been written after the fact.
 
 # Conclusion
 
@@ -176,6 +204,7 @@ Jesus is the best-attested figure of the ancient world: friends and enemies, Jew
 
 # Sources
 
+- Meir Bar-Ilan, "Illiteracy in the Land of Israel in the First Centuries C.E." (1992); Catherine Hezser, _Jewish Literacy in Roman Palestine_ (Mohr Siebeck, 2001).
 - Lee Strobel, _The Case for Christ_ (Zondervan, 1998; updated 2016).
 - Flavius Josephus, _Antiquities of the Jews_ 18.63-64; 20.200; 4.219. (Reconstruction of the _Testimonium_ following John P. Meier, _A Marginal Jew_, vol. 1, 1991; Agapius' Arabic version in Shlomo Pines, _An Arabic Version of the Testimonium Flavianum_, 1971.)
 - Tacitus, _Annals_ 15.44; Pliny the Younger, _Letters_ 10.96; Suetonius, _Claudius_ 25.4 and _Nero_ 16; Lucian, _The Passing of Peregrinus_ 11-13; Origen, _Against Celsus_; Mara bar Serapion, _Letter to his son_ (British Library Add. MS 14658); Babylonian Talmud, _Sanhedrin_ 43a.
