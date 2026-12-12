@@ -1047,3 +1047,5 @@
 - 2026-12-11: problems-with-catholicism (EN/ES), section 5: new subsection 'Transubstantiation and the Jews' (host desecration libel after 1215: Beelitz 1243, Röttingen/Rintfleisch 1298, Deggendorf, Brussels, Prague; Lateran IV canons 68-69; Mt 5:44, Rom 11:28).
 - 2026-12-11: problems-with-catholicism (EN/ES), section 3 timeline: new '756 onward' bullet (Papal States; Damasus/Ursinus 366 + Ammianus 27.3; 24 popes 872-965, 9 in 896-904; Cadaver Synod, Stephen VI strangled; Sergius III; Theophylact/Marozia, John XII; Jn 18:36). Sources updated.
 - 2026-12-11: problems-with-catholicism (EN/ES): Siricius 385 bullet expanded (full quote, meaning, first decretal, Ephesus 431, Chalcedon 'Peter has spoken through Leo', Gal 2:20, Col 1:27).
+- 2026-12-12: problems-with-catholicism (EN/ES), keys point 3: Peter's honor tied to his confession (Mt 16:16-17), first in order not rank (Acts 8:14; 15:19; Gal 2:11; 1 Pet 5:1; Lk 22:26). KJV/RVG checked.
+- 2026-12-12: problems-with-catholicism (EN/ES), keys point 3: Peter's honor tied to his confession (Mt 16:16-17), first in order not rank (Acts 8:14; 15:19; Gal 2:11; 1 Pet 5:1; Lk 22:26). KJV/RVG checked.
