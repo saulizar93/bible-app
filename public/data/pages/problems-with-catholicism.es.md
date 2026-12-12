@@ -310,6 +310,69 @@ Roma enseña que la Iglesia guarda un **tesoro** formado por los méritos de Cri
 
 > **1 Juan 1:7:** «mas si andamos en luz, como Él está en luz, tenemos comunión unos con otros, y la sangre de Jesucristo su Hijo nos limpia de todo pecado.»
 
+# 10. Contradicciones
+
+Roma afirma que su enseñanza nunca cambia, porque el Espíritu Santo guarda a su Magisterio del error. La historia muestra otra cosa.
+
+### La infalibilidad llegó en 1870
+
+La infalibilidad papal no se definió sino hasta el Concilio Vaticano I, en **1870** (_Pastor Aeternus_). Durante dieciocho siglos ningún cristiano estuvo obligado a creerla. Y un concilio ecuménico que la misma Roma acepta había condenado a un papa como hereje: el Tercer Concilio de Constantinopla (681) anatematizó al **papa Honorio I** «porque hemos encontrado por su carta a Sergio que siguió su opinión en todo y confirmó sus dogmas impíos», y el papa León II confirmó la condena. O un concilio y un papa se equivocaron al condenarlo, o un papa se equivocó enseñando herejía.
+
+### Galileo
+
+La iglesia que se llama a sí misma la única intérprete auténtica de la Escritura usó la Escritura para condenar una verdad científica. En 1616 los teólogos del Santo Oficio declararon «formalmente herética» la afirmación de que el sol está inmóvil en el centro del mundo, porque contradecía textos como Josué 10:13. En 1633 **Galileo** fue declarado «vehementemente sospechoso de herejía», obligado a retractarse y mantenido bajo arresto domiciliario hasta su muerte. Su libro permaneció en el Índice de Libros Prohibidos hasta 1835, y solo en **1992** Juan Pablo II reconoció que los jueces se habían equivocado.
+
+### Papas contra papas
+
+- **La libertad religiosa.** Pío IX **condenó** la proposición de que «todo hombre es libre de abrazar y profesar la religión que, guiado por la luz de la razón, juzgue verdadera» (_Syllabus de errores_ 15, 1864). Un siglo después, el Concilio Vaticano II declaró que «la persona humana tiene derecho a la libertad religiosa» (_Dignitatis Humanae_ 2, 1965).
+- **La pena de muerte.** Los Estados Pontificios ejecutaron criminales hasta 1870, y el Catecismo de 1992 permitía la pena de muerte en algunos casos. En 2018 Francisco cambió el Catecismo para decir que «la pena de muerte es inadmisible» (_CIC_ 2267).
+- **Los niños sin bautismo.** El Concilio de Florencia enseñó que quienes mueren solo con el pecado original descienden al infierno; durante siglos los teólogos enseñaron el limbo; hoy la respuesta oficial es solo una «esperanza» (vea la sección 8).
+- **La carne en viernes.** Durante siglos se enseñó que comer carne en viernes era pecado mortal. En 1966 Pablo VI (_Paenitemini_) permitió a los obispos sustituirlo con otras penitencias. ¿Era pecado mortal en 1965 y ya no en 1967? Pablo ya había advertido de maestros que «mandarán abstenerse de alimentos que Dios creó para que con acción de gracias participasen de ellos los creyentes que han conocido la verdad» (1 Timoteo 4:3).
+
+### Tres papas a la vez
+
+De 1378 a 1417 (el Cisma de Occidente), dos y luego tres hombres afirmaban ser el papa al mismo tiempo, en Roma, en Aviñón y en Pisa. Cada uno tenía sus propios cardenales, y cada uno excomulgaba a los otros y a sus seguidores. Santos y teólogos estaban divididos entre ellos. El cisma lo terminó un concilio, el de Constanza, que depuso a los tres o aceptó su renuncia y eligió a un cuarto. Si la sucesión ininterrumpida de Pedro es lo que garantiza la iglesia verdadera, ¿cuál de los tres era Pedro?
+
+### De treinta sacramentos a siete
+
+Roma enseña que hay exactamente siete sacramentos instituidos por Cristo. Pero durante más de mil años nadie estuvo de acuerdo en el número. Pedro Damián contaba doce; Abelardo, cinco; y **Hugo de San Víctor** (muerto en 1141) enumeraba unos **treinta**, entre ellos la bendición de las palmas, la imposición de la ceniza y la dedicación de una iglesia. El número siete lo fijó Pedro Lombardo en el siglo XII, y se definió como dogma solo en Florencia (1439) y en Trento (1547). Cristo no dejó una lista que tardara once siglos en descubrirse.
+
+### El celibato, con excepciones
+
+Pedro, a quien Roma llama el primer papa, tenía esposa (Marcos 1:30; 1 Corintios 9:5), y Pablo dice que el obispo debe ser «marido de una sola esposa» (1 Timoteo 3:2). El Segundo Concilio de Letrán (1139) declaró inválidos los matrimonios de los sacerdotes. Sin embargo, Roma siempre ha permitido sacerdotes casados en las iglesias católicas orientales, y desde 1980 ordena a exministros anglicanos y luteranos casados. Si el celibato es tan santo que debe imponerse a todo sacerdote latino, ¿por qué se aceptan sacerdotes casados en estos casos? Y si los sacerdotes casados son aceptables, ¿por qué prohibir lo que Dios permitió? Pablo advirtió de los que «prohibirán casarse» (1 Timoteo 4:1-3).
+
+### Latría, dulía e hiperdulía
+
+Para responder a la acusación de idolatría, los teólogos católicos distinguen tres clases de honra: la _latría_ (del griego λατρεία), adoración solo para Dios; la _dulía_ (de δουλεία), veneración para los santos y los ángeles; y la _hiperdulía_, una veneración mayor para María, más que a los santos pero menos que a Dios. Ninguna de estas categorías está en la Biblia. Se desarrollaron después para defender prácticas que la Biblia prohíbe: Agustín contrapuso la _latreia_ (para Dios) a la _dulía_ (para los hombres) (_La ciudad de Dios_ 10.1); el Segundo Concilio de Nicea (787) usó una distinción parecida para defender las inclinaciones ante las imágenes; y los escolásticos medievales añadieron la _hiperdulía_ para María (Tomás de Aquino, _Suma_ II-II, c. 103, a. 4).
+
+Pero vea lo que las palabras significan en realidad. **δουλεία** (_douleia_, G1397) es la condición de un **esclavo** (δοῦλος). Aparece cinco veces en el Nuevo Testamento, y siempre significa **servidumbre** o **esclavitud**: «el espíritu de **servidumbre** para estar otra vez en temor» (Romanos 8:15); «la **servidumbre** de corrupción» (8:21); «no os sujetéis de nuevo al yugo de **esclavitud**» (Gálatas 5:1; véase 4:24); «durante toda la vida sujetos a **servidumbre**» (Hebreos 2:15). Así que la _dulía_ no es una suave «veneración»; es el servicio de un esclavo, y la _hiperdulía_ es literalmente «súper-esclavitud». Y la Escritura usa el verbo δουλεύω (_douleuō_, G1398) para el servicio que se debe a **Dios**, y para el servicio que los paganos daban a los **ídolos**:
+
+> **Mateo 6:24:** «Ninguno puede **servir** a dos señores… No podéis **servir** a Dios y a las riquezas.»
+
+> **Colosenses 3:24:** «…porque a Cristo el Señor **servís**.»
+
+> **1 Tesalonicenses 1:9:** «…y de cómo os convertisteis de los ídolos a Dios, para **servir** al Dios vivo y verdadero,»
+
+> **Gálatas 4:8:** «Mas entonces, no conociendo a Dios, **servíais** a los que por naturaleza no son dioses.»
+
+Así que, según las mismas palabras de la Biblia, dar _dulía_ a alguien que no es Dios no es una honra menor; es exactamente lo que hacían los gálatas con los dioses falsos antes de convertirse. Y la otra palabra no sale mejor: Pablo dice que los idólatras adoraron y **sirvieron** (ἐλάτρευσαν, _latreuō_) «a la criatura antes que al Creador» (Romanos 1:25). La Escritura no divide el servicio religioso en niveles; lo divide en servicio a Dios y servicio a todo lo demás.
+
+¿Y puede alguien distinguir entre _latría_, _dulía_ e _hiperdulía_ cuando se arrodilla ante una imagen, le enciende una vela y le ora? El gesto es el mismo, las palabras muchas veces son las mismas, y el corazón no puede medir grados de adoración.
+
+### La silla de Pedro
+
+En la Basílica de San Pedro la «Cátedra de Pedro» se honra como reliquia, encerrada en un gran monumento de bronce de Bernini, y se celebra con su propia fiesta el 22 de febrero. Pero cuando se sacó y se estudió entre 1968 y 1974, resultó ser un trono carolingio, sin ninguna parte anterior al siglo VI. Fue un regalo del rey franco **Carlos el Calvo** al papa Juan VIII, con motivo de su coronación como emperador en el año **875** d.C. Siglos después se le comenzó a honrar como la silla del mismo Pedro.
+
+### El fruto
+
+Jesús dijo que el árbol se conoce por su fruto (Mateo 7:16-20). Donde la Reforma puso la Biblia en manos de la gente común, la gente aprendió a leerla. Los economistas Sascha Becker y Ludger Woessmann encontraron que en la Prusia del siglo XIX el protestantismo «llevó a una mayor prosperidad económica, pero también a una mejor educación», y que la mayor alfabetización de los protestantes explicaba la mayor parte de la diferencia («Was Weber Wrong?», _Quarterly Journal of Economics_, 2009).
+
+En México la Iglesia católica tuvo el monopolio de la religión y de la educación durante tres siglos; la Inquisición funcionó aquí de 1571 a 1820. La libertad de cultos llegó solo con las Leyes de Reforma (1860), después de que el gobierno le quitó a la Iglesia sus tierras y el control de las escuelas. En el primer censo nacional, en 1895, solo el **17.6%** de los mexicanos de 15 años o más sabía leer y escribir. Hoy, con libertad religiosa, los cristianos protestantes y evangélicos han crecido de menos del 1% en 1930 al **11.2%** en 2020 (INEGI).
+
+Aun hoy, los libros que examinan la enseñanza católica a la luz de la Escritura son difíciles de encontrar en México. La mayoría de los libros que usé para estudiar estas preguntas tuve que comprarlos en inglés.
+
+> **Juan 8:32:** «y conoceréis la verdad, y la verdad os hará libres.»
+
 # Conclusión
 
 Estudiando la predicación católica, examiné cada versículo que se usa para el bautismo, las obras, la única iglesia verdadera, el purgatorio, María y los santos. Una y otra vez, con solo leer el versículo anterior o el siguiente se veía que el pasaje estaba siendo forzado a decir algo que no dice. Roma no es la única iglesia que hace esto, y por eso todo cristiano debe leer la Biblia por sí mismo. El modelo de la iglesia original sigue allí, en el libro de los Hechos y en las cartas de los apóstoles. Los cristianos pueden diferir en asuntos secundarios (Romanos 14:1-12); pero la salvación es por gracia, por medio de la fe en Jesucristo, y ninguna institución tiene sus llaves.
@@ -322,7 +385,7 @@ Jesús le dio a Pedro «las llaves del reino del cielo» (Mateo 16:19), y Pedro 
 
 # Fuentes
 
-- _Catecismo de la Iglesia Católica_ (2.ª ed., 1997), 499, 816, 881-882, 2084-2132; Bonifacio VIII, _Unam Sanctam_ (1302); Concilio de Trento, Sesión 4 (1546) y Sesión 6, cánones sobre la justificación (1547); Vaticano II, _Dei Verbum_ (1965); Concilio de Florencia, _Laetentur Caeli_ (1439); Stafford Poole, _Our Lady of Guadalupe: The Origins and Sources of a Mexican National Symbol, 1531-1797_ (1995); León XIII, _Octobri Mense_ (1891); Epifanio, _Panarion_ 79; Comisión Teológica Internacional, _La esperanza de salvación para los niños que mueren sin bautismo_ (2007); _CIC_ 1476-1479; Clemente VI, _Unigenitus Dei Filius_ (1343); Tomás de Aquino, _Suma Teológica_, Suplemento, c. 25, a. 1.
+- _Catecismo de la Iglesia Católica_ (2.ª ed., 1997), 499, 816, 881-882, 2084-2132; Bonifacio VIII, _Unam Sanctam_ (1302); Concilio de Trento, Sesión 4 (1546) y Sesión 6, cánones sobre la justificación (1547); Vaticano II, _Dei Verbum_ (1965); Concilio de Florencia, _Laetentur Caeli_ (1439); Stafford Poole, _Our Lady of Guadalupe: The Origins and Sources of a Mexican National Symbol, 1531-1797_ (1995); León XIII, _Octobri Mense_ (1891); Epifanio, _Panarion_ 79; Vaticano I, _Pastor Aeternus_ (1870); Tercer Concilio de Constantinopla (681); Pío IX, _Syllabus de errores_ (1864); Vaticano II, _Dignitatis Humanae_ (1965); Pablo VI, _Paenitemini_ (1966); Sascha O. Becker y Ludger Woessmann, «Was Weber Wrong? A Human Capital Theory of Protestant Economic History», _Quarterly Journal of Economics_ 124 (2009); INEGI, censos de 1895 y 2020; Comisión Teológica Internacional, _La esperanza de salvación para los niños que mueren sin bautismo_ (2007); _CIC_ 1476-1479; Clemente VI, _Unigenitus Dei Filius_ (1343); Tomás de Aquino, _Suma Teológica_, Suplemento, c. 25, a. 1.
 - Orígenes, _Comentario a Mateo_ 10.17; 12.10-11; Agustín, _Retractaciones_ 1.21; Jerónimo, _Contra Helvidio_ y prefacios a la Vulgata; Firmiliano, _Carta a Cipriano_ (Cipriano, Epístola 74); Beda, _Historia eclesiástica_ 1.30.
 - Cánones de Constantinopla I (381) y Calcedonia (451); Valentiniano III, _Novela_ 17 (445); Siricio, _Carta a Himerio_ (385); _Actas del Concilio de Éfeso_, sesión 3 (431).
 - Lorenzo Valla, _Sobre la Donación de Constantino_ (1440); Eamon Duffy, _Santos y pecadores: una historia de los papas_ (4.ª ed., 2014).

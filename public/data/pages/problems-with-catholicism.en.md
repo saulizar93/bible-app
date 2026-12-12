@@ -310,6 +310,69 @@ Rome teaches that the Church holds a **treasury** made up of the merits of Chris
 
 > **1 John 1:7:** "But if we walk in the light, as he is in the light, we have fellowship one with another, and the blood of Jesus Christ his Son cleanseth us from all sin."
 
+# 10. Contradictions
+
+Rome claims that its teaching never changes, because the Holy Spirit keeps its Magisterium from error. History shows a different picture.
+
+### Infallibility arrived in 1870
+
+Papal infallibility was not defined until the First Vatican Council, in **1870** (_Pastor Aeternus_). For eighteen centuries no Christian was required to believe it. And an ecumenical council that Rome itself accepts had condemned a pope as a heretic: the Third Council of Constantinople (681) anathematized **Pope Honorius I** "because we have found by his letter to Sergius that he followed his opinion in all things and confirmed his wicked dogmas," and Pope Leo II confirmed the condemnation. Either a council and a pope erred in condemning him, or a pope erred in teaching heresy.
+
+### Galileo
+
+The church that calls itself the only authentic interpreter of Scripture used Scripture to condemn a scientific truth. In 1616 the theologians of the Holy Office declared that the sun stands still at the center of the world to be "formally heretical," because it contradicted texts like Joshua 10:13. In 1633 **Galileo** was found "vehemently suspected of heresy," forced to recant, and kept under house arrest until his death. His book stayed on the Index of Forbidden Books until 1835, and only in **1992** did John Paul II acknowledge that the judges had erred.
+
+### Popes against popes
+
+- **Religious freedom.** Pius IX **condemned** the proposition that "every man is free to embrace and profess that religion which, guided by the light of reason, he shall consider true" (_Syllabus of Errors_ 15, 1864). A century later the Second Vatican Council declared that "the human person has a right to religious freedom" (_Dignitatis Humanae_ 2, 1965).
+- **The death penalty.** The Papal States executed criminals until 1870, and the Catechism of 1992 allowed the death penalty in some cases. In 2018 Francis changed the Catechism to say that "the death penalty is inadmissible" (_CCC_ 2267).
+- **Unbaptized infants.** The Council of Florence taught that those who die in original sin alone go down to hell; theologians taught limbo for centuries; now the official answer is only a "hope" (see section 8).
+- **Meat on Friday.** For centuries eating meat on a Friday was taught as a mortal sin. In 1966 Paul VI (_Paenitemini_) allowed bishops to replace it with other penances. Was it a mortal sin in 1965 and not in 1967? Paul had already warned against teachers "commanding to abstain from meats, which God hath created to be received with thanksgiving of them which believe and know the truth" (1 Timothy 4:3).
+
+### Three popes at once
+
+From 1378 to 1417 (the Western Schism), two and later three men claimed to be the pope at the same time, in Rome, in Avignon and in Pisa. Each had his own cardinals, and each excommunicated the others and their followers. Saints and theologians were divided between them. The schism was ended by a council, Constance, which deposed or accepted the resignation of all three and elected a fourth. If the unbroken succession of Peter is what guarantees the true church, which of the three was Peter?
+
+### From thirty sacraments to seven
+
+Rome teaches that there are exactly seven sacraments instituted by Christ. But for more than a thousand years nobody agreed on the number. Peter Damian counted twelve; Abelard, five; and **Hugh of St. Victor** (died 1141) listed about **thirty**, including the blessing of palms, receiving ashes and the dedication of a church. The number seven was fixed by Peter Lombard in the twelfth century, and defined as dogma only at Florence (1439) and Trent (1547). Christ did not leave a list that took eleven centuries to discover.
+
+### Celibacy, with exceptions
+
+Peter, whom Rome calls the first pope, had a wife (Mark 1:30; 1 Corinthians 9:5), and Paul says a bishop should be "the husband of one wife" (1 Timothy 3:2). The Second Lateran Council (1139) declared the marriages of priests invalid. Yet Rome has always allowed married priests in the Eastern Catholic churches, and since 1980 it has ordained married former Anglican and Lutheran ministers. If celibacy is so holy that it must be imposed on every Latin priest, why are married priests acceptable in these cases? And if married priests are acceptable, why forbid what God allowed? Paul warned of those "forbidding to marry" (1 Timothy 4:1-3).
+
+### Latria, dulia and hyperdulia
+
+To answer the charge of idolatry, Catholic theologians distinguish three kinds of honour: _latria_ (from Greek λατρεία), adoration for God alone; _dulia_ (from δουλεία), veneration for saints and angels; and _hyperdulia_, a higher veneration for Mary, more than the saints but less than God. None of these categories are in the Bible. They were developed later to defend practices the Bible forbids: Augustine set _latreia_ (for God) against _dulia_ (for men) (_City of God_ 10.1); the Second Council of Nicaea (787) used a similar distinction to defend bowing before images; and the medieval scholastics added _hyperdulia_ for Mary (Aquinas, _Summa_ II-II, q. 103, a. 4).
+
+But look at what the words actually mean. **δουλεία** (_douleia_, G1397) is the condition of a **slave** (δοῦλος). It appears five times in the New Testament, and every time it means **bondage**: "the spirit of **bondage** again to fear" (Romans 8:15); "the **bondage** of corruption" (8:21); "be not entangled again with the yoke of **bondage**" (Galatians 5:1; see 4:24); "all their lifetime subject to **bondage**" (Hebrews 2:15). So _dulia_ is not a gentle "veneration"; it is a slave's service, and _hyperdulia_ is literally "super-slavery." And Scripture uses the verb δουλεύω (_douleuō_, G1398) for the service owed to **God**, and for the service pagans gave to **idols**:
+
+> **Matthew 6:24:** "No man can **serve** two masters… Ye cannot **serve** God and mammon."
+
+> **Colossians 3:24:** "…for ye **serve** the Lord Christ."
+
+> **1 Thessalonians 1:9:** "…how ye turned to God from idols to **serve** the living and true God;"
+
+> **Galatians 4:8:** "Howbeit then, when ye knew not God, ye did **service** unto them which by nature are no gods."
+
+So by the Bible's own words, giving _dulia_ to someone other than God is not a lesser honour; it is exactly what the Galatians did to false gods before they were converted. And the other word fares no better: Paul says the idolaters "worshipped and **served** (ἐλάτρευσαν, _latreuō_) the creature more than the Creator" (Romans 1:25). Scripture does not divide religious service into levels; **it divides it into service to God and service to everything else**.
+
+And can anyone tell the difference between _latria_, _dulia_ and _hyperdulia_ when he kneels before an image, lights a candle and prays? The gesture is the same, the words are often the same, and the heart cannot measure degrees of worship.
+
+### The Chair of Peter
+
+In St. Peter's Basilica the "Chair of Peter" is honoured as a relic, enclosed in a great bronze monument by Bernini, and celebrated with its own feast on 22 February. But when it was taken out and studied between 1968 and 1974, it turned out to be a Carolingian throne, with no part older than the sixth century. It was a gift from the Frankish king **Charles the Bald** to Pope John VIII, for his coronation as emperor in **875**. It was centuries later that it came to be honoured as Peter's own chair.
+
+### The fruit
+
+Jesus said that a tree is known by its fruit (Matthew 7:16-20). Where the Reformation put the Bible into the hands of ordinary people, they learned to read it. Economists Sascha Becker and Ludger Woessmann found that in nineteenth-century Prussia, Protestantism "led to higher economic prosperity, but also to better education," and that Protestants' higher literacy accounted for most of the gap ("Was Weber Wrong?", _Quarterly Journal of Economics_, 2009).
+
+In Mexico the Catholic Church held a monopoly over religion and education for three centuries; the Inquisition operated there from 1571 to 1820. Freedom of worship came only with the Reform Laws (1860), after the government took away the Church's lands and its control of the schools. At the first national census, in 1895, only **17.6%** of Mexicans aged 15 and over could read and write. Today, with freedom of religion, Protestant and evangelical Christians have grown from less than 1% in 1930 to **11.2%** in 2020 (INEGI).
+
+Even now, books that examine Catholic teaching by Scripture are hard to find in Mexico. Most of the books I used to study these questions, I had to buy in English.
+
+> **John 8:32:** "And ye shall know the truth, and the truth shall make you free."
+
 # Conclusion
 
 Studying Catholic preaching, I examined every verse used for baptism, works, the one true church, purgatory, Mary and the saints. Again and again, simply reading the verse before or after showed that the passage was being made to say something it does not say. Rome is not the only church that does this, which is why every Christian should read the Bible for himself. The pattern of the original church is still there, in the book of Acts and the letters of the apostles. Christians may differ on secondary matters (Romans 14:1-12); but salvation is by grace through faith in Jesus Christ, and no institution holds the keys to it.
@@ -322,7 +385,7 @@ Jesus gave Peter "the keys of the kingdom of heaven" (Matthew 16:19), and Peter 
 
 # Sources
 
-- _Catechism of the Catholic Church_ (2nd ed., 1997), 499, 816, 881-882, 2084-2132; Boniface VIII, _Unam Sanctam_ (1302); Council of Trent, Session 4 (1546) and Session 6, canons on justification (1547); Vatican II, _Dei Verbum_ (1965); Council of Florence, _Laetentur Caeli_ (1439); Stafford Poole, _Our Lady of Guadalupe: The Origins and Sources of a Mexican National Symbol, 1531-1797_ (1995); Leo XIII, _Octobri Mense_ (1891); Epiphanius, _Panarion_ 79; International Theological Commission, _The Hope of Salvation for Infants Who Die Without Being Baptised_ (2007); _CCC_ 1476-1479; Clement VI, _Unigenitus Dei Filius_ (1343); Thomas Aquinas, _Summa Theologiae_, Supplement, q. 25, a. 1.
+- _Catechism of the Catholic Church_ (2nd ed., 1997), 499, 816, 881-882, 2084-2132; Boniface VIII, _Unam Sanctam_ (1302); Council of Trent, Session 4 (1546) and Session 6, canons on justification (1547); Vatican II, _Dei Verbum_ (1965); Council of Florence, _Laetentur Caeli_ (1439); Stafford Poole, _Our Lady of Guadalupe: The Origins and Sources of a Mexican National Symbol, 1531-1797_ (1995); Leo XIII, _Octobri Mense_ (1891); Epiphanius, _Panarion_ 79; Vatican I, _Pastor Aeternus_ (1870); Third Council of Constantinople (681); Pius IX, _Syllabus of Errors_ (1864); Vatican II, _Dignitatis Humanae_ (1965); Paul VI, _Paenitemini_ (1966); Sascha O. Becker and Ludger Woessmann, "Was Weber Wrong? A Human Capital Theory of Protestant Economic History," _Quarterly Journal of Economics_ 124 (2009); INEGI, censuses of 1895 and 2020; International Theological Commission, _The Hope of Salvation for Infants Who Die Without Being Baptised_ (2007); _CCC_ 1476-1479; Clement VI, _Unigenitus Dei Filius_ (1343); Thomas Aquinas, _Summa Theologiae_, Supplement, q. 25, a. 1.
 - Origen, _Commentary on Matthew_ 10.17; 12.10-11; Augustine, _Retractations_ 1.21; Jerome, _Against Helvidius_ and prefaces to the Vulgate; Firmilian, _Letter to Cyprian_ (Cyprian, Epistle 74); Bede, _Ecclesiastical History_ 1.30.
 - Canons of Constantinople I (381) and Chalcedon (451); Valentinian III, _Novella_ 17 (445); Siricius, _Letter to Himerius_ (385); _Acts of the Council of Ephesus_, session 3 (431).
 - Lorenzo Valla, _On the Donation of Constantine_ (1440); Eamon Duffy, _Saints and Sinners: A History of the Popes_ (4th ed., 2014).
