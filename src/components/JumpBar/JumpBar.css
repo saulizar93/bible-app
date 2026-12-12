@@ -73,10 +73,36 @@
   transform: scale(0.98);
 }
 
+.book-picker-trigger {
+  position: relative;
+}
+
+/* The book name may shrink (and ellipsize as a last resort); the chapter
+   number never does, so "Deut. 4" always shows its chapter. */
 .book-title {
+  display: flex;
+  min-width: 0;
+  white-space: nowrap;
+}
+
+.book-title-name {
+  min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+.book-title-ch {
+  flex-shrink: 0;
+}
+
+/* Invisible copy of the full title, used only to measure whether it fits. */
+.book-title-measure {
+  position: absolute;
+  left: 0;
+  top: 0;
+  visibility: hidden;
   white-space: nowrap;
+  pointer-events: none;
 }
 
 .picker-caret {

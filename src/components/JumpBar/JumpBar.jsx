@@ -1,9 +1,9 @@
-import { useState, useEffect, useRef, useMemo } from "react";
+import { useState, useEffect, useLayoutEffect, useRef, useMemo } from "react";
 import { flushSync } from "react-dom";
 import BookPicker from "../BookPicker/BookPicker.jsx";
 import BookFilterChart from "../BookFilterChart/BookFilterChart.jsx";
 import MainMenu from "../MainMenu/MainMenu.jsx";
-import { byId, parseRef, bookName } from "../../js/books.js";
+import { byId, parseRef, bookName, bookShort } from "../../js/books.js";
 import { searchAvailablePanes, splitSnippet } from "../../js/search.js";
 import { optionFor } from "../../js/data.js";
 import { isReady } from "../../js/offline.js";
@@ -99,6 +99,36 @@ export default function JumpBar({
 
   const displayTitle = book
     ? `${bookName(book, lang)} ${chapter}`
+    : placeholder;
+  // On narrow screens a long book name ("Deuteronomy 4") would be cut off
+  // before the chapter number. Measure the full title against the space the
+  // picker button has, and switch to the short form ("Deut. 4") when it
+  // doesn't fit. The chapter number never shrinks either way.
+  const pickerRef = useRef(null);
+  const measureRef = useRef(null);
+  const caretRef = useRef(null);
+  const [compactTitle, setCompactTitle] = useState(false);
+  useLayoutEffect(() => {
+    const btn = pickerRef.current;
+    const measure = measureRef.current;
+    if (!btn || !measure) return;
+    const check = () => {
+      const cs = getComputedStyle(btn);
+      const pad = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight);
+      const gap = parseFloat(cs.columnGap) || 0;
+      const caret = caretRef.current?.offsetWidth || 0;
+      const avail = btn.clientWidth - pad - gap - caret;
+      setCompactTitle(measure.offsetWidth > avail);
+    };
+    check();
+    const ro = new ResizeObserver(check);
+    ro.observe(btn);
+    return () => ro.disconnect();
+  }, [displayTitle]);
+  const titleName = book
+    ? compactTitle
+      ? bookShort(book, lang)
+      : bookName(book, lang)
     : placeholder;
   const isOT = (book?.n ?? 40) <= 39; // books 1–39: Hebrew/Aramaic; 40–66: Greek
   // Only offer the Strong's toggle when a pane shows a Strong's-tagged translation.
@@ -270,12 +300,19 @@ export default function JumpBar({
         <button
           type="button"
           className="book-picker-trigger"
+          ref={pickerRef}
           onClick={() => setBookPickerOpen(true)}
           aria-label={t.pickerAria}
           title={t.pickerTitle}
         >
-          <span className="book-title">{displayTitle}</span>
-          <span className="picker-caret" aria-hidden="true">
+          <span className="book-title-measure" ref={measureRef} aria-hidden="true">
+            {displayTitle}
+          </span>
+          <span className="book-title" title={displayTitle}>
+            <span className="book-title-name">{titleName}</span>
+            {book && <span className="book-title-ch">{"\u00a0"}{chapter}</span>}
+          </span>
+          <span className="picker-caret" ref={caretRef} aria-hidden="true">
             ▾
           </span>
         </button>

@@ -75,6 +75,14 @@ export const BOOKS = PACKED.split('\n').map((line, i) => {
 const ES_ABBR = `GÉN ÉXO LEV NÚM DEU JOS JUE RUT 1SA 2SA 1RE 2RE 1CR 2CR ESD NEH EST JOB SAL PRO ECL CNT ISA JER LAM EZE DAN OSE JOE AMÓ ABD JON MIQ NAH HAB SOF HAG ZAC MAL MAT MAR LUC JUA HCH ROM 1CO 2CO GÁL EFE FIL COL 1TS 2TS 1TI 2TI TIT FLM HEB SAN 1PE 2PE 1JN 2JN 3JN JUD APO`.split(' ');
 BOOKS.forEach((b, i) => { b.esAbbr = ES_ABBR[i]; });
 
+// Short reference forms for tight spaces ("Deut. 4", "Dt. 4"), same order as BOOKS.
+const EN_SHORT = `Gen.|Exod.|Lev.|Num.|Deut.|Josh.|Judg.|Ruth|1 Sam.|2 Sam.|1 Kgs.|2 Kgs.|1 Chr.|2 Chr.|Ezra|Neh.|Esth.|Job|Ps.|Prov.|Eccl.|Song|Isa.|Jer.|Lam.|Ezek.|Dan.|Hos.|Joel|Amos|Obad.|Jonah|Mic.|Nah.|Hab.|Zeph.|Hag.|Zech.|Mal.|Matt.|Mark|Luke|John|Acts|Rom.|1 Cor.|2 Cor.|Gal.|Eph.|Phil.|Col.|1 Thess.|2 Thess.|1 Tim.|2 Tim.|Titus|Phlm.|Heb.|Jas.|1 Pet.|2 Pet.|1 John|2 John|3 John|Jude|Rev.`.split('|');
+const ES_SHORT = `Gén.|Éx.|Lev.|Núm.|Deut.|Jos.|Jue.|Rut|1 Sam.|2 Sam.|1 Re.|2 Re.|1 Cró.|2 Cró.|Esd.|Neh.|Est.|Job|Sal.|Prov.|Ecl.|Cant.|Is.|Jer.|Lam.|Ez.|Dan.|Os.|Joel|Am.|Abd.|Jon.|Miq.|Nah.|Hab.|Sof.|Hag.|Zac.|Mal.|Mat.|Mar.|Luc.|Juan|Hch.|Rom.|1 Cor.|2 Cor.|Gál.|Ef.|Fil.|Col.|1 Tes.|2 Tes.|1 Tim.|2 Tim.|Tit.|Flm.|Heb.|Stg.|1 Ped.|2 Ped.|1 Jn.|2 Jn.|3 Jn.|Jud.|Ap.`.split('|');
+BOOKS.forEach((b, i) => { b.enShort = EN_SHORT[i]; b.esShort = ES_SHORT[i]; });
+
+/** Short book name for tight spaces ("Deut." / "Deut."). */
+export const bookShort = (b, lang = 'en') => (b ? (lang === 'es' ? b.esShort : b.enShort) : '');
+
 /** Book name in the interface language ("Matthew" / "Mateo"). */
 export const bookName = (b, lang = 'en') => (b ? (lang === 'es' ? b.es : b.en) : '');
 /** Short label for the book grid ("MAT" / "MAT", "GEN" / "GÉN"). */
