@@ -181,7 +181,25 @@ The fact that we can reason, do mathematics, discover the laws of nature, and as
 
 > **Acts 17:24-28:** "God that made the world and all things therein, seeing that he is Lord of heaven and earth, dwelleth not in temples made with hands; Neither is worshipped with men’s hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things; And hath made of one blood all nations of men for to dwell on all the face of the earth, and hath determined the times before appointed, and the bounds of their habitation; That they should seek the Lord, if haply they might feel after him, and find him, though he be not far from every one of us: For in him we live, and move, and have our being; as certain also of your own poets have said, For we are also his offspring."
 
-# 14. Putting it together
+# 14. C. S. Lewis: naturalism abolishes man
+
+C. S. Lewis took the argument of the last two sections further in two books.
+
+### The cardinal difficulty of naturalism (_Miracles_)
+
+In _Miracles_ (1947; revised 1960), chapter 3, "The Cardinal Difficulty of Naturalism," Lewis argued that if nature is all there is, then every thought in your head is fully produced by non-rational causes: atoms, chemistry and natural selection. A thought produced that way is not believed **because it is true**; it is simply the result of whatever the chemicals did. But then no thought can be trusted, including the thoughts by which someone concluded that naturalism is true. The theory saws off the branch it is sitting on. Lewis quoted the biologist J. B. S. Haldane: "If my mental processes are determined wholly by the motions of atoms in my brain, I have no reason to suppose that my beliefs are true… and hence I have no reason for supposing my brain to be composed of atoms" (_Possible Worlds_, 1927).
+
+In chapter 5, "A Further Difficulty in Naturalism," he applied the same reasoning to morality. If our sense of right and wrong is only a by-product of nature, a feeling produced in us because it once helped our ancestors survive, then our moral judgements tell us nothing about what is **really** right or wrong; they only tell us what our chemistry happens to produce. We did not make those judgements; they were made **in** us by processes that do not care about good and evil. Yet no one can live that way. Every person keeps judging cruelty as wrong and courage as good, and expects others to agree. Either our reason and conscience come from a Mind above nature, or we have no reason to trust them at all.
+
+### Men without chests (_The Abolition of Man_)
+
+In _The Abolition of Man_ (1943), Lewis examined a school textbook that taught children that when we call a waterfall "sublime" (awe-inspiringly grand, deeply moving, or of the highest possible excellence or beauty) we are not saying anything about the waterfall, only about our own feelings. Lewis saw where this leads: if beauty, honour, justice and goodness are only feelings inside us, then nothing is truly worthy of love or worthy of contempt, and education becomes merely conditioning. The result is people with minds and appetites but no trained heart in between, "**men without chests**": "We make men without chests and expect of them virtue and enterprise. We laugh at honour and are shocked to find traitors in our midst."
+
+He warned that once everything human has been "explained away" as chemistry and conditioning, nothing is left to explain: "To 'see through' all things is the same as not to see." And whoever controls the conditioning will shape the next generation however he likes, with no standard above him to answer to. Man's conquest of nature would end in nature's conquest of man: "Man's final conquest has proved to be the abolition of Man."
+
+The Bible says the opposite of naturalism: our ability to know truth and goodness comes from the God who is truth and goodness. "The spirit of man is the candle of the LORD" (Proverbs 20:27), and "there is a spirit in man: and the inspiration of the Almighty giveth them understanding" (Job 32:8).
+
+# 15. Putting it together
 
 | Evidence                                                   | What it points to                                 |
 | ---------------------------------------------------------- | ------------------------------------------------- |
@@ -216,4 +234,4 @@ No single line of evidence forces anyone to believe. But together they form a po
 - Antony Flew, _There Is a God_ (2007).
 - Bill Gates, _The Road Ahead_ (1995).
 - Charles Darwin, _On the Origin of Species_ (1859), ch. 10; letter to William Graham, July 3, 1881.
-- C. S. Lewis, _Mere Christianity_ (1952) and _Miracles_ (1947).
+- C. S. Lewis, _Mere Christianity_ (1952), _Miracles_ (1947; rev. 1960), chapters 3 and 5, and _The Abolition of Man_ (1943); J. B. S. Haldane, _Possible Worlds_ (1927).

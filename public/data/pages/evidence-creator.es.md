@@ -181,7 +181,25 @@ El hecho de que podamos razonar, hacer matemáticas, descubrir las leyes de la n
 
 > **Hechos 17:24-28:** «El Dios que hizo el mundo y todas las cosas que en él hay; Éste, siendo Señor del cielo y de la tierra, no habita en templos hechos de manos; ni es honrado por manos de hombres, como si necesitase algo; pues Él a todos da vida y aliento, y todas las cosas. Y de una sangre ha hecho todo el linaje de los hombres, para que habiten sobre toda la faz de la tierra; y les ha prefijado el orden de los tiempos, y los términos de su habitación; para que busquen al Señor, si en alguna manera, palpando, le hallen; si bien no está lejos de cada uno de nosotros. Porque en Él vivimos, y nos movemos, y somos; como también algunos de vuestros poetas han dicho: Porque también nosotros somos linaje suyo.»
 
-# 14. Juntándolo todo
+# 14. C. S. Lewis: el naturalismo abole al hombre
+
+C. S. Lewis llevó más lejos el argumento de las dos secciones anteriores en dos libros.
+
+### La dificultad cardinal del naturalismo (_Los milagros_)
+
+En _Los milagros_ (1947; revisado en 1960), capítulo 3, «La dificultad cardinal del naturalismo», Lewis argumentó que si la naturaleza es todo lo que existe, entonces cada pensamiento de su mente es producido por completo por causas no racionales: átomos, química y selección natural. Un pensamiento producido así no se cree **porque sea verdadero**; es simplemente el resultado de lo que hicieron las sustancias químicas. Pero entonces no se puede confiar en ningún pensamiento, incluidos los pensamientos con los que alguien concluyó que el naturalismo es verdadero. La teoría corta la rama en la que está sentada. Lewis citó al biólogo J. B. S. Haldane: «Si mis procesos mentales están determinados enteramente por los movimientos de los átomos de mi cerebro, no tengo ninguna razón para suponer que mis creencias sean verdaderas… y, por tanto, no tengo ninguna razón para suponer que mi cerebro esté compuesto de átomos» (_Possible Worlds_, 1927).
+
+En el capítulo 5, «Otra dificultad del naturalismo», aplicó el mismo razonamiento a la moral. Si nuestro sentido del bien y del mal es solo un subproducto de la naturaleza, un sentimiento producido en nosotros porque alguna vez ayudó a sobrevivir a nuestros antepasados, entonces nuestros juicios morales no nos dicen nada sobre lo que **realmente** está bien o mal; solo nos dicen lo que nuestra química produce. No hicimos esos juicios nosotros; fueron hechos **en** nosotros por procesos a los que no les importa el bien ni el mal. Sin embargo, nadie puede vivir así. Todo el mundo sigue juzgando la crueldad como mala y la valentía como buena, y espera que los demás estén de acuerdo. O nuestra razón y nuestra conciencia vienen de una Mente por encima de la naturaleza, o no tenemos ninguna razón para confiar en ellas.
+
+### Hombres sin pecho (_La abolición del hombre_)
+
+En _La abolición del hombre_ (1943), Lewis examinó un libro escolar que enseñaba a los niños que cuando llamamos «sublime (imponentemente grandioso, profundamente conmovedor o de la máxima excelencia o belleza posible)» a una cascada no decimos nada sobre la cascada, sino solo sobre nuestros propios sentimientos. Lewis vio a dónde lleva esto: si la belleza, el honor, la justicia y el bien son solo sentimientos dentro de nosotros, entonces nada es verdaderamente digno de amor ni digno de desprecio, y la educación se convierte en simple condicionamiento. El resultado son personas con mente y con apetitos, pero sin un corazón formado en medio: «**hombres sin pecho**». «Hacemos hombres sin pecho y esperamos de ellos virtud y espíritu emprendedor. Nos reímos del honor y nos escandaliza encontrar traidores entre nosotros».
+
+Advirtió que, una vez que todo lo humano se ha «explicado» como química y condicionamiento, no queda nada que explicar: «“ver a través” de todas las cosas es lo mismo que no ver». Y quien controle el condicionamiento moldeará a la siguiente generación como quiera, sin ninguna norma por encima de él ante la cual responder. La conquista de la naturaleza por el hombre terminaría en la conquista del hombre por la naturaleza: «La conquista final del hombre ha resultado ser la abolición del hombre».
+
+La Biblia dice lo contrario del naturalismo: nuestra capacidad de conocer la verdad y el bien viene del Dios que es la verdad y el bien. «Lámpara de Jehová es el espíritu del hombre» (Proverbios 20:27), y «ciertamente espíritu hay en el hombre, y la inspiración del Todopoderoso le da entendimiento» (Job 32:8).
+
+# 15. Juntándolo todo
 
 | Evidencia                                                             | A qué apunta                                                      |
 | --------------------------------------------------------------------- | ----------------------------------------------------------------- |
@@ -216,5 +234,5 @@ Ninguna línea de evidencia, por sí sola, obliga a nadie a creer. Pero juntas f
 - Antony Flew, _Dios existe_ (2007).
 - Bill Gates, _Camino al futuro_ (1995).
 - Charles Darwin, _El origen de las especies_ (1859), cap. 10; carta a William Graham, 3 de julio de 1881.
-- C. S. Lewis, _Mero cristianismo_ (1952) y _Los milagros_ (1947).
+- C. S. Lewis, _Mero cristianismo_ (1952), _Los milagros_ (1947; rev. 1960), capítulos 3 y 5, y _La abolición del hombre_ (1943); J. B. S. Haldane, _Possible Worlds_ (1927).
 - Las citas de autores en inglés están traducidas al español.
