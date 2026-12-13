@@ -197,6 +197,18 @@ En _La abolición del hombre_ (1943), Lewis examinó un libro escolar que enseñ
 
 Advirtió que, una vez que todo lo humano se ha «explicado» como química y condicionamiento, no queda nada que explicar: «“ver a través” de todas las cosas es lo mismo que no ver». Y quien controle el condicionamiento moldeará a la siguiente generación como quiera, sin ninguna norma por encima de él ante la cual responder. La conquista de la naturaleza por el hombre terminaría en la conquista del hombre por la naturaleza: «La conquista final del hombre ha resultado ser la abolición del hombre».
 
+### Una sola ley moral en toda civilización (el _Tao_)
+
+La respuesta de Lewis al libro escolar fue que el bien y el mal realmente existen, y que toda la humanidad siempre los ha conocido. Llamó a esta ley moral universal el _Tao_, tomando la palabra china para «el Camino», y en un apéndice de _La abolición del hombre_, «Ilustraciones del Tao», reunió dichos del antiguo Egipto, Babilonia, la India, China, Grecia, Roma, los pueblos nórdicos, los judíos y los cristianos, ordenados bajo títulos: la bondad hacia los demás; los deberes especiales hacia la familia; **los deberes hacia los padres, los ancianos y los antepasados**; los deberes hacia los hijos y la posteridad; **la justicia**; **la buena fe y la veracidad**; la misericordia; y **la valentía y el sacrificio de sí mismo** («magnanimidad»). Los mismos principios aparecen en civilizaciones que nunca se conocieron. En el _Libro de los Muertos_ egipcio (capítulo 125), el difunto declara ante sus jueces: «No he matado», «No he robado», «No he dicho mentiras». Confucio enseñó: «Lo que no quieras que te hagan a ti, no lo hagas a los demás» (_Analectas_ 15.23).
+
+Por supuesto, las culturas difieren en los detalles, y todo pueblo ha quebrantado la ley que conocía. Pero, como dijo Lewis en _Mero cristianismo_ (libro 1, capítulo 1), las diferencias no son totales. Piense en un país donde se admirara a la gente por huir en la batalla, o donde un hombre se sintiera orgulloso de traicionar a todos los que habían sido buenos con él: sería como imaginar un país donde dos más dos fueran cinco. Ninguna civilización ha alabado como virtudes el asesinato del inocente, la cobardía, la mentira o la traición a los amigos.
+
+¿De dónde vino esta ley común, si cada pueblo se desarrolló por separado? La Biblia responde: Dios la escribió en el corazón humano. Pablo dice que aun los gentiles, que nunca recibieron la ley de Moisés, muestran «la obra de la ley escrita en sus corazones, dando testimonio su conciencia» (Romanos 2:15). Y lo que Dios escribió débilmente en toda conciencia, prometió escribirlo plenamente en el corazón de su pueblo por medio del nuevo pacto:
+
+> **Jeremías 31:33:** «Mas este es el pacto que haré con la casa de Israel después de aquellos días, dice Jehová: **Daré mi ley** en sus entrañas, **y la escribiré en sus corazones**; y yo seré su Dios, y ellos serán mi pueblo.»
+
+> **Hebreos 8:10:** «Porque este es el pacto que haré con la casa de Israel, después de aquellos días, dice el Señor: **Pondré mis leyes en sus mentes**, y sobre sus corazones las escribiré; y seré a ellos por Dios, y ellos me serán a mí por pueblo:»
+
 La Biblia dice lo contrario del naturalismo: nuestra capacidad de conocer la verdad y el bien viene del Dios que es la verdad y el bien. «Lámpara de Jehová es el espíritu del hombre» (Proverbios 20:27), y «ciertamente espíritu hay en el hombre, y la inspiración del Todopoderoso le da entendimiento» (Job 32:8).
 
 # 15. Juntándolo todo

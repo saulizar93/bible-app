@@ -197,6 +197,18 @@ In _The Abolition of Man_ (1943), Lewis examined a school textbook that taught c
 
 He warned that once everything human has been "explained away" as chemistry and conditioning, nothing is left to explain: "To 'see through' all things is the same as not to see." And whoever controls the conditioning will shape the next generation however he likes, with no standard above him to answer to. Man's conquest of nature would end in nature's conquest of man: "Man's final conquest has proved to be the abolition of Man."
 
+### One moral law in every civilization (the _Tao_)
+
+Lewis's answer to the textbook was that real right and wrong exist, and that all mankind has always known them. He called this universal moral law the _Tao_, borrowing the Chinese word for "the Way," and in an appendix to _The Abolition of Man_, "Illustrations of the Tao," he gathered sayings from ancient Egypt, Babylon, India, China, Greece, Rome, the Norse, the Jews and the Christians, arranged under headings: kindness to others; special duties to family; **duties to parents, elders and ancestors**; duties to children and posterity; **justice**; **good faith and truthfulness**; mercy; and **courage and self-sacrifice** ("magnanimity"). The same principles appear in civilizations that never met each other. In the Egyptian _Book of the Dead_ (chapter 125), the dead man declares before his judges, "I have not killed," "I have not stolen," "I have not told lies." Confucius taught, "What you do not want done to yourself, do not do to others" (_Analects_ 15.23).
+
+Of course, cultures differ in the details, and every people has broken the law it knew. But, as Lewis said in _Mere Christianity_ (Book 1, chapter 1), the differences are not total. Think of a country where people were admired for running away in battle, or where a man was proud of betraying everyone who had been kind to him: you might as well imagine a country where two and two made five. No civilization has praised murder of the innocent, cowardice, lying, or the betrayal of friends as virtues.
+
+Where did this common law come from, if every people developed separately? The Bible answers: God wrote it on the human heart. Paul says that even the Gentiles, who never received the Law of Moses, "shew the work of the law written in their hearts, their conscience also bearing witness" (Romans 2:15). And what God wrote faintly in every conscience, He promised to write fully in the hearts of His people through the new covenant:
+
+> **Jeremiah 31:33:** "But this shall be the covenant that I will make with the house of Israel; After those days, saith the LORD, **I will put my law** in their inward parts, **and write it in their hearts**; and will be their God, and they shall be my people."
+
+> **Hebrews 8:10:** "For this is the covenant that I will make with the house of Israel after those days, saith the Lord; **I will put my laws into their mind, and write them in their hearts**: and I will be to them a God, and they shall be to me a people:"
+
 The Bible says the opposite of naturalism: our ability to know truth and goodness comes from the God who is truth and goodness. "The spirit of man is the candle of the LORD" (Proverbs 20:27), and "there is a spirit in man: and the inspiration of the Almighty giveth them understanding" (Job 32:8).
 
 # 15. Putting it together
