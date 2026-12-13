@@ -260,6 +260,17 @@ They went **down into** the water and came **up out of** it, because baptism is 
 
 > **Hebrews 10:22:** "Let us draw near with a true heart in full assurance of faith, having our hearts sprinkled from an evil conscience, and our bodies washed with pure water."
 
+### Where the baptisms took place
+
+Whenever the Bible tells us where a baptism happened, it was a place with enough water to go down into:
+
+- **John the Baptist** baptized "in the river of Jordan" (Mark 1:5), and moved to Ænon "because there was much water there" (John 3:23). If a little water poured or sprinkled were enough, he would not have needed "much water."
+- **The Ethiopian eunuch**, travelling through the desert, waited until "they came unto a certain water," and then "they went down both into the water" (Acts 8:36-38).
+- **Lydia and her household** were baptized at Philippi, where Paul had gone "out of the city by a river side, where prayer was wont to be made" (Acts 16:13-15). A household baptism, by a river.
+- **The three thousand at Pentecost** (Acts 2:41) were in Jerusalem, a city with large public pools, like Bethesda with its "five porches" (John 5:2) and Siloam (John 9:7), and with many ritual immersion pools (_mikvaot_) that archaeologists have found near the Temple Mount, built for Jews to immerse themselves before entering the Temple.
+
+For a few baptisms the place is not described. The **Philippian jailer** "and all his" were baptized "the same hour of the night… straightway" (Acts 16:33), and **Cornelius** and his household were baptized after Peter asked, "Can any man forbid water?" (Acts 10:47). Paul "arose, and was baptized" in Damascus (Acts 9:18), a city known for its rivers (2 Kings 5:12). The text does not say how much water was used in these cases, but nothing in them suggests sprinkling, and every baptism that **is** described is a going down into the water and a coming up out of it. These household baptisms followed the same pattern as all the others: the people heard the word and believed first (Acts 10:44; 16:14, 31-34).
+
 ### In the earliest Christian writings
 
 - "We go down into the water full of sins and defilement, and come up bearing fruit in our heart" (_Epistle of Barnabas_ 11.11, c. 100–130).

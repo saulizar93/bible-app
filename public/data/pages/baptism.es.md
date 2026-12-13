@@ -260,13 +260,24 @@ El bautismo no surgió de la nada. La Ley mandaba al impuro «lavar su carne en 
 
 > **Hebreos 10:22:** «acerquémonos con corazón sincero, en plena certidumbre de fe, purificados los corazones de mala conciencia, y lavados los cuerpos con agua pura.»
 
+### Dónde se realizaban los bautismos
+
+Siempre que la Biblia nos dice dónde ocurrió un bautismo, era un lugar con suficiente agua para descender a ella:
+
+- **Juan el Bautista** bautizaba «en el río Jordán» (Marcos 1:5), y se trasladó a Enón «porque allí había mucha agua» (Juan 3:23). Si bastara un poco de agua derramada o rociada, no habría necesitado «mucha agua».
+- **El eunuco etíope**, viajando por el desierto, esperó hasta que «llegaron a cierta agua», y entonces «descendieron ambos al agua» (Hechos 8:36-38).
+- **Lidia y su familia** fueron bautizadas en Filipos, donde Pablo había salido «de la ciudad, junto al río, donde solían hacer oración» (Hechos 16:13-15). Un bautismo familiar, junto a un río.
+- **Los tres mil de Pentecostés** (Hechos 2:41) estaban en Jerusalén, una ciudad con grandes estanques públicos, como Betesda con sus «cinco pórticos» (Juan 5:2) y Siloé (Juan 9:7), y con muchos baños rituales de inmersión (_mikvaot_) que los arqueólogos han encontrado cerca del monte del Templo, construidos para que los judíos se sumergieran antes de entrar al Templo.
+
+En algunos bautismos no se describe el lugar. **El carcelero de Filipos** «y todos los suyos» fueron bautizados «en aquella misma hora de la noche… enseguida» (Hechos 16:33), y **Cornelio** y su casa fueron bautizados después de que Pedro preguntó: «¿Puede alguno impedir el agua?» (Hechos 10:47). Pablo, «levantándose, fue bautizado» en Damasco (Hechos 9:18), una ciudad conocida por sus ríos (2 Reyes 5:12). El texto no dice cuánta agua se usó en estos casos, pero nada en ellos sugiere aspersión, y todo bautismo que **sí** se describe es un descender al agua y un subir de ella. Estos bautismos familiares siguieron el mismo patrón que todos los demás: las personas oyeron la palabra y creyeron primero (Hechos 10:44; 16:14, 31-34).
+
 ### En los primeros escritos cristianos
 
 - «Descendemos al agua llenos de pecados y de inmundicia, y subimos dando fruto en nuestro corazón» (_Epístola de Bernabé_ 11.11, hacia 100–130).
 - «Descienden al agua muertos, y suben vivos» (_Pastor de Hermas_, _Comparación_ 9.16.4, hacia 140).
 - La _Didajé_ (véase abajo) prefiere el agua «viva» (corriente) y permite derramar agua solo cuando no hay suficiente para sumergir.
 
-Everett Ferguson, en el estudio histórico más completo sobre el tema (_Baptism in the Early Church_, 2009), concluye que la evidencia da un «apoyo abrumador a la inmersión completa como la acción normal», con excepciones solo por falta de agua y, sobre todo, para el bautismo en el lecho de enfermo.
+Everett Ferguson, en el estudio histórico más completo sobre el tema (_Baptism in the Early Church_, 2009), concluye que la evidencia da un «apoyo abrumador a la inmersión completa como la acción normal», con excepciones solo por falta de agua y, sobre todo, para el bautismo de los enfermos en cama.
 
 # 4. El bautismo en el nombre de Jesús en los escritos cristianos antiguos
 
@@ -414,7 +425,7 @@ Lutero también argumentó desde la historia: si el bautismo de bebés no fuera 
 
 ### El derramamiento y la aspersión (rociar gotas de agua))
 
-- El derramamiento comenzó como una **excepción**. La _Didajé_ lo permitía cuando no había suficiente agua. En el siglo III, a los bautizados en su lecho de enfermo mediante agua derramada («bautismo clínico») se les miraba con sospecha: cuando Novaciano, bautizado así, fue ordenado, Cornelio de Roma dudó de que realmente hubiera recibido el bautismo (Eusebio, _Historia eclesiástica_ 6.43.14-17). Cipriano lo defendió como válido solo para los enfermos (_Carta_ 75 [69], a Magno).
+- El derramamiento comenzó como una **excepción**. La _Didajé_ lo permitía cuando no había suficiente agua. En el siglo III, a los bautizados en su came enfermos mediante agua derramada («bautismo clínico») se les miraba con sospecha: cuando Novaciano, bautizado así, fue ordenado, Cornelio de Roma dudó de que realmente hubiera recibido el bautismo (Eusebio, _Historia eclesiástica_ 6.43.14-17). Cipriano lo defendió como válido solo para los enfermos (_Carta_ 75 [69], a Magno).
 - Durante más de mil años, el bautismo normal, en Oriente y Occidente, fue la inmersión. Los baptisterios antiguos eran estanques a los que se descendía.
 - La Enciclopedia Católica afirma: «**En la Iglesia latina, la inmersión parece haber prevalecido hasta el siglo XII**», y que la infusión (derramamiento) y la aspersión (rociar gotas de agua) «se estaban volviendo comunes en el siglo XIII y gradualmente prevalecieron en la Iglesia occidental». Tomás de Aquino todavía escribía que «es más seguro bautizar por inmersión, porque esta es la manera más usual» (_Suma Teológica_ III, q. 66, a. 7).
 - Los historiadores señalan varias razones del cambio: cuando casi todos los bautizados eran **recién nacidos**, era más fácil, y parecía más seguro, derramar agua sobre la cabeza del niño en una pila pequeña que sumergirlo, sobre todo en las frías iglesias del norte de Europa; la antigua excepción para los enfermos se convirtió en la norma. El cambio fue gradual y desigual:
