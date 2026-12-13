@@ -1064,3 +1064,5 @@
 - 2026-12-12: baptism (EN/ES): Origen bullet now adds Jerome's admissions of cutting/altering Origen (Letter 61.2, 82.7), verified on New Advent/BKV.
 - 2026-12-12: baptism (EN/ES), section 6: General Baptists' Standard Confession 1660 art. XI ('or in the name of the Lord Jesus Christ') vs Orthodox Creed 1679 art. XXVIII (Trinitarian only), written against Matthew Caffyn. Verified via EEBO/reformedreader/SWBTS. Sources added.
 - 2026-12-12: baptism (EN/ES), section 3: new subsection 'Where the baptisms took place' (Jordan, Aenon much water, eunuch, Lydia's household by river, Pentecost pools/mikvaot; jailer, Cornelius, Paul unspecified; faith first in household baptisms). KJV/RVG checked.
+- 2026-12-12: baptism (EN/ES), 'Matthew 28:19: one name': added authority argument (Mt 28:18 exousia 'therefore'; Jn 3:35; 5:22; Esth 8:8; Acts 4:7, 10; Col 3:17) and Eusebius' pre-Nicene 'in my name' (Proof of the Gospel 3.7) with pointer to Development of the Trinity.
+- 2026-12-12: baptism (EN/ES), Mt 28:19 authority paragraph: Trinitarian formula names other persons and never 'Jesus'; Rom 6:3; questions (did the Father/Spirit die for you?); 1 Cor 1:13; Gal 3:27.
