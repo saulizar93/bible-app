@@ -378,6 +378,14 @@ Ferguson concludes that the most plausible origin of infant baptism is the **eme
 
 But an infant cannot believe, repent or call on the name of the Lord (Mark 16:16; Acts 2:38; 8:36-37; 22:16).
 
+**Even Luther struggled to justify it.** Martin Luther taught that we are justified by faith alone, and that each person must believe for himself. But he kept infant baptism, and his defenses of it kept changing:
+
+- **First, other people's faith.** In _The Babylonian Captivity of the Church_ (1520) he said that everyone "will give an account for himself and bear his own load," yet a few pages later he argued that "infants are aided by the faith of others, namely, those who bring them for baptism" (_Luther's Works_ 36:48-49, 73). But if no one can believe for another, the faith of the parents or sponsors cannot save the child.
+- **Then, the baby's own faith.** When the Anabaptists answered that baptism requires faith, Luther claimed that infants themselves believe. In _Concerning Rebaptism_ (1528) he pointed to John the Baptist leaping in Elizabeth's womb: "why should not his Word and baptism call forth spirit and faith in the child as then it produced faith in John?" But Scripture says faith comes "by hearing, and hearing by the word of God" (Romans 10:17), and a newborn cannot hear or understand the gospel; John's leaping was a unique sign about the Lord he was sent to announce (Luke 1:15, 44), not a pattern for every baby.
+- **Finally, faith is not needed for the baptism to be valid.** In the _Large Catechism_ (1529) he wrote: "we pray God to grant him faith. But we do not baptize him on that account, but solely on the command of God." But there is no command of God to baptize infants. Every command and example of baptism in the New Testament has faith and repentance **first**: "He that believeth and is baptized shall be saved" (Mark 16:16); "If thou believest with all thine heart, thou mayest" (Acts 8:37).
+
+Luther also argued from history: if infant baptism were invalid, then for centuries there would have been no true Christians, which he could not accept. But that is an argument from tradition, not from Scripture, the very thing Luther rejected when he said Scripture alone. The man who stood on "faith alone" ended up defending a baptism without faith.
+
 ### Pouring and sprinkling
 
 - Pouring began as an **exception**. The _Didache_ allowed it when there was not enough water. In the third century, people baptized on their sickbeds by having water poured over them ("clinical baptism") were looked on with suspicion: when Novatian, baptized this way, was ordained, Cornelius of Rome questioned whether he had truly received baptism at all (Eusebius, _Church History_ 6.43.14-17). Cyprian defended it as valid only for the sick (_Letter_ 75 [69], to Magnus).
@@ -389,7 +397,7 @@ But an infant cannot believe, repent or call on the name of the Lord (Mark 16:16
 
 # Conclusion
 
-In the New Testament church there is one baptism (Ephesians 4:5): believers who have repented are buried with Christ by immersion in water, and the name of Jesus is called over them for the remission of their sins. Jews, Samaritans and Gentiles were all baptized that way, and those baptized otherwise were baptized again. Everything else the church did — preaching, praying, healing, casting out devils, giving thanks, every word and deed — was done in the same name. After the apostles, baptism in the name of Jesus continued for centuries: in Hermas and the _Didache_'s "baptized into the name of the Lord," in Thecla's cry, in the _Acts of Peter_, in the arguments of a bishop of Rome and an anonymous bishop in the 250s, and in the "Sabellians" whom the imperial church received "as heathen." Triple immersion, infant baptism, pouring and sprinkling came later, one step at a time.
+In the New Testament church there is one baptism (Ephesians 4:5): believers who have repented are buried with Christ by immersion in water, and **the name of Jesus** is called over them for the remission of their sins. Jews, Samaritans and Gentiles were all baptized that way, and those baptized otherwise were baptized again. Everything else the church did (preaching, praying, healing, casting out devils, giving thanks, every word and deed) was also done in the name of Jesus. After the apostles, baptism in the name of Jesus continued for centuries: in Hermas and the _Didache_'s "baptized into the name of the Lord," in Thecla's cry, in the _Acts of Peter_, in the arguments of a bishop of Rome and an anonymous bishop in the 250s, and in the "Sabellians" whom the imperial church received "as heathen." Triple immersion, infant baptism, pouring and sprinkling came later, one step at a time.
 
 "Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved." (Acts 4:12)
 
@@ -407,6 +415,7 @@ In the New Testament church there is one baptism (Ephesians 4:5): believers who 
 - The Apostolic Canons 49–50; Council of Constantinople (381), canon 7; Council in Trullo (692), canon 95 (_Nicene and Post-Nicene Fathers_, 2nd series, vol. 14).
 - Nicholas I, _Responses to the Bulgarians_ 104; Pelagius I (Denzinger 445); Gregory the Great, _Letters_ 1.43.
 - Thomas Aquinas, _Summa Theologiae_ III, q. 66, aa. 6–7.
+- Martin Luther, _The Babylonian Captivity of the Church_ (1520), in _Luther's Works_, vol. 36, pp. 48-49, 73; _Concerning Rebaptism_ (1528), _Luther's Works_, vol. 40; _Large Catechism_ (1529), "Baptism."
 - Martin Luther, _The Babylonian Captivity of the Church_ (1520), in _The Annotated Luther_, vol. 3 (Fortress, 2016), p. 66; _Sermon on the Holy Sacrament of Baptism_ (1519).
 - Ulrich Zwingli, _Von dem Touff, vom Widertouff und vom Kindertouff_ (1525), in _Huldreich Zwinglis sämtliche Werke_, vol. 4 (Corpus Reformatorum 91), pp. 236–237.
 - John Calvin, _Institutes of the Christian Religion_ 4.15.19.

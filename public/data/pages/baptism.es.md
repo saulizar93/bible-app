@@ -378,6 +378,14 @@ Ferguson concluye que el origen más probable del bautismo de bebés es el **bau
 
 Pero un bebé no puede creer, arrepentirse ni invocar el nombre del Señor (Marcos 16:16; Hechos 2:38; 8:36-37; 22:16).
 
+**Aun Lutero tuvo dificultades para justificarlo.** Martín Lutero enseñó que somos justificados solo por la fe, y que cada persona debe creer por sí misma. Pero conservó el bautismo de bebés, y sus defensas de él siguieron cambiando:
+
+- **Primero, la fe de otros.** En _La cautividad babilónica de la Iglesia_ (1520) dijo que cada uno «dará cuenta de sí mismo y llevará su propia carga», y sin embargo pocas páginas después argumentó que «a los bebés los ayuda la fe de otros, es decir, de los que los traen al bautismo» (_Luther's Works_ 36:48-49, 73). Pero si nadie puede creer por otro, la fe de los padres o padrinos no puede salvar al niño.
+- **Luego, la fe del propio bebé.** Cuando los anabaptistas respondieron que el bautismo requiere fe, Lutero afirmó que los bebés mismos creen. En _Sobre el rebautismo_ (1528) señaló a Juan el Bautista saltando en el vientre de Elisabet: «¿por qué no habrían de producir su Palabra y su bautismo espíritu y fe en el niño, como entonces produjeron fe en Juan?». Pero la Escritura dice que la fe viene «por el oír, y el oír, por la palabra de Dios» (Romanos 10:17), y un recién nacido no puede oír ni entender el evangelio; el salto de Juan fue una señal única acerca del Señor que él fue enviado a anunciar (Lucas 1:15, 44), no un modelo para todo bebé.
+- **Finalmente, la fe no se necesita para que el bautismo sea válido.** En el _Catecismo mayor_ (1529) escribió: «rogamos a Dios que le conceda fe. Pero no lo bautizamos por eso, sino únicamente por el mandato de Dios». Pero no existe ningún mandato de Dios de bautizar bebés. Todo mandato y todo ejemplo de bautismo en el Nuevo Testamento pone la fe y el arrepentimiento **primero**: «El que creyere y fuere bautizado, será salvo» (Marcos 16:16); «Si crees de todo corazón, bien puedes» (Hechos 8:37).
+
+Lutero también argumentó desde la historia: si el bautismo de bebés no fuera válido, durante siglos no habría habido verdaderos cristianos, lo cual él no podía aceptar. Pero ese es un argumento de la tradición, no de la Escritura, justo lo que Lutero rechazaba cuando decía «solo la Escritura». El hombre que se mantuvo firme en «solo la fe» terminó defendiendo un bautismo sin fe.
+
 ### El derramamiento y la aspersión
 
 - El derramamiento comenzó como una **excepción**. La _Didajé_ lo permitía cuando no había suficiente agua. En el siglo III, a los bautizados en su lecho de enfermo mediante agua derramada («bautismo clínico») se les miraba con sospecha: cuando Novaciano, bautizado así, fue ordenado, Cornelio de Roma dudó de que realmente hubiera recibido el bautismo (Eusebio, _Historia eclesiástica_ 6.43.14-17). Cipriano lo defendió como válido solo para los enfermos (_Carta_ 75 [69], a Magno).
@@ -389,11 +397,11 @@ Pero un bebé no puede creer, arrepentirse ni invocar el nombre del Señor (Marc
 
 # Conclusión
 
-En la iglesia del Nuevo Testamento hay un solo bautismo (Efesios 4:5): los creyentes que se han arrepentido son sepultados con Cristo por inmersión en agua, y el nombre de Jesús se invoca sobre ellos para la remisión de sus pecados. Judíos, samaritanos y gentiles fueron bautizados de esa manera, y los que fueron bautizados de otro modo fueron bautizados de nuevo. Todo lo demás que hacía la iglesia —predicar, orar, sanar, echar fuera demonios, dar gracias, toda palabra y obra— se hacía en el mismo nombre. Después de los apóstoles, el bautismo en el nombre de Jesús continuó durante siglos: en Hermas y en el «bautizados en el nombre del Señor» de la _Didajé_, en el clamor de Tecla, en los _Hechos de Pedro_, en los argumentos de un obispo de Roma y de un obispo anónimo en la década de 250, y en los «sabelianos» que la iglesia imperial recibía «como paganos». La triple inmersión, el bautismo de bebés, el derramamiento y la aspersión vinieron después, paso a paso.
+En la iglesia del Nuevo Testamento hay un solo bautismo (Efesios 4:5): los creyentes que se han arrepentido son sepultados con Cristo por inmersión en agua, y **el nombre de Jesús** se invoca sobre ellos para la remisión de sus pecados. Judíos, samaritanos y gentiles fueron bautizados de esa manera, y los que fueron bautizados de otro modo fueron bautizados de nuevo. Todo lo demás que hacía la iglesia —predicar, orar, sanar, echar fuera demonios, dar gracias, toda palabra y obra— se hacía tambien en el nombre de Jesús. Después de los apóstoles, el bautismo en el nombre de Jesús continuó durante siglos: en Hermas y en el «bautizados en el nombre del Señor» de la _Didajé_, en el clamor de Tecla, en los _Hechos de Pedro_, en los argumentos de un obispo de Roma y de un obispo anónimo en la década de 250, y en los «sabelianos» que la iglesia imperial recibía «como paganos». La triple inmersión, el bautismo de bebés, el derramamiento y la aspersión vinieron después, paso a paso.
 
-«Y en ningún otro hay salvación; porque no hay otro nombre bajo del cielo, dado a los hombres, en que debamos ser salvos». (Hechos 4:12)
+«Y en ningún otro hay salvación; porque **no hay otro nombre** bajo del cielo, **dado a los hombres**, en que debamos ser salvos». (Hechos 4:12)
 
-«Ahora, pues, ¿por qué te detienes? Levántate y sé bautizado; y lava tus pecados invocando el nombre del Señor». (Hechos 22:16)
+«Ahora, pues, ¿por qué te detienes? Levántate y sé bautizado; y lava tus pecados **invocando el nombre del Señor**». (Hechos 22:16)
 
 ### Fuentes
 
@@ -407,6 +415,7 @@ En la iglesia del Nuevo Testamento hay un solo bautismo (Efesios 4:5): los creye
 - Cánones Apostólicos 49–50; Concilio de Constantinopla (381), canon 7; Concilio Trullano (692), canon 95 (_Nicene and Post-Nicene Fathers_, 2.ª serie, vol. 14).
 - Nicolás I, _Respuestas a los búlgaros_ 104; Pelagio I (Denzinger 445); Gregorio Magno, _Cartas_ 1.43.
 - Tomás de Aquino, _Suma Teológica_ III, q. 66, aa. 6–7.
+- Martín Lutero, _La cautividad babilónica de la Iglesia_ (1520), en _Luther's Works_, vol. 36, pp. 48-49, 73; _Sobre el rebautismo_ (1528), _Luther's Works_, vol. 40; _Catecismo mayor_ (1529), «El bautismo».
 - Martín Lutero, _La cautividad babilónica de la Iglesia_ (1520), en _The Annotated Luther_, vol. 3 (Fortress, 2016), p. 66; _Sermón sobre el santo sacramento del bautismo_ (1519).
 - Ulrico Zuinglio, _Von dem Touff, vom Widertouff und vom Kindertouff_ (1525), en _Huldreich Zwinglis sämtliche Werke_, vol. 4 (Corpus Reformatorum 91), págs. 236–237.
 - Juan Calvino, _Institución de la religión cristiana_ 4.15.19.
