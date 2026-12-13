@@ -38,12 +38,10 @@ El bautismo expresa fe en Dios por medio de la obediencia a su Palabra, y confie
 - **El modo es la inmersión** en agua. Solo la inmersión muestra lo que significa el bautismo: una **sepultura** con Cristo y una resurrección a vida nueva (Romanos 6:4; Colosenses 2:12).
 - **La fe y el arrepentimiento van primero**, así que el bautismo es para quienes pueden creer y arrepentirse, no para bebés (Mateo 3:6-11; Hechos 2:38; 8:12; 18:8).
 - **El nombre es Jesús.** Todo bautismo de la iglesia del Nuevo Testamento que menciona un nombre o una fórmula nombra a Jesús (Hechos 2:38; 8:16; 10:48; 19:5; 22:16), y las cartas aluden al mismo nombre (Romanos 6:3-4; 1 Corintios 1:13; 6:11; Gálatas 3:27; Colosenses 2:12).
-- **Mateo 28:19 apunta al mismo nombre.** Habla de un solo «nombre», en singular, del Padre, del Hijo y del Espíritu Santo —el nombre que representa todas las manifestaciones redentoras de Dios—, y ese nombre es Jesús (Zacarías 14:9; Mateo 1:21; Juan 5:43; 14:26; Apocalipsis 22:3-4). Los otros relatos de la Gran Comisión dicen lo mismo: «en mi nombre» (Marcos 16:17), «en su nombre» (Lucas 24:47).
+- **Mateo 28:19 apunta al mismo nombre.** Habla de un solo «nombre», en singular, del Padre, del Hijo y del Espíritu Santo —el nombre que representa todas las manifestaciones redentoras de Dios—, y ese nombre es Jesús (Zacarías 14:9; Mateo 1:21; Juan 5:43; 14:26; Apocalipsis 22:3-4). Los otros relatos de la Gran Comisión dicen lo mismo: «en mi nombre» (Marcos 16:17), «en su nombre» (Lucas 24:47). Solo Jesús cumple con los tres títulos (Isaías 9:6).
 - Por tanto, el bautismo debe administrarse **en el nombre del Señor Jesucristo**: invocando el nombre de Jesús **en voz alta** sobre la persona que se bautiza (Hechos 22:16; Santiago 2:7), y volviendo a bautizar a quienes fueron bautizados de otra manera (Hechos 19:1-5).
 
 Invocar el nombre de Jesús expresa fe en su identidad, en su obra expiatoria, en su poder y en su autoridad. Jesús es el único nombre que salva, el nombre para la remisión de los pecados, el nombre sobre todo nombre, y el nombre en el que debemos decir y hacer todas las cosas (Hechos 4:12; 10:43; Filipenses 2:9-11; Colosenses 3:17). Usar el nombre de Jesús es la manera de cumplir los propósitos del bautismo.
-
-(Este resumen sigue la nota sobre el bautismo de Robin Johnston y Lee Ann Alexander, eds., _Apostolic Study Bible: King James Version_, Word Aflame Press, 2014, págs. 1653–1654.)
 
 Esta página presenta la evidencia: primero las Escrituras, luego los escritos cristianos antiguos, después los concilios y los teólogos, y finalmente la historia de cómo la inmersión fue reemplazada por el derramamiento y la aspersión (rociar gotas de agua). Las citas bíblicas son de la Reina-Valera Gómez (RVG); los Padres de la Iglesia están traducidos de las ediciones inglesas _Ante-Nicene Fathers_ y _Nicene and Post-Nicene Fathers_.
 
@@ -53,33 +51,33 @@ El libro de los Hechos registra cinco bautismos que indican el nombre o la fórm
 
 **Judíos, en Pentecostés:**
 
-> **Hechos 2:38:** «Entonces Pedro les dijo: Arrepentíos, y bautícese cada uno de vosotros en el nombre de Jesucristo para remisión de pecados; y recibiréis el don del Espíritu Santo.»
+> **Hechos 2:38:** «Entonces Pedro les dijo: Arrepentíos, y **bautícese** cada uno de vosotros **en el nombre de Jesucristo** para remisión de pecados; y recibiréis el don del Espíritu Santo.»
 
 > **Hechos 2:41:** «Así que, los que con gozo recibieron su palabra, fueron bautizados; y aquel día fueron añadidas a ellos como tres mil almas.»
 
 **Samaritanos:**
 
-> **Hechos 8:12:** «Pero cuando creyeron a Felipe, que les predicaba acerca del reino de Dios y el nombre de Jesucristo, fueron bautizados, así hombres como mujeres.»
+> **Hechos 8:12:** «Pero cuando **creyeron** a Felipe, que les predicaba acerca del reino de Dios y **el nombre de Jesucristo**, fueron bautizados, así hombres como mujeres.»
 
-> **Hechos 8:16:** «porque aún no había descendido sobre ninguno de ellos, sino que solamente habían sido bautizados en el nombre del Señor Jesús.»
+> **Hechos 8:16:** «porque aún no había descendido sobre ninguno de ellos, sino que solamente habían sido **bautizados en el nombre del Señor Jesús**.»
 
 **Gentiles, en casa de Cornelio**: aun después de haber recibido ya el Espíritu Santo, Pedro les «mandó» que fueran bautizados en el nombre del Señor:
 
-> **Hechos 10:43-48:** «De Éste dan testimonio todos los profetas, de que todos los que en Él creyeren recibirán remisión de pecados por su nombre. Mientras aún hablaba Pedro estas palabras, el Espíritu Santo cayó sobre todos los que oían la palabra. Y los creyentes de la circuncisión, que habían venido con Pedro, estaban asombrados de que también sobre los gentiles se derramase el don del Espíritu Santo. Porque los oían hablar en lenguas y magnificar a Dios. Entonces respondió Pedro: ¿Puede alguno impedir el agua, para que no sean bautizados estos que han recibido el Espíritu Santo también como nosotros? Y les mandó que fueran bautizados en el nombre del Señor. Entonces le rogaron que se quedase por algunos días.»
+> **Hechos 10:43-48:** «De Éste dan testimonio todos los profetas, de que todos los que en Él creyeren recibirán remisión de pecados por su nombre. Mientras aún hablaba Pedro estas palabras, el Espíritu Santo cayó sobre todos los que oían la palabra. Y los creyentes de la circuncisión, que habían venido con Pedro, estaban asombrados de que también sobre los gentiles se derramase el don del Espíritu Santo. Porque los oían hablar en lenguas y magnificar a Dios. Entonces respondió Pedro: ¿Puede alguno impedir el agua, para que no sean bautizados estos que han recibido el Espíritu Santo también como nosotros? Y les mandó que fueran **bautizados en el nombre del Señor**. Entonces le rogaron que se quedase por algunos días.»
 
 **Los discípulos de Juan en Éfeso**: ya bautizados por inmersión para arrepentimiento, fueron **bautizados otra vez** en el nombre del Señor Jesús:
 
-> **Hechos 19:1-5:** «Y aconteció que mientras Apolos estaba en Corinto, Pablo, habiendo pasado por las regiones superiores, vino a Éfeso, y hallando a ciertos discípulos, les dijo: ¿Recibisteis el Espíritu Santo cuando creísteis? Y ellos le dijeron: Ni siquiera hemos oído que hay Espíritu Santo. Entonces les dijo: ¿En qué, pues, fuisteis bautizados? Y ellos dijeron: En el bautismo de Juan. Y Pablo les dijo: Juan bautizó con el bautismo de arrepentimiento, diciendo al pueblo que creyesen en Aquél que vendría después de él, esto es, en Cristo Jesús. Cuando oyeron esto, fueron bautizados en el nombre del Señor Jesús.»
+> **Hechos 19:1-5:** «Y aconteció que mientras Apolos estaba en Corinto, Pablo, habiendo pasado por las regiones superiores, vino a Éfeso, y hallando a ciertos discípulos, les dijo: ¿Recibisteis el Espíritu Santo cuando creísteis? Y ellos le dijeron: Ni siquiera hemos oído que hay Espíritu Santo. Entonces les dijo: ¿En qué, pues, fuisteis bautizados? Y ellos dijeron: En el bautismo de Juan. Y Pablo les dijo: Juan bautizó con el bautismo de arrepentimiento, diciendo al pueblo que creyesen en Aquél que vendría después de él, esto es, en Cristo Jesús. Cuando oyeron esto, fueron **bautizados en el nombre del Señor Jesús**.»
 
 **Pablo mismo**: bautizado «invocando el nombre del Señor»:
 
-> **Hechos 22:16:** «Ahora, pues, ¿por qué te detienes? Levántate y sé bautizado; y lava tus pecados invocando el nombre del Señor.»
+> **Hechos 22:16:** «Ahora, pues, ¿por qué te detienes? Levántate y **sé bautizado**; y lava tus pecados **invocando el nombre del Señor**.»
 
 ### El nombre se pronunciaba sobre la persona bautizada
 
 «Invocar el nombre» significa pronunciarlo en voz alta. Santiago habla del «buen nombre» de los creyentes; en griego, literalmente, «el buen nombre **invocado sobre vosotros**» (_to kalón ónoma to epiklēthén eph' hymás_). Algunas traducciones inglesas lo dicen explícitamente: «el excelente nombre **que fue invocado sobre vosotros**» (NRSV); «ese precioso nombre por el cual sois distinguidos y llamados **[el nombre de Cristo invocado en el bautismo]**» (Amplified Bible, Classic Edition).
 
-> **Santiago 2:7:** «¿No blasfeman ellos el buen nombre por el cual sois llamados?»
+> **Santiago 2:7 (RV1909):** «¿No blasfeman ellos el buen **nombre** que fué **invocado sobre vosotros**?»
 
 ### Las cartas aluden al mismo bautismo
 
@@ -105,32 +103,32 @@ Mateo 28:19 es un mandato; no es el registro de un bautismo. Cada vez que la Esc
 
 Jesús dijo «el **nombre**», no «los nombres». Padre, Hijo y Espíritu Santo son títulos; el nombre de los tres es Jesús:
 
-- **El nombre del Padre:** «Yo he venido en el nombre de mi Padre» (Juan 5:43); «He manifestado tu nombre» (Juan 17:6). «Por lo cual Dios también le exaltó hasta lo sumo, y le dio un nombre que es sobre todo nombre» (Filipenses 2:9). «Padre Santo, protégelos por tu nombre, el nombre que me diste» (Juan 17:11 BSB). «Los protegí y preservé en tu nombre, el nombre que me diste» (Juan 17:11 BSB). «cuanto heredó más excelente nombre que ellos» (Hebreos 1:4). «¡Hosanna al Hijo de David! ¡Bendito el que viene en el nombre del Señor!» (Mateo 21:9). «Anunciaré tu nombre a mis hermanos» (Hebreos 2:12). «Y yo les he dado a conocer tu nombre, y lo daré a conocer aún» (Juan 17:26). «las obras que yo hago en nombre de mi Padre, ellas dan testimonio de mí» (Juan 10:25). «Y no habrá más maldición; y el trono de Dios y del Cordero estará en ella, y sus siervos le servirán; y verán su rostro, y su nombre estará en sus frentes» (Apocalipsis 22:3-4).
-- **El nombre del Hijo:** «llamarás su nombre JESÚS; porque Él salvará a su pueblo de sus pecados» (Mateo 1:21). _Yeshúa_ significa «YHWH es salvación».
-- **El nombre del Espíritu Santo:** «el Consolador, el Espíritu Santo, a quien el Padre enviará **en mi nombre**» (Juan 14:26). «Después de que el Espíritu Santo les impidiera anunciar la palabra en la provincia de Asia... y al llegar a los límites de Misia, intentaron entrar en Bitinia, pero el Espíritu de Jesús no se lo permitió» (Hechos 16:6-7 BSB). «Mas vosotros no estáis en la carne, sino en el Espíritu, si es que el Espíritu de Dios mora en vosotros. Y si alguno no tiene el Espíritu de Cristo, el tal no es de Él» (Romanos 8:9). «Acerca de esta salvación inquirieron y diligentemente indagaron los profetas que profetizaron ... escudriñando cuándo o en qué punto de tiempo indicaba el Espíritu de Cristo que estaba en ellos, cuando prenunciaba los sufrimientos de Cristo...» (1 Pedro 1:10-11). «Porque el Señor es el Espíritu; y donde está el Espíritu del Señor, allí hay libertad» (2 Corintios 3:17). «Porque sé que por vuestra oración y la suministración del Espíritu de Jesucristo, esto se tornará para mi liberación» (Filipenses 1:19). «enseñándoles que guarden todas las cosas que os he mandado; y he aquí yo estoy con vosotros todos los días, hasta el fin del mundo. Amén» (Mateo 28:20). «No os dejaré huérfanos; vendré a vosotros» (Juan 14:18). «Pero yo os digo la verdad: Os es necesario que yo me vaya; porque si no me fuera, el Consolador no vendría a vosotros; mas si me fuere, os le enviaré» (Juan 16:7).
-- **Un solo nombre:** «Por tanto, mi pueblo sabrá mi nombre por esta causa en aquel día; porque yo mismo que hablo, he aquí estaré presente» (Isaias 52:6). «En aquel día Jehová será uno, y uno su nombre» (Zacarías 14:9); «El que en Él cree, no es condenado, pero el que no cree, ya es condenado, porque no ha creído en el nombre del unigénito Hijo de Dios» (Juan 3:18). «su nombre estará en sus frentes» (Apocalipsis 22:4).
+- **El nombre del Padre:** «Yo he venido **en el nombre de mi Padre**» (Juan 5:43); «He manifestado **tu nombre**» (Juan 17:6). «Por lo cual Dios también le exaltó hasta lo sumo, y **le dio un nombre que es sobre todo nombre**» (Filipenses 2:9). «Padre Santo, protégelos por **tu nombre, el nombre que me diste**» (Juan 17:11 BSB). «Los protegí y preservé en **tu nombre, el nombre que me diste**» (Juan 17:11 BSB). «cuanto **heredó** más excelente **nombre** que ellos» (Hebreos 1:4). «¡Hosanna al Hijo de David! ¡Bendito el que viene **en el nombre del Señor**!» (Mateo 21:9). «Anunciaré **tu nombre** a mis hermanos» (Hebreos 2:12). «Y yo les he dado a conocer **tu nombre**, y lo daré a conocer aún» (Juan 17:26). «las obras que yo hago **en nombre de mi Padre**, ellas dan testimonio de mí» (Juan 10:25). «Y no habrá más maldición; y el trono de Dios y del Cordero estará en ella, y sus siervos le servirán; y verán su rostro, y **su nombre** estará en sus frentes» (Apocalipsis 22:3-4).
+- **El nombre del Hijo:** «llamarás **su nombre JESÚS**; porque Él salvará a su pueblo de sus pecados» (Mateo 1:21). _Yeshúa_ significa «YHWH es salvación».
+- **El nombre del Espíritu Santo:** «el Consolador, el Espíritu Santo, a quien el Padre enviará **en mi nombre**» (Juan 14:26). «Después de que **el Espíritu Santo** les impidiera anunciar la palabra en la provincia de Asia... y al llegar a los límites de Misia, intentaron entrar en Bitinia, pero **el Espíritu de Jesús** no se lo permitió» (Hechos 16:6-7 BSB). «Mas vosotros no estáis en la carne, sino en el Espíritu, si es que el Espíritu de Dios mora en vosotros. Y si alguno no tiene **el Espíritu de Cristo**, el tal no es de Él» (Romanos 8:9). «Acerca de esta salvación inquirieron y diligentemente indagaron los profetas que profetizaron ... escudriñando cuándo o en qué punto de tiempo indicaba **el Espíritu de Cristo** que estaba en ellos, cuando prenunciaba los sufrimientos de Cristo...» (1 Pedro 1:10-11). «Porque **el Señor es el Espíritu**; y donde está el Espíritu del Señor, allí hay libertad» (2 Corintios 3:17). «Porque sé que por vuestra oración y la suministración **del Espíritu de Jesucristo**, esto se tornará para mi liberación» (Filipenses 1:19). «enseñándoles que guarden todas las cosas que os he mandado; y he aquí **yo estoy con vosotros todos los días**, hasta el fin del mundo. Amén» (Mateo 28:20). «\*No os dejaré huérfanos; **vendré a vosotros**» (Juan 14:18). «Pero yo os digo la verdad: Os **es necesario que yo me vaya**; porque si no me fuera, el Consolador no vendría a vosotros; mas si me fuere, os le enviaré» (Juan 16:7).
+- **Un solo nombre:** «Por tanto, mi pueblo sabrá **mi nombre** por esta causa en aquel día; porque yo mismo que hablo, he aquí estaré presente» (Isaias 52:6). «En aquel día Jehová será uno, y **uno su nombre**» (Zacarías 14:9); «El que en Él cree, no es condenado, pero el que no cree, ya es condenado, porque no ha creído **en el nombre del unigénito Hijo de Dios**» (Juan 3:18). «**su nombre** estará en sus frentes» (Apocalipsis 22:4). «Pero cuando creyeron a Felipe, que les predicaba acerca del reino de Dios y **el nombre de Jesucristo**, fueron bautizados, así hombres como mujeres» (Hechos 8:12). «Y en ningún otro hay salvación; porque **no hay otro nombre** bajo del cielo, dado a los hombres, en que debamos ser salvos» (Hechos 4:12).
 
-> **Juan 5:43:** «Yo he venido en el nombre de mi Padre, y no me recibís; si otro viniere en su propio nombre, a ese recibiréis.»
+> **Juan 5:43:** «Yo he venido **en el nombre de mi Padre**, y no me recibís; si otro viniere en su propio nombre, a ese recibiréis.»
 
-> **Mateo 1:21:** «Y dará a luz un hijo, y llamarás su nombre JESÚS; porque Él salvará a su pueblo de sus pecados.»
+> **Mateo 1:21:** «Y dará a luz un hijo, y llamarás **su nombre JESÚS**; porque Él salvará a su pueblo de sus pecados.»
 
-> **Juan 14:26:** «Mas el Consolador, el Espíritu Santo, a quien el Padre enviará en mi nombre, Él os enseñará todas las cosas, y os recordará todo lo que yo os he dicho.»
+> **Juan 14:26:** «Mas el Consolador, el Espíritu Santo, a quien el Padre enviará **en mi nombre**, Él os enseñará todas las cosas, y os recordará todo lo que yo os he dicho.»
 
-> **Zacarías 14:9:** «Y Jehová será Rey sobre toda la tierra. En aquel día Jehová será uno, y uno su nombre.»
+> **Zacarías 14:9:** «Y Jehová será Rey sobre toda la tierra. En aquel día Jehová será uno, y **uno su nombre**.»
 
-> **Apocalipsis 22:3-4:** «Y no habrá más maldición; y el trono de Dios y del Cordero estará en ella, y sus siervos le servirán; y verán su rostro, y su nombre estará en sus frentes.»
+> **Apocalipsis 22:3-4:** «Y no habrá más maldición; y el trono de Dios y del Cordero estará en ella, y sus siervos le servirán; y verán su rostro, y **su nombre** estará en sus frentes.»
 
 Isaías 9:6 da al niño que nace tres de estos mismos títulos: Él es el **Hijo** («un hijo nos es dado»), el **Consejero** (el Espíritu es el Consolador o Consejero, Juan 14:16, 26) y el **Padre Eterno**:
 
-> **Isaías 9:6:** «Porque un niño nos es nacido, un hijo nos es dado; y el principado será sobre su hombro; y se llamará su nombre Admirable, Consejero, Dios Fuerte, Padre Eterno, Príncipe de Paz.»
+> **Isaías 9:6:** «Porque un niño nos es nacido, un **hijo** nos es dado; y el principado será sobre su hombro; y se llamará su nombre Admirable, **Consejero**, Dios Fuerte, **Padre** Eterno, Príncipe de Paz.»
 
 Los otros relatos de la misma Gran Comisión nombran el nombre:
 
-> **Marcos 16:15-17:** «Y les dijo: Id por todo el mundo y predicad el evangelio a toda criatura. El que creyere y fuere bautizado, será salvo; mas el que no creyere, será condenado. Y estas señales seguirán a los que creen: En mi nombre echarán fuera demonios; hablarán nuevas lenguas;»
+> **Marcos 16:15-17:** «Y les dijo: Id por todo el mundo y predicad el evangelio a toda criatura. El que creyere y fuere bautizado, será salvo; mas el que no creyere, será condenado. Y estas señales seguirán a los que creen: **En mi nombre** echarán fuera demonios; hablarán nuevas lenguas;»
 
-> **Lucas 24:46-47:** «y les dijo: Así está escrito, y así fue necesario que el Cristo padeciese, y resucitase de los muertos al tercer día; y que se predicase en su nombre el arrepentimiento y la remisión de pecados en todas las naciones, comenzando desde Jerusalén.»
+> **Lucas 24:46-47:** «y les dijo: Así está escrito, y así fue necesario que el Cristo padeciese, y resucitase de los muertos al tercer día; y que se predicase **en su nombre** el arrepentimiento y la remisión de pecados en todas las naciones, comenzando desde Jerusalén.»
 
-Pedro, que oyó el mandato, lo cumplió diez días después de la ascensión, mandando bautizar «en el nombre de Jesucristo» (Hechos 2:38). Los apóstoles no desobedecieron a Jesús; entendieron cuál era el nombre.
+Pedro, que oyó el mandato, lo cumplió diez días después de la ascensión, mandando bautizar «**en el nombre de Jesucristo**» (Hechos 2:38). Los apóstoles no desobedecieron a Jesús; entendieron cuál era el nombre.
 
 **«Todo poder me es dado».** La Gran Comisión comienza con autoridad: «Todo poder (en griego _exousía_, autoridad) me es dado en el cielo y en la tierra. **Por tanto**, id…» (Mateo 28:18-19). El Padre «todas las cosas ha dado en su mano» (Juan 3:35) y «todo juicio encomendó al Hijo» (Juan 5:22). Jesús envía a sus apóstoles con base en **su** autoridad, así que ellos bautizan en **su** nombre.
 

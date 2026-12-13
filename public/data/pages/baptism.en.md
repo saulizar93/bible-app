@@ -18,13 +18,13 @@ In the New Testament, water baptism is part of **God's plan of salvation**, join
 
 **"What about the thief on the cross?"** Jesus promised him paradise (Luke 23:43). He may have been saved by a last-minute faith, by the mercy of the Lord who "hath power on earth to forgive sins" (Matthew 9:6). But he also died **before** the New Testament began. "Where a testament is, there must also of necessity be the death of the testator… otherwise it is of no strength at all while the testator liveth" (Hebrews 9:16-17). The thief, very likely a circumcised Jew, died under the old covenant, before Jesus' death and resurrection, before the Great Commission and before the first Christian baptism at Pentecost (Acts 2:38). He is not a pattern for those who live after the cross and have heard the command.
 
-**Why take the risk?** Departing from Jesus' plain command — immersion in water in the name of Jesus — for a substitute of our own is an unnecessary risk. "There is a way which seemeth right unto a man, but the end thereof are the ways of death" (Proverbs 14:12). Naaman was told to wash seven times in the Jordan; he was angry, because he had his own idea of how God should heal him, and he was healed only when he did exactly what he was told (2 Kings 5:10-14). "To obey is better than sacrifice" (1 Samuel 15:22). Think of it this way: if you gave clear instructions, would you be pleased if people did whatever they preferred instead?
+**Why take the risk?** Departing from Jesus' plain command (immersion in water in the name of Jesus) for a substitute of our own is an unnecessary risk. "There is a way which seemeth right unto a man, but the end thereof are the ways of death" (Proverbs 14:12). Naaman was told to wash seven times in the Jordan; he was angry, because he had his own idea of how God should heal him, and he was healed only when he did exactly what he was told (2 Kings 5:10-14). "To obey is better than sacrifice" (1 Samuel 15:22). Think of it this way: if you gave clear instructions, would you be pleased if people did whatever they preferred instead?
 
 **Not a public display, but an urgent need.** Many say baptism is only an outward sign of an inward faith, a public testimony before the church. But in the Bible people were baptized **at once**, at any hour, with no congregation watching — because they saw it as necessary, not as a ceremony that could wait:
 
 - **The Philippian jailer** heard the gospel after an earthquake at **midnight** in a prison; "the same hour of the night" he "was baptized, he and all his, **straightway**" (Acts 16:25-33). No church was gathered, no one waited for the morning.
 - **The Ethiopian eunuch** was baptized on a road "**which is desert**," with Philip as the only preacher present; he did not wait to reach a congregation, but asked at the first water, "**what doth hinder me** to be baptized?" (Acts 8:26-38).
-- **Saul** was baptized by Ananias in a house in Damascus as soon as his eyes were opened — "he received sight forthwith, and arose, and was baptized" (Acts 9:18) — and the question put to him was "**why tarriest thou?**" (Acts 22:16).
+- **Saul** was baptized by Ananias in a house in Damascus as soon as his eyes were opened — "he received sight forthwith, and arose, and was baptized" (Acts 9:18) — and the question put to him was "**what are you waiting for?**" (Acts 22:16 BSB).
 - **On the day of Pentecost** three thousand were baptized "**the same day**" (Acts 2:41), and at Cornelius' house Peter, seeing they had received the Holy Ghost, asked "Can any man forbid water?" and **commanded** them to be baptized at once (Acts 10:47-48).
 
 If baptism were only a display of faith for others to see, there would be no reason to do it in the middle of the night or on a desert road; it could wait for the Sunday gathering. The haste shows what the apostles taught: baptism is "for the remission of sins" (Acts 2:38), to "wash away thy sins" (Acts 22:16), and it "doth also now save us" (1 Peter 3:21).
@@ -38,12 +38,10 @@ Baptism expresses faith in God by obedience to His Word, and it specifically con
 - **The mode is immersion** in water. Only immersion shows what baptism means: a **burial** with Christ and a rising to new life (Romans 6:4; Colossians 2:12).
 - **Faith and repentance come first**, so baptism is for those who can believe and repent, not for infants (Matthew 3:6-11; Acts 2:38; 8:12; 18:8).
 - **The name is Jesus.** Every baptism in the New Testament church that mentions a name or formula names Jesus (Acts 2:38; 8:16; 10:48; 19:5; 22:16), and the letters allude to the same name (Romans 6:3-4; 1 Corinthians 1:13; 6:11; Galatians 3:27; Colossians 2:12).
-- **Matthew 28:19 points to the same name.** It speaks of one singular "name" of the Father, the Son and the Holy Ghost — the name that represents all of God's redemptive manifestations — and that name is Jesus (Zechariah 14:9; Matthew 1:21; John 5:43; 14:26; Revelation 22:3-4). The other accounts of the Great Commission say the same: "in my name" (Mark 16:17), "in his name" (Luke 24:47).
+- **Matthew 28:19 points to the same name.** It speaks of one singular "name" of the Father, the Son and the Holy Ghost — the name that represents all of God's redemptive manifestations — and that name is Jesus (Zechariah 14:9; Matthew 1:21; John 5:43; 14:26; Revelation 22:3-4). The other accounts of the Great Commission say the same: "in my name" (Mark 16:17), "in his name" (Luke 24:47). Only Jesus fulfills all three titles (Isaiah 9:6).
 - So baptism should be administered **in the name of the Lord Jesus Christ**: invoking the name of Jesus **aloud** over the person baptized (Acts 22:16; James 2:7), and rebaptizing those who were baptized another way (Acts 19:1-5).
 
 Calling on the name of Jesus expresses faith in His identity, His atoning work, His power and His authority. Jesus is the only saving name, the name for the remission of sins, the name above every name, and the name in which we are to say and do all things (Acts 4:12; 10:43; Philippians 2:9-11; Colossians 3:17). Using Jesus' name is the way to fulfil the purposes of baptism.
-
-(This summary follows the note on baptism in Robin Johnston and Lee Ann Alexander, eds., _Apostolic Study Bible: King James Version_, Word Aflame Press, 2014, pp. 1653–1654.)
 
 This page sets out the evidence: first the Scriptures, then the early Christian writings, then the councils and theologians, and finally the history of how immersion was replaced by pouring and sprinkling. Bible quotations are from the King James Version; the Fathers are quoted from the _Ante-Nicene Fathers_ and _Nicene and Post-Nicene Fathers_ translations.
 
@@ -53,33 +51,33 @@ The book of Acts records five baptisms that state the name or formula used. Jews
 
 **Jews, at Pentecost:**
 
-> **Acts 2:38:** "Then Peter said unto them, Repent, and be baptized every one of you in the name of Jesus Christ for the remission of sins, and ye shall receive the gift of the Holy Ghost."
+> **Acts 2:38:** "Then Peter said unto them, Repent, and **be baptized** every one of you **in the name of Jesus Christ** for the remission of sins, and ye shall receive the gift of the Holy Ghost."
 
 > **Acts 2:41:** "Then they that gladly received his word were baptized: and the same day there were added unto them about three thousand souls."
 
 **Samaritans:**
 
-> **Acts 8:12:** "But when they believed Philip preaching the things concerning the kingdom of God, and the name of Jesus Christ, they were baptized, both men and women."
+> **Acts 8:12:** "But when they **believed** Philip preaching the things concerning the kingdom of God, and **the name of Jesus Christ**, they were baptized, both men and women."
 
-> **Acts 8:16:** "(For as yet he was fallen upon none of them: only they were baptized in the name of the Lord Jesus.)"
+> **Acts 8:16:** "(For as yet he was fallen upon none of them: only they were **baptized in the name of the Lord Jesus**.)"
 
 **Gentiles, at the house of Cornelius** — even after they had already received the Holy Ghost, Peter "commanded" them to be baptized in the name of the Lord:
 
-> **Acts 10:43-48:** "To him give all the prophets witness, that through his name whosoever believeth in him shall receive remission of sins. While Peter yet spake these words, the Holy Ghost fell on all them which heard the word. And they of the circumcision which believed were astonished, as many as came with Peter, because that on the Gentiles also was poured out the gift of the Holy Ghost. For they heard them speak with tongues, and magnify God. Then answered Peter, Can any man forbid water, that these should not be baptized, which have received the Holy Ghost as well as we? And he commanded them to be baptized in the name of the Lord. Then prayed they him to tarry certain days."
+> **Acts 10:43-48:** "To him give all the prophets witness, that through his name whosoever believeth in him shall receive remission of sins. While Peter yet spake these words, the Holy Ghost fell on all them which heard the word. And they of the circumcision which believed were astonished, as many as came with Peter, because that on the Gentiles also was poured out the gift of the Holy Ghost. For they heard them speak with tongues, and magnify God. Then answered Peter, Can any man forbid water, that these should not be baptized, which have received the Holy Ghost as well as we? And he commanded them to **be baptized in the name of the Lord**. Then prayed they him to tarry certain days."
 
 **The disciples of John at Ephesus** — already baptized by immersion for repentance, they were **baptized again** in the name of the Lord Jesus:
 
-> **Acts 19:1-5:** "And it came to pass, that, while Apollos was at Corinth, Paul having passed through the upper coasts came to Ephesus: and finding certain disciples, He said unto them, Have ye received the Holy Ghost since ye believed? And they said unto him, We have not so much as heard whether there be any Holy Ghost. And he said unto them, Unto what then were ye baptized? And they said, Unto John’s baptism. Then said Paul, John verily baptized with the baptism of repentance, saying unto the people, that they should believe on him which should come after him, that is, on Christ Jesus. When they heard this, they were baptized in the name of the Lord Jesus."
+> **Acts 19:1-5:** "And it came to pass, that, while Apollos was at Corinth, Paul having passed through the upper coasts came to Ephesus: and finding certain disciples, He said unto them, Have ye received the Holy Ghost since ye believed? And they said unto him, We have not so much as heard whether there be any Holy Ghost. And he said unto them, Unto what then were ye baptized? And they said, Unto John’s baptism. Then said Paul, John verily baptized with the baptism of repentance, saying unto the people, that they should believe on him which should come after him, that is, on Christ Jesus. When they heard this, **they were baptized in the name of the Lord Jesus**."
 
 **Paul himself** — baptized "calling on the name of the Lord":
 
-> **Acts 22:16:** "And now why tarriest thou? arise, and be baptized, and wash away thy sins, calling on the name of the Lord."
+> **Acts 22:16:** "And now why tarriest thou? arise, and **be baptized**, and wash away thy sins, **calling on the name of the Lord**."
 
 ### The name was spoken over the person baptized
 
 "Calling on the name" means invoking it aloud. James speaks of "that worthy name by the which ye are called" — in Greek, literally "the good name **called upon you**" (_to kalon onoma to epiklēthen eph' hymas_). Modern translations make the point explicit: "the excellent name **that was invoked over you**" (NRSV); "that precious name by which you are distinguished and called **[the name of Christ invoked in baptism]**" (Amplified Bible, Classic Edition).
 
-> **James 2:7:** "Do not they blaspheme that worthy name by the which ye are called?"
+> **James 2:7 (RSV):** "Is it not they who blaspheme that honorable **name** which was **invoked over you**?"
 
 ### The letters allude to the same baptism
 
@@ -105,32 +103,32 @@ Matthew 28:19 is a command; it is not a record of a baptism. Every time Scriptur
 
 Jesus said "the **name**," not "the names." Father, Son and Holy Ghost are titles; the name of all three is Jesus:
 
-- **The Father's name:** "I am come in my Father's name" (John 5:43); "I have manifested thy name" (John 17:6). "Wherefore God also hath highly exalted him, and given him a name which is above every name" (Philippians 2:9). "Holy Father, protect them by Your name, the name You gave Me" (John 17:11 BSB). "I protected and preserved them by Your name, the name You gave Me" (John 17:12 BSB). "as he hath by inheritance obtained a more excellent name than they" (Hebrews 1:4). "Hosanna to the Son of David: Blessed is he that cometh in the name of the Lord" (Matthew 21:9). " I will declare thy name unto my brethren" (Hebrews 2:12). "And I have declared unto them thy name, and will declare it" (John 17:26). "the works that I do in my Father’s name, they bear witness of me" (John 10:25). "And there shall be no more curse: but the throne of God and of the Lamb shall be in it; and his servants shall serve him: And they shall see his face; and his name shall be in their foreheads" (Revelation 22:3-4).
-- **The Son's name:** "thou shalt call his name JESUS: for he shall save his people from their sins" (Matthew 1:21). _Yeshua_ means "YHWH is salvation."
-- **The Holy Ghost's name:** "the Comforter, which is the Holy Ghost, whom the Father will send **in my name**" (John 14:26). "After the Holy Spirit prevented them from speaking the word in the province of Asia...And when they came to the border of Mysia, they tried to enter Bithynia, but the Spirit of Jesus would not permit them" (Acts 16:6-7 BSB). "But ye are not in the flesh, but in the Spirit, if so be that the Spirit of God dwell in you. Now if any man have not the Spirit of Christ, he is none of his" (Romans 8:9). "Of which salvation the prophets have enquired...Searching what, or what manner of time the Spirit of Christ which was in them did signify, when it testified beforehand the sufferings of Christ..." (1 Peter 1:10-11). "Now the Lord is that Spirit: and where the Spirit of the Lord is, there is liberty" (2 Corinthians 3:17). "For I know that this shall turn to my salvation through your prayer, and the supply of the Spirit of Jesus Christ" (Philippians 1:19). "Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen" (Matthew 28:20). "I will not leave you comfortless: I will come to you" (John 14:18). "Nevertheless I tell you the truth; It is expedient for you that I go away: for if I go not away, the Comforter will not come unto you; but if I depart, I will send him unto you" (John 16:7).
-- **One name:** "Therefore my people shall know my name: therefore they shall know in that day that I am he that doth speak: behold, it is I" (Isaiah 52:6). "in that day shall there be one LORD, and his name one" (Zechariah 14:9); "He that believeth on him is not condemned: but he that believeth not is condemned already, because he hath not believed in the name of the only begotten Son of God" (John 3:18). "his name shall be in their foreheads" (Revelation 22:4).
+- **The Father's name:** "I am come in **my Father's name**" (John 5:43); "I have manifested **thy name**" (John 17:6). "Wherefore God also hath highly exalted him, and given him a name which is **above every name**" (Philippians 2:9). "Holy Father, protect them by **Your name, the name You gave Me**" (John 17:11 BSB). "I protected and preserved them by **Your name, the name You gave Me**" (John 17:12 BSB). "as he hath **by inheritance** obtained a more excellent **name** than they" (Hebrews 1:4). "Hosanna to the Son of David: Blessed is he that cometh **in the name of the Lord**" (Matthew 21:9). " I will declare **thy name** unto my brethren" (Hebrews 2:12). "And I have declared unto them **thy name**, and will declare it" (John 17:26). "the works that I do **in my Father’s name**, they bear witness of me" (John 10:25). "And there shall be no more curse: but the throne of God and of the Lamb shall be in it; and his servants shall serve him: And they shall see his face; **and his name** shall be in their foreheads" (Revelation 22:3-4).
+- **The Son's name:** "thou shalt call his name **JESUS**: for he shall save his people from their sins" (Matthew 1:21). _Yeshua_ means "YHWH is salvation."
+- **The Holy Ghost's name:** "the Comforter, which is the Holy Ghost, whom the Father will send **in my name**" (John 14:26). "After **the Holy Spirit** prevented them from speaking the word in the province of Asia...And when they came to the border of Mysia, they tried to enter Bithynia, but **the Spirit of Jesus** would not permit them" (Acts 16:6-7 BSB). "But ye are not in the flesh, but in the Spirit, if so be that the Spirit of God dwell in you. Now if any man have not **the Spirit of Christ**, he is none of his" (Romans 8:9). "Of which salvation the prophets have enquired...Searching what, or what manner of time **the Spirit of Christ** which was in them did signify, when it testified beforehand the sufferings of Christ..." (1 Peter 1:10-11). "Now **the Lord is that Spirit**: and where the Spirit of the Lord is, there is liberty" (2 Corinthians 3:17). "For I know that this shall turn to my salvation through your prayer, and the supply of **the Spirit of Jesus Christ**" (Philippians 1:19). "Teaching them to observe all things whatsoever I have commanded you: and, lo, **I am with you alway**, even unto the end of the world. Amen" (Matthew 28:20). "I will not leave you comfortless: **I will come to you**" (John 14:18). "Nevertheless I tell you the truth; It is expedient for you that I go away: for if I go not away, the Comforter will not come unto you; but if I depart, I will send him unto you" (John 16:7).
+- **One name:** "Therefore my people shall know **my name**: therefore they shall know in that day that I am he that doth speak: behold, it is I" (Isaiah 52:6). "in that day shall there be one LORD, and **his name one**" (Zechariah 14:9); "He that believeth on him is not condemned: but he that believeth not is condemned already, because he hath not believed **in the name of the only begotten Son of God**" (John 3:18); "**his name** shall be in their foreheads" (Revelation 22:4); "But when they believed Philip preaching the things concerning the kingdom of God, and **the name of Jesus Christ**, they were baptized, both men and women" (Acts 8:12). "Neither is there salvation in any other: for **there is none other name** under heaven given among men, whereby we must be saved" (Acts 4:12).
 
-> **John 5:43:** "I am come in my Father’s name, and ye receive me not: if another shall come in his own name, him ye will receive."
+> **John 5:43:** "I am come **in my Father’s name**, and ye receive me not: if another shall come in his own name, him ye will receive."
 
-> **Matthew 1:21:** "And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins."
+> **Matthew 1:21:** "And she shall bring forth a son, and thou shalt call **his name JESUS**: for he shall save his people from their sins."
 
-> **John 14:26:** "But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you."
+> **John 14:26:** "But the Comforter, which is the Holy Ghost, whom the Father will send **in my name**, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you."
 
-> **Zechariah 14:9:** "And the LORD shall be king over all the earth: in that day shall there be one LORD, and his name one."
+> **Zechariah 14:9:** "And the LORD shall be king over all the earth: in that day shall there be one LORD, and **his name one**."
 
-> **Revelation 22:3-4:** "And there shall be no more curse: but the throne of God and of the Lamb shall be in it; and his servants shall serve him: And they shall see his face; and his name shall be in their foreheads."
+> **Revelation 22:3-4:** "And there shall be no more curse: but the throne of God and of the Lamb shall be in it; and his servants shall serve him: And they shall see his face; and **his name** shall be in their foreheads."
 
 Isaiah 9:6 gives the child who is born three of these very titles: He is the **Son** ("a son is given"), the **Counsellor** (the Spirit is the Comforter or Counsellor, John 14:16, 26), and **the everlasting Father**:
 
-> **Isaiah 9:6:** "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace."
+> **Isaiah 9:6:** "For unto us a child is born, unto us a **son** is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, **Counsellor**, The mighty God, The everlasting **Father**, The Prince of Peace."
 
 The other accounts of the same Great Commission name the name:
 
-> **Mark 16:15-17:** "And he said unto them, Go ye into all the world, and preach the gospel to every creature. He that believeth and is baptized shall be saved; but he that believeth not shall be damned. And these signs shall follow them that believe; In my name shall they cast out devils; they shall speak with new tongues;"
+> **Mark 16:15-17:** "And he said unto them, Go ye into all the world, and preach the gospel to every creature. He that believeth and is baptized shall be saved; but he that believeth not shall be damned. And these signs shall follow them that believe; **In my name** shall they cast out devils; they shall speak with new tongues;"
 
-> **Luke 24:46-47:** "And said unto them, Thus it is written, and thus it behoved Christ to suffer, and to rise from the dead the third day: And that repentance and remission of sins should be preached in his name among all nations, beginning at Jerusalem."
+> **Luke 24:46-47:** "And said unto them, Thus it is written, and thus it behoved Christ to suffer, and to rise from the dead the third day: And that repentance and remission of sins should be preached **in his name** among all nations, beginning at Jerusalem."
 
-Peter, who heard the command, fulfilled it ten days after the ascension by commanding baptism "in the name of Jesus Christ" (Acts 2:38). The apostles did not disobey Jesus; they understood what the name was.
+Peter, who heard the command, fulfilled it ten days after the ascension by commanding baptism "**in the name of Jesus Christ**" (Acts 2:38). The apostles did not disobey Jesus; they understood what the name was.
 
 **"All power is given unto me."** The Great Commission begins with authority: "All power (Greek _exousia_, authority) is given unto me in heaven and in earth. Go ye **therefore**…" (Matthew 28:18-19). The Father "hath given all things into his hand" (John 3:35) and "committed all judgment unto the Son" (John 5:22). Jesus sends His apostles on the strength of **His** authority, so they baptize in **His** name.
 
@@ -326,7 +324,7 @@ In this popular second-century story, Thecla, condemned to the beasts, throws he
 
 ### The Acts of Peter (c. 180–200)
 
-The _Acts of Peter_ shows the transition. Peter baptizes the ship captain Theon "in the name of the Father and the Son and the Holy Ghost" — yet the text immediately says that God "had accounted Theon worthy of **his name**," and Peter prays to "O God **Jesu Christ**… **in thy name** hath this man now been washed and sealed with thy holy seal" (_Acts of Peter_ 5). Even when the threefold titles were spoken, the name into which the man was baptized was understood to be the name of Jesus Christ.
+The _Acts of Peter_ shows the transition. Peter baptizes the ship captain Theon "in the name of the Father and the Son and the Holy Ghost" — yet the text immediately says that God "had accounted Theon worthy of **his name**," and Peter prays to "O God **Jesus Christ**… **in thy name** hath this man now been washed and sealed with thy holy seal" (_Acts of Peter_ 5). Even when the threefold titles were spoken, the name into which the man was baptized was understood to be the name of Jesus Christ.
 
 ### Pope Stephen of Rome (c. 256)
 
