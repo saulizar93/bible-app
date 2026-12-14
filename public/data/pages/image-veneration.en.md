@@ -219,6 +219,12 @@ Irenaeus presents it as a mark of heresy and of paganism, not as a practice of t
 
 > "**God prohibits an idol as much to be made as to be worshipped.**" (ch. 4)
 
+For Tertullian the second commandment was not an old Jewish law that Christians had outgrown; it still binds the church. He quotes it directly and applies it to Christians:
+
+> "For this cause — the eradicating, namely, of the material of idolatry — the divine law proclaims, '**Thou shalt make no idol**'; and by conjoining, 'Nor a similitude of the things which are in the heaven, and which are in the earth, and which are in the sea,' has **interdicted the servants of God** from acts of that kind all the universe over." (ch. 4)
+
+He wrote _On Idolatry_ to Christian craftsmen who said they made images for pagans but did not worship them, and he protested that such men were being received into the church and even ordained (ch. 6–7). When they answered that God Himself had ordered Moses to make the bronze serpent, he replied that this was a special command of God, not a license: make no likeness, unless God Himself commands it (ch. 5).
+
 **Origen** (c. 248), answering the pagan critic Celsus, who mocked Christians for having no images, quotes the second commandment and says:
 
 > "It is in consideration of these and many other such commands, that they [Christians] **not only avoid temples, altars, and images, but are ready to suffer death** when it is necessary, rather than debase by any such impiety the conception which they have of the Most High God." (_Against Celsus_ 7.64)

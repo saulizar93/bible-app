@@ -219,6 +219,12 @@ Ireneo lo presenta como señal de herejía y de paganismo, no como una práctica
 
 > «**Dios prohíbe tanto que se haga un ídolo como que se le adore.**» (cap. 4)
 
+Para Tertuliano el segundo mandamiento no era una vieja ley judía que los cristianos hubieran dejado atrás; todavía obliga a la iglesia. Lo cita directamente y lo aplica a los cristianos:
+
+> «Por esta causa —es decir, para desarraigar la materia de la idolatría— la ley divina proclama: "**No harás ídolo**"; y al añadir: "Ni semejanza de las cosas que están en el cielo, ni en la tierra, ni en el mar", **ha prohibido a los siervos de Dios** actos de esa clase en todo el universo». (cap. 4)
+
+Escribió _Sobre la idolatría_ para artesanos cristianos que decían que hacían imágenes para los paganos pero no las adoraban, y protestó porque tales hombres eran recibidos en la iglesia e incluso ordenados (caps. 6–7). Cuando respondían que Dios mismo había mandado a Moisés hacer la serpiente de bronce, contestaba que eso fue un mandato especial de Dios, no un permiso: no hagas ninguna semejanza, a menos que Dios mismo lo mande (cap. 5).
+
 **Orígenes** (hacia 248), respondiendo al crítico pagano Celso, que se burlaba de que los cristianos no tuvieran imágenes, cita el segundo mandamiento y dice:
 
 > «En consideración de estos y de muchos otros mandamientos semejantes, [los cristianos] **no solo evitan templos, altares e imágenes, sino que están dispuestos a sufrir la muerte** cuando es necesario, antes que rebajar con semejante impiedad el concepto que tienen del Dios Altísimo». (_Contra Celso_ 7.64)
