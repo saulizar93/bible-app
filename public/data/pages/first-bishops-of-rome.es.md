@@ -218,7 +218,13 @@ Víctor es el primer obispo de Roma que actúa claramente como un único obispo 
 
 ### 15. Ceferino (hacia 199–217)
 
-No se conserva ningún escrito de Ceferino. Conocemos su fe solo por su enemigo Hipólito, que lo llama «un individuo ignorante e iletrado, sin conocimiento de las definiciones eclesiásticas», y dice que aceptaba sobornos (_Refutación de todas las herejías_ 9.6). Pero Hipólito registra lo que Ceferino confesó en público:
+No se conserva ningún escrito de Ceferino. Conocemos su fe solo por su enemigo Hipólito, que lo llama «un individuo ignorante e iletrado, sin conocimiento de las definiciones eclesiásticas», y dice que aceptaba sobornos (_Refutación de todas las herejías_ 9.6). Pero Hipólito registra lo que Ceferino creía.
+
+Hipólito explica dónde estaba Ceferino. La situación, desde "su perspectiva," es que la enseñanza monarquiana de **Noeto** de Esmirna, que decía «que Cristo era el Padre mismo» (Hipólito, _Contra Noeto_ 1), fue llevada a Roma por su discípulo **Cleómenes**. Al principio Ceferino solo la toleraba, pero después:
+
+> «Pero (Ceferino) mismo, seducido con el tiempo, **se precipitó en las mismas opiniones**; y tenía a Calixto como su consejero y compañero en la defensa de estas perversas doctrinas». (_Refutación_ 9.2; 9.7 en la numeración griega)
+
+Hipólito añade que la escuela de Cleómenes siguió creciendo en Roma porque Ceferino y Calixto la apoyaban (9.2). También describe cómo Calixto se movía entre los partidos, poniéndose a veces del lado de los que Hipólito consideraba ortodoxos, «mientras que otras veces hacía lo mismo con los que (abrazaban) las doctrinas de Sabelio. Pero Calixto pervirtió al mismo Sabelio… quien fue inducido a recaer en el sistema de Cleómenes por este mismo Calixto, que afirma tener opiniones semejantes a las de Cleómenes» (9.6). Y fue Calixto quien «presentó al mismo Ceferino, y lo indujo a **declarar públicamente**» su fe:
 
 > «**Yo conozco un solo Dios, Jesucristo, y fuera de Él no conozco a ningún otro** que haya sido engendrado y que pueda padecer». (_Refutación_ 9.6)
 
@@ -227,6 +233,12 @@ Y en otra ocasión:
 > «**No murió el Padre, sino el Hijo.**» (_Refutación_ 9.6)
 
 Ambas declaraciones encajan exactamente con la fe unicitaria: hay un solo Dios, y Él es Jesucristo; y el que murió fue el Hijo —la humanidad—, no el Espíritu eterno. Esa fue la confesión pública del obispo de Roma hacia el año 200.
+
+Hipólito y sus seguidores se negaron a aceptarlo, y el bando del obispo respondió llamándolos creyentes en dos dioses:
+
+> «Ceferino continuaba de esta manera causando un alboroto incesante entre el pueblo. Y nosotros, al darnos cuenta de sus sentimientos, no le cedimos, sino que lo reprendimos y lo resistimos por causa de la verdad. Y él se precipitó en la locura, porque **todos consintieron** en su hipocresía —nosotros, sin embargo, no lo hicimos— y **nos llamó adoradores de dos dioses**, vomitando, sin que nadie lo obligara, el veneno que se escondía en él». (_Refutación_ 9.6)
+
+Note lo que Hipólito admite: «**todos** consintieron», excepto su propio grupo. El obispo de Roma y la gran mayoría de la iglesia de Roma tenían la fe monarquiana, y era el defensor de personas divinas distintas a quien se acusaba de predicar dos dioses.
 
 ### 16. Calixto I (hacia 217–222)
 

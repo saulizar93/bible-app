@@ -1074,3 +1074,4 @@
 - 2026-12-13: InfoPanel: ▲/▼ heading jumps (and match scrolling) leave room for the sticky find bar when it is open.
 - 2026-12-13: InfoPanel: ▲/▼ heading jumps (and match scrolling) leave room for the sticky find bar when it is open.
 - 2026-12-13: trinity-development (EN/ES): after Zephyrinus paragraph, added Callistus (Hippolytus, Refutation 9.7 / 9.12 Greek; full quote as on First Bishops page, with John 14:11) and the 'Ditheists' charge.
+- 2026-12-13: first-bishops-of-rome (EN/ES), Zephyrinus: strengthened with Hippolytus Ref. 9.2 ('hurried headlong into the same opinions', Callistus adviser; Cleomenes' school grew), Against Noetus 1, Ref. 9.6 (Callistus & Sabellius; induced Zephyrinus to avow publicly; 'all consented'; 'worshippers of two gods'). Verified on BKV/New Advent.

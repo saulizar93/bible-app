@@ -218,7 +218,13 @@ Victor is the first bishop of Rome who clearly acts as a single ruling bishop, a
 
 ### 15. Zephyrinus (c. 199–217)
 
-No writing of Zephyrinus survives. We know his faith only from his enemy Hippolytus, who calls him "an ignorant and illiterate individual, and one unskilled in ecclesiastical definitions," and says he took bribes (_Refutation of All Heresies_ 9.6). But Hippolytus records what Zephyrinus confessed in public:
+No writing of Zephyrinus survives. We know his faith only from his enemy Hippolytus, who calls him "an ignorant and illiterate individual, and one unskilled in ecclesiastical definitions," and says he took bribes (_Refutation of All Heresies_ 9.6). But Hippolytus records what Zephyrinus believed.
+
+Hippolytus explains where Zephyrinus stood. He claims, from his perspective, that the Monarchian teaching of **Noetus** of Smyrna, who said "that Christ was the Father Himself" (Hippolytus, _Against Noetus_ 1), was brought to Rome by his disciple **Cleomenes**. At first Zephyrinus only tolerated it, but then:
+
+> "But (Zephyrinus) himself, being in process of time enticed away, **hurried headlong into the same opinions**; and he had Callistus as his adviser, and a fellow-champion of these wicked tenets." (_Refutation_ 9.2; 9.7 in the Greek numbering)
+
+Hippolytus adds that the school of Cleomenes kept growing in Rome because Zephyrinus and Callistus supported it (9.2). He also describes how Callistus moved between the parties, siding at one time with those Hippolytus considered orthodox, "while at another time he would act similarly towards those (who embraced) the tenets of Sabellius. But Callistus perverted Sabellius himself… he was wrought upon to relapse into the system of Cleomenes by this very Callistus, who alleges that he entertains similar opinions to Cleomenes" (9.6). And it was Callistus who "brought forward Zephyrinus himself, and induced him **publicly to avow**" his faith:
 
 > "**I know that there is one God, Jesus Christ; nor except Him do I know any other** that is begotten and amenable to suffering." (_Refutation_ 9.6)
 
@@ -227,6 +233,12 @@ And on another occasion:
 > "**The Father did not die, but the Son.**" (_Refutation_ 9.6)
 
 Both statements fit the Oneness faith exactly: there is one God, and He is Jesus Christ; and it was the Son — the humanity — that died, not the eternal Spirit. That was the public confession of the bishop of Rome around the year 200.
+
+Hippolytus and his followers refused to accept this, and the bishop's side answered by calling them believers in two gods:
+
+> "Zephyrinus would in this way continue to keep up ceaseless disturbance among the people. And we, becoming aware of his sentiments, did not give place to him, but reproved and withstood him for the truth's sake. And he hurried headlong into folly, from the fact that **all consented** to his hypocrisy — we, however, did not do so — and **called us worshippers of two gods**, disgorging, independent of compulsion, the venom lurking within him." (_Refutation_ 9.6)
+
+Notice what Hippolytus admits: "**all** consented," except his own group. The bishop of Rome and the great majority of the church in Rome held the Monarchian faith, and it was the defender of distinct divine persons who was accused of preaching two gods.
 
 ### 16. Callistus I (c. 217–222)
 
