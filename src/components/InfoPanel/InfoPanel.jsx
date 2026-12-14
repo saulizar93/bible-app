@@ -185,7 +185,8 @@ export default function InfoPanel({
     const panel = panelRef.current;
     if (!panel) return;
     const top = panel.getBoundingClientRect().top;
-    const GAP = 12; // room left above the heading
+    // Room left above the heading, plus the find bar when it is open (it sticks to the top).
+    const GAP = 12 + (panel.querySelector(".info-find-bar")?.offsetHeight || 0);
     // Each heading's position inside the scrolled panel.
     const ys = headings().map(
       (h) => h.getBoundingClientRect().top - top + panel.scrollTop - GAP,
@@ -213,8 +214,11 @@ export default function InfoPanel({
       r.getBoundingClientRect().top -
       panel.getBoundingClientRect().top +
       panel.scrollTop;
+    // A third of the way down, but never under the sticky find bar.
+    const bar = panel.querySelector(".info-find-bar")?.offsetHeight || 0;
+    const offset = Math.max(panel.clientHeight / 3, bar + 24);
     panel.scrollTo({
-      top: Math.max(0, top - panel.clientHeight / 3),
+      top: Math.max(0, top - offset),
       behavior: "smooth",
     });
   }, []);
