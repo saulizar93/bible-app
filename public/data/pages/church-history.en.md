@@ -107,6 +107,34 @@ The papacy did not exist at the beginning. It grew over a thousand years, step b
 - **1870 — Rome.** The First Vatican Council defines **papal infallibility** and the pope's universal jurisdiction. The same year the Papal States are lost to Italy.
 - **1929 — Rome.** The Lateran Treaty creates **Vatican City**, a sovereign state with the pope as its king.
 
+# Papal corruption through the centuries
+
+Rome claims an unbroken line of holy successors of Peter. The record of the men in that line is another matter. Some of the worst accounts come from hostile chroniclers, and are marked as such; most are admitted by Catholic historians.
+
+- **c. 501 — Rome.** Pope Symmachus is accused of adultery and of squandering church property; his supporters answer with forged documents claiming that "the first see is judged by no one."
+- **536–537 — Rome.** **Silverius**, himself the **son of Pope Hormisdas**, is deposed through the intrigues of the empress Theodora, who installs **Vigilius**; Silverius dies in exile on the island of Palmaria, reportedly of starvation.
+- **882 — Rome.** **John VIII** becomes the first pope known to be assassinated: according to the _Annals of Fulda_, his own relatives poisoned him and then beat him to death with a hammer.
+- **897** — The "**Cadaver Synod**." Between 896 and 904 there are nine popes; Stephen VI is strangled, and Sergius III reputedly has his two predecessors murdered.
+- **904–964 — the "pornocracy."** The papacy is controlled by the Roman noblewoman **Theodora** and her daughter **Marozia**:
+  - **Sergius III** (904–911) is reported to be the lover of the teenage Marozia and the father of her son.
+  - **John X** (914–928), reportedly Theodora's lover, is imprisoned and smothered on Marozia's orders.
+  - Marozia's son, the reported son of Sergius III, becomes **Pope John XI** (931) at about twenty: a **pope's illegitimate son becomes pope**.
+  - Her grandson **John XII** becomes pope at about eighteen (955). The chronicler Liutprand of Cremona, a hostile witness, says he turned the Lateran palace into a brothel; a synod under Emperor Otto I deposed him (963) for murder, perjury, sacrilege, adultery and incest; and he reportedly died (964) struck down in the bed of a married woman.
+- **974–984 — Rome.** **Benedict VI** is strangled in prison on the orders of the antipope Boniface VII; Boniface later has **John XIV** starved or poisoned in the Castel Sant'Angelo.
+- **1012–1048 — the Tusculan popes.** The counts of Tusculum make the papacy a family possession: **John XIX** (1024), a layman, is reported to have **bought** the office and been raised through every rank of the clergy in a single day; his nephew **Benedict IX** becomes pope as a young man (1032). Pope Victor III later wrote of Benedict's "rapes, murders and other unspeakable acts." In **1045** Benedict **sells the papacy** to his godfather, who becomes Gregory VI; Benedict is pope three times, and the Synod of Sutri (1046) deposes three rival popes.
+- **1294–1303 — Rome.** Boniface VIII, who forced the abdication of his predecessor Celestine V and kept him imprisoned until his death, is later accused by the king of France of heresy, simony and sodomy. **c. 1314** — Dante places Pope Nicholas III in hell among the **simonists**, upside down in a hole of fire, waiting for Boniface VIII and Clement V to join him (_Inferno_ 19).
+- **1471–1484 — Rome.** **Sixtus IV** makes six nephews cardinals and is implicated in the **Pazzi conspiracy** (1478), in which Giuliano de' Medici was stabbed to death in Florence Cathedral during Mass.
+- **1484–1492 — Rome.** **Innocent VIII** is the first pope to acknowledge his **illegitimate children** openly, and celebrates their weddings in the Vatican.
+- **1492–1503 — Rome.** **Alexander VI** (Rodrigo Borgia) **buys his election**. By his mistress Vannozza dei Cattanei he has Cesare, Juan, Lucrezia and Jofré Borgia, and as pope he takes the young **Giulia Farnese** as his mistress. Her brother Alessandro he makes a cardinal; he later becomes **Pope Paul III**.
+- **1503–1513 — Rome.** **Julius II**, father of a daughter, Felice, leads his armies in person in full armour.
+- **1513–1521 — Rome.** **Leo X**, a Medici made a cardinal at thirteen, spends the papal treasury on festivals and funds St. Peter's with the **sale of indulgences** that provokes Luther.
+- **1534–1549 — Rome.** **Paul III** (Alessandro Farnese), the father of several children, makes two of his teenage grandsons cardinals, one at fourteen.
+- **1550 — Rome.** **Julius III** makes his adopted favourite, Innocenzo Ciocchi del Monte, a seventeen-year-old picked up in the streets of Parma, a cardinal, to general scandal.
+- **1982 — Milan and the Vatican.** The collapse of the **Banco Ambrosiano**, whose main shareholder was the Vatican Bank (IOR); the Vatican pays about 240 million dollars to its creditors "in recognition of moral involvement."
+- **2002–today — worldwide.** The **sexual abuse crisis**: the Boston investigation (2002); the Pennsylvania grand jury report (2018) on more than 300 priests and over 1,000 child victims; the French independent commission (2021), which estimated some **216,000 minors** abused by clergy in France since 1950; and Cardinal Theodore McCarrick, removed from the priesthood in 2019.
+
+> **Matthew 7:16-17:** "Ye shall know them by their fruits. Do men gather grapes of thorns, or figs of thistles? Even so every good tree bringeth forth good fruit; but a corrupt tree bringeth forth evil fruit."
+
 # Before Christ: the background
 
 - **332 B.C.** — Alexander the Great conquers Judea. According to Josephus, the Jews showed him the prophecy of Daniel about the Greek king (Daniel 8:5-8, 21), and he treated them with respect (_Antiquities_ 11.8.5). Everywhere he conquered, Greek culture (Hellenism) followed.

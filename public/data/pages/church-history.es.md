@@ -107,6 +107,34 @@ El papado no existía al principio. Creció a lo largo de mil años, paso a paso
 - **1870 — Roma.** El Concilio Vaticano I define la **infalibilidad papal** y la jurisdicción universal del papa. El mismo año los Estados Pontificios pasan a Italia.
 - **1929 — Roma.** El Tratado de Letrán crea la **Ciudad del Vaticano**, un Estado soberano con el papa como su rey.
 
+# La corrupción papal a lo largo de los siglos
+
+Roma afirma una línea ininterrumpida de santos sucesores de Pedro. El historial de los hombres de esa línea es otra cosa. Algunos de los peores relatos vienen de cronistas hostiles, y se señalan como tales; la mayoría los admiten historiadores católicos.
+
+- **Hacia 501 — Roma.** El papa Símaco es acusado de adulterio y de despilfarrar los bienes de la iglesia; sus partidarios responden con documentos falsificados que afirman que «la primera sede no es juzgada por nadie».
+- **536–537 — Roma.** **Silverio**, él mismo **hijo del papa Hormisdas**, es depuesto por las intrigas de la emperatriz Teodora, que instala a **Vigilio**; Silverio muere desterrado en la isla de Palmaria, según se dice de hambre.
+- **882 — Roma.** **Juan VIII** es el primer papa del que se sabe que fue asesinado: según los _Anales de Fulda_, sus propios parientes lo envenenaron y luego lo mataron a golpes de martillo.
+- **897** — El «**Sínodo del cadáver**». Entre 896 y 904 hay nueve papas; Esteban VI es estrangulado, y Sergio III supuestamente hace asesinar a sus dos predecesores.
+- **904–964 — la «pornocracia».** El papado es controlado por la noble romana **Teodora** y su hija **Marozia**:
+  - **Sergio III** (904–911) es, según se cuenta, amante de la adolescente Marozia y padre de su hijo.
+  - **Juan X** (914–928), según se dice amante de Teodora, es encarcelado y asfixiado por orden de Marozia.
+  - El hijo de Marozia, el supuesto hijo de Sergio III, llega a ser el **papa Juan XI** (931) con unos veinte años: **el hijo ilegítimo de un papa llega a ser papa**.
+  - Su nieto **Juan XII** llega a ser papa con unos dieciocho años (955). El cronista Liutprando de Cremona, un testigo hostil, dice que convirtió el palacio de Letrán en un burdel; un sínodo bajo el emperador Otón I lo depuso (963) por asesinato, perjurio, sacrilegio, adulterio e incesto; y según se cuenta murió (964) fulminado en la cama de una mujer casada.
+- **974–984 — Roma.** **Benedicto VI** es estrangulado en prisión por orden del antipapa Bonifacio VII; Bonifacio hace después que **Juan XIV** muera de hambre o envenenado en el Castillo de Sant'Angelo.
+- **1012–1048 — los papas tusculanos.** Los condes de Túsculo hacen del papado una posesión familiar: de **Juan XIX** (1024), un laico, se dice que **compró** el cargo y fue elevado por todos los grados del clero en un solo día; su sobrino **Benedicto IX** llega a ser papa siendo joven (1032). El papa Víctor III escribió después sobre las «violaciones, asesinatos y otros actos indecibles» de Benedicto. En **1045** Benedicto **vende el papado** a su padrino, que se convierte en Gregorio VI; Benedicto es papa tres veces, y el Sínodo de Sutri (1046) depone a tres papas rivales.
+- **1294–1303 — Roma.** Bonifacio VIII, que forzó la renuncia de su predecesor Celestino V y lo mantuvo preso hasta su muerte, es acusado después por el rey de Francia de herejía, simonía y sodomía. **Hacia 1314** — Dante coloca al papa Nicolás III en el infierno entre los **simoníacos**, cabeza abajo en un agujero de fuego, esperando a que lleguen Bonifacio VIII y Clemente V (_Infierno_ 19).
+- **1471–1484 — Roma.** **Sixto IV** hace cardenales a seis sobrinos y está implicado en la **conspiración de los Pazzi** (1478), en la que Giuliano de Médici fue apuñalado en la catedral de Florencia durante la misa.
+- **1484–1492 — Roma.** **Inocencio VIII** es el primer papa que reconoce abiertamente a sus **hijos ilegítimos**, y celebra sus bodas en el Vaticano.
+- **1492–1503 — Roma.** **Alejandro VI** (Rodrigo Borgia) **compra su elección**. Con su amante Vannozza dei Cattanei tiene a César, Juan, Lucrecia y Jofré Borgia, y siendo papa toma como amante a la joven **Giulia Farnese**. A su hermano Alejandro lo hace cardenal; este llega a ser después el **papa Pablo III**.
+- **1503–1513 — Roma.** **Julio II**, padre de una hija, Felice, dirige sus ejércitos en persona con armadura completa.
+- **1513–1521 — Roma.** **León X**, un Médici hecho cardenal a los trece años, gasta el tesoro papal en fiestas y financia San Pedro con la **venta de indulgencias** que provoca a Lutero.
+- **1534–1549 — Roma.** **Pablo III** (Alejandro Farnese), padre de varios hijos, hace cardenales a dos de sus nietos adolescentes, uno de ellos a los catorce años.
+- **1550 — Roma.** **Julio III** hace cardenal a su favorito adoptado, Innocenzo Ciocchi del Monte, un joven de diecisiete años recogido en las calles de Parma, con escándalo general.
+- **1982 — Milán y el Vaticano.** La quiebra del **Banco Ambrosiano**, cuyo principal accionista era el Banco Vaticano (IOR); el Vaticano paga unos 240 millones de dólares a sus acreedores «en reconocimiento de su implicación moral».
+- **2002–hoy — en todo el mundo.** La **crisis de abusos sexuales**: la investigación de Boston (2002); el informe del gran jurado de Pensilvania (2018) sobre más de 300 sacerdotes y más de 1,000 víctimas menores; la comisión independiente francesa (2021), que calculó unos **216,000 menores** abusados por clérigos en Francia desde 1950; y el cardenal Theodore McCarrick, expulsado del sacerdocio en 2019.
+
+> **Mateo 7:16-17:** «Por sus frutos los conoceréis. ¿Recoge el hombre uvas de los espinos, o higos de los abrojos? Así todo buen árbol da buenos frutos, mas el árbol malo da malos frutos.»
+
 # Antes de Cristo: el trasfondo
 
 - **332 a. C.** — Alejandro Magno conquista Judea. Según Josefo, los judíos le mostraron la profecía de Daniel sobre el rey griego (Daniel 8:5-8, 21), y él los trató con respeto (_Antigüedades_ 11.8.5). Dondequiera que conquistaba, llegaba la cultura griega (el helenismo).
