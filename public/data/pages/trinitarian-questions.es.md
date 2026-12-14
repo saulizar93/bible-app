@@ -1,4 +1,4 @@
-Estas preguntas son para una conversación honesta y respetuosa con amigos trinitarios. Cada una nace de un pasaje de la Escritura que es difícil de encajar en la doctrina de «un Dios en tres personas coiguales y coeternas», pero que encaja con naturalidad si hay **un solo Dios, que se reveló como Padre, en el Hijo y como el Espíritu Santo**, y cuyo nombre es **Jesús**. Lea primero los versículos de cada pregunta; la pregunta solo plantea lo que los mismos versículos plantean.
+Estas preguntas son para una conversación honesta con alguien trinitario. Cada una nace de un pasaje de la Escritura que es difícil de encajar en la doctrina de «un Dios en tres personas coiguales y coeternas», pero que encaja con naturalidad si hay **un solo Dios, que se reveló como Padre, en el Hijo y como el Espíritu Santo**, y cuyo nombre es **Jesús**.
 
 Los versículos se citan de la **Reina-Valera Gómez (RVG)**, que sigue el Textus Receptus. Cuando una pregunta depende de una lectura que se encuentra en los manuscritos griegos usados por las ediciones críticas modernas, el versículo se cita de la **Berean Standard Bible (BSB)**; cuando depende de la lectura de la mayoría de los manuscritos griegos, de la **Majority Standard Bible (MSB)**. Esos versículos están traducidos al español.
 
@@ -10,21 +10,21 @@ Para la historia de cómo se desarrolló la doctrina, véase la página **Desarr
 
 Ni una sola vez en el Nuevo Testamento alguien bautiza diciendo «en el nombre del Padre, y del Hijo, y del Espíritu Santo». Todo bautismo que menciona una fórmula menciona a Jesús. Los creyentes eran bautizados «invocando el nombre del Señor», y Pablo da a entender que los corintios fueron bautizados en el nombre de Aquel que fue crucificado por ellos.
 
-> **Hechos 2:38 (RVG):** «Entonces Pedro les dijo: Arrepentíos, y bautícese cada uno de vosotros en el nombre de Jesucristo para remisión de pecados; y recibiréis el don del Espíritu Santo.»
+> **Hechos 2:38 (RVG):** «Entonces Pedro les dijo: Arrepentíos, y **bautícese** cada uno de vosotros **en el nombre de Jesucristo** para remisión de pecados; y recibiréis el don del Espíritu Santo.»
 
-> **Hechos 8:16 (RVG):** «porque aún no había descendido sobre ninguno de ellos, sino que solamente habían sido bautizados en el nombre del Señor Jesús.»
+> **Hechos 8:16 (RVG):** «porque aún no había descendido sobre ninguno de ellos, sino que solamente habían sido **bautizados en el nombre del Señor Jesús**.»
 
-> **Hechos 10:48 (RVG):** «Y les mandó que fueran bautizados en el nombre del Señor. Entonces le rogaron que se quedase por algunos días.»
+> **Hechos 10:48 (RVG):** «Y les mandó que fueran **bautizados en el nombre del Señor**. Entonces le rogaron que se quedase por algunos días.»
 
-> **Hechos 22:16 (RVG):** «Ahora, pues, ¿por qué te detienes? Levántate y sé bautizado; y lava tus pecados invocando el nombre del Señor.»
+> **Hechos 22:16 (RVG):** «Ahora, pues, ¿por qué te detienes? Levántate y sé bautizado; y **lava tus pecados invocando el nombre del Seño**r.»
 
-> **1 Corintios 1:13 (RVG):** «¿Está dividido Cristo? ¿Fue crucificado Pablo por vosotros? ¿O fuisteis bautizados en el nombre de Pablo?»
+> **1 Corintios 1:13 (RVG):** «¿Está dividido Cristo? ¿Fue crucificado Pablo por vosotros? ¿O **fuisteis bautizados en el nombre de Pablo**?»
 
-> **Romanos 6:3-4 (RVG):** «¿O no sabéis que todos los que hemos sido bautizados en Cristo Jesús, hemos sido bautizados en su muerte? Porque somos sepultados con Él en la muerte por el bautismo; para que como Cristo resucitó de los muertos por la gloria del Padre, así también nosotros andemos en novedad de vida.»
+> **Romanos 6:3-4 (RVG):** «¿O no sabéis que todos los que hemos sido **bautizados en Cristo Jesús**, hemos sido bautizados en su muerte? Porque somos **sepultados con Él** en la muerte por el bautismo; para que como Cristo resucitó de los muertos por la gloria del Padre, así también nosotros andemos en novedad de vida.»
 
-> **Gálatas 3:27 (RVG):** «porque todos los que habéis sido bautizados en Cristo, de Cristo estáis revestidos.»
+> **Gálatas 3:27 (RVG):** «porque todos los que habéis sido **bautizados en Cristo**, de Cristo estáis revestidos.»
 
-> **Colosenses 2:12 (RVG):** «Sepultados con Él en el bautismo, en el cual también sois resucitados con Él, mediante la fe en el poder de Dios que le levantó de los muertos.»
+> **Colosenses 2:12 (RVG):** «**Sepultados con Él en el bautismo**, en el cual también sois resucitados con Él, mediante la fe en el poder de Dios que le levantó de los muertos.»
 
 ### 2. ¿Por qué Pablo volvió a bautizar a los discípulos de Éfeso?
 
@@ -60,7 +60,7 @@ Pedro oyó con sus propios oídos el mandato de Mateo 28:19. Pocas semanas despu
 
 ### 6. ¿Cuál es el nombre del Padre?
 
-Jesús dijo que vino en el nombre de su Padre, que manifestó el nombre del Padre y que lo dio a conocer.
+Jesús dijo que vino en el nombre de su Padre, que heredó el nombre sobre todo nombre, que manifestó el nombre del Padre y que lo dio a conocer.
 
 > **Mateo 1:21 (RVG):** "Y dará a luz un hijo, y **llamarás su nombre JESÚS**; porque Él salvará a su pueblo de sus pecados.."
 
@@ -148,11 +148,11 @@ Un hijo hereda el nombre de su padre. El nombre de Jesús es «sobre todo nombre
 
 > **Juan 1:1 (RVG):** «En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios.»
 
-> **Juan 1:14 (RVG):** «Y el Verbo fue hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.»
+> **Juan 1:14 (RVG):** «Y el Verbo fue hecho carne, y habitó (_skēnóō: se tabernaculizó_) entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.»
 
-> **Salmos 33:3,9 (RVG):** «Por la palabra de Jehová fueron hechos los cielos, y todo el ejército de ellos por el aliento de su boca... Porque Él habló, y fue hecho; Él mandó, y se estableció.»
+> **Salmos 33:3,9 (RVG):** «Por **la palabra** de Jehová fueron hechos los cielos, y todo el ejército de ellos por el aliento de su boca... **Porque Él habló**, y fue hecho; Él mandó, y se estableció.»
 
-> **Salmos 29:3,5,8 (RVG):** «La voz de Jehová sobre las aguas; truena el Dios de gloria; Jehová sobre las muchas aguas...La voz de Jehová quiebra los cedros; quebró Jehová los cedros del Líbano...La voz de Jehová hace temblar el desierto; hace temblar Jehová el desierto de Cades.»
+> **Salmos 29:3,5,8 (RVG):** «**La voz de Jehová** sobre las aguas; truena el Dios de gloria; **Jehová** sobre las muchas aguas...**La voz de Jehová** quiebra los cedros; quebró **Jehová** los cedros del Líbano...**La voz de Jehová** hace temblar el desierto; hace temblar **Jehová** el desierto de Cades.»
 
 Para los griegos del 1er siglo "el Verbo" or "la Parabla" no era una persona, esa la sabiduria, el plan, el racionamiento, el decreto eterno del universo que estaba detras de como todo funcionaba. Juan escribio en griego para una audiencia griega, porque le cambiaria el significado y hubiera convertido la Palabra en su propia persona?
 
@@ -180,7 +180,7 @@ Y si Jesucristo es el «un Señor», ¿no es Señor el Padre? Pablo está citand
 
 ### 16. Cuando le preguntaron por el mayor mandamiento, ¿por qué Jesús citó «el Señor nuestro Dios, el Señor uno es» y nunca mencionó tres personas?
 
-> **Marcos 12:29 (RVG):** «Y Jesús le respondió: El primer mandamiento de todos es: Oye, oh Israel, el Señor nuestro Dios, el Señor uno es.»
+> **Marcos 12:29 (RVG):** «Y Jesús le respondió: El primer mandamiento de todos es: Oye, oh Israel, el Señor nuestro Dios, el Señor **uno** (_heis: singular masculino_) es.»
 
 ### 17. En Juan 17:3, si el Padre es «el único Dios verdadero», ¿qué es el Hijo?
 
@@ -188,27 +188,19 @@ Y si Jesucristo es el «un Señor», ¿no es Señor el Padre? Pablo está citand
 
 ### 18. En Juan 14:1, Jesús dijo: «creéis en Dios, creed también en mí». Si «Dios» significa el Dios trino, que ya incluye al Hijo, ¿está Jesús pidiendo fe en una cuarta persona?
 
-> **Juan 14:1 (RVG):** «No se turbe vuestro corazón; creéis en Dios, creed también en mí.»
+> **Juan 14:1 (RVG):** «No se turbe vuestro corazón; creéis en Dios, creed **también** en mí.»
 
 ### 19. En 2 Corintios 5:19, ¿qué Dios estaba «en Cristo»?
 
-«Dios estaba en Cristo reconciliando consigo al mundo». ¿Estaba la Trinidad en Cristo? ¿Estaba el Padre en el Hijo? Note el «consigo»: el Dios que estaba en Cristo reconcilió al mundo consigo mismo.
+«Dios estaba en Cristo reconciliando consigo al mundo». ¿Estaba la Trinidad en Cristo? ¿Estaba el Padre en el Hijo? Note el «consigo»: el Dios que estaba en Cristo reconcilió al mundo **consigo mismo**.
 
-> **2 Corintios 5:19 (RVG):** «De manera que Dios estaba en Cristo reconciliando consigo al mundo, no imputándole sus pecados, y nos encomendó a nosotros la palabra de la reconciliación.»
+> **2 Corintios 5:19 (RVG):** «De manera que Dios estaba **en** Cristo reconciliando **consigo** al mundo, no imputándole sus pecados, y nos encomendó a nosotros la palabra de la reconciliación.»
 
-> **Colosenses 2:9 (RVG):** «Porque en Él habita corporalmente toda la plenitud de la Deidad,»
-
-### 20. En Hechos 20:28, ¿con la sangre de quién fue comprada la iglesia?
-
-«La iglesia de Dios, la cual Él compró con su propia sangre». El Padre no tiene sangre, el Espíritu no tiene sangre y la Trinidad no tiene sangre. ¿De quién es esa sangre, si no del único Dios «manifestado en carne»?
-
-> **Hechos 20:28 (RVG):** «Por tanto, mirad por vosotros, y por todo el rebaño en que el Espíritu Santo os ha puesto por obispos, para apacentar la iglesia de Dios, la cual Él compró con su propia sangre.»
-
-> **1 Timoteo 3:16 (RVG):** «Y sin contradicción, grande es el misterio de la piedad: Dios fue manifestado en carne, justificado en el Espíritu, visto de los ángeles, predicado a los gentiles, creído en el mundo, recibido arriba en gloria.»
+> **Colosenses 2:9 (RVG):** «Porque en Él habita corporalmente **toda** la plenitud de la Deidad,»
 
 ### 21. Hebreos 1:3 llama al Hijo «la imagen misma de su sustancia» (en griego, _hypóstasis_, la palabra que la teología usa para «persona»), en singular. Si Dios es tres personas, ¿de cuál persona es Jesús la imagen?
 
-> **Hebreos 1:3 (RVG):** «el cual, siendo el resplandor de su gloria, y la imagen misma de su sustancia, y quien sustenta todas las cosas con la palabra de su poder, habiendo hecho la purificación de nuestros pecados por sí mismo, se sentó a la diestra de la Majestad en las alturas,»
+> **Hebreos 1:3 (RVG):** «el cual, siendo el resplandor de su gloria, y la imagen misma de **su sustancia** (_hypóstasis_), y quien sustenta todas las cosas con la palabra de su poder, habiendo hecho la purificación de nuestros pecados por sí mismo, se sentó a la diestra de la Majestad en las alturas,»
 
 > **Colosenses 1:15 (RVG):** «El cual es la imagen del Dios invisible, el primogénito de toda criatura.»
 
@@ -718,7 +710,7 @@ Jehová hizo el nuevo pacto. Hebreos dice que un testamento no tiene valor «ent
 
 ### 93. Si «Dios Hijo» es eterno, ¿cuándo fue engendrado, o acaso fue engendrado dos veces?
 
-Hebreos dice: «**Hoy** te he engendrado». El ángel le dijo a María que el niño sería llamado Hijo de Dios **porque** el Espíritu Santo la cubriría con su sombra (literalmente, engendrado —o «concebido»— por el Espíritu Santo, según Mateo 1:20). Pablo dice que Dios envió a su Hijo «nacido de mujer y nacido bajo la ley». ¿Cuándo es ese «hoy»? No suena a "engendrado eternamente," como dicen los Trinitarios.
+Hebreos dice: «yo te he engendrado **hoy**». No dice «eternamente engendrado». El Padre también dice, de manera profética: «Yo **SERÉ** (tiempo futuro) a Él Padre» y «Él **SERÁ** (tiempo futuro) a mí Hijo» (Hebreos 1:5), aplicando el futuro engendramiento de la descendencia de David —Salomón— al futuro engendramiento del hombre Jesús. El ángel le dijo a María que el niño sería llamado Hijo de Dios **porque** el Espíritu Santo la cubriría con su sombra. El niño Jesús fue literalmente engendrado («concebido») por el Espíritu Santo, según Mateo 1:20. Pablo afirma que Dios envió a su Hijo, «nacido de mujer, nacido bajo la ley». Entonces, ¿cómo es que es «eternamente engendrado», como dicen los trinitarios?
 
 > **Hebreos 1:5 (RVG):** «Porque ¿a cuál de los ángeles dijo Dios jamás: Mi Hijo eres tú, yo te he engendrado **hoy**, y otra vez: Yo **seré** a Él Padre, y Él me **será** a mí Hijo?» - el autor de Hebreos aplica la profecía sobre la generación de Salomón, recogida en 2 Samuel 7:14, a la generación del futuro Hijo de Dios
 
@@ -742,6 +734,6 @@ La Biblia dice «el Hijo de Dios», una y otra vez. Ni una sola vez dice «Dios 
 
 # Conclusión
 
-Cada uno de estos pasajes encaja con naturalidad con lo que Israel confesaba y Jesús repitió: «El Señor nuestro Dios, el Señor uno es». El único Dios, que es Espíritu, fue «manifestado en carne»; el Hijo es la vida humana de ese único Dios, en la que oró, se sometió, padeció, murió y resucitó; y el Espíritu Santo es ese mismo Dios que mora en su pueblo, «el Espíritu de Cristo», que dice: «No os dejaré huérfanos; vendré a vosotros». Y el único nombre del Padre, del Hijo y del Espíritu Santo es **Jesús**.
+Cada uno de estos pasajes encaja con naturalidad con lo que Israel confesaba y Jesús repitió: «El Señor nuestro Dios, el Señor uno es». El único Dios, que es Espíritu, fue «manifestado en carne»; el Hijo es la vida humana de ese único Dios, en la que oró, se sometió, padeció, murió y resucitó; y el Espíritu Santo es ese mismo Dios que mora en su pueblo, «el Espíritu de Jesús», que dice: «No os dejaré huérfanos; vendré a vosotros». Y el único nombre del Padre, del Hijo y del Espíritu Santo es **Jesús**.
 
 «Porque en Él habita corporalmente toda la plenitud de la Deidad, y vosotros estáis completos en Él». (Colosenses 2:9-10)

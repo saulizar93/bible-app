@@ -1,4 +1,4 @@
-These questions are meant for honest, respectful conversation with Trinitarian friends. Each one comes from a passage of Scripture that is hard to fit into the doctrine of "one God in three co-equal, co-eternal persons," but fits naturally if there is **one God, who revealed Himself as Father, in the Son, and as the Holy Spirit**, and whose name is **Jesus**. Read the verses under each question first; the question only asks what the verses themselves raise.
+These questions are meant for an honest conversation with a Trinitarian. Each one comes from a passage of Scripture that is hard to fit into the doctrine of "one God in three co-equal, co-eternal persons," but fits naturally if there is **one God, who revealed Himself as Father, in the Son, and as the Holy Spirit**, and whose name is **Jesus**.
 
 Verses are quoted from the **King James Version (KJV)**, which follows the Textus Receptus. When a question depends on a reading found in the Greek manuscripts used by modern critical editions, the verse is quoted from the **Berean Standard Bible (BSB)**; when it depends on the reading of the majority of Greek manuscripts, from the **Majority Standard Bible (MSB)**.
 
@@ -10,21 +10,21 @@ For the history of how the doctrine developed, see the page **Development of the
 
 Not once in the New Testament does anyone baptize by saying "in the name of the Father, and of the Son, and of the Holy Ghost." Every baptism that names a formula names Jesus. Believers were baptized "calling on the name of the Lord," and Paul implies that the Corinthians were baptized in the name of the One who was crucified for them.
 
-> **Acts 2:38 (KJV):** "Then Peter said unto them, Repent, and be baptized every one of you in the name of Jesus Christ for the remission of sins, and ye shall receive the gift of the Holy Ghost."
+> **Acts 2:38 (KJV):** "Then Peter said unto them, Repent, and **be baptized** every one of you **in the name of Jesus Christ** for the remission of sins, and ye shall receive the gift of the Holy Ghost."
 
-> **Acts 8:16 (KJV):** "(For as yet he was fallen upon none of them: only they were baptized in the name of the Lord Jesus.)"
+> **Acts 8:16 (KJV):** "(For as yet he was fallen upon none of them: only they were **baptized in the name of the Lord Jesus**.)"
 
-> **Acts 10:48 (KJV):** "And he commanded them to be baptized in the name of the Lord. Then prayed they him to tarry certain days."
+> **Acts 10:48 (KJV):** "And he commanded them to **be baptized in the name of the Lord**. Then prayed they him to tarry certain days."
 
-> **Acts 22:16 (KJV):** "And now why tarriest thou? arise, and be baptized, and wash away thy sins, calling on the name of the Lord."
+> **Acts 22:16 (KJV):** "And now why tarriest thou? arise, and be baptized, and **wash away thy sins, calling on the name of the Lord**."
 
-> **1 Corinthians 1:13 (KJV):** "Is Christ divided? was Paul crucified for you? or were ye baptized in the name of Paul?"
+> **1 Corinthians 1:13 (KJV):** "Is Christ divided? was Paul crucified for you? or **were ye baptized in the name of Paul**?"
 
-> **Romans 6:3-4 (KJV):** "Know ye not, that so many of us as were baptized into Jesus Christ were baptized into his death? Therefore we are buried with him by baptism into death: that like as Christ was raised up from the dead by the glory of the Father, even so we also should walk in newness of life."
+> **Romans 6:3-4 (KJV):** "Know ye not, that so many of us as were **baptized into Jesus Christ** were baptized into his death? Therefore we are **buried with him by baptism** into death: that like as Christ was raised up from the dead by the glory of the Father, even so we also should walk in newness of life."
 
-> **Galatians 3:27 (KJV):** "For as many of you as have been baptized into Christ have put on Christ."
+> **Galatians 3:27 (KJV):** "For as many of you as have been **baptized into Christ** have put on Christ."
 
-> **Colossians 2:12 (KJV):** "Buried with him in baptism, wherein also ye are risen with him through the faith of the operation of God, who hath raised him from the dead."
+> **Colossians 2:12 (KJV):** "**Buried with him in baptism**, wherein also ye are risen with him through the faith of the operation of God, who hath raised him from the dead."
 
 ### 2. Why did Paul rebaptize the disciples at Ephesus?
 
@@ -60,7 +60,7 @@ Peter heard the command of Matthew 28:19 with his own ears. A few weeks later, o
 
 ### 6. What is the name of the Father?
 
-Jesus said He came in His Father's name, that He manifested the Father's name, and that He declared it.
+Jesus said He came in His Father's name, that He inherited the name above every name, that He manifested the Father's name, and that He declared it.
 
 > **Matthew 1:21 (KJV):** "And she shall bring forth a son, and **thou shalt** call his name JESUS: for he shall save his people from their sins."
 
@@ -146,13 +146,13 @@ A son inherits his father's name. The name of Jesus is "above every name," and t
 
 "In the beginning was the Word, and the Word was with God, and the Word was God." If "God" means the Trinity, then the Word was with the Trinity and was the Trinity. If the first "God" means the Father, then the Word was the Father. Trinitarians answer that the first "God" means the Father and the second means the divine nature — so the meaning of the word changes in the middle of the same sentence. Is that reading the text, or reading the doctrine into it? Read plainly, God's Word was with Him and was Himself, and that Word "was made flesh."
 
-> **John 1:1 (KJV):** "In the beginning was the Word, and the Word was with God, and the Word was God."
+> **John 1:1 (KJV):** "In the beginning was the Word, and the Word was with God, and **the Word was God**."
 
-> **John 1:14 (KJV):** "And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth."
+> **John 1:14 (KJV):** "And **the Word** was made flesh, and **dwelt (_skēnóō: tabernacled_) among us**, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth."
 
-> **Psalms 33:6,9 (KJV):** "By the word of the Lord were the heavens made; and all the host of them by the breath of his mouth. For he spake, and it was done; he commanded, and it stood fast."
+> **Psalms 33:6,9 (KJV):** "By **the word** of the LORD were the heavens made; and all the host of them by the breath of his mouth. For **he spake**, and it was done; **he commanded**, and it stood fast."
 
-> **Psalms 29:3,5,8 (KJV):** "The voice of the Lord is upon the waters: the God of glory thundereth: the Lord is upon many waters... The voice of the Lord breaketh the cedars; yea, the Lord breaketh the cedars of Lebanon...The voice of the Lord shaketh the wilderness; the Lord shaketh the wilderness of Kadesh."
+> **Psalms 29:3,5,8 (KJV):** "**The voice** of the LORD is upon the waters: the God of glory thundereth: **the LORD** is upon many waters... **The voice** of the LORD breaketh the cedars; yea, **the LORD** breaketh the cedars of Lebanon...**The voice** of the LORD shaketh the wilderness; **the LORD** shaketh the wilderness of Kadesh."
 
 For first-century Greeks, "the Word" (or **Logos**) was not a person; it was the wisdom, the plan, the reasoning, the rationale, and the eternal decree of the universe that lay behind the way everything functioned. John wrote in Greek for a Greek audience; why would he change the meaning and turn the Word into a person?
 
@@ -180,7 +180,7 @@ And if Jesus Christ is the "one Lord," is the Father not Lord? Paul is quoting t
 
 ### 16. When asked for the greatest commandment, why did Jesus quote "The Lord our God is one Lord" and never mention three persons?
 
-> **Mark 12:29 (KJV):** "And Jesus answered him, The first of all the commandments is, Hear, O Israel; The Lord our God is one Lord:"
+> **Mark 12:29 (KJV):** "And Jesus answered him, The first of all the commandments is, Hear, O Israel; The Lord our God is **one** (_heis: singular masculine_) Lord:"
 
 ### 17. In John 17:3, if the Father is "the only true God," what is the Son?
 
@@ -188,27 +188,19 @@ And if Jesus Christ is the "one Lord," is the Father not Lord? Paul is quoting t
 
 ### 18. In John 14:1, Jesus said, "ye believe in God, believe also in me." If "God" means the triune God, who already includes the Son, is Jesus asking for faith in a fourth person?
 
-> **John 14:1 (KJV):** "Let not your heart be troubled: ye believe in God, believe also in me."
+> **John 14:1 (KJV):** "Let not your heart be troubled: ye believe in God, believe **also** in me."
 
 ### 19. In 2 Corinthians 5:19, which God was "in Christ"?
 
-"God was in Christ, reconciling the world unto himself." Was the Trinity in Christ? Was the Father in the Son? Notice "unto himself": the God who was in Christ reconciled the world to Himself.
+"God was in Christ, reconciling the world unto himself." Was the Trinity in Christ? Was the Father in the Son? Notice "unto himself": the God who was in Christ reconciled the world **unto Himself**.
 
-> **2 Corinthians 5:19 (KJV):** "To wit, that God was in Christ, reconciling the world unto himself, not imputing their trespasses unto them; and hath committed unto us the word of reconciliation."
+> **2 Corinthians 5:19 (KJV):** "To wit, that God was **in** Christ, reconciling the world **unto himself**, not imputing their trespasses unto them; and hath committed unto us the word of reconciliation."
 
-> **Colossians 2:9 (KJV):** "For in him dwelleth all the fulness of the Godhead bodily."
-
-### 20. In Acts 20:28, whose blood purchased the church?
-
-"The church of God, which he hath purchased with his own blood." The Father has no blood, the Spirit has no blood, and the Trinity has no blood. Whose blood is it, if not the blood of the one God "manifest in the flesh"?
-
-> **Acts 20:28 (KJV):** "Take heed therefore unto yourselves, and to all the flock, over the which the Holy Ghost hath made you overseers, to feed the church of God, which he hath purchased with his own blood."
-
-> **1 Timothy 3:16 (KJV):** "And without controversy great is the mystery of godliness: God was manifest in the flesh, justified in the Spirit, seen of angels, preached unto the Gentiles, believed on in the world, received up into glory."
+> **Colossians 2:9 (KJV):** "For in him dwelleth **all** the fulness of the Godhead bodily."
 
 ### 21. Hebrews 1:3 calls the Son "the express image of his person" — singular. If God is three persons, which person is Jesus the image of?
 
-> **Hebrews 1:3 (KJV):** "Who being the brightness of his glory, and the express image of his person, and upholding all things by the word of his power, when he had by himself purged our sins, sat down on the right hand of the Majesty on high;"
+> **Hebrews 1:3 (KJV):** "Who being the brightness of his glory, and the express image of **his person** (_hypóstasis_), and upholding all things by the word of his power, when he had by himself purged our sins, sat down on the right hand of the Majesty on high;"
 
 > **Colossians 1:15 (KJV):** "Who is the image of the invisible God, the firstborn of every creature:"
 
@@ -302,7 +294,7 @@ And if Jesus Christ is the "one Lord," is the Father not Lord? Paul is quoting t
 
 ### 40. Why does the Psalm say the Lord would sit at the right hand "until" his enemies are made his footstool? If the Son is eternal, why the "until"?
 
-> **Acts 2:34-35 (KJV):** "For David is not ascended into the heavens: but he saith himself, The LORD said unto my Lord, Sit thou on my right hand, Until I make thy foes thy footstool."
+> **Acts 2:34-35 (KJV):** "For David is not ascended into the heavens: but he saith himself, The Lord said unto my Lord, Sit thou on my right hand, Until I make thy foes thy footstool."
 
 ### 41. How many will you see on the throne in heaven?
 
@@ -718,7 +710,7 @@ The LORD made the new covenant. Hebrews says a testament has no force "while the
 
 ### 93. If "God the Son" is eternal, when was He begotten or was he begotten twice?
 
-Hebrews says, "**this day** have I begotten thee." The angel told Mary that the child would be called the Son of God **because** the Holy Ghost would overshadow her (literally begotten("conceived") by the Holy Spirit in Mat 1:20). Paul says God sent His Son "made of a woman, made under the law." When is that "today"? It does not sound like "eternaly begotten," as Trinitarians say.
+Hebrews says, "**this day** have I begotten thee." It does not say "eternally begotten." The Father prophetically also says: "I **WILL** (future tense) be to him a Father" and "he **SHALL** (future tense) be to be a Son" (Hebrews 1:5), applying the future begetting of David's seed, Solomon, to the future begetting of the man Jesus. The angel told Mary that the child would be called the Son of God **because** the Holy Ghost would overshadow her. Baby Jesus was literally begotten("conceived") by the Holy Spirit in Mat 1:20. Paul says God sent His Son "made of a woman, made under the law." So how is he "eternally begotten" as Trinitarians claim?
 
 > **Hebrews 1:5 (KJV):** "For unto which of the angels said he at any time, Thou art my Son, **this day** have I begotten thee? And again, **I will** be to him a Father, and **he shall** be to me a Son?" - the author of Hebrews applies the begetting prophecy of Solomon from 2 Samuel 7:14, and it applies it to the begetting of the future ("will", "shall") Son of God
 
@@ -742,6 +734,6 @@ The Bible says "the Son of God," again and again. It never once says "God the So
 
 # Conclusion
 
-Each of these passages fits naturally with what Israel confessed and Jesus repeated: "The Lord our God is one Lord." The one God, who is Spirit, was "manifest in the flesh"; the Son is that one God's own human life, in which He prayed, submitted, suffered, died and rose; and the Holy Spirit is that same God dwelling in His people — "the Spirit of Christ," who says, "I will not leave you comfortless: I will come to you." And the one name of the Father, the Son and the Holy Ghost is **Jesus**.
+Each of these passages fits naturally with what Israel confessed and Jesus repeated: "The Lord our God is one Lord." The one God, who is Spirit, was "manifest in the flesh"; the Son is that one God's own human life, in which He prayed, submitted, suffered, died and rose; and the Holy Spirit is that same God dwelling in His people — "the Spirit of Jesus," who says, "I will not leave you comfortless: I will come to you." And the one name of the Father, the Son and the Holy Ghost is **Jesus**.
 
 "For in him dwelleth all the fulness of the Godhead bodily. And ye are complete in him." (Colossians 2:9-10)
