@@ -437,7 +437,7 @@ Each communion says the others rejected true councils.
 
 Nicaea II rejected Hieria as a false council because the pope did not cooperate and the patriarchs of the East were not represented. But Nicaea II's own Eastern "representatives" had not been sent by their patriarchs, and the largest church of the West, at Frankfurt, rejected it. The criteria were applied to the losing council and waived for the winning one.
 
-In practice, "ecumenical" means: **the council whose decisions the side that won later accepted**. That is not a reason to bind the conscience of every Christian under pain of anathema. Only Scripture is "given by inspiration of God" (2 Timothy 3:16), and every council must be judged by it. As the Thirty-Nine Articles put it, general councils "may err, and sometimes have erred, even in things pertaining unto God."
+In practice, "ecumenical" means: **the council whose decisions the side that won later accepted**. That is not a reason to bind the conscience of every Christian under pain of anathema. Only Scripture is "given by inspiration of God" (2 Timothy 3:16), and every council must be judged by it. The Church of England said the same in the **Thirty-Nine Articles** (1563, final form 1571), its official statement of doctrine after it broke with Rome. Article 21, "Of the Authority of General Councils," says that because a council is "an assembly of men, whereof all be not governed with the Spirit and Word of God," councils "may err, and sometimes have erred, even in things pertaining unto God"; so what they decree as necessary for salvation has authority only if "it may be declared that they be taken out of holy Scripture."
 
 # 11. Common objections
 
