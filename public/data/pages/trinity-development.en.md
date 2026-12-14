@@ -446,6 +446,10 @@ So the Father, the Son and the Holy Spirit share **one name**, and that name is 
 
 **"John 1:1 says the Word was with God."** And the same Gospel says "the Word **was** God" and "was made flesh" (John 1:1, 14). Hebrews calls the Son "the express image of his person" (Hebrews 1:3, singular). The Word is God's own self-expression, not a second divine person.
 
+In John's day, _logos_ was not the name of a person. In ordinary Greek it meant a **word**, speech, an account, and above all **reason**: the thought, plan or rationale behind something. For the philosophers Heraclitus and the Stoics, the _Logos_ was the rational principle that orders the universe, not a someone. For a Jew, God's "word" was God Himself speaking: "By the word of the LORD were the heavens made" (Psalm 33:6), just as His wisdom is poetically pictured as a woman in Proverbs 8 without being a second person. So "the Word was with God" means that God's thought and plan were with Him from the beginning, and "the Word was God" means that this thought was God's own self, which "was made flesh" in Jesus.
+
+The idea of the Logos as a **separate divine person** came later, when the second-century apologists, influenced by Philo's "second God," began to speak of the Logos as "another God" beside the Father (Justin, _Dialogue with Trypho_ 56). Even then, Tertullian admitted the original meaning: "Before all things God was alone… He had with Him that which He possessed in Himself, that is to say, **His own Reason**… This Reason the Greeks call _Logos_" (_Against Praxeas_ 5). And the first English Bibles still read John 1:3 that way: "All things were made by **it**, and without **it** was made nothing that was made" (Tyndale, 1526; Geneva Bible, 1560). Only later translations changed "it" to "him."
+
 # Conclusion
 
 If the apostles had taught "one God in three co-equal, co-eternal persons," the men who learned from them would have taught it. They did not. The earliest writers spoke of Jesus as God in the flesh without any doctrine of persons; the philosopher-apologists of the second century made the Father the nameless supreme God of Plato and the Son a "second God" in "the second place"; Tertullian invented the vocabulary but taught a Son who had a beginning; Origen taught a "second God" to whom one should not pray. The doctrine as it is defined today was assembled in the fourth century by councils called and enforced by emperors — Nicaea in 325, Constantinople in 381, the Edict of Thessalonica in 380 — and completed in the West by the filioque of Toledo in 589, which Rome itself adopted only in 1014 and the East rejects to this day.
@@ -465,4 +469,5 @@ That is a human development. The Bible's development runs the other way: from "m
 - _New Catholic Encyclopedia_ (1967), vol. 14, "Trinity, Holy," p. 299.
 - John Henry Newman, _An Essay on the Development of Christian Doctrine_ (1845).
 - _Theodosian Code_ 16.1.2 (Edict of Thessalonica, 380).
+- Tertullian, _Against Praxeas_ 5; Justin Martyr, _Dialogue with Trypho_ 56; William Tyndale, _New Testament_ (1526), John 1:3; _Geneva Bible_ (1560), John 1:3.
 - Philo, _On the Change of Names_; _Questions on Genesis_. Plato, _Republic_ and _Timaeus_. Alcinous, _Handbook of Platonism_.

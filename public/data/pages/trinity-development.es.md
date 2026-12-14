@@ -446,6 +446,10 @@ Así que el Padre, el Hijo y el Espíritu Santo comparten **un solo nombre**, y 
 
 **«Juan 1:1 dice que el Verbo era con Dios».** Y el mismo Evangelio dice que «el Verbo **era** Dios» y que «fue hecho carne» (Juan 1:1, 14). Hebreos llama al Hijo «la imagen misma de su sustancia» (Hebreos 1:3, en singular). El Verbo es la expresión de Dios mismo, no una segunda persona divina.
 
+En tiempos de Juan, _logos_ no era el nombre de una persona. En el griego común significaba **palabra**, discurso, relato y, sobre todo, **razón**: el pensamiento, el plan o el fundamento de algo. Para los filósofos Heráclito y los estoicos, el _Logos_ era el principio racional que ordena el universo, no un alguien. Para un judío, la «palabra» de Dios era Dios mismo hablando: «Por la palabra de Jehová fueron hechos los cielos» (Salmos 33:6), así como su sabiduría se describe poéticamente como una mujer en Proverbios 8 sin ser una segunda persona. Así que «el Verbo era con Dios» significa que el pensamiento y el plan de Dios estaban con Él desde el principio, y «el Verbo era Dios» significa que ese pensamiento era Dios mismo, que «fue hecho carne» en Jesús.
+
+La idea del Logos como una **persona divina separada** vino después, cuando los apologistas del siglo II, influidos por el «segundo Dios» de Filón, comenzaron a hablar del Logos como «otro Dios» junto al Padre (Justino, _Diálogo con Trifón_ 56). Aun entonces, Tertuliano reconoció el significado original: «Antes de todas las cosas Dios estaba solo… Tenía consigo lo que poseía en sí mismo, es decir, **su propia Razón**… A esta Razón los griegos la llaman _Logos_» (_Contra Práxeas_ 5). Y las primeras Biblias inglesas todavía leían así Juan 1:3: «Todas las cosas fueron hechas por **ello**, y sin **ello** nada de lo que ha sido hecho fue hecho» (Tyndale, 1526; Biblia de Ginebra, 1560). Solo las traducciones posteriores cambiaron «ello» por «Él».
+
 # Conclusión
 
 Si los apóstoles hubieran enseñado «un Dios en tres personas coiguales y coeternas», los hombres que aprendieron de ellos lo habrían enseñado. No lo hicieron. Los primeros escritores hablaron de Jesús como Dios en la carne sin ninguna doctrina de personas; los filósofos apologistas del siglo II hicieron del Padre el Dios supremo y sin nombre de Platón, y del Hijo un «segundo Dios» en «segundo lugar»; Tertuliano inventó el vocabulario, pero enseñó un Hijo que tuvo principio; Orígenes enseñó un «segundo Dios» al que no se debía orar. La doctrina tal como se define hoy se armó en el siglo IV mediante concilios convocados e impuestos por emperadores —Nicea en el 325, Constantinopla en el 381, el Edicto de Tesalónica en el 380— y se completó en Occidente con el filioque de Toledo en el 589, que la misma Roma adoptó recién en 1014 y que el Oriente rechaza hasta el día de hoy.
@@ -465,5 +469,6 @@ Eso es un desarrollo humano. El desarrollo de la Biblia va en sentido contrario:
 - _New Catholic Encyclopedia_ (1967), vol. 14, «Trinity, Holy», p. 299.
 - John Henry Newman, _An Essay on the Development of Christian Doctrine_ (1845).
 - _Código Teodosiano_ 16.1.2 (Edicto de Tesalónica, 380).
+- Tertuliano, _Contra Práxeas_ 5; Justino Mártir, _Diálogo con Trifón_ 56; William Tyndale, _Nuevo Testamento_ (1526), Juan 1:3; _Biblia de Ginebra_ (1560), Juan 1:3.
 - Filón, _Sobre el cambio de los nombres_; _Cuestiones sobre el Génesis_. Platón, _República_ y _Timeo_. Alcínoo, _Manual de platonismo_.
 - Todas las citas de fuentes no bíblicas están traducidas al español desde esas ediciones.
