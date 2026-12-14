@@ -210,13 +210,13 @@ Rome claims an unbroken line of holy successors of Peter. The record of the men 
 
 ### The Eucharistic controversy of the 9th century
 
-- **c. 831** — **Paschasius Radbertus**, abbot of Corbie, writes _On the Body and Blood of the Lord_, the first full treatise on the Eucharist in the West. He teaches that after consecration the bread and wine are "**no other flesh than that which was born of Mary and suffered on the cross**," and he reads John 6 as literal eating of Christ's flesh. He presents it to King Charles the Bald in 844.
+- **c. 831** — **Paschasius Radbertus**, abbot of Corbie, writes _On the Body and Blood of the Lord_, the first full treatise on the Eucharist in the West. He teaches that after consecration the bread and wine are "**no other flesh than that which was born of Mary and suffered on the cross**," and he reads John 6 as literal eating of Christ's flesh. He presents it to King Charles the Bald in 844. **This is the first time John 6 is used to support Transubstantiation**.
 - **c. 843** — At the king's request, **Ratramnus**, a monk of the same monastery, answers him in a book with **the same title**, teaching that the bread and wine are the body and blood of Christ **in a figure** and spiritually, not in the flesh born of Mary. Rabanus Maurus also disagreed with Paschasius.
 - Earlier Fathers had read John 6 spiritually: "**Believe, and thou hast eaten**" (Augustine, _Tractates on John_ 25.12); "It is a figure" (Augustine, _On Christian Doctrine_ 3.16.24). And Jesus Himself said:
 
 > **John 6:63:** "It is the spirit that quickeneth; the flesh profiteth nothing: the words that I speak unto you, they are spirit, and they are life."
 
-- **1059** — **Berengar of Tours**, who taught as Ratramnus did, is forced by a Roman synod to swear that the body of Christ is "**sensually, not only in sacrament but in truth, handled and broken by the hands of the priests and crushed by the teeth of the faithful**." He recants again in 1079. Ratramnus' book was later condemned and placed on the Index.
+- **1059** — **Berengar of Tours**, who taught as Ratramnus did, is forced by a Roman synod to swear that the body of Christ is "**sensually, not only in sacrament but in truth, handled and broken by the hands of the priests and crushed by the teeth of the faithful**." He recants again in 1079. Ratramnus' book was later condemned and placed on the Catholic's Index of Forbidden Books.
 
 ### The corruption of the papacy
 

@@ -210,13 +210,13 @@ Roma afirma una línea ininterrumpida de santos sucesores de Pedro. El historial
 
 ### La controversia eucarística del siglo IX
 
-- **hacia 831** — **Pascasio Radberto**, abad de Corbie, escribe _Sobre el cuerpo y la sangre del Señor_, el primer tratado completo sobre la Eucaristía en Occidente. Enseña que, después de la consagración, el pan y el vino son «**no otra carne que la que nació de María y padeció en la cruz**», y lee Juan 6 como un comer literal de la carne de Cristo. Presenta la obra al rey Carlos el Calvo en el 844.
+- **hacia 831** — **Pascasio Radberto**, abad de Corbie, escribe _Sobre el cuerpo y la sangre del Señor_, el primer tratado completo sobre la Eucaristía en Occidente. Enseña que, después de la consagración, el pan y el vino son «**no otra carne que la que nació de María y padeció en la cruz**», y lee Juan 6 como un comer literal de la carne de Cristo. Presenta la obra al rey Carlos el Calvo en el 844. **Esta es la primera vez que se utiliza Juan 6 para sustentar la transustanciación.**
 - **hacia 843** — A petición del rey, **Ratramno**, monje del mismo monasterio, le responde en un libro con **el mismo título**, enseñando que el pan y el vino son el cuerpo y la sangre de Cristo **en figura** y espiritualmente, no en la carne nacida de María. Rabano Mauro también estuvo en desacuerdo con Pascasio.
 - Los Padres anteriores habían leído Juan 6 espiritualmente: «**Cree, y ya has comido**» (Agustín, _Tratados sobre Juan_ 25.12); «Es una figura» (Agustín, _Sobre la doctrina cristiana_ 3.16.24). Y Jesús mismo dijo:
 
 > **Juan 6:63:** «El Espíritu es el que da vida; la carne para nada aprovecha; las palabras que yo os hablo son espíritu y son vida.»
 
-- **1059** — **Berengario de Tours**, que enseñaba como Ratramno, es obligado por un sínodo romano a jurar que el cuerpo de Cristo es «**sensiblemente, no solo en sacramento sino en verdad, tocado y partido por las manos de los sacerdotes y triturado por los dientes de los fieles**». Se retracta de nuevo en 1079. El libro de Ratramno fue condenado después y puesto en el Índice.
+- **1059** — **Berengario de Tours**, que enseñaba como Ratramno, es obligado por un sínodo romano a jurar que el cuerpo de Cristo es «**sensiblemente, no solo en sacramento sino en verdad, tocado y partido por las manos de los sacerdotes y triturado por los dientes de los fieles**». Se retracta de nuevo en 1079. El libro de Ratramno fue condenado después y puesto en el Índice de Libros Prohibidos de la Iglesia católica.
 
 ### La corrupción del papado
 
