@@ -148,7 +148,7 @@ Hippolytus fought the believers in Rome who taught that the Father Himself becam
 
 And the Word was begotten "when [the Father] willed, as He willed" (_Refutation of All Heresies_ 10.33).
 
-Hippolytus also tells us something remarkable. The bishops of Rome in his day, **Zephyrinus** (199–217) and **Callistus** (217–222), sided with his opponents. He reports that Zephyrinus publicly declared: "**I know that there is one God, Jesus Christ; nor except Him do I know any other** that is begotten and amenable to suffering" (_Refutation_ 9.6; 9.11 in the Greek numbering). Hippolytus calls this heresy; but it was the confession of the bishop of Rome.
+Hippolytus also tells us something remarkable. The bishops of Rome in his day, **Zephyrinus** (199–217) and **Callistus** (217–222), sided with his opponents, the Oneness Christians. He reports that Zephyrinus publicly declared: "**I know that there is one God, Jesus Christ; nor except Him do I know any other** that is begotten and amenable to suffering" (_Refutation_ 9.6; 9.11 in the Greek numbering). Hippolytus calls this heresy; but it was the confession of the bishop of Rome.
 
 His successor **Callistus** went further, and Hippolytus records his teaching in detail. Callistus said that the Father and the Son are not two persons but one and the same Spirit; that the Spirit who became incarnate in the virgin is the Father; that the man who was seen is the Son, and the Spirit within Him is the Father; and he refused to "profess belief in two Gods, Father and Son":
 

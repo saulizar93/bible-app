@@ -148,7 +148,7 @@ Hipólito combatió a los creyentes de Roma que enseñaban que el Padre mismo se
 
 Y la Palabra fue engendrada «cuando [el Padre] quiso, como quiso» (_Refutación de todas las herejías_ 10.33).
 
-Hipólito también nos cuenta algo notable. Los obispos de Roma de su época, **Ceferino** (199–217) y **Calixto** (217–222), se pusieron del lado de sus adversarios. Relata que Ceferino declaró públicamente: «**Yo conozco un solo Dios, Jesucristo, y fuera de Él no conozco a ningún otro** que haya sido engendrado y que pueda padecer» (_Refutación_ 9.6; 9.11 en la numeración griega). Hipólito lo llama herejía; pero fue la confesión del obispo de Roma.
+Hipólito también nos cuenta algo notable. Los obispos de Roma de su época, **Ceferino** (199–217) y **Calixto** (217–222), se pusieron del lado de sus adversarios, los unicitarios. Relata que Ceferino declaró públicamente: «**Yo conozco un solo Dios, Jesucristo, y fuera de Él no conozco a ningún otro** que haya sido engendrado y que pueda padecer» (_Refutación_ 9.6; 9.11 en la numeración griega). Hipólito lo llama herejía; pero fue la confesión del obispo de Roma.
 
 Su sucesor **Calixto** fue más lejos, e Hipólito registra su enseñanza en detalle. Calixto decía que el Padre y el Hijo no son dos personas, sino uno y el mismo Espíritu; que el Espíritu que se encarnó en la virgen es el Padre; que el hombre que se veía es el Hijo, y el Espíritu dentro de Él es el Padre; y se negaba a «profesar creer en dos Dioses, Padre e Hijo»:
 
