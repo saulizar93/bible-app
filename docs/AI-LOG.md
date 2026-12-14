@@ -1096,3 +1096,4 @@
 - 2026-12-14: image-veneration (EN/ES): cherubim/bronze serpent answer now stresses God's exact instructions (Exod 25:18-22, 25:40; Num 21:8; 1 Chr 28:19; Heb 8:5) — from God's mind, not human invention.
 - 2026-12-14: image-veneration (EN/ES): Thirty-Nine Articles quote explained (Church of England, 1563/1571, Article 21 on general councils, fuller quote).
 - 2026-12-14: image-veneration (EN/ES): first iconoclasm bullet notes monastic interest in icons (production, relics, pilgrims, gifts; Gibbon and later historians; hedged, sources pro-icon).
+- 2026-12-14: image-veneration (EN/ES): Eusebius section notes Nicaea II (787, session 6) denounced him as an Arian instead of answering the Letter to Constantia; authenticity debate noted.

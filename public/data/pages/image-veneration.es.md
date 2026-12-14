@@ -277,6 +277,8 @@ Eusebio, el «padre de la historia de la iglesia», vio pinturas antiguas de Ped
 
 Cuando Constancia, la hermana del emperador Constantino, le pidió una imagen de Cristo, Eusebio se negó y la reprendió: la forma glorificada de Cristo no se puede pintar, y una imagen solo de Su forma humana sería como lo que hacen los paganos con las imágenes de sus dioses (_Carta a Constancia_, conservada en escritos posteriores de iconoclastas e iconófilos).
 
+Cuando el concilio iconoclasta de 754 citó esta carta, el Segundo Concilio de Nicea (787) no le respondió a Eusebio con la Escritura; en su sexta sesión lo **denunció como hereje arriano**, leyendo sus cartas de la controversia arriana para demostrarlo, y luego echó la misma acusación sobre los iconoclastas. Sin embargo, ese mismo Eusebio sigue siendo la fuente principal de la iglesia para sus tres primeros siglos, citado por autores católicos siempre que su historia los apoya. (Algunos estudiosos dudan de que la carta sea realmente suya, pero el concilio de 787 no lo dudó; atacó al hombre).
+
 ### Epifanio de Salamina (hacia 394)
 
 Epifanio, obispo de Salamina en Chipre, escribió a Juan de Jerusalén:

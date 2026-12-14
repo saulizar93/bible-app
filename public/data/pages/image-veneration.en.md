@@ -277,6 +277,8 @@ Eusebius, the "father of church history," saw old paintings of Peter, Paul and C
 
 When Constantia, the emperor Constantine's sister, asked him for an image of Christ, Eusebius refused and rebuked her: Christ's glorified form cannot be painted, and an image of His human form alone would be like the pagans who make images of their gods (_Letter to Constantia_, preserved in later iconoclast and iconophile writings).
 
+When the iconoclast council of 754 quoted this letter, the Second Council of Nicaea (787) did not answer Eusebius from Scripture; in its sixth session it **denounced him as an Arian heretic**, reading out his letters from the Arian controversy to show it, and then pinned the same charge on the iconoclasts. Yet the same Eusebius is still the church's main source for its first three centuries, quoted by Catholic writers whenever his history supports them. (Some scholars question whether the letter is really his, but the council in 787 did not doubt it; it attacked the man.)
+
 ### Epiphanius of Salamis (c. 394)
 
 Epiphanius, bishop of Salamis in Cyprus, wrote to John of Jerusalem:
