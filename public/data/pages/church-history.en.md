@@ -167,8 +167,10 @@ How baptism changed did not happen everywhere at once. Each region moved at its 
 - **1123, 1139** — The First and Second Lateran Councils forbid priests to marry and declare clerical marriages invalid.
 - **c. 1140** — Gratian's _Decretum_ founds **canon law**; the word **"transubstantiation"** appears in theology.
 - **c. 1150** — Peter Lombard lists **seven sacraments**.
+- **c. 1170–1184** — Peter Valdes of Lyon has the Gospels translated into the people's language and sends out lay preachers. His followers, the **Waldensians**, are condemned at Verona (1184) and hunted for centuries.
 - **1184** — Council of Verona (_Ad abolendam_): bishops must search out heretics and hand them to the secular power — the beginning of the **inquisition**. The same council counts **marriage** among the sacraments.
 - **1198–1216** — **Innocent III**, "Vicar of Christ," places whole kingdoms under **interdict** (France 1200, England 1208–1214) and makes King John of England his vassal (1213).
+- **1209–1229** — The **Albigensian Crusade**, called by Innocent III against the Cathars of southern France. At **Béziers** (1209) the crusaders killed the whole population of the city, Catholics included, thousands of people; a chronicler writing a few years later (Caesarius of Heisterbach) attributes to the papal legate the words: "Kill them all; God will know His own."
 
 ### The Fourth Lateran Council (1215)
 
@@ -209,8 +211,11 @@ The accusations faded only after the Reformation, as fewer Christians believed t
 - **1309–1377** — The popes live in **Avignon** under French influence.
 - **1343** — Clement VI defines the **treasury of merit** from which indulgences are drawn (_Unigenitus_).
 - **1378–1417** — The **Great Western Schism**: two, then three rival popes, each excommunicating the others.
+- **1401** — England's law _De heretico comburendo_ orders heretics who relapse to be burned; the Lollard priest William Sawtrey is the first.
+- **1408** — The **Constitutions of Oxford** (Archbishop Arundel) forbid anyone to translate the Bible into English, or to read a translation made since Wycliffe's time, without a bishop's approval.
 - **1409** — The Council of Pisa deposes two popes and elects a third; none resigns.
 - **1414–1418** — The Council of Constance deposes **John XXIII** (now counted an antipope), accused of crimes from simony to murder; declares that a council's authority comes directly from Christ and that even a pope must obey it (_Haec Sancta_); forbids the **cup** to the laity (1415); and burns **Jan Hus** (1415).
+- **1415–1416** — The Council of Constance burns **Jan Hus**, who preached in Czech against indulgences and the corruption of the clergy, although the emperor had promised him safe conduct; **Jerome of Prague** is burned the next year. The council also condemns **John Wycliffe**, who had died in 1384, and orders his bones dug up; in **1428** they are burned and the ashes thrown into the River Swift.
 - **1431–1449** — Council of Basel again claims authority over the pope.
 - **1431** — Joan of Arc is burned as a heretic by a church court; she was declared innocent in 1456 and made a saint in 1920.
 - **1439** — Council of Florence defines **purgatory** and the **seven sacraments** (for the Armenians).
@@ -218,25 +223,33 @@ The accusations faded only after the Reformation, as fewer Christians believed t
 - **1478** — The **Spanish Inquisition** is founded (abolished 1834); Portugal 1536–1821; Rome 1542; Mexico 1571.
 - **1492–1503** — Pope **Alexander VI** (Rodrigo Borgia) fathers several children, including Cesare and Lucrezia Borgia, and buys his election.
 - **1517** — Martin Luther posts his **95 Theses** against the sale of indulgences.
+- **1519** — In Coventry, England, seven Lollards are burned, according to John Foxe, for teaching their children the Lord's Prayer and the Ten Commandments in English.
+- **1523** — The first Lutheran martyrs, two Augustinian friars, Hendrik Voes and Jan van Essen, are burned in Brussels.
 - **1525–1527** — Persecution of believers' baptism was not only Catholic: Protestant Zurich ordered infants baptized and decreed **death by drowning** for rebaptizers; Felix Manz was drowned in 1527. The same year Catholic authorities burned the Anabaptist Michael Sattler.
 - **1526** — Tyndale's English New Testament, translated from Greek, is burned; he is executed in **1536**.
 - **1531** — **[Oneness]** The Spanish physician Michael Servetus publishes _On the Errors of the Trinity_, arguing from Scripture that God is one and that Jesus is "the Son of the eternal God," not an "eternal Son."
-- **1531** — The reported appearance of the Virgin of Guadalupe at Tepeyac — a hill where the Aztecs had honoured the mother goddess Tonantzin. The Franciscan Bernardino de Sahagún complained that the natives were still worshipping Tonantzin there under Mary's name.
+- **1531** — The reported appearance of the Virgin of Guadalupe at Tepeyac — a hill where the Aztecs had honoured the mother goddess Tonantzin. The Franciscan Bernardino de Sahagún complained that the natives were still worshipping Tonantzin there under Mary's name. But the story of the apparition first appears in print in **1648** (Miguel Sánchez), **117 years later**. Bishop **Juan de Zumárraga**, who supposedly received the miraculous cloak, wrote letters and books until his death in 1548 and **never mentions** it, nor does any other sixteenth-century document. **Juan Diego** appears in no record before 1648, and in 1996 the abbot of the Basilica of Guadalupe himself, Guillermo Schulenburg, called him "a symbol, not a reality" (see **On Mary**).
 - **1545–1563** — The **Council of Trent**: declares the deuterocanonical books inspired (1546), sets tradition beside Scripture, makes the Vulgate "authentic," defines the Mass as a **propitiatory sacrifice** (1562), the seven sacraments, purgatory, indulgences, the veneration of images and relics (1563), and requires marriage before a priest (1563).
+- **1545** — The **massacre of Mérindol**: royal troops, acting on a decree of the Parliament of Provence, destroy some two dozen Waldensian villages; thousands are killed or sent to the galleys.
 - **1548** — Ignatius of Loyola, founder of the Jesuits: "**What I see white, I will believe black if the hierarchical Church so defines it**" (_Spiritual Exercises_, Rules for Thinking with the Church 13).
 - **1550–1551** — At Valladolid, the theologian Juan Ginés de Sepúlveda argues from Aristotle that the Indians are "natural slaves" who may be subjected by force; the Dominican Bartolomé de las Casas defends them.
 - **1553** — **[Oneness]** Servetus publishes _The Restoration of Christianity_. The Catholic Inquisition at Vienne condemns him and burns him in effigy(which means they had to burn a doll of him since he managed to escape); he escapes, is arrested in Protestant Geneva at Calvin's instigation, and is burned alive on October 27, 1553, for denying the Trinity and infant baptism.
+- **1555–1558** — Under Queen Mary I of England nearly **300 Protestants** are burned, among them the Bible translator John Rogers (1555), the bishops Hugh Latimer and Nicholas Ridley (1555), and Archbishop Thomas Cranmer (1556).
 - **1559** — The **Index of Forbidden Books** (in force until 1966) includes Protestant Bibles.
+- **1559–1562** — Autos-da-fé in **Valladolid** and **Seville** destroy the Protestant circles of Spain. Julián Hernández, who had smuggled Spanish New Testaments into Seville hidden in wine casks, is burned in 1560.
 - **1561** — Pius IV orders the Spanish Inquisition to prosecute priests who **solicit** penitents for sex during confession (_Cum sicut nuper_).
 - **1565–1577** — **The confessional booth.** Until then confession was heard face to face, often with the penitent kneeling at the priest's knees. To stop the scandals of sexual solicitation, Cardinal Charles Borromeo, archbishop of Milan, required a wooden **confessional** with a grille separating priest and penitent (_Instructions on Church Building_, 1577). The _Roman Ritual_ of 1614 made it the rule for the whole church.
 - **1569 / 1602** — Casiodoro de Reina's _Biblia del Oso_ (its cover bore the printer's mark of a bear and honey, and no translator's name) and Cipriano de Valera's revision; both men lived as fugitives from the Inquisition.
 
 # Modern dogmas (1563–today)
 
+- **1572** — The **St. Bartholomew's Day massacre**: thousands of French Protestants (Huguenots) are killed in Paris and other cities. Pope Gregory XIII has a _Te Deum_ sung in thanksgiving and a medal struck to commemorate it.
 - **1590** — Sixtus V publishes an "authentic" Vulgate under pain of excommunication; it is so full of errors that it is withdrawn after his death and replaced (1592).
 - **1612** — **[Oneness]** Edward Wightman, who denied the Trinity, is burned at Lichfield — the last person burned for heresy in England.
 - **1622** — Gregory XV extends the penalties for **solicitation in confession** to the whole church (_Universi Dominici gregis_); Benedict XIV renews them in 1741 (_Sacramentum Poenitentiae_).
 - **1616, 1633** — Galileo is condemned for teaching that the earth moves around the sun.
+- **1655** — The "**Piedmont Easter**": the troops of the Duke of Savoy massacre the Waldensians of the Alpine valleys.
+- **1685** — Louis XIV revokes the **Edict of Nantes**; French Protestants lose freedom of worship, and hundreds of thousands flee the country.
 - **1771** — **[Oneness]** Emanuel Swedenborg, in _The True Christian Religion_, teaches that God is one in person as well as in essence, and that the Lord Jesus Christ is that one God, the Father being in Him as the soul is in the body.
 - **1854** — Pius IX defines the **Immaculate Conception** of Mary.
 - **1864** — The **Syllabus of Errors** condemns religious liberty, Bible societies and the separation of church and state.
@@ -254,6 +267,36 @@ The accusations faded only after the Reformation, as fewer Christians believed t
   - **Salvation outside the Church.** The Council of Florence had declared that pagans, Jews, heretics and schismatics who die outside the Catholic Church "will go into the eternal fire" (_Cantate Domino_, 1442). Vatican II says of the Jews that they remain "most dear" to God "for the sake of the fathers," and then: "**the plan of salvation also includes those who acknowledge the Creator, in the first place amongst whom are the Muslims**"; and "those also can attain to salvation who through no fault of their own do not know the Gospel of Christ or His Church, yet sincerely seek God and moved by grace strive by their deeds to do His will as it is known to them through **the dictates of conscience**" (_Lumen Gentium_ 16, 1964).
   - **Religious freedom**, condemned by Pius IX a century earlier, is now declared a right of the human person (_Dignitatis Humanae_ 2, 1965).
 - **1966** — The Index of Forbidden Books is abolished.
+
+# The Bible in the people's language
+
+For a thousand years the Bible of the West was the Latin Vulgate, which only the clergy and the educated could read. The way back to a Bible that ordinary people could read in their own language, translated from the original Hebrew and Greek, was paid for in blood.
+
+### In English
+
+- **c. 1382–1395** — The **Wycliffe Bible**, the first complete Bible in English, translated from the **Latin** Vulgate by John Wycliffe's followers (Nicholas of Hereford, John Purvey and others). Copied by hand, it was expensive and read mostly in secret by the Lollards; after 1408, owning or reading it without a bishop's permission could bring a charge of heresy. About 250 manuscripts survive.
+- **1526** — **William Tyndale's New Testament**, the first English New Testament translated from the **Greek** and the first ever printed. Printed at Worms and smuggled into England in bales of cloth, it was bought up and burned at St. Paul's Cross by the Bishop of London. Tyndale's Pentateuch (1530) was the first English translation from the **Hebrew**. Betrayed, he was strangled and burned at Vilvoorde, near Brussels, in 1536; according to Foxe, his last words were: "Lord, open the King of England's eyes."
+- **1535** — The **Coverdale Bible**, the first complete printed English Bible, finishing Tyndale's work from Latin and German versions.
+- **1537** — The **Matthew Bible**, edited by John Rogers, mostly Tyndale's translation. Rogers became the first Protestant burned under Queen Mary (1555).
+- **1539** — The **Great Bible**, ordered by Henry VIII to be set up in every parish church, chained to a lectern so the people could come and read it. But in **1543** the _Act for the Advancement of True Religion_ forbade women (except noblewomen and gentlewomen), artisans, apprentices, servants, farmers and labourers to read the Bible.
+- **1560** — The **Geneva Bible**, made by Protestants who had fled Mary's persecution: the first English Bible with numbered verses, read by Shakespeare, John Bunyan and the Pilgrims.
+- **1582, 1609–1610** — The **Douay-Rheims**, the Catholic answer, translated from the **Latin** Vulgate, with notes against the Protestant readings.
+- **1611** — The **King James Version**, from the Hebrew and Greek.
+- **1970** — The **New American Bible**, the first Catholic Bible in the United States translated from the original languages, after Pius XII (1943) and Vatican II (1965) encouraged it.
+
+### In Spanish
+
+- **13th–15th centuries** — Medieval Castilian translations existed in handwritten copies, some from the Latin (the _Biblia alfonsina_ under Alfonso X) and some from the Hebrew (the _Biblia de Alba_, 1422–1433), owned by kings, nobles and a few scholars.
+- **1543** — **Francisco de Enzinas** publishes in Antwerp the first Spanish New Testament translated from the **Greek**, and presents it to Emperor Charles V. He is imprisoned in Brussels, and escapes in 1545.
+- **1551, 1559** — The Indexes of the Spanish Inquisition forbid Bibles in Spanish. For more than two centuries, owning one is a crime.
+- **1553** — The **Ferrara Bible**: the Old Testament translated from the **Hebrew** by Sephardic Jews exiled in Italy.
+- **1556** — **Juan Pérez de Pineda** publishes a revised New Testament in Geneva. Copies smuggled into Seville in wine casks are discovered; the smuggler, Julián Hernández, is burned in 1560, and Pérez is burned in effigy.
+- **1569** — **Casiodoro de Reina**, a former monk of the monastery of San Isidoro in Seville, publishes in Basel the **Biblia del Oso**, the first complete Spanish Bible translated from the **Hebrew and Greek**. He had fled the Inquisition, which burned him in effigy in Seville (1562).
+- **1602** — **Cipriano de Valera**, another fugitive from San Isidoro, publishes his revision of Reina's Bible in Amsterdam: the Reina-Valera.
+- **1790–1793** — **Felipe Scío de San Miguel**, the first complete Catholic Bible in Spanish, translated from the **Latin** Vulgate, after the Inquisition began to allow vernacular Bibles with notes (1782).
+- **1823–1825** — **Félix Torres Amat**, also from the Latin.
+- **1944** — The **Nácar-Colunga**, the first complete Catholic Bible in Spanish translated from the **Hebrew and Greek**, 375 years after Reina.
+- **1960** — The **Reina-Valera 1960**, the most widely read Spanish Bible among Protestants today.
 
 # Popes contradicting popes
 

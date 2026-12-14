@@ -167,8 +167,10 @@ Los cambios en el bautismo no ocurrieron en todas partes a la vez. Cada región 
 - **1123, 1139** — El Primer y Segundo Concilio de Letrán prohíben casarse a los sacerdotes y declaran nulos los matrimonios del clero.
 - **hacia 1140** — El _Decreto_ de Graciano funda el **derecho canónico**; aparece en la teología la palabra **«transubstanciación»**.
 - **hacia 1150** — Pedro Lombardo enumera **siete sacramentos**.
+- **Hacia 1170–1184** — Pedro Valdo de Lyon hace traducir los Evangelios a la lengua del pueblo y envía predicadores laicos. Sus seguidores, los **valdenses**, son condenados en Verona (1184) y perseguidos durante siglos.
 - **1184** — Concilio de Verona (_Ad abolendam_): los obispos deben buscar a los herejes y entregarlos al poder secular; es el comienzo de la **inquisición**. El mismo concilio cuenta el **matrimonio** entre los sacramentos.
 - **1198–1216** — **Inocencio III**, «Vicario de Cristo», pone reinos enteros bajo **entredicho** (Francia 1200, Inglaterra 1208–1214) y hace del rey Juan de Inglaterra su vasallo (1213).
+- **1209–1229** — La **cruzada albigense**, convocada por Inocencio III contra los cátaros del sur de Francia. En **Béziers** (1209) los cruzados mataron a toda la población de la ciudad, católicos incluidos, miles de personas; un cronista que escribió pocos años después (Cesáreo de Heisterbach) atribuye al legado papal las palabras: «Matadlos a todos; Dios reconocerá a los suyos».
 
 ### El Cuarto Concilio de Letrán (1215)
 
@@ -209,8 +211,11 @@ Las acusaciones solo desaparecieron después de la Reforma, cuando menos cristia
 - **1309–1377** — Los papas viven en **Aviñón**, bajo influencia francesa.
 - **1343** — Clemente VI define el **tesoro de méritos** del que se sacan las indulgencias (_Unigenitus_).
 - **1378–1417** — El **Gran Cisma de Occidente**: dos, y luego tres papas rivales, cada uno excomulgando a los demás.
+- **1401** — La ley inglesa _De heretico comburendo_ ordena quemar a los herejes reincidentes; el sacerdote lolardo William Sawtrey es el primero.
+- **1408** — Las **Constituciones de Oxford** (arzobispo Arundel) prohíben traducir la Biblia al inglés, o leer una traducción hecha desde los tiempos de Wycliffe, sin la aprobación de un obispo.
 - **1409** — El Concilio de Pisa depone a dos papas y elige a un tercero; ninguno renuncia.
 - **1414–1418** — El Concilio de Constanza depone a **Juan XXIII** (hoy contado como antipapa), acusado de crímenes que van desde la simonía hasta el asesinato; declara que la autoridad de un concilio viene directamente de Cristo y que aun el papa debe obedecerle (_Haec Sancta_); prohíbe **la copa** a los laicos (1415); y quema a **Jan Hus** (1415).
+- **1415–1416** — El Concilio de Constanza quema a **Jan Hus**, que predicaba en checo contra las indulgencias y la corrupción del clero, aunque el emperador le había prometido salvoconducto; **Jerónimo de Praga** es quemado al año siguiente. El concilio también condena a **John Wycliffe**, que había muerto en 1384, y ordena desenterrar sus huesos; en **1428** son quemados y las cenizas arrojadas al río Swift.
 - **1431–1449** — El Concilio de Basilea vuelve a reclamar autoridad sobre el papa.
 - **1431** — Juana de Arco es quemada como hereje por un tribunal eclesiástico; fue declarada inocente en 1456 y canonizada en 1920.
 - **1439** — El Concilio de Florencia define el **purgatorio** y los **siete sacramentos** (para los armenios).
@@ -218,25 +223,33 @@ Las acusaciones solo desaparecieron después de la Reforma, cuando menos cristia
 - **1478** — Se funda la **Inquisición española** (abolida en 1834); Portugal 1536–1821; Roma 1542; México 1571.
 - **1492–1503** — El papa **Alejandro VI** (Rodrigo Borgia) tiene varios hijos, entre ellos César y Lucrecia Borgia, y compra su elección.
 - **1517** — Martín Lutero publica sus **95 tesis** contra la venta de indulgencias.
+- **1519** — En Coventry, Inglaterra, siete lolardos son quemados, según John Foxe, por enseñar a sus hijos el Padre Nuestro y los Diez Mandamientos en inglés.
+- **1523** — Los primeros mártires luteranos, dos frailes agustinos, Hendrik Voes y Jan van Essen, son quemados en Bruselas.
 - **1525–1527** — La persecución del bautismo de creyentes no fue solo católica: la Zúrich protestante ordenó bautizar a los bebés y decretó la **muerte por ahogamiento** para los que rebautizaban; Félix Manz fue ahogado en 1527. Ese mismo año, autoridades católicas quemaron al anabaptista Michael Sattler.
 - **1526** — El Nuevo Testamento inglés de Tyndale, traducido del griego, es quemado; él es ejecutado en **1536**.
 - **1531** — **[Unicitario]** El médico español Miguel Servet publica _Sobre los errores de la Trinidad_, argumentando con la Escritura que Dios es uno y que Jesús es «el Hijo del Dios eterno», no un «Hijo eterno».
-- **1531** — La supuesta aparición de la Virgen de Guadalupe en el Tepeyac, un cerro donde los aztecas honraban a la diosa madre Tonantzin. El franciscano Bernardino de Sahagún se quejó de que los indígenas seguían adorando allí a Tonantzin bajo el nombre de María.
+- **1531** — La supuesta aparición de la Virgen de Guadalupe en el Tepeyac, un cerro donde los aztecas honraban a la diosa madre Tonantzin. El franciscano Bernardino de Sahagún se quejó de que los indígenas seguían adorando allí a Tonantzin bajo el nombre de María. Pero la historia de la aparición aparece impresa por primera vez en **1648** (Miguel Sánchez), **117 años después**. El obispo **Juan de Zumárraga**, quien supuestamente recibió la tilma milagrosa, escribió cartas y libros hasta su muerte en 1548 y **nunca la menciona**, ni tampoco ningún otro documento del siglo XVI. **Juan Diego** no aparece en ningún registro antes de 1648, y en 1996 el mismo abad de la Basílica de Guadalupe, Guillermo Schulenburg, lo llamó «un símbolo, no una realidad» (vea **Sobre María**).
 - **1545–1563** — El **Concilio de Trento**: declara inspirados los libros deuterocanónicos (1546), pone la tradición junto a la Escritura, declara «auténtica» la Vulgata, define la misa como **sacrificio propiciatorio** (1562), los siete sacramentos, el purgatorio, las indulgencias, la veneración de imágenes y reliquias (1563), y exige que el matrimonio se celebre ante un sacerdote (1563).
+- **1545** — La **masacre de Mérindol**: tropas reales, por decreto del Parlamento de Provenza, destruyen unas dos docenas de aldeas valdenses; miles son muertos o enviados a las galeras.
 - **1548** — Ignacio de Loyola, fundador de los jesuitas: «**Lo blanco que yo veo, creer que es negro, si la Iglesia jerárquica así lo determina**» (_Ejercicios espirituales_, Reglas para sentir con la Iglesia, 13).
 - **1550–1551** — En Valladolid, el teólogo Juan Ginés de Sepúlveda argumenta, con Aristóteles, que los indios son «siervos por naturaleza» que pueden ser sometidos por la fuerza; el dominico Bartolomé de las Casas los defiende.
 - **1553** — **[Unicitario]** Servet publica _La restitución del cristianismo_. La Inquisición católica de Vienne lo condena y lo quema en efigie(osea tuvieron que quemar un muñeco suyo, ya que logró escapar); él escapa, es arrestado en la Ginebra protestante por instigación de Calvino, y es quemado vivo el 27 de octubre de 1553 por negar la Trinidad y el bautismo de bebés.
+- **1555–1558** — Bajo la reina María I de Inglaterra son quemados casi **300 protestantes**, entre ellos el traductor de la Biblia John Rogers (1555), los obispos Hugh Latimer y Nicholas Ridley (1555) y el arzobispo Thomas Cranmer (1556).
 - **1559** — El **Índice de libros prohibidos** (vigente hasta 1966) incluye las Biblias protestantes.
+- **1559–1562** — Los autos de fe de **Valladolid** y **Sevilla** destruyen los círculos protestantes de España. Julián Hernández, que había introducido en Sevilla Nuevos Testamentos en español escondidos en toneles de vino, es quemado en 1560.
 - **1561** — Pío IV ordena a la Inquisición española perseguir a los sacerdotes que **solicitan** sexualmente a los penitentes durante la confesión (_Cum sicut nuper_).
 - **1565–1577** — **El confesionario.** Hasta entonces la confesión se oía cara a cara, a menudo con el penitente arrodillado a los pies del sacerdote. Para acabar con los escándalos de solicitación sexual, el cardenal Carlos Borromeo, arzobispo de Milán, exigió un **confesionario** de madera con una rejilla que separara al sacerdote del penitente (_Instrucciones sobre la construcción de iglesias_, 1577). El _Ritual Romano_ de 1614 lo convirtió en norma para toda la Iglesia.
 - **1569 / 1602** — La _Biblia del Oso_ de Casiodoro de Reina (su portada llevaba la marca del impresor, un oso y un panal, y ningún nombre de traductor) y la revisión de Cipriano de Valera; ambos vivieron como fugitivos de la Inquisición.
 
 # Los dogmas modernos (1563–hoy)
 
+- **1572** — La **matanza de San Bartolomé**: miles de protestantes franceses (hugonotes) son asesinados en París y otras ciudades. El papa Gregorio XIII hace cantar un _Te Deum_ en acción de gracias y acuñar una medalla para conmemorarla.
 - **1590** — Sixto V publica una Vulgata «auténtica» bajo pena de excomunión; está tan llena de errores que se retira tras su muerte y se reemplaza (1592).
 - **1612** — **[Unicitario]** Edward Wightman, que negaba la Trinidad, es quemado en Lichfield: la última persona quemada por herejía en Inglaterra.
 - **1622** — Gregorio XV extiende a toda la Iglesia las penas contra la **solicitación en la confesión** (_Universi Dominici gregis_); Benedicto XIV las renueva en 1741 (_Sacramentum Poenitentiae_).
 - **1616, 1633** — Galileo es condenado por enseñar que la tierra gira alrededor del sol.
+- **1655** — La «**Pascua piamontesa**»: las tropas del duque de Saboya masacran a los valdenses de los valles alpinos.
+- **1685** — Luis XIV revoca el **Edicto de Nantes**; los protestantes franceses pierden la libertad de culto, y cientos de miles huyen del país.
 - **1771** — **[Unicitario]** Emanuel Swedenborg, en _La verdadera religión cristiana_, enseña que Dios es uno en persona además de en esencia, y que el Señor Jesucristo es ese único Dios, estando el Padre en Él como el alma en el cuerpo.
 - **1854** — Pío IX define la **Inmaculada Concepción** de María.
 - **1864** — El **Syllabus de errores** condena la libertad religiosa, las sociedades bíblicas y la separación de Iglesia y Estado.
@@ -254,6 +267,36 @@ Las acusaciones solo desaparecieron después de la Reforma, cuando menos cristia
   - **La salvación fuera de la Iglesia.** El Concilio de Florencia había declarado que los paganos, judíos, herejes y cismáticos que mueren fuera de la Iglesia católica «irán al fuego eterno» (_Cantate Domino_, 1442). El Vaticano II dice de los judíos que siguen siendo «muy amados» por Dios «a causa de los padres», y luego: «**el designio de salvación abarca también a los que reconocen al Creador, entre los cuales están en primer lugar los musulmanes**»; y «los que sin culpa propia desconocen el Evangelio de Cristo y su Iglesia, pero buscan a Dios con sincero corazón e intentan, bajo el influjo de la gracia, cumplir con obras su voluntad, conocida mediante **el juicio de la conciencia**, pueden conseguir la salvación eterna» (_Lumen Gentium_ 16, 1964).
   - **La libertad religiosa**, condenada por Pío IX un siglo antes, ahora se declara un derecho de la persona humana (_Dignitatis Humanae_ 2, 1965).
 - **1966** — Se suprime el Índice de libros prohibidos.
+
+# La Biblia en la lengua del pueblo
+
+Durante mil años la Biblia de Occidente fue la Vulgata latina, que solo el clero y las personas instruidas podían leer. El camino de regreso a una Biblia que la gente común pudiera leer en su propia lengua, traducida del hebreo y el griego originales, se pagó con sangre.
+
+### En inglés
+
+- **Hacia 1382–1395** — La **Biblia de Wycliffe**, la primera Biblia completa en inglés, traducida del **latín** de la Vulgata por los seguidores de John Wycliffe (Nicholas de Hereford, John Purvey y otros). Copiada a mano, era costosa y la leían sobre todo en secreto los lolardos; después de 1408, poseerla o leerla sin permiso de un obispo podía acarrear una acusación de herejía. Se conservan unos 250 manuscritos.
+- **1526** — El **Nuevo Testamento de William Tyndale**, el primer Nuevo Testamento inglés traducido del **griego** y el primero impreso. Impreso en Worms y metido de contrabando en Inglaterra en fardos de tela, fue comprado y quemado en la cruz de San Pablo por el obispo de Londres. El Pentateuco de Tyndale (1530) fue la primera traducción inglesa del **hebreo**. Traicionado, fue estrangulado y quemado en Vilvoorde, cerca de Bruselas, en 1536; según Foxe, sus últimas palabras fueron: «Señor, abre los ojos del rey de Inglaterra».
+- **1535** — La **Biblia de Coverdale**, la primera Biblia inglesa completa impresa, que terminó la obra de Tyndale a partir de versiones latinas y alemanas.
+- **1537** — La **Biblia de Mateo**, editada por John Rogers, en su mayor parte traducción de Tyndale. Rogers fue el primer protestante quemado bajo la reina María (1555).
+- **1539** — La **Gran Biblia**, que Enrique VIII mandó colocar en cada iglesia parroquial, encadenada a un atril para que el pueblo pudiera ir a leerla. Pero en **1543** la _Ley para el avance de la verdadera religión_ prohibió leer la Biblia a las mujeres (excepto las nobles y las damas), los artesanos, los aprendices, los sirvientes, los agricultores y los jornaleros.
+- **1560** — La **Biblia de Ginebra**, hecha por protestantes que habían huido de la persecución de María: la primera Biblia inglesa con versículos numerados, leída por Shakespeare, John Bunyan y los peregrinos del _Mayflower_.
+- **1582, 1609–1610** — La **Douay-Rheims**, la respuesta católica, traducida del **latín** de la Vulgata, con notas contra las lecturas protestantes.
+- **1611** — La **versión King James**, del hebreo y el griego.
+- **1970** — La **New American Bible**, la primera Biblia católica de Estados Unidos traducida de las lenguas originales, después de que Pío XII (1943) y el Vaticano II (1965) lo alentaran.
+
+### En español
+
+- **Siglos XIII–XV** — Existían traducciones castellanas medievales en copias manuscritas, unas del latín (la _Biblia alfonsina_ bajo Alfonso X) y otras del hebreo (la _Biblia de Alba_, 1422–1433), en manos de reyes, nobles y unos pocos eruditos.
+- **1543** — **Francisco de Enzinas** publica en Amberes el primer Nuevo Testamento en español traducido del **griego**, y se lo presenta al emperador Carlos V. Es encarcelado en Bruselas, y escapa en 1545.
+- **1551, 1559** — Los Índices de la Inquisición española prohíben las Biblias en español. Durante más de dos siglos, poseer una es delito.
+- **1553** — La **Biblia de Ferrara**: el Antiguo Testamento traducido del **hebreo** por judíos sefardíes exiliados en Italia.
+- **1556** — **Juan Pérez de Pineda** publica en Ginebra un Nuevo Testamento revisado. Los ejemplares introducidos en Sevilla en toneles de vino son descubiertos; el que los introdujo, Julián Hernández, es quemado en 1560, y Pérez es quemado en efigie.
+- **1569** — **Casiodoro de Reina**, antiguo monje del monasterio de San Isidoro de Sevilla, publica en Basilea la **Biblia del Oso**, la primera Biblia completa en español traducida del **hebreo y el griego**. Había huido de la Inquisición, que lo quemó en efigie en Sevilla (1562).
+- **1602** — **Cipriano de Valera**, otro fugitivo de San Isidoro, publica en Ámsterdam su revisión de la Biblia de Reina: la Reina-Valera.
+- **1790–1793** — **Felipe Scío de San Miguel**, la primera Biblia católica completa en español, traducida del **latín** de la Vulgata, después de que la Inquisición comenzó a permitir Biblias en lengua vulgar con notas (1782).
+- **1823–1825** — **Félix Torres Amat**, también del latín.
+- **1944** — La **Nácar-Colunga**, la primera Biblia católica completa en español traducida del **hebreo y el griego**, 375 años después de Reina.
+- **1960** — La **Reina-Valera 1960**, la Biblia en español más leída hoy entre los protestantes.
 
 # Papas que contradicen a papas
 
