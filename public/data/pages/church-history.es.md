@@ -279,9 +279,10 @@ Durante mil años la Biblia de Occidente fue la Vulgata latina, que solo el cler
 - **1535** — La **Biblia de Coverdale**, la primera Biblia inglesa completa impresa, que terminó la obra de Tyndale a partir de versiones latinas y alemanas.
 - **1537** — La **Biblia de Mateo**, editada por John Rogers, en su mayor parte traducción de Tyndale. Rogers fue el primer protestante quemado bajo la reina María (1555).
 - **1539** — La **Gran Biblia**, que Enrique VIII mandó colocar en cada iglesia parroquial, encadenada a un atril para que el pueblo pudiera ir a leerla. Pero en **1543** la _Ley para el avance de la verdadera religión_ prohibió leer la Biblia a las mujeres (excepto las nobles y las damas), los artesanos, los aprendices, los sirvientes, los agricultores y los jornaleros.
-- **1560** — La **Biblia de Ginebra**, hecha por protestantes que habían huido de la persecución de María: la primera Biblia inglesa con versículos numerados, leída por Shakespeare, John Bunyan y los peregrinos del _Mayflower_.
+- **1560** — La **Biblia de Ginebra**, hecha por protestantes que habían huido de la persecución de María: la primera Biblia inglesa con versículos numerados, leída por Shakespeare, John Bunyan y los peregrinos del _Mayflower_. Pequeña, económica y llena de notas explicativas, fue **la primera Biblia que los laicos ingleses comunes tuvieron y leyeron en sus propias casas** en gran número.
 - **1582, 1609–1610** — La **Douay-Rheims**, la respuesta católica, traducida del **latín** de la Vulgata, con notas contra las lecturas protestantes.
 - **1611** — La **versión King James**, del hebreo y el griego.
+- **1966** — La **Jerusalem Bible**, la primera Biblia católica en inglés traducida del **hebreo y el griego** (con notas adaptadas de la _Bible de Jérusalem_ francesa, 1956), 440 años después de Tyndale. Revisada como _New Jerusalem Bible_ (1985).
 - **1970** — La **New American Bible**, la primera Biblia católica de Estados Unidos traducida de las lenguas originales, después de que Pío XII (1943) y el Vaticano II (1965) lo alentaran.
 
 ### En español
@@ -292,11 +293,15 @@ Durante mil años la Biblia de Occidente fue la Vulgata latina, que solo el cler
 - **1553** — La **Biblia de Ferrara**: el Antiguo Testamento traducido del **hebreo** por judíos sefardíes exiliados en Italia.
 - **1556** — **Juan Pérez de Pineda** publica en Ginebra un Nuevo Testamento revisado. Los ejemplares introducidos en Sevilla en toneles de vino son descubiertos; el que los introdujo, Julián Hernández, es quemado en 1560, y Pérez es quemado en efigie.
 - **1569** — **Casiodoro de Reina**, antiguo monje del monasterio de San Isidoro de Sevilla, publica en Basilea la **Biblia del Oso**, la primera Biblia completa en español traducida del **hebreo y el griego**. Había huido de la Inquisición, que lo quemó en efigie en Sevilla (1562).
-- **1602** — **Cipriano de Valera**, otro fugitivo de San Isidoro, publica en Ámsterdam su revisión de la Biblia de Reina: la Reina-Valera.
+- **1602** — **Cipriano de Valera**, otro fugitivo de San Isidoro, publica en Ámsterdam su revisión de la Biblia de Reina: la Reina-Valera. Fue **la primera Biblia para los laicos de habla hispana**, aunque en España y sus colonias solo pudo circular en secreto hasta el siglo XIX, cuando las sociedades bíblicas la llevaron abiertamente a España y a América Latina.
 - **1790–1793** — **Felipe Scío de San Miguel**, la primera Biblia católica completa en español, traducida del **latín** de la Vulgata, después de que la Inquisición comenzó a permitir Biblias en lengua vulgar con notas (1782).
 - **1823–1825** — **Félix Torres Amat**, también del latín.
 - **1944** — La **Nácar-Colunga**, la primera Biblia católica completa en español traducida del **hebreo y el griego**, 375 años después de Reina.
 - **1960** — La **Reina-Valera 1960**, la Biblia en español más leída hoy entre los protestantes.
+- **1967** — La **Biblia de Jerusalén**, una traducción católica del **hebreo y el griego** con las notas de la _Bible de Jérusalem_ francesa.
+- **1972** — La **Biblia Latinoamericana**, traducida de las lenguas originales por Bernardo Hurault en Chile, en lenguaje sencillo y vendida a bajo precio por millones: para muchos católicos latinoamericanos, **la primera Biblia que tuvieron**.
+
+Así que los laicos protestantes tuvieron en sus casas Biblias traducidas del hebreo y el griego desde el siglo XVI: los de habla inglesa desde Tyndale (1526) y la Biblia de Ginebra (1560), los de habla hispana desde Reina (1569) y Valera (1602). Los laicos católicos tuvieron que esperar **casi cuatro siglos** más por una Biblia que no estuviera traducida del latín: hasta 1944 en español y 1966 en inglés. Y aun hoy, muchas Biblias católicas conservan traducciones moldeadas por la doctrina más que por el texto original, como «llena de gracia» o «haced penitencia» (vea **Manipulaciones bíblicas**).
 
 # Papas que contradicen a papas
 

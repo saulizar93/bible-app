@@ -279,9 +279,10 @@ For a thousand years the Bible of the West was the Latin Vulgate, which only the
 - **1535** — The **Coverdale Bible**, the first complete printed English Bible, finishing Tyndale's work from Latin and German versions.
 - **1537** — The **Matthew Bible**, edited by John Rogers, mostly Tyndale's translation. Rogers became the first Protestant burned under Queen Mary (1555).
 - **1539** — The **Great Bible**, ordered by Henry VIII to be set up in every parish church, chained to a lectern so the people could come and read it. But in **1543** the _Act for the Advancement of True Religion_ forbade women (except noblewomen and gentlewomen), artisans, apprentices, servants, farmers and labourers to read the Bible.
-- **1560** — The **Geneva Bible**, made by Protestants who had fled Mary's persecution: the first English Bible with numbered verses, read by Shakespeare, John Bunyan and the Pilgrims.
+- **1560** — The **Geneva Bible**, made by Protestants who had fled Mary's persecution: the first English Bible with numbered verses, read by Shakespeare, John Bunyan and the Pilgrims. Small, affordable and full of explanatory notes, it was the **first Bible that ordinary English laymen owned and read in their own homes** in large numbers.
 - **1582, 1609–1610** — The **Douay-Rheims**, the Catholic answer, translated from the **Latin** Vulgate, with notes against the Protestant readings.
 - **1611** — The **King James Version**, from the Hebrew and Greek.
+- **1966** — The **Jerusalem Bible**, the first Catholic Bible in English translated from the **Hebrew and Greek** (with notes adapted from the French _Bible de Jérusalem_, 1956), 440 years after Tyndale. Revised as the _New Jerusalem Bible_ (1985).
 - **1970** — The **New American Bible**, the first Catholic Bible in the United States translated from the original languages, after Pius XII (1943) and Vatican II (1965) encouraged it.
 
 ### In Spanish
@@ -292,11 +293,15 @@ For a thousand years the Bible of the West was the Latin Vulgate, which only the
 - **1553** — The **Ferrara Bible**: the Old Testament translated from the **Hebrew** by Sephardic Jews exiled in Italy.
 - **1556** — **Juan Pérez de Pineda** publishes a revised New Testament in Geneva. Copies smuggled into Seville in wine casks are discovered; the smuggler, Julián Hernández, is burned in 1560, and Pérez is burned in effigy.
 - **1569** — **Casiodoro de Reina**, a former monk of the monastery of San Isidoro in Seville, publishes in Basel the **Biblia del Oso**, the first complete Spanish Bible translated from the **Hebrew and Greek**. He had fled the Inquisition, which burned him in effigy in Seville (1562).
-- **1602** — **Cipriano de Valera**, another fugitive from San Isidoro, publishes his revision of Reina's Bible in Amsterdam: the Reina-Valera.
+- **1602** — **Cipriano de Valera**, another fugitive from San Isidoro, publishes his revision of Reina's Bible in Amsterdam: the Reina-Valera. It was the **first Bible for Spanish-speaking laymen**, though in Spain and its colonies it could circulate only in secret until the nineteenth century, when Bible societies brought it openly to Spain and Latin America.
 - **1790–1793** — **Felipe Scío de San Miguel**, the first complete Catholic Bible in Spanish, translated from the **Latin** Vulgate, after the Inquisition began to allow vernacular Bibles with notes (1782).
 - **1823–1825** — **Félix Torres Amat**, also from the Latin.
 - **1944** — The **Nácar-Colunga**, the first complete Catholic Bible in Spanish translated from the **Hebrew and Greek**, 375 years after Reina.
 - **1960** — The **Reina-Valera 1960**, the most widely read Spanish Bible among Protestants today.
+- **1967** — The **Biblia de Jerusalén**, a Catholic translation from the **Hebrew and Greek** with the notes of the French _Bible de Jérusalem_.
+- **1972** — The **Biblia Latinoamericana**, translated from the original languages by Bernardo Hurault in Chile, in simple language and sold cheaply by the millions: for many Latin American Catholics, **the first Bible they ever owned**.
+
+So Protestant laymen had Bibles translated from the Hebrew and Greek in their own homes from the sixteenth century: English speakers from Tyndale (1526) and the Geneva Bible (1560), Spanish speakers from Reina (1569) and Valera (1602). Lay Catholics had to wait **almost four centuries** longer for a Bible that was not translated from the Latin: until 1944 in Spanish and 1966 in English. And even today, many Catholic Bibles still carry renderings shaped by doctrine rather than by the original text, such as "full of grace" or "do penance" (see **Bible Manipulations**).
 
 # Popes contradicting popes
 
