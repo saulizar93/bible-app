@@ -1095,3 +1095,4 @@
 - 2026-12-14: church-history (EN/ES): 385 Siricius entry explains 'bears them in us' (letter to Himerius of Tarragona, fuller quote, Peter acting through the pope's rulings, link to Leo I and Chalcedon 451).
 - 2026-12-14: image-veneration (EN/ES): cherubim/bronze serpent answer now stresses God's exact instructions (Exod 25:18-22, 25:40; Num 21:8; 1 Chr 28:19; Heb 8:5) — from God's mind, not human invention.
 - 2026-12-14: image-veneration (EN/ES): Thirty-Nine Articles quote explained (Church of England, 1563/1571, Article 21 on general councils, fuller quote).
+- 2026-12-14: image-veneration (EN/ES): first iconoclasm bullet notes monastic interest in icons (production, relics, pilgrims, gifts; Gibbon and later historians; hedged, sources pro-icon).
