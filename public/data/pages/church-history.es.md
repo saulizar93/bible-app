@@ -176,7 +176,7 @@ Roma afirma una línea ininterrumpida de santos sucesores de Pedro. El historial
 - **321** — Constantino declara «el venerable día del Sol» día civil de descanso. (Los cristianos ya se reunían el primer día de la semana, Hechos 20:7.)
 - **325** — El Concilio de Nicea, convocado por Constantino y con su presencia, adopta _homoousios_. Sobre el Espíritu Santo no dice más que «y en el Espíritu Santo».
 - **326** — Constantino hace ejecutar a su hijo Crispo y a su esposa Fausta.
-- **337** — Constantino es bautizado en su lecho de muerte por Eusebio de Nicomedia, partidario de Arrio.
+- **337** — Constantino es bautizado en su lecho de muerte por Eusebio de Nicomedia, seguidor de Arrio (no era trinitario).
 - **hacia 363** — El Concilio de Laodicea prohíbe a los cristianos «**invocar a los ángeles**» (canon 35): prueba de que la práctica ya había comenzado.
 - **siglo IV** — Se extienden las lámparas y velas en las iglesias, las peregrinaciones y el culto a las tumbas de los mártires; Vigilancio protesta, y Jerónimo los defiende (406). La oración a María más antigua conocida, «Bajo tu amparo» (_Sub tuum praesidium_), es de esta época aproximadamente.
 - **336–351** — **[Unicitario]** Marcelo de Ancira, campeón de Nicea que enseñaba que Dios es una sola persona, es depuesto (336); el papa Julio lo recibe como ortodoxo (340–341), y los obispos occidentales en Sárdica (343) confiesan «una sola hipóstasis». Su discípulo Fotino es condenado (344–351). (Véase **Los primeros obispos de Roma**.)

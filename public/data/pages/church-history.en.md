@@ -176,7 +176,7 @@ Rome claims an unbroken line of holy successors of Peter. The record of the men 
 - **321** — Constantine makes "the venerable day of the Sun" a civil day of rest. (Christians already met on the first day of the week, Acts 20:7.)
 - **325** — Council of Nicaea, called and attended by Constantine, adopts _homoousios_. It says nothing more about the Holy Spirit than "and in the Holy Spirit."
 - **326** — Constantine has his son Crispus and his wife Fausta put to death.
-- **337** — Constantine is baptized on his deathbed by Eusebius of Nicomedia, a supporter of Arius.
+- **337** — Constantine is baptized on his deathbed by Eusebius of Nicomedia, a supporter of Arius (he was not a Trinitarian).
 - **c. 363** — The Council of Laodicea forbids Christians to "**invoke angels**" (canon 35) — evidence that the practice had begun.
 - **4th century** — Lamps and candles in churches, pilgrimages, and the cult of the martyrs' tombs spread; Vigilantius protests, and Jerome defends them (406). The earliest known prayer to Mary, "Under thy protection" (_Sub tuum praesidium_), dates from about this time.
 - **336–351** — **[Oneness]** Marcellus of Ancyra, a champion of Nicaea who taught that God is one person, is deposed (336); Pope Julius receives him as orthodox (340–341), and the Western bishops at Serdica (343) confess "one hypostasis." His disciple Photinus is condemned (344–351). (See **First Bishops of Rome**.)
