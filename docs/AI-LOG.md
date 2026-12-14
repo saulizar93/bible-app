@@ -1073,3 +1073,4 @@
 - 2026-12-13: InfoPanel (pages): find-on-page — magnifier button (and Ctrl/Cmd+F) opens a sticky find bar; accent/case/curly-quote-insensitive search across text nodes; matches painted with CSS Custom Highlight API (all + current); Enter/Shift+Enter or ▲/▼ cycle with n/total counter and smooth scroll; Esc closes only the find bar. Title margin widened for the button.
 - 2026-12-13: InfoPanel: ▲/▼ heading jumps (and match scrolling) leave room for the sticky find bar when it is open.
 - 2026-12-13: InfoPanel: ▲/▼ heading jumps (and match scrolling) leave room for the sticky find bar when it is open.
+- 2026-12-13: trinity-development (EN/ES): after Zephyrinus paragraph, added Callistus (Hippolytus, Refutation 9.7 / 9.12 Greek; full quote as on First Bishops page, with John 14:11) and the 'Ditheists' charge.
