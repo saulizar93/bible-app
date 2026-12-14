@@ -440,7 +440,7 @@ Así que el Padre, el Hijo y el Espíritu Santo comparten **un solo nombre**, y 
 
 **«Tertuliano e Hipólito condenaron a los que decían que el Padre se encarnó».** Es cierto. Pero la alternativa que ellos daban —un Hijo inferior al Padre, que llegó a ser Hijo en la creación o en la encarnación— también fue condenada después. Y ellos mismos nos dicen que los obispos de Roma (Ceferino, Calixto) y «la mayoría de los creyentes» sostenían la Monarquía del único Dios (Unicidad).
 
-**«Mateo 28:19 prueba que hay tres personas».** Menciona un solo **nombre**, y los apóstoles lo cumplieron con el nombre de Jesucristo. Padre, Hijo y Espíritu Santo son tres maneras en que Dios se ha revelado —como Padre en la creación, como Hijo en la redención, como Espíritu en la iglesia—, no tres personas con tres nombres.
+**«Mateo 28:19 prueba que hay tres personas».** Menciona un solo **nombre**, y los apóstoles lo cumplieron con el nombre de Jesucristo. Padre, Hijo y Espíritu Santo son tres maneras en que Dios se ha revelado —como Padre en la creación, como Hijo en la redención, como Espíritu en la iglesia—, no tres personas con tres nombres. Podemos ver claramente los tres títulos que se aplican a Jesús en Isaías 9:6: «Hijo», «Consejero», «Padre».
 
 **«Ignacio y Clemente mencionan al Padre, al Hijo y al Espíritu».** También lo hace la Biblia, y también lo hace todo creyente unicitario. Nombrar al Padre, al Hijo y al Espíritu es bíblico; definirlos como tres personas coiguales de una sustancia es el desarrollo posterior.
 

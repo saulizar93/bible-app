@@ -440,7 +440,7 @@ So the Father, the Son and the Holy Spirit share **one name**, and that name is 
 
 **"Tertullian and Hippolytus condemned those who said the Father became incarnate."** They did. But their own alternative — a Son lower than the Father, who became Son at creation or at the incarnation — was condemned later too. And they themselves tell us that the bishops of Rome (Zephyrinus, Callistus) and "the majority of believers" held to the Monarchy of the one God (Oneness).
 
-**"Matthew 28:19 proves three persons."** It mentions one **name**, and the apostles fulfilled it with the name of Jesus Christ. Father, Son and Holy Spirit are three ways God has revealed Himself — as Father in creation, as Son in redemption, as Spirit in the church — not three persons with three names.
+**"Matthew 28:19 proves three persons."** It mentions one **name**, and the apostles fulfilled it with the name of Jesus Christ. Father, Son and Holy Spirit are three ways God has revealed Himself — as Father in creation, as Son in redemption, as Spirit in the church — not three persons with three names. We can clearly see the three titles applying to Jesus in Isaiah 9:6: "Son," "Counselor", "Father."
 
 **"Ignatius and Clement mention Father, Son and Spirit."** So does the Bible, and so does every Oneness believer. Naming Father, Son and Spirit is biblical; defining them as three co-equal persons of one substance is the later development.
 
