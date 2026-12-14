@@ -449,7 +449,7 @@ En la práctica, «ecuménico» significa: **el concilio cuyas decisiones acept�
 
 **«Rechazar los íconos es negar la Encarnación».** Entonces los apóstoles, que vieron a Cristo y no hicieron imágenes, y los Padres de los tres primeros siglos, que creían en la Encarnación y no tenían íconos que venerar, todos negaron la Encarnación. El argumento prueba demasiado. Véase la sección 4.
 
-**«Dios mandó hacer los querubines y la serpiente de bronce».** Dios los mandó; nadie los veneraba; y cuando la serpiente recibió incienso, fue destruida con la aprobación de Dios. Véase la sección 2.
+**«Dios mandó hacer los querubines y la serpiente de bronce».** Dios los mandó, con instrucciones exactas: el tamaño, el material y el lugar de los querubines (Éx 25:18-22), y de la serpiente: «Hazte una serpiente ardiente, y ponla sobre un asta» (Núm 21:8). Nada quedó al gusto humano: «mira, y hazlos conforme a su modelo, que te ha sido mostrado en el monte» (Éx 25:40; Heb 8:5), y el plano del templo fue dado a David: «me fueron trazadas por la mano de Jehová» (1 Cró 28:19). Estos diseños salieron de la mente de Dios, no de mentes humanas falibles; ningún concilio, artista ni tradición los inventó. Nadie los veneraba; y cuando la serpiente recibió incienso, fue destruida con la aprobación de Dios. Véase la sección 2.
 
 **«El canon de Elvira fue solo una precaución durante la persecución».** Quizás. Aun así, su razón era que lo pintado en las paredes podía convertirse en objeto de culto: lo contrario de una iglesia que manda inclinarse ante las imágenes.
 

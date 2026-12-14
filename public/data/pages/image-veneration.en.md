@@ -449,7 +449,7 @@ In practice, "ecumenical" means: **the council whose decisions the side that won
 
 **"Rejecting icons denies the Incarnation."** Then the apostles, who saw Christ and made no images, and the Fathers of the first three centuries, who believed in the Incarnation and had no icons to venerate, all denied the Incarnation. The argument proves too much. See section 4.
 
-**"God commanded the cherubim and the bronze serpent."** God commanded them; no one venerated them; and when the serpent received incense, it was destroyed with God's approval. See section 2.
+**"God commanded the cherubim and the bronze serpent."** God commanded them, with exact instructions: the size, the material and the place of the cherubim (Exod 25:18-22), and of the serpent, "Make thee a fiery serpent, and set it upon a pole" (Num 21:8). Nothing was left to human taste: "look that thou make them after their pattern, which was shewed thee in the mount" (Exod 25:40; Heb 8:5), and the temple plan was given to David "in writing by his hand upon me" (1 Chr 28:19). These designs came from God's mind, not from fallible human minds; no council, artist or tradition invented them. No one venerated them; and when the serpent received incense, it was destroyed with God's approval. See section 2.
 
 **"The Elvira canon was only a precaution during persecution."** Perhaps. Even so, its reason was that what is painted on the walls could become an object of worship — the opposite of a church that commands bowing before images.
 
