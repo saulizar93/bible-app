@@ -69,6 +69,44 @@ How baptism changed did not happen everywhere at once. Each region moved at its 
 - **1679 — England.** The General Baptists' _Orthodox Creed_ drops the alternative and requires the threefold formula.
 - **1913–1916 — Los Angeles and beyond.** **[Oneness]** Baptism in the name of Jesus is restored among Pentecostals (see below).
 
+# How the papacy grew, step by step
+
+The papacy did not exist at the beginning. It grew over a thousand years, step by step, and at almost every step other bishops resisted it (see **First Bishops of Rome** and **Matthew 16:18**).
+
+- **c. 50 — Jerusalem.** At the first council of the church, it is **James**, not Peter, who gives the decision: "my sentence is…" (Acts 15:19). Later Paul "withstood [Peter] to the face, because he was to be blamed" (Galatians 2:11).
+- **c. 96 — Rome.** _1 Clement_ is written in the name of "the church of God which sojourns at Rome," not of a bishop; Rome is led by a group of elders.
+- **c. 110 — Asia Minor.** Ignatius of Antioch writes to six churches and names the bishop of each, but in his letter to the Romans he names **no bishop** at all.
+- **c. 150 — Rome.** A single bishop over the church of Rome appears only now.
+- **c. 155 — Rome.** Polycarp of Smyrna visits Anicetus of Rome. They disagree about the date of Easter; neither yields, and they part in peace (Irenaeus, in Eusebius, _Church History_ 5.24).
+- **c. 190 — Rome against Asia.** The **first claim to rule other churches**: Victor of Rome tries to cut off the churches of Asia over Easter. Polycrates of Ephesus refuses ("We ought to obey God rather than man"), and Irenaeus of Lyons rebukes Victor (Eusebius, _Church History_ 5.24).
+- **c. 220 — Carthage.** Tertullian mocks a bishop who issues edicts like "the Pontifex Maximus, that is, the bishop of bishops" (_On Modesty_ 1).
+- **256 — Carthage and Caesarea.** Stephen of Rome claims "the succession from Peter" to impose his view on baptism. At a council of 87 African bishops, Cyprian declares: "**none of us sets himself up as a bishop of bishops**." Firmilian of Caesarea calls Stephen's claim "open and manifest folly."
+- **325 — Nicaea.** Canon 6 gives the bishop of Alexandria authority over Egypt "since the like is customary for the bishop of Rome also": each great city over its own region, not Rome over all.
+- **366 — Rome.** Damasus and Ursinus fight over the bishopric; 137 bodies are found in one basilica in a single day (Ammianus Marcellinus, _History_ 27.3).
+- **381 — Constantinople.** Canon 3 ranks the bishop of Constantinople second "**because Constantinople is New Rome**": rank by political importance.
+- **385 — Rome.** Siricius writes that "the blessed apostle Peter bears [the burdens of the churches] in us," the first surviving papal decretal giving orders to other churches.
+- **418–424 — Carthage.** Popes Zosimus and Celestine cite canons of Sardica (343) as if they were from Nicaea, to claim the right to hear appeals from Africa. The African bishops obtain copies of the Nicene canons from the East, find no such canons, and tell the pope not to send his agents to interfere in Africa.
+- **445 — Western Empire.** Emperor Valentinian III orders the bishops of Gaul to obey the bishop of Rome, and governors to compel those who refuse.
+- **451 — Chalcedon.** The bishops cry out, "Peter has spoken through Leo"; but the same council's canon 28 says Rome's privileges were granted "**because it was the royal city**," and gives equal privileges to Constantinople. Leo rejects the canon; the East keeps it.
+- **494 — Rome.** Pope Gelasius writes to the emperor that there are "two powers" ruling the world, the authority of the bishops and the royal power, and that the bishops' is the weightier.
+- **c. 501 — Rome.** The "Symmachian forgeries" invent the rule that "the first see is judged by no one."
+- **537–752 — Constantinople.** A newly elected pope must wait for the **emperor's confirmation** before he can be consecrated.
+- **595 — Rome.** Gregory the Great condemns the title "**universal bishop**," taken by the patriarch of Constantinople: whoever calls himself universal priest is "the forerunner of Antichrist" (_Letters_ 7.33).
+- **607 — Constantinople.** Emperor Phocas declares the church of Rome "head of all the churches" for Pope Boniface III.
+- **c. 750–800** — The forged **Donation of Constantine**. **754–756** — The **Donation of Pepin** creates the **Papal States**. **800** — Leo III crowns Charlemagne emperor.
+- **c. 850 — France.** The **Pseudo-Isidorian Decretals**: forged letters of early popes, used for centuries to prove papal supremacy over bishops and councils.
+- **896–964 — Rome.** Nine popes in eight years, popes strangled and murdered, the papacy controlled by Theodora and Marozia.
+- **1046 — Sutri.** Three rival popes are deposed by a synod under Emperor Henry III.
+- **1054 — Constantinople.** The East and West excommunicate each other, above all over papal authority.
+- **1059 — Rome.** The election of the pope is given to the **cardinals**.
+- **1075 — Rome.** Gregory VII's _Dictatus Papae_: the pope alone may be called "universal," may depose emperors, may be judged by no one. **1077 — Canossa.** Emperor Henry IV stands three days in the snow to beg the pope's pardon.
+- **1198–1216 — Rome.** Innocent III, "Vicar of Christ," places kingdoms under interdict and makes kings his vassals.
+- **1302 — Rome.** _Unam Sanctam_: "it is altogether necessary to salvation for every human creature to be subject to the Roman Pontiff."
+- **1309–1417 — Avignon and the Great Schism.** The popes live in France; then two and three rival popes excommunicate each other.
+- **1415 — Constance.** The council declares that it is above the pope; **1460** — Pius II forbids appeals from the pope to a council.
+- **1870 — Rome.** The First Vatican Council defines **papal infallibility** and the pope's universal jurisdiction. The same year the Papal States are lost to Italy.
+- **1929 — Rome.** The Lateran Treaty creates **Vatican City**, a sovereign state with the pope as its king.
+
 # Before Christ: the background
 
 - **332 B.C.** — Alexander the Great conquers Judea. According to Josephus, the Jews showed him the prophecy of Daniel about the Greek king (Daniel 8:5-8, 21), and he treated them with respect (_Antiquities_ 11.8.5). Everywhere he conquered, Greek culture (Hellenism) followed.

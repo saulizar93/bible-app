@@ -69,6 +69,44 @@ Los cambios en el bautismo no ocurrieron en todas partes a la vez. Cada región 
 - **1679 — Inglaterra.** El _Credo ortodoxo_ de los bautistas generales elimina la alternativa y exige la fórmula triple.
 - **1913–1916 — Los Ángeles y más allá.** **[Unicitario]** El bautismo en el nombre de Jesús se restaura entre los pentecostales (vea más abajo).
 
+# Cómo creció el papado, paso a paso
+
+El papado no existía al principio. Creció a lo largo de mil años, paso a paso, y en casi cada paso otros obispos se le resistieron (vea **Los primeros obispos de Roma** y **Mateo 16:18**).
+
+- **Hacia 50 — Jerusalén.** En el primer concilio de la iglesia es **Jacobo**, no Pedro, quien da la decisión: «yo juzgo…» (Hechos 15:19). Después Pablo le «resistió en su cara [a Pedro], porque era de condenar» (Gálatas 2:11).
+- **Hacia 96 — Roma.** _1 Clemente_ está escrita en nombre de «la iglesia de Dios que peregrina en Roma», no de un obispo; Roma es dirigida por un grupo de ancianos.
+- **Hacia 110 — Asia Menor.** Ignacio de Antioquía escribe a seis iglesias y nombra al obispo de cada una, pero en su carta a los romanos **no nombra a ningún obispo**.
+- **Hacia 150 — Roma.** Solo ahora aparece un obispo único sobre la iglesia de Roma.
+- **Hacia 155 — Roma.** Policarpo de Esmirna visita a Aniceto de Roma. No están de acuerdo sobre la fecha de la Pascua; ninguno cede, y se separan en paz (Ireneo, en Eusebio, _Historia eclesiástica_ 5.24).
+- **Hacia 190 — Roma contra Asia.** El **primer intento de gobernar otras iglesias**: Víctor de Roma trata de cortar la comunión con las iglesias de Asia por la Pascua. Polícrates de Éfeso se niega («Es necesario obedecer a Dios antes que a los hombres»), e Ireneo de Lyon reprende a Víctor (Eusebio, _Historia eclesiástica_ 5.24).
+- **Hacia 220 — Cartago.** Tertuliano se burla de un obispo que emite edictos como «el Pontífice Máximo, es decir, el obispo de los obispos» (_Sobre la modestia_ 1).
+- **256 — Cartago y Cesarea.** Esteban de Roma reclama «la sucesión de Pedro» para imponer su opinión sobre el bautismo. En un concilio de 87 obispos africanos, Cipriano declara: «**ninguno de nosotros se constituye obispo de obispos**». Firmiliano de Cesarea llama a la pretensión de Esteban «una necedad abierta y manifiesta».
+- **325 — Nicea.** El canon 6 da al obispo de Alejandría autoridad sobre Egipto «puesto que lo mismo es costumbre también para el obispo de Roma»: cada gran ciudad sobre su propia región, no Roma sobre todas.
+- **366 — Roma.** Dámaso y Ursino pelean por el obispado; se encuentran 137 cadáveres en una basílica en un solo día (Amiano Marcelino, _Historia_ 27.3).
+- **381 — Constantinopla.** El canon 3 da al obispo de Constantinopla el segundo lugar «**porque Constantinopla es la Nueva Roma**»: rango por importancia política.
+- **385 — Roma.** Siricio escribe que «el bienaventurado apóstol Pedro lleva en nosotros [las cargas de las iglesias]», la primera decretal papal que se conserva dando órdenes a otras iglesias.
+- **418–424 — Cartago.** Los papas Zósimo y Celestino citan cánones de Sárdica (343) como si fueran de Nicea, para reclamar el derecho de oír apelaciones desde África. Los obispos africanos consiguen copias de los cánones de Nicea en Oriente, no encuentran tales cánones, y le dicen al papa que no envíe a sus agentes a entrometerse en África.
+- **445 — Imperio de Occidente.** El emperador Valentiniano III ordena a los obispos de la Galia obedecer al obispo de Roma, y a los gobernadores obligar a los que se nieguen.
+- **451 — Calcedonia.** Los obispos exclaman: «Pedro ha hablado por medio de León»; pero el canon 28 del mismo concilio dice que los privilegios de Roma se concedieron «**porque era la ciudad imperial**», y da privilegios iguales a Constantinopla. León rechaza el canon; el Oriente lo conserva.
+- **494 — Roma.** El papa Gelasio escribe al emperador que hay «dos poderes» que gobiernan el mundo, la autoridad de los obispos y el poder real, y que el de los obispos es el de mayor peso.
+- **Hacia 501 — Roma.** Las «falsificaciones simaquianas» inventan la regla de que «la primera sede no es juzgada por nadie».
+- **537–752 — Constantinopla.** Un papa recién elegido debe esperar la **confirmación del emperador** antes de ser consagrado.
+- **595 — Roma.** Gregorio Magno condena el título de «**obispo universal**», que había tomado el patriarca de Constantinopla: quien se llama a sí mismo sacerdote universal es «el precursor del Anticristo» (_Cartas_ 7.33).
+- **607 — Constantinopla.** El emperador Focas declara a la iglesia de Roma «cabeza de todas las iglesias» para el papa Bonifacio III.
+- **Hacia 750–800** — La falsificada **Donación de Constantino**. **754–756** — La **Donación de Pipino** crea los **Estados Pontificios**. **800** — León III corona emperador a Carlomagno.
+- **Hacia 850 — Francia.** Las **Decretales pseudoisidorianas**: cartas falsificadas de los primeros papas, usadas durante siglos para probar la supremacía papal sobre los obispos y los concilios.
+- **896–964 — Roma.** Nueve papas en ocho años, papas estrangulados y asesinados, el papado controlado por Teodora y Marozia.
+- **1046 — Sutri.** Tres papas rivales son depuestos por un sínodo bajo el emperador Enrique III.
+- **1054 — Constantinopla.** Oriente y Occidente se excomulgan mutuamente, sobre todo por la autoridad papal.
+- **1059 — Roma.** La elección del papa se entrega a los **cardenales**.
+- **1075 — Roma.** El _Dictatus Papae_ de Gregorio VII: solo el papa puede llamarse «universal», puede deponer emperadores, no puede ser juzgado por nadie. **1077 — Canosa.** El emperador Enrique IV permanece tres días en la nieve para suplicar el perdón del papa.
+- **1198–1216 — Roma.** Inocencio III, «Vicario de Cristo», pone reinos bajo entredicho y hace de los reyes sus vasallos.
+- **1302 — Roma.** _Unam Sanctam_: «es absolutamente necesario para la salvación que toda criatura humana esté sujeta al Romano Pontífice».
+- **1309–1417 — Aviñón y el Gran Cisma.** Los papas viven en Francia; luego dos y tres papas rivales se excomulgan unos a otros.
+- **1415 — Constanza.** El concilio declara que está por encima del papa; **1460** — Pío II prohíbe apelar del papa a un concilio.
+- **1870 — Roma.** El Concilio Vaticano I define la **infalibilidad papal** y la jurisdicción universal del papa. El mismo año los Estados Pontificios pasan a Italia.
+- **1929 — Roma.** El Tratado de Letrán crea la **Ciudad del Vaticano**, un Estado soberano con el papa como su rey.
+
 # Antes de Cristo: el trasfondo
 
 - **332 a. C.** — Alejandro Magno conquista Judea. Según Josefo, los judíos le mostraron la profecía de Daniel sobre el rey griego (Daniel 8:5-8, 21), y él los trató con respeto (_Antigüedades_ 11.8.5). Dondequiera que conquistaba, llegaba la cultura griega (el helenismo).
