@@ -1086,3 +1086,4 @@
 - 2026-12-13: church-history (EN/ES), Bible translations: Jerusalem Bible 1966 / Biblia de Jerusalén 1967, Biblia Latinoamericana 1972; notes on first lay Bibles (Geneva, Reina-Valera); closing paragraph on Catholic laymen waiting ~4 centuries, pointing to Bible Manipulations.
 - 2026-12-14: church-history (EN/ES), 1525–1527 entry: Michael Sattler's charges (Rottenburg 1527), sentence and wife's drowning.
 - 2026-12-14: church-history (EN/ES): Aquinas entry expanded (Contra errores Graecorum forged sources — Libellus of Nicholas of Cotrone, Reusch 1889; ST II-II q.11 a.3 death for heretics; Lk 9:55-56). Sources added.
+- 2026-12-14: church-history (EN/ES): added Donation of Constantine (forged c. 750–800; Valla 1440) and Donation of Pepin (754–756, Papal States to 1870); 897 entry now ties the papal throne's wealth to the killings (nine popes 896–904 detailed; 24 popes 872–965).

@@ -137,6 +137,8 @@ How baptism changed did not happen everywhere at once. Each region moved at its 
 - **6th–7th centuries** — Irish monks spread **private, repeatable confession** to a priest with fixed penances (the "penitentials").
 - **692** — **[Oneness]** The Council in Trullo repeats that "Sabellians, who teach the identity of Father and Son," must be received "as heathen" and baptized again (canon 95).
 - **726–843** — The war over images; Nicaea II (787) commands their veneration (see **Image veneration**).
+- **c. 750–800** — The **Donation of Constantine** is forged: a document in which Emperor Constantine supposedly gives Pope Sylvester and his successors the imperial insignia, the Lateran palace, "the city of Rome and all the provinces, districts and cities of Italy and the western regions." Popes cite it for centuries to claim power over kings and lands. In **1440** the Catholic scholar **Lorenzo Valla** proves it a forgery from its Latin, which belongs to centuries after Constantine.
+- **754–756** — The **Donation of Pepin**: the Frankish king Pepin defeats the Lombards and gives the conquered lands of central Italy to Pope Stephen II. The **Papal States** are born; the popes rule them as kings, with taxes and armies, until **1870**.
 - **800** — Pope Leo III, accused of perjury and adultery and attacked in Rome (799), crowns Charlemagne emperor. Pope and emperor become allies.
 - **866** — **[Oneness]** Pope Nicholas I rules that those baptized "in the name of Christ only, as we read in the Acts of the Apostles," must not be rebaptized (_Responses to the Bulgarians_ 104; see **Baptism**).
 
@@ -152,7 +154,7 @@ How baptism changed did not happen everywhere at once. Each region moved at its 
 
 ### The corruption of the papacy
 
-- **897** — The "**Cadaver Synod**": Pope Stephen VI has the corpse of Pope Formosus dug up, dressed in papal robes, put on trial, condemned, and thrown into the Tiber. Between 896 and 904 there are nine popes; several are murdered.
+- **897** — The "**Cadaver Synod**": Pope Stephen VI has the corpse of Pope Formosus dug up, dressed in papal robes, put on trial, condemned, and thrown into the Tiber. Now that the papacy meant a kingdom, with lands, revenues and armies, the noble families of Rome fought, schemed and killed for it. Between 896 and 904 there are **nine popes**: Boniface VI dies after 15 days; Stephen VI himself is imprisoned and **strangled** a few months after the Cadaver Synod; Romanus is deposed; Theodore II dies after 20 days; and Sergius III (904) reputedly has his two predecessors, Leo V and Christopher, **murdered** in prison. Between 872 and 965 there are 24 popes.
 - **904–964** — The period historians call the "**pornocracy**": the papacy is controlled by the Roman noblewoman Theodora and her daughter **Marozia**. Pope Sergius III is reported to have fathered Marozia's son, who became **Pope John XI** (931). Marozia had John X imprisoned and killed. Her grandson **John XII** became pope at about eighteen (955); a synod under Emperor Otto I deposed him (963) for murder, perjury, sacrilege, adultery and incest.
 - **993** — John XV holds the first formal **papal canonization of a saint** (Ulrich of Augsburg).
 - **1022** — The first heretics burned in the West since antiquity, at Orléans, by order of King Robert II.

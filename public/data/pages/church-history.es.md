@@ -137,6 +137,8 @@ Los cambios en el bautismo no ocurrieron en todas partes a la vez. Cada región 
 - **siglos VI–VII** — Los monjes irlandeses difunden la **confesión privada y repetible** a un sacerdote, con penitencias fijas (los «penitenciales»).
 - **692** — **[Unicitario]** El Concilio Trullano repite que a los «sabelianos, que enseñan que el Padre y el Hijo son lo mismo», hay que recibirlos «como paganos» y bautizarlos de nuevo (canon 95).
 - **726–843** — La guerra por las imágenes; Nicea II (787) manda venerarlas (véase **Veneración de imágenes**).
+- **Hacia 750–800** — Se falsifica la **Donación de Constantino**: un documento en el que el emperador Constantino supuestamente da al papa Silvestre y a sus sucesores las insignias imperiales, el palacio de Letrán, «la ciudad de Roma y todas las provincias, distritos y ciudades de Italia y de las regiones occidentales». Los papas la citan durante siglos para reclamar poder sobre reyes y tierras. En **1440** el erudito católico **Lorenzo Valla** demuestra que es una falsificación por su latín, que pertenece a siglos después de Constantino.
+- **754–756** — La **Donación de Pipino**: el rey franco Pipino vence a los lombardos y da las tierras conquistadas del centro de Italia al papa Esteban II. Nacen los **Estados Pontificios**; los papas los gobiernan como reyes, con impuestos y ejércitos, hasta **1870**.
 - **800** — El papa León III, acusado de perjurio y adulterio y atacado en Roma (799), corona emperador a Carlomagno. Papa y emperador se hacen aliados.
 - **866** — **[Unicitario]** El papa Nicolás I dictamina que los bautizados «solo en el nombre de Cristo, como leemos en los Hechos de los Apóstoles», no deben ser rebautizados (_Respuestas a los búlgaros_ 104; véase **El bautismo**).
 
@@ -152,7 +154,7 @@ Los cambios en el bautismo no ocurrieron en todas partes a la vez. Cada región 
 
 ### La corrupción del papado
 
-- **897** — El «**Sínodo del cadáver**»: el papa Esteban VI hace desenterrar el cadáver del papa Formoso, lo viste con ropas papales, lo juzga, lo condena y lo arroja al Tíber. Entre 896 y 904 hay nueve papas; varios son asesinados.
+- **897** — El «**Sínodo del cadáver**»: el papa Esteban VI hace desenterrar el cadáver del papa Formoso, lo viste con ropas papales, lo juzga, lo condena y lo arroja al Tíber. Ahora que el papado significaba un reino, con tierras, rentas y ejércitos, las familias nobles de Roma pelearon, conspiraron y mataron por él. Entre 896 y 904 hay **nueve papas**: Bonifacio VI muere a los 15 días; el mismo Esteban VI es encarcelado y **estrangulado** pocos meses después del Sínodo del cadáver; Romano es depuesto; Teodoro II muere a los 20 días; y Sergio III (904) supuestamente hace **asesinar** en prisión a sus dos predecesores, León V y Cristóbal. Entre 872 y 965 hay 24 papas.
 - **904–964** — El período que los historiadores llaman la «**pornocracia**»: el papado es controlado por la noble romana Teodora y su hija **Marozia**. Se dice que el papa Sergio III fue padre del hijo de Marozia, que llegó a ser el **papa Juan XI** (931). Marozia hizo encarcelar y matar a Juan X. Su nieto **Juan XII** llegó a papa a los dieciocho años aproximadamente (955); un sínodo bajo el emperador Otón I lo depuso (963) por asesinato, perjurio, sacrilegio, adulterio e incesto.
 - **993** — Juan XV realiza la primera **canonización papal** formal de un santo (Ulrico de Augsburgo).
 - **1022** — Los primeros herejes quemados en Occidente desde la Antigüedad, en Orleans, por orden del rey Roberto II.
