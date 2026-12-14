@@ -161,7 +161,7 @@ Tertuliano de Cartago, escribiendo **fuera** de la Iglesia principal de Roma, cr
 - **El Hijo es una porción del Padre.** «Porque **el Padre es la sustancia entera, pero el Hijo es una derivación y una porción del todo**, como Él mismo reconoce: "Mi Padre mayor es que yo"» (_Contra Práxeas_ 9).
 - **Dios es un cuerpo.** «Porque ¿quién negará que **Dios es un cuerpo**, aunque "Dios es Espíritu"? Porque el Espíritu tiene una sustancia corporal de su propio género» (_Contra Práxeas_ 7).
 
-Tertuliano también admite que **la mayoría de los creyentes** de su tiempo se resistían a su enseñanza:
+Tertuliano también admite que **la mayoría de los creyentes** de su tiempo rechazaban su enseñanza:
 
 > «Los sencillos, en efecto (no los llamaré imprudentes e ignorantes), **que siempre constituyen la mayoría de los creyentes**, se asustan ante la economía [de los tres]… Constantemente nos echan en cara que somos predicadores de **dos dioses y de tres dioses**… "Nosotros", dicen, "**mantenemos la Monarquía**" [el gobierno de un solo Dios]». (_Contra Práxeas_ 3)
 
@@ -267,28 +267,28 @@ Así que, más de mil años después de los apóstoles, las dos iglesias más gr
 
 ### Cronología
 
-| Fecha                   | Acontecimiento                                                                                            |
-| ----------------------- | --------------------------------------------------------------------------------------------------------- |
-| hacia 525 a. C.         | Los filósofos griegos comienzan a alegorizar a los dioses de Homero                                       |
-| siglo IV a. C.          | Platón: la realidad suprema es como el sol, más allá del ser; es imposible dar a conocer al Padre de todo |
-| hacia 20 a. C.–50 d. C. | Filón: Dios no tiene nombre propio; el Logos es un «segundo Dios»                                         |
-| hacia 155               | Justino: el Padre no tiene nombre; el Hijo es «otro Dios» en «segundo lugar»                              |
-| hacia 180               | Teófilo: primera «tríada» (Dios, Palabra, Sabiduría); Ireneo: el Padre está «por encima de todo»          |
-| hacia 213               | Tertuliano acuña _trinitas_; admite que la mayoría de los creyentes «mantienen la Monarquía(Unicidad)»    |
-| hacia 230               | Orígenes: el Hijo, un «segundo Dios»; orar solo al Padre                                                  |
-| 268                     | El Concilio de Antioquía rechaza _homoousios_                                                             |
-| 325                     | Nicea, bajo Constantino, adopta _homoousios_; «y en el Espíritu Santo»                                    |
+| Fecha                   | Acontecimiento                                                                                                                                                 |
+| ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| hacia 525 a. C.         | Los filósofos griegos comienzan a alegorizar a los dioses de Homero                                                                                            |
+| siglo IV a. C.          | Platón: la realidad suprema es como el sol, más allá del ser; es imposible dar a conocer al Padre de todo                                                      |
+| hacia 20 a. C.–50 d. C. | Filón: Dios no tiene nombre propio; el Logos es un «segundo Dios»                                                                                              |
+| hacia 155               | Justino: el Padre no tiene nombre; el Hijo es «otro Dios» en «segundo lugar»                                                                                   |
+| hacia 180               | Teófilo: primera «tríada» (Dios, Palabra, Sabiduría); Ireneo: el Padre está «por encima de todo»                                                               |
+| hacia 213               | Tertuliano crea _trinitas_; admite que la mayoría de los creyentes «mantienen la Monarquía(Unicidad)»                                                          |
+| hacia 230               | Orígenes: el Hijo, un «segundo Dios»; orar solo al Padre                                                                                                       |
+| 268                     | El Concilio de Antioquía rechaza _homoousios_                                                                                                                  |
+| 325                     | Nicea, bajo Constantino, adopta _homoousios_; «y en el Espíritu Santo»                                                                                         |
 | 337–378                 | Los emperadores Constancio II y Valente apoyan a los arrianos; Rímini (359) y Constantinopla (360) imponen un credo arriano: «el mundo entero… se vio arriano» |
-| 360–380                 | Los capadocios separan _ousía_ e _hipóstasis_                                                             |
-| 380                     | Edicto de Tesalónica: todos deben creer en la Trinidad o ser castigados                                   |
-| 381                     | Constantinopla añade el artículo sobre el Espíritu Santo                                                  |
-| 385                     | Ejecución de Prisciliano                                                                                  |
-| hacia 400–420           | Agustín: el Espíritu procede del Padre y del Hijo                                                         |
-| siglos V–VI             | Credo atanasiano                                                                                          |
-| 589                     | Toledo III inserta el filioque                                                                            |
-| 1014                    | Roma adopta el filioque                                                                                   |
-| 1054                    | Cisma entre Oriente y Occidente                                                                           |
-| 1274, 1439              | Lyon II y Florencia definen el filioque como dogma                                                        |
+| 360–380                 | Los capadocios separan _ousía_ e _hipóstasis_                                                                                                                  |
+| 380                     | Edicto de Tesalónica: todos deben creer en la Trinidad o ser castigados                                                                                        |
+| 381                     | Constantinopla añade el artículo sobre el Espíritu Santo                                                                                                       |
+| 385                     | Ejecución de Prisciliano                                                                                                                                       |
+| hacia 400–420           | Agustín: el Espíritu procede del Padre y del Hijo                                                                                                              |
+| siglos V–VI             | Credo atanasiano                                                                                                                                               |
+| 589                     | Toledo III inserta el filioque                                                                                                                                 |
+| 1014                    | Roma adopta el filioque                                                                                                                                        |
+| 1054                    | Cisma entre Oriente y Occidente                                                                                                                                |
+| 1274, 1439              | Lyon II y Florencia definen el filioque como dogma                                                                                                             |
 
 # 7. El Nombre: el Hijo heredó el nombre del Padre
 

@@ -161,7 +161,7 @@ Tertullian of Carthage, writing **outside** the mainstream Roman Church, coined 
 - **The Son is a portion of the Father.** "For **the Father is the entire substance, but the Son is a derivation and portion of the whole**, as He Himself acknowledges: 'My Father is greater than I'" (_Against Praxeas_ 9).
 - **God is a body.** "For who will deny that **God is a body**, although 'God is a Spirit'? For Spirit has a bodily substance of its own kind" (_Against Praxeas_ 7).
 
-Tertullian also admits that **most believers** of his day resisted his teaching:
+Tertullian also admits that **most believers** of his day rejected his teaching:
 
 > "The simple, indeed (I will not call them unwise and unlearned), **who always constitute the majority of believers**, are startled at the dispensation [of the three]… They are constantly throwing out against us that we are preachers of **two gods and three gods**… 'We,' say they, '**maintain the Monarchy**' [the rule of one God]." (_Against Praxeas_ 3)
 
