@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, useCallback } from "react";
+import { flushSync } from "react-dom";
 import { INFO_PAGES } from "../../js/pages.js";
 import "../StrongsPanel/StrongsPanel.css"; // same panel look as the Strong's panel
 import ReportBugForm from "./ReportBugForm.jsx";
@@ -29,7 +30,85 @@ function pageSection(md, key) {
   if (start < 0) return null;
   let end = lines.findIndex((l, i) => i > start && /^#{1,2} /.test(l));
   if (end < 0) end = lines.length;
-  return { title: lines[start].slice(3).trim(), body: lines.slice(start + 1, end).join("\n").trim() };
+  return {
+    title: lines[start].slice(3).trim(),
+    body: lines
+      .slice(start + 1, end)
+      .join("\n")
+      .trim(),
+  };
+}
+
+/* ---------- find on page (Ctrl+F style) ---------- */
+
+// Fold one UTF-16 code unit for matching: lower case, no accents/points, straight quotes.
+// Always returns exactly one character, so positions in the folded text line up with the DOM text.
+function foldChar(ch) {
+  if (ch === "\u2018" || ch === "\u2019") return "'";
+  if (ch === "\u201C" || ch === "\u201D") return '"';
+  const lower = ch.toLowerCase();
+  const base = lower
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f\u0591-\u05c7]/g, "");
+  if (base.length === 1) return base;
+  return lower.length === 1 ? lower : ch;
+}
+const foldText = (s) =>
+  Array.from({ length: s.length }, (_, i) => foldChar(s[i])).join("");
+const foldQuery = (s) =>
+  s
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f\u0591-\u05c7]/g, "")
+    .replace(/[\u2018\u2019]/g, "'")
+    .replace(/[\u201C\u201D]/g, '"');
+
+/** Every match of `query` in the text under `root`, as DOM Ranges (matches may cross
+ *  bold/italic boundaries, because the text nodes are searched as one string). */
+function findRanges(root, query) {
+  const q = foldQuery(query.trim());
+  if (!q) return [];
+  const nodes = [];
+  const starts = [];
+  let all = "";
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+    nodes.push(n);
+    starts.push(all.length);
+    all += foldText(n.data);
+  }
+  // position in the joined text -> [text node, offset]
+  const at = (pos, end) => {
+    let k = 0;
+    while (
+      k + 1 < nodes.length &&
+      (end ? starts[k + 1] < pos : starts[k + 1] <= pos)
+    )
+      k++;
+    return [nodes[k], pos - starts[k]];
+  };
+  const ranges = [];
+  for (let i = all.indexOf(q); i >= 0; i = all.indexOf(q, i + q.length)) {
+    const r = document.createRange();
+    r.setStart(...at(i, false));
+    r.setEnd(...at(i + q.length, true));
+    ranges.push(r);
+  }
+  return ranges;
+}
+
+// Paint the matches with the CSS Custom Highlight API (no DOM changes, so React is undisturbed).
+function paintMatches(ranges, current) {
+  const hl = typeof CSS !== "undefined" ? CSS.highlights : null;
+  if (!hl || typeof Highlight === "undefined") return;
+  if (!ranges.length) {
+    hl.delete("info-find");
+    hl.delete("info-find-current");
+    return;
+  }
+  hl.set("info-find", new Highlight(...ranges));
+  if (current >= 0) hl.set("info-find-current", new Highlight(ranges[current]));
+  else hl.delete("info-find-current");
 }
 
 export default function InfoPanel({
@@ -81,12 +160,22 @@ export default function InfoPanel({
   }, [onClose]);
 
   const part = section && text ? pageSection(text, section) : null;
-  const shown = section ? part?.body ?? (text === null ? null : "") : text;
-  const title = part ? part.title : page ? page.label[lang] || page.label.en : "";
+  const shown = section ? (part?.body ?? (text === null ? null : "")) : text;
+  const title = part
+    ? part.title
+    : page
+      ? page.label[lang] || page.label.en
+      : "";
 
   // ▲ / ▼ buttons: jump the page to the previous / next heading.
   const headings = () =>
-    panelRef.current ? [...panelRef.current.querySelectorAll(".info-body h3, .info-body h4, .info-body h5")] : [];
+    panelRef.current
+      ? [
+          ...panelRef.current.querySelectorAll(
+            ".info-body h3, .info-body h4, .info-body h5",
+          ),
+        ]
+      : [];
   useEffect(() => {
     // Count headings once the page has rendered, to show the buttons only when there are some.
     const id = requestAnimationFrame(() => setHeadingCount(headings().length));
@@ -98,15 +187,125 @@ export default function InfoPanel({
     const top = panel.getBoundingClientRect().top;
     const GAP = 12; // room left above the heading
     // Each heading's position inside the scrolled panel.
-    const ys = headings().map((h) => h.getBoundingClientRect().top - top + panel.scrollTop - GAP);
+    const ys = headings().map(
+      (h) => h.getBoundingClientRect().top - top + panel.scrollTop - GAP,
+    );
     const now = panel.scrollTop;
     const target =
       dir > 0
         ? ys.find((y) => y > now + 4)
-        : [...ys].reverse().find((y) => y < now - 4) ?? 0; // before the first heading: back to the top
+        : ([...ys].reverse().find((y) => y < now - 4) ?? 0); // before the first heading: back to the top
     if (target === undefined) return;
     panel.scrollTo({ top: Math.max(0, target), behavior: "smooth" });
   }, []);
+  // ---- find on page ----
+  const [findOpen, setFindOpen] = useState(false);
+  const [query, setQuery] = useState("");
+  const [found, setFound] = useState({ n: 0, i: -1 });
+  const rangesRef = useRef([]);
+  const findInputRef = useRef(null);
+  const canFind = !page?.form && page?.id !== "offline" && !!shown;
+
+  const scrollToRange = useCallback((r) => {
+    const panel = panelRef.current;
+    if (!panel || !r) return;
+    const top =
+      r.getBoundingClientRect().top -
+      panel.getBoundingClientRect().top +
+      panel.scrollTop;
+    panel.scrollTo({
+      top: Math.max(0, top - panel.clientHeight / 3),
+      behavior: "smooth",
+    });
+  }, []);
+
+  // Search again whenever the query or the page changes (lightly debounced while typing).
+  useEffect(() => {
+    const id = setTimeout(() => {
+      const panel = panelRef.current;
+      const body = panel?.querySelector(".info-body");
+      const ranges =
+        findOpen && body && query.trim() ? findRanges(body, query) : [];
+      rangesRef.current = ranges;
+      // Like a text editor: start from the first match at or below the top of the view.
+      let i = -1;
+      if (ranges.length) {
+        const viewTop = panel.getBoundingClientRect().top;
+        i = ranges.findIndex(
+          (r) => r.getBoundingClientRect().bottom > viewTop + 8,
+        );
+        if (i < 0) i = 0;
+      }
+      paintMatches(ranges, i);
+      setFound({ n: ranges.length, i });
+      if (i >= 0) scrollToRange(ranges[i]);
+    }, 150);
+    return () => clearTimeout(id);
+  }, [query, findOpen, shown, scrollToRange]);
+
+  // Remove the highlights when the panel closes.
+  useEffect(() => () => paintMatches([], -1), []);
+
+  const stepMatch = useCallback(
+    (dir) => {
+      const ranges = rangesRef.current;
+      const n = ranges.length;
+      if (!n) return;
+      setFound((f) => {
+        const i = ((f.i < 0 ? (dir > 0 ? -1 : 0) : f.i) + dir + n) % n;
+        paintMatches(ranges, i);
+        scrollToRange(ranges[i]);
+        return { n, i };
+      });
+    },
+    [scrollToRange],
+  );
+
+  const openFind = useCallback(() => {
+    flushSync(() => setFindOpen(true));
+    const input = findInputRef.current;
+    input?.focus({ preventScroll: true });
+    input?.select();
+  }, []);
+  const closeFind = useCallback(() => {
+    setFindOpen(false);
+    setQuery("");
+  }, []);
+
+  // Ctrl+F / Cmd+F opens the page's own find bar instead of the browser's.
+  useEffect(() => {
+    if (!canFind) return;
+    const onKey = (e) => {
+      if (
+        (e.ctrlKey || e.metaKey) &&
+        !e.altKey &&
+        e.key.toLowerCase() === "f"
+      ) {
+        e.preventDefault();
+        openFind();
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [canFind, openFind]);
+
+  const findT =
+    lang === "es"
+      ? {
+          open: "Buscar en esta página",
+          ph: "Buscar en esta página",
+          prev: "Anterior",
+          next: "Siguiente",
+          close: "Cerrar búsqueda",
+        }
+      : {
+          open: "Find on this page",
+          ph: "Find on this page",
+          prev: "Previous match",
+          next: "Next match",
+          close: "Close find",
+        };
+
   const navT =
     lang === "es"
       ? { prev: "Encabezado anterior", next: "Encabezado siguiente" }
@@ -123,19 +322,154 @@ export default function InfoPanel({
       >
         {headingCount > 0 && (
           <div className="info-heading-nav">
-            <button type="button" onClick={() => jumpHeading(-1)} aria-label={navT.prev} title={navT.prev}>
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <button
+              type="button"
+              onClick={() => jumpHeading(-1)}
+              aria-label={navT.prev}
+              title={navT.prev}
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.4"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
                 <path d="M12 19V5" />
                 <path d="M6 11l6-6 6 6" />
               </svg>
             </button>
-            <button type="button" onClick={() => jumpHeading(1)} aria-label={navT.next} title={navT.next}>
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <button
+              type="button"
+              onClick={() => jumpHeading(1)}
+              aria-label={navT.next}
+              title={navT.next}
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.4"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
                 <path d="M12 5v14" />
                 <path d="M18 13l-6 6-6-6" />
               </svg>
             </button>
           </div>
+        )}
+        {canFind && findOpen && (
+          <div className="info-find-bar" role="search">
+            <input
+              ref={findInputRef}
+              type="search"
+              className="info-find-input"
+              value={query}
+              placeholder={findT.ph}
+              aria-label={findT.ph}
+              enterKeyHint="search"
+              autoComplete="off"
+              autoCorrect="off"
+              spellCheck={false}
+              onChange={(e) => setQuery(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter") {
+                  e.preventDefault();
+                  stepMatch(e.shiftKey ? -1 : 1);
+                } else if (e.key === "Escape") {
+                  // close only the find bar, not the whole page
+                  e.preventDefault();
+                  e.stopPropagation();
+                  closeFind();
+                }
+              }}
+            />
+            <span className="info-find-count" aria-live="polite">
+              {query.trim() ? `${found.n ? found.i + 1 : 0}/${found.n}` : ""}
+            </span>
+            <button
+              type="button"
+              onClick={() => stepMatch(-1)}
+              disabled={!found.n}
+              aria-label={findT.prev}
+              title={findT.prev}
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.4"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M6 15l6-6 6 6" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              onClick={() => stepMatch(1)}
+              disabled={!found.n}
+              aria-label={findT.next}
+              title={findT.next}
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.4"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              onClick={closeFind}
+              aria-label={findT.close}
+              title={findT.close}
+            >
+              ×
+            </button>
+          </div>
+        )}
+        {canFind && !findOpen && (
+          <button
+            type="button"
+            className="info-find-toggle"
+            onClick={openFind}
+            aria-label={findT.open}
+            title={findT.open}
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-4.2-4.2" />
+            </svg>
+          </button>
         )}
         <button
           type="button"
@@ -156,8 +490,14 @@ export default function InfoPanel({
           <>
             <div className="info-body">{renderMarkdown(shown, lang)}</div>
             {section && onShowAll && (
-              <button type="button" className="info-show-all" onClick={onShowAll}>
-                {lang === "es" ? "Ver todas las traducciones" : "See every Bible translation"}
+              <button
+                type="button"
+                className="info-show-all"
+                onClick={onShowAll}
+              >
+                {lang === "es"
+                  ? "Ver todas las traducciones"
+                  : "See every Bible translation"}
               </button>
             )}
           </>
@@ -209,11 +549,17 @@ function renderMarkdown(src, lang = "en") {
     // A quote whose last line starts with "—" is a featured verse: the text, then the
     // reference on its own line ("> — Matthew 11:25 (KJV)"), styled as .info-quote.verse.
     const last = quote[quote.length - 1] || "";
-    const cite = quote.length > 1 && /^(—|--)\s*/.test(last) ? last.replace(/^(—|--)\s*/, "") : null;
+    const cite =
+      quote.length > 1 && /^(—|--)\s*/.test(last)
+        ? last.replace(/^(—|--)\s*/, "")
+        : null;
     const lines = cite ? quote.slice(0, -1) : quote;
     if (quote.length)
       blocks.push(
-        <blockquote key={blocks.length} className={cite ? "info-quote verse" : "info-quote"}>
+        <blockquote
+          key={blocks.length}
+          className={cite ? "info-quote verse" : "info-quote"}
+        >
           {lines.map((q, i) => (
             <p key={i}>{inline(q)}</p>
           ))}
@@ -261,7 +607,10 @@ function renderMarkdown(src, lang = "en") {
     const List = ordered ? "ol" : "ul";
     if (list.length)
       blocks.push(
-        <List key={blocks.length} start={ordered && start !== 1 ? start : undefined}>
+        <List
+          key={blocks.length}
+          start={ordered && start !== 1 ? start : undefined}
+        >
           {list.map((item, i) =>
             (() => {
               const m = item.match(/^\{(top|good|average|bad|terrible)\}\s*/);
@@ -286,7 +635,9 @@ function renderMarkdown(src, lang = "en") {
     const li = line.match(/^[-*]\s+(.*)$/);
     const oli = line.match(/^(\d+)[.)]\s+(.*)$/);
     const qt = line.match(/^>\s?(.*)$/);
-    const img = line.match(/^!\[([^\]]*)\]\(([\w./-]+\.(?:jpe?g|png|webp|gif))\)$/i);
+    const img = line.match(
+      /^!\[([^\]]*)\]\(([\w./-]+\.(?:jpe?g|png|webp|gif))\)$/i,
+    );
     if (!line.startsWith("|")) flushTable();
     if (!qt) flushQuote();
     if (!line) {
@@ -338,14 +689,16 @@ function renderMarkdown(src, lang = "en") {
 function inline(text) {
   const out = [];
   // **bold**, *italic* or _italic_ (underscores only at word edges, so snake_case stays), [link](url)
-  const re = /\*\*(.+?)\*\*|\*(.+?)\*|(?<![\w])_(.+?)_(?![\w])|\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
+  const re =
+    /\*\*(.+?)\*\*|\*(.+?)\*|(?<![\w])_(.+?)_(?![\w])|\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
   let last = 0;
   let m;
   while ((m = re.exec(text))) {
     if (m.index > last) out.push(text.slice(last, m.index));
     // bold/italic text is formatted again, so **_metanoeō_** = bold + italic
     if (m[1]) out.push(<strong key={out.length}>{inline(m[1])}</strong>);
-    else if (m[2] || m[3]) out.push(<em key={out.length}>{inline(m[2] || m[3])}</em>);
+    else if (m[2] || m[3])
+      out.push(<em key={out.length}>{inline(m[2] || m[3])}</em>);
     else
       out.push(
         <a
