@@ -1097,3 +1097,4 @@
 - 2026-12-14: image-veneration (EN/ES): Thirty-Nine Articles quote explained (Church of England, 1563/1571, Article 21 on general councils, fuller quote).
 - 2026-12-14: image-veneration (EN/ES): first iconoclasm bullet notes monastic interest in icons (production, relics, pilgrims, gifts; Gibbon and later historians; hedged, sources pro-icon).
 - 2026-12-14: image-veneration (EN/ES): Eusebius section notes Nicaea II (787, session 6) denounced him as an Arian instead of answering the Letter to Constantia; authenticity debate noted.
+- 2026-12-14: image-veneration (EN/ES): catacomb paragraph lists the symbols and Bible scenes (Jonah, Noah, Daniel, three Hebrews, Abraham/Isaac, Moses, baptism, loaves, paralytic, Lazarus), deliverance theme, Priscilla mother-and-child with Balaam.
