@@ -101,9 +101,9 @@ Y cuando Nabucodonosor mandó que todos se inclinaran ante su estatua de oro, tr
 Esta es la objeción más común, y el mismo texto la responde.
 
 - **Dios los mandó, con instrucciones exactas** (Éxodo 25:18-22; Números 21:8). No salieron de la devoción ni de la costumbre humana. Un cristiano no puede razonar: «Dios mandó dos querubines sobre el arca, luego yo puedo hacer la estatua de un santo y besarla», como tampoco puede razonar: «Dios mandó a Israel sacrificar corderos, luego yo puedo sacrificar uno».
-- **Nadie los veneraba.** Los querubines estaban dentro del Lugar Santísimo, y solo el sumo sacerdote los veía una vez al año. Ningún israelita los besaba, les encendía velas ni les oraba. Dios dijo: «allí me encontraré contigo… **de entre los dos querubines**» (Éxodo 25:22): lo importante era Su presencia sobre el propiciatorio, no las figuras.
+- **Nadie los veneraba.** Los querubines estaban dentro del Lugar Santísimo, y solo el sumo sacerdote los veía una vez al año. Ningún israelita los besaba, les encendía velas ni les oraba. Dios dijo: «allí me encontraré contigo… **de entre los dos querubines**» (Éxodo 25:22): lo importante era Su presencia sobre el propiciatorio, no las figuras. Los querubines tenían un propósito **simbólico**. En la Escritura los querubines **guardan la santidad de Dios**: guardaban «el camino del árbol de la vida» después del pecado de Adán (Génesis 3:24), y estaban bordados en el velo que cerraba el Lugar Santísimo (Éxodo 26:31). También están alrededor del **trono de Dios**: «Él está sentado entre los querubines» (Salmo 99:1). Sus alas estaban extendidas «cubriendo con sus alas el propiciatorio» (Éxodo 25:20; Hebreos 9:5), una imagen de la santa presencia de Dios, guardada y entronizada sobre el lugar de la expiación. Enseñaban a Israel algo acerca de Dios; nunca fueron algo ante lo cual inclinarse.
 - **La serpiente de bronce fue destruida en cuanto fue venerada.** Israel la conservó unos setecientos años, y se convirtió en objeto de devoción. El piadoso rey Ezequías «hizo pedazos la serpiente de bronce que Moisés había hecho, **porque hasta entonces le quemaban incienso los hijos de Israel**; y le llamó por nombre Nehustán» («un pedazo de bronce», 2 Reyes 18:4). Quemar incienso ante una imagen sagrada es exactamente lo que Nicea II permitió «según la antigua y piadosa costumbre». La Escritura alaba al rey que la hizo pedazos.
-- **Su propósito era ser una figura de la Cruz.** A Israel se le dijo que la **mirara** para ser sanado (Números 21:8-9), y Jesús explicó su significado: «como Moisés levantó la serpiente en el desierto, así es necesario que el Hijo del Hombre sea levantado; para que todo aquel que **en Él cree**, no se pierda» (Juan 3:14-15). El cumplimiento es la fe en Cristo, no la devoción a un bronce.
+- **Su propósito era ser una figura de la Cruz.** A Israel se le dijo que la **mirara** (mirar no es venerar) para ser sanado (Números 21:8-9), y Jesús explicó su significado: «como Moisés levantó la serpiente en el desierto, así es necesario que el Hijo del Hombre sea levantado; para que todo aquel que **en Él cree**, no se pierda» (Juan 3:14-15). El cumplimiento es la fe en Cristo, no la devoción a un bronce.
 
 # 3. Sabiduría 13–15: la propia Biblia de Roma describe cómo nace la idolatría
 
@@ -155,7 +155,7 @@ La Encarnación no abolió el segundo mandamiento. Después de que Cristo resuci
 
 > **1 Juan 5:21:** «Hijitos, guardaos de los ídolos».
 
-En Éfeso, los plateros que hacían templecillos de Diana armaron un alboroto porque Pablo persuadía a la gente «diciendo que **no son dioses los que se hacen con las manos**» (Hechos 19:26). Si los apóstoles hubieran ofrecido a los convertidos estatuas cristianas para honrar, los artesanos habrían tenido clientes nuevos, no un negocio perdido.
+En Éfeso, los plateros que hacían templecillos e imágenes de Diana armaron un alboroto porque Pablo persuadía a la gente «diciendo que **no son dioses los que se hacen con las manos**» (Hechos 19:26). Si los apóstoles hubieran ofrecido a los convertidos estatuas cristianas para honrar, los artesanos habrían tenido clientes nuevos, no un negocio perdido.
 
 ### Se rechazó la inclinación ante los siervos de Dios
 
@@ -209,7 +209,7 @@ Ireneo lo presenta como señal de herejía y de paganismo, no como una práctica
 
 **Atenágoras** (hacia 177) respondió a la acusación de ateísmo explicando que los cristianos distinguen a Dios de la materia, y que las imágenes no son más que obra de artesanos, usadas por los demonios (_Súplica en favor de los cristianos_ 15–18, 26).
 
-**Minucio Félix** (_Octavio_, hacia 200–250) recoge lo que los paganos decían de los cristianos: «¿Por qué **no tienen altares, ni templos, ni imágenes conocidas**?» (cap. 10). El cristiano responde: «¿Qué imagen de Dios voy a hacer, si, pensándolo bien, **el hombre mismo es imagen de Dios**?» (cap. 32).
+**Minucio Félix** (_Octavio_, hacia 200–250) escribe lo que los paganos decían de los cristianos: «¿Por qué **no tienen altares, ni templos, ni imágenes conocidas**?» (cap. 10). El cristiano responde: «¿Qué imagen de Dios voy a hacer, si, pensándolo bien, **el hombre mismo es imagen de Dios**?» (cap. 32).
 
 **Clemente de Alejandría** (hacia 195–200) citó el segundo mandamiento contra la fabricación de imágenes: «se nos prohíbe expresamente ejercer un arte engañoso: "Porque no harás", dice el profeta, "semejanza de cosa alguna que esté arriba en el cielo, ni abajo en la tierra"» (_Exhortación a los paganos_ 4). Y también: «**las obras de arte no pueden, pues, ser sagradas y divinas**» (_Stromata_ 7.5).
 

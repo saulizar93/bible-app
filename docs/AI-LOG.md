@@ -1099,3 +1099,4 @@
 - 2026-12-14: image-veneration (EN/ES): Eusebius section notes Nicaea II (787, session 6) denounced him as an Arian instead of answering the Letter to Constantia; authenticity debate noted.
 - 2026-12-14: image-veneration (EN/ES): catacomb paragraph lists the symbols and Bible scenes (Jonah, Noah, Daniel, three Hebrews, Abraham/Isaac, Moses, baptism, loaves, paralytic, Lazarus), deliverance theme, Priscilla mother-and-child with Balaam.
 - 2026-12-14: image-veneration (EN/ES): Tertullian section adds On Idolatry ch. 4 quote ('Thou shalt make no idol… interdicted the servants of God') and ch. 5 bronze-serpent answer; second commandment still binding on Christians.
+- 2026-12-14: image-veneration (EN/ES): 'Nobody venerated them' bullet explains cherubim symbolism (guarding God's holiness Gen 3:24, Exod 26:31; throne Ps 99:1; covering the mercy seat Exod 25:20, Heb 9:5) — symbolic, not venerated.

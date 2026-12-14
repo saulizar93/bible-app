@@ -101,9 +101,9 @@ And when Nebuchadnezzar commanded everyone to bow before his golden image, three
 This is the most common objection, and the text itself answers it.
 
 - **God commanded them, with exact instructions** (Exodus 25:18-22; Numbers 21:8). They did not come from human devotion or custom. A Christian may not reason, "God commanded two cherubim over the ark, therefore I may make a statue of a saint and kiss it," any more than he may reason, "God commanded Israel to sacrifice lambs, therefore I may sacrifice one."
-- **Nobody venerated them.** The cherubim were inside the Most Holy Place, seen by the high priest once a year. No Israelite kissed them, lit candles to them or prayed to them. God said, "there I will meet with thee… **from between the two cherubims**" (Exodus 25:22): His presence above the mercy seat was the point, not the figures.
+- **Nobody venerated them.** The cherubim were inside the Most Holy Place, seen by the high priest once a year. No Israelite kissed them, lit candles to them or prayed to them. God said, "there I will meet with thee… **from between the two cherubims**" (Exodus 25:22): His presence above the mercy seat was the point, not the figures. The cherubim had a **symbolic** purpose. In Scripture cherubim **guard God's holiness**: they kept "the way of the tree of life" after Adam sinned (Genesis 3:24), and they were woven into the veil that shut off the Most Holy Place (Exodus 26:31). They also stand around **God's throne**: "he sitteth between the cherubims" (Psalm 99:1). Their wings were stretched "covering the mercy seat" (Exodus 25:20; Hebrews 9:5), a picture of God's holy presence guarded and enthroned over the place of atonement. They taught Israel something about God; they were never something to bow to.
 - **The bronze serpent was destroyed the moment it was venerated.** Israel kept it for about seven hundred years, and it became an object of devotion. Godly King Hezekiah "brake in pieces the brasen serpent that Moses had made: **for unto those days the children of Israel did burn incense to it**: and he called it Nehushtan" ("a piece of bronze," 2 Kings 18:4). Burning incense before a sacred image is exactly what Nicaea II allowed "according to ancient pious custom." Scripture praises the king who smashed it.
-- **Its purpose was a picture of the Cross.** Israel was told to **look** at it to be healed (Numbers 21:8-9), and Jesus explained its meaning: "as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up: That whosoever **believeth in him** should not perish" (John 3:14-15). The fulfilment is faith in Christ, not devotion to bronze.
+- **Its purpose was a picture of the Cross.** Israel was told to **look** at it (looking is not veneration) to be healed (Numbers 21:8-9), and Jesus explained its meaning: "as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up: That whosoever **believeth in him** should not perish" (John 3:14-15). The fulfilment is faith in Christ, not devotion to bronze.
 
 # 3. Wisdom 13–15: Rome's own Bible describes how idolatry is born
 
@@ -155,7 +155,7 @@ The Incarnation did not abolish the second commandment. After Christ rose and as
 
 > **1 John 5:21:** "Little children, keep yourselves from idols."
 
-At Ephesus, the silversmiths who made shrines of Artemis started a riot because Paul was persuading people "that **they be no gods, which are made with hands**" (Acts 19:26). If the apostles had offered converts Christian statues to honour instead, the craftsmen would have had new customers, not a lost trade.
+At Ephesus, the silversmiths who made shrines and images of Artemis started a riot because Paul was persuading people "that **they be no gods, which are made with hands**" (Acts 19:26). If the apostles had offered converts Christian statues to honour instead, the craftsmen would have had new customers, not a lost trade.
 
 ### Bowing to God's servants was refused
 
