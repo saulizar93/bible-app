@@ -122,7 +122,11 @@ Y el Hijo fue producido por la **voluntad** del Padre antes de la creación: «D
 
 ### Teófilo de Antioquía (hacia 180): la primera «tríada»
 
-Teófilo es el primer escritor conocido que usa la palabra «tríada» (_trias_) para Dios; pero su tríada es «**Dios, su Palabra y su Sabiduría**», y enseguida añade un **cuarto**: «Y el cuarto es figura del hombre» (_A Autólico_ 2.15). La Palabra estaba primero «interior en el corazón de Dios», y luego, cuando Dios quiso crear, «Dios la engendró, **emitiéndola** junto con su Sabiduría antes de todas las cosas» (2.10, 2.22): una Palabra que se vuelve Hijo en la creación.
+Teófilo es el primer escritor conocido que usa la palabra «tríada» (_trias_) para Dios. Pero la usa al explicar los días de la creación, y su tríada no es Padre, Hijo y Espíritu:
+
+> «De la misma manera, los tres días que hubo antes de las lumbreras son figuras de la **Trinidad** (_triados_), de **Dios, y de su Palabra, y de su Sabiduría**. Y **el cuarto es figura del hombre**, que necesita luz, para que así hubiera Dios, la Palabra, la sabiduría, el hombre. Por eso también en el cuarto día fueron hechas las lumbreras». (_A Autólico_ 2.15)
+
+Es decir, los tres días antes del sol y la luna representan a Dios, su Palabra y su Sabiduría, y el cuarto día, cuando se hicieron las lumbreras, representa al hombre. Su «tríada» es un símbolo tomado de Génesis 1, no una doctrina de tres personas coiguales. La Palabra estaba primero «interior en el corazón de Dios», y luego, cuando Dios quiso crear, «Dios la engendró, **emitiéndola** junto con su Sabiduría antes de todas las cosas» (2.10, 2.22): una Palabra que se vuelve Hijo en la creación.
 
 **Frente a la tabla:** la Sabiduría, no una «persona del Espíritu Santo»; un Hijo «emitido» para la creación, no engendrado eternamente (4).
 

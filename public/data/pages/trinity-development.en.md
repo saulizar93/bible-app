@@ -122,7 +122,11 @@ And the Son was produced by the Father's **will** before creation: "God begat be
 
 ### Theophilus of Antioch (c. 180): the first "triad"
 
-Theophilus is the first writer known to use the word "triad" (_trias_) for God — but his triad is "**God, and His Word, and His Wisdom**," and he immediately adds a **fourth**: "And the fourth is the type of man" (_To Autolycus_ 2.15). The Word was first "innate in the heart of God," and then, when God wished to create, "God begat Him, **emitting** Him along with His Wisdom before all things" (2.10, 2.22): a Word that becomes a Son at creation.
+Theophilus is the first writer known to use the word "triad" (_trias_) for God. But he uses it while explaining the days of creation, and his triad is not Father, Son and Spirit:
+
+> "In like manner also the three days which were before the luminaries, are types of the **Trinity** (_triados_), of **God, and His Word, and His Wisdom**. And **the fourth is the type of man**, who needs light, that so there might be God, the Word, wisdom, man. Wherefore also on the fourth day the lights were made." (_To Autolycus_ 2.15)
+
+So the three days before the sun and moon picture God, His Word and His Wisdom, and the fourth day, when the lights were made, pictures man. His "triad" is a symbol drawn from Genesis 1, not a doctrine of three co-equal persons. The Word was first "innate in the heart of God," and then, when God wished to create, "God begat Him, **emitting** Him along with His Wisdom before all things" (2.10, 2.22): a Word that becomes a Son at creation.
 
 **Against the table:** Wisdom, not a "Holy Spirit person"; a Son "emitted" for creation rather than eternally begotten (4).
 
