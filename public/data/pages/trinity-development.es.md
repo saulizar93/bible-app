@@ -47,7 +47,7 @@ Tenga esta tabla presente mientras recorremos los siglos.
 
 ### De Homero a los filósofos
 
-La _Ilíada_ y la _Odisea_ de Homero (siglos VIII–VII a. C.) eran la Biblia de los griegos. Pero los dioses de Homero tienen los peores vicios humanos, agravados por la inmortalidad: son celosos, lujuriosos, iracundos y mentirosos. Exigen adoración mientras se comportan como criminales, y los seres humanos son daños colaterales en sus peleas.
+La _Ilíada_ y la _Odisea_ de Homero (siglos VIII–VII a. C.) eran la Biblia de los griegos. Pero los dioses de Homero tienen los peores vicios humanos, agravados por la inmortalidad: son celosos, lujuriosos, mentirosos, y con temperamento. Exigen adoración mientras se comportan como criminales, y los seres humanos son daños colaterales en sus peleas.
 
 Los griegos que pensaban no podían aceptar tales dioses, pero tampoco querían rechazar a Homero. Así que, desde alrededor del **525 a. C.** (Teágenes de Regio es el primer ejemplo conocido), comenzaron a leer a Homero como **alegoría**. Atenea conteniendo a Aquiles se convirtió en la razón que refrena la ira; el adulterio de Ares y Afrodita, en las fuerzas cósmicas de la discordia y el amor.
 
@@ -84,7 +84,7 @@ En el siglo II, los paganos cultos despreciaban el cristianismo como una superst
 - **Orígenes** (hacia 185–254) estudió, según el filósofo pagano Porfirio, con Amonio Saccas, el maestro de Plotino (Eusebio, _Historia eclesiástica_ 6.19).
 - Incluso **Tertuliano**, que protestó: «¿Qué tiene que ver Atenas con Jerusalén?» (_Prescripción contra los herejes_ 7), razonaba con ideas estoicas sobre la sustancia y enseñaba que Dios es un cuerpo.
 
-Estos hombres no querían corromper la fe. Pero **identificaron al Padre con el Dios supremo y sin nombre de los filósofos**, y al Hijo con el Logos de los filósofos, el poder divino «segundo» que trata con el mundo. Ese es el suelo del que creció la Trinidad.
+Estos hombres no querían corromper la fe. Pero comenzaron a **identificar a Dios Padre con el Dios supremo, impersonal y sin nombre de los filósofos**, y al Hijo con el Logos de los filósofos, el «segundo» poder divino que si interactúa con el mundo. Ese es el suelo del que creció la Trinidad.
 
 ### Justino: el Padre no tiene nombre
 

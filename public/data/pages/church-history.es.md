@@ -207,7 +207,11 @@ Las acusaciones solo desaparecieron después de la Reforma, cuando menos cristia
 - **1945** — **[Un solo Dios]** Dos organizaciones unicitarias se unen para formar la Iglesia Pentecostal Unida.
 - **1950** — Pío XII define la **Asunción** de María al cielo en cuerpo y alma. El apócrifo _Transitus Mariae_ («El tránsito de María») figuraba entre los libros rechazados en el _Decreto Gelasiano_.
 - **1954** — Pío XII proclama a María «**Reina del Cielo**» (_Ad Caeli Reginam_).
-- **1962–1965** — El Concilio Vaticano II permite la misa en las lenguas del pueblo.
+- **1962–1965** — El **Concilio Vaticano II** cambia de rumbo en varios puntos:
+  - **La misa** puede celebrarse en las lenguas del pueblo, no solo en latín.
+  - **La Biblia.** Desde Trento (1546) la Vulgata latina había sido la Biblia «auténtica», y las Biblias católicas en lenguas modernas (la Douay-Rheims en inglés, Scío y Torres Amat en español) se traducían del latín. Partiendo de Pío XII (1943), el Concilio declaró ahora que «es necesario que los fieles tengan fácil acceso a la Sagrada Escritura», y que la Iglesia «procura que se hagan traducciones aptas y fieles en varias lenguas, **sobre todo de los textos originales** de los sagrados libros», incluso «en colaboración con los hermanos separados» (_Dei Verbum_ 22, 1965). Es decir, el hebreo y el griego, en los que los reformadores habían insistido cuatro siglos antes.
+  - **La salvación fuera de la Iglesia.** El Concilio de Florencia había declarado que los paganos, judíos, herejes y cismáticos que mueren fuera de la Iglesia católica «irán al fuego eterno» (_Cantate Domino_, 1442). El Vaticano II dice de los judíos que siguen siendo «muy amados» por Dios «a causa de los padres», y luego: «**el designio de salvación abarca también a los que reconocen al Creador, entre los cuales están en primer lugar los musulmanes**»; y «los que sin culpa propia desconocen el Evangelio de Cristo y su Iglesia, pero buscan a Dios con sincero corazón e intentan, bajo el influjo de la gracia, cumplir con obras su voluntad, conocida mediante **el juicio de la conciencia**, pueden conseguir la salvación eterna» (_Lumen Gentium_ 16, 1964).
+  - **La libertad religiosa**, condenada por Pío IX un siglo antes, ahora se declara un derecho de la persona humana (_Dignitatis Humanae_ 2, 1965).
 - **1966** — Se suprime el Índice de libros prohibidos.
 
 # Papas que contradicen a papas
@@ -226,7 +230,7 @@ Las acusaciones solo desaparecieron después de la Reforma, cuando menos cristia
 - Juan Calvino observó que si se juntaran todos los trozos de la «verdadera cruz» que hay en las iglesias de Europa, «**formarían la carga de un barco entero**» (_Tratado de las reliquias_, 1543).
 - Se asociaron indulgencias a oraciones, reliquias y peregrinaciones, contadas en «días» y «años» de purgatorio reducido, hasta que Pablo VI suprimió la cuenta de días en 1967.
 - La promesa del **escapulario** (que quien muera llevando el escapulario del Carmen no sufrirá el fuego eterno) se basa en una visión legendaria de Simón Stock (1251), registrada solo siglo y medio después; el «privilegio sabatino» relacionado se basa en una bula atribuida a Juan XXII (1322) que los historiadores consideran falsa.
-- La **«Cátedra de Pedro»** de la Basílica de San Pedro fue examinada entre 1968 y 1974 y datada en el siglo IX; generalmente se identifica como un trono regalado por Carlos el Calvo (875).
+- La **«Cátedra (silla) de Pedro»** de la Basílica de San Pedro fue examinada entre 1968 y 1974 y datada en el siglo IX; generalmente se identifica como un trono regalado por Carlos el Calvo (875).
 - La Iglesia distingue entre _latría_ (adoración a Dios), _dulía_ (veneración de los santos) e _hiperdulía_ (veneración de María). La Escritura no conoce esa distinción; prohíbe en absoluto inclinarse ante las imágenes (Éxodo 20:5).
 
 # Conclusión
@@ -245,7 +249,7 @@ Nada de esto estaba en la iglesia de los apóstoles. La misa como sacrificio, la
 - _Martirio de Policarpo_; Tertuliano, _La corona_, _Sobre el bautismo_, _Sobre la modestia_, _Contra Práxeas_; Cipriano, _Sobre los caídos_ (_Ante-Nicene Fathers_).
 - Agustín, _Tratados sobre Juan_ 25; _Sobre la doctrina cristiana_ 3.16; Concilio de Laodicea, canon 35 (_Nicene and Post-Nicene Fathers_); Gregorio Magno, _Diálogos_, libro 4.
 - Pascasio Radberto y Ratramno de Corbie, _De corpore et sanguine Domini_ (siglo IX); Juramento de Berengario (1059), Denzinger 690.
-- Cuarto Concilio de Letrán (1215), cánones 1, 3, 21, 67–70; Honorio III, _Sane cum olim_ (1219); Concilio de Constanza (1415); Concilio de Florencia (1439); Concilio de Trento (1545–1563).
+- Cuarto Concilio de Letrán (1215), cánones 1, 3, 21, 67–70; Honorio III, _Sane cum olim_ (1219); Concilio de Constanza (1415); Concilio de Florencia (1439); Concilio de Trento (1545–1563); Concilio de Florencia, _Cantate Domino_ (1442); Vaticano II, _Lumen Gentium_ 16 (1964), _Dei Verbum_ 22 y _Dignitatis Humanae_ 2 (1965).
 - Gregorio VII, _Dictatus Papae_ (1075); Bonifacio VIII, _Unam Sanctam_ (1302); Tomás de Aquino, _Contra errores Graecorum_.
 - Liutprando de Cremona, _Antapódosis_ e _Historia de Otón_ (sobre el papado del siglo X).
 - Sobre la profanación de la hostia: Gavin Langmuir, _Toward a Definition of Antisemitism_ (1990); Miri Rubin, _Gentile Tales: The Narrative Assault on Late Medieval Jews_ (1999).

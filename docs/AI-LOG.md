@@ -1077,3 +1077,4 @@
 - 2026-12-13: first-bishops-of-rome (EN/ES), Zephyrinus: strengthened with Hippolytus Ref. 9.2 ('hurried headlong into the same opinions', Callistus adviser; Cleomenes' school grew), Against Noetus 1, Ref. 9.6 (Callistus & Sabellius; induced Zephyrinus to avow publicly; 'all consented'; 'worshippers of two gods'). Verified on BKV/New Advent.
 - 2026-12-13: trinity-development (EN/ES): Ditheists sentence now notes the same charge under Zephyrinus ('called us worshippers of two gods', 'all consented', Ref. 9.6).
 - 2026-12-13: trinity-development (EN/ES): Theophilus 'triad' now quotes To Autolycus 2.15 in full (three days before the luminaries; fourth = man) with explanation.
+- 2026-12-13: church-history (EN/ES): Vatican II entry expanded (Mass in vernacular; Dei Verbum 22 translations from original texts, after Trent's Vulgate and Divino Afflante; Florence Cantate Domino vs Lumen Gentium 16 on Jews, Muslims, conscience; Dignitatis Humanae). Sources added.

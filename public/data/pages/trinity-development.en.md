@@ -84,7 +84,7 @@ In the second century, Christianity was despised by educated pagans as a superst
 - **Origen** (c. 185–254) studied, according to the pagan philosopher Porphyry, under Ammonius Saccas, the teacher of Plotinus (Eusebius, _Church History_ 6.19).
 - Even **Tertullian**, who protested "What indeed has Athens to do with Jerusalem?" (_Prescription against Heretics_ 7), reasoned with Stoic ideas about substance and taught that God is a body.
 
-These men did not intend to corrupt the faith. But they **identified the Father with the supreme, nameless God of the philosophers**, and the Son with the philosophers' Logos, the "second" divine power who deals with the world. That is the soil the Trinity grew from.
+These men did not intend to corrupt the faith. But they began to **identify God the Father with the supreme, impersonal, nameless God of the philosophers**, and the Son with the philosophers' Logos, the "second" divine power who interacts with the world. That is the soil the Trinity grew from.
 
 ### Justin: the Father has no name
 

@@ -207,7 +207,11 @@ The accusations faded only after the Reformation, as fewer Christians believed t
 - **1945** — **[One God]** Two Oneness organizations merge to form the United Pentecostal Church.
 - **1950** — Pius XII defines the **Assumption** of Mary into heaven, body and soul. The apocryphal _Transitus Mariae_ ("The Passing of Mary") had been listed among rejected books in the _Gelasian Decree_.
 - **1954** — Pius XII proclaims Mary "**Queen of Heaven**" (_Ad Caeli Reginam_).
-- **1962–1965** — The Second Vatican Council allows the Mass in the people's own languages.
+- **1962–1965** — The **Second Vatican Council** changes course on several points:
+  - **The Mass** may be said in the people's own languages, not only Latin.
+  - **The Bible.** Since Trent (1546) the Latin Vulgate had been the "authentic" Bible, and Catholic Bibles in modern languages (the Douay-Rheims in English, Scío and Torres Amat in Spanish) were translated from the Latin. Building on Pius XII (1943), the Council now declared that "easy access to Sacred Scripture should be provided for all the Christian faithful," and that the Church "sees to it that suitable and correct translations are made into different languages, **especially from the original texts** of the sacred books," even "in cooperation with the separated brethren" (_Dei Verbum_ 22, 1965). In other words, the Hebrew and Greek, which the Reformers had insisted on four centuries earlier.
+  - **Salvation outside the Church.** The Council of Florence had declared that pagans, Jews, heretics and schismatics who die outside the Catholic Church "will go into the eternal fire" (_Cantate Domino_, 1442). Vatican II says of the Jews that they remain "most dear" to God "for the sake of the fathers," and then: "**the plan of salvation also includes those who acknowledge the Creator, in the first place amongst whom are the Muslims**"; and "those also can attain to salvation who through no fault of their own do not know the Gospel of Christ or His Church, yet sincerely seek God and moved by grace strive by their deeds to do His will as it is known to them through **the dictates of conscience**" (_Lumen Gentium_ 16, 1964).
+  - **Religious freedom**, condemned by Pius IX a century earlier, is now declared a right of the human person (_Dignitatis Humanae_ 2, 1965).
 - **1966** — The Index of Forbidden Books is abolished.
 
 # Popes contradicting popes
@@ -245,7 +249,7 @@ None of this was in the church of the apostles. The Mass as a sacrifice, transub
 - _Martyrdom of Polycarp_; Tertullian, _The Crown_, _On Baptism_, _On Modesty_, _Against Praxeas_; Cyprian, _On the Lapsed_ (_Ante-Nicene Fathers_).
 - Augustine, _Tractates on John_ 25; _On Christian Doctrine_ 3.16; Council of Laodicea, canon 35; Gregory the Great, _Dialogues_, book 4.
 - Paschasius Radbertus and Ratramnus of Corbie, _De corpore et sanguine Domini_ (9th c.); Oath of Berengar (1059), Denzinger 690.
-- Fourth Lateran Council (1215), canons 1, 3, 21, 67–70; Honorius III, _Sane cum olim_ (1219); Council of Constance (1415); Council of Florence (1439); Council of Trent (1545–1563).
+- Fourth Lateran Council (1215), canons 1, 3, 21, 67–70; Honorius III, _Sane cum olim_ (1219); Council of Constance (1415); Council of Florence (1439); Council of Trent (1545–1563); Council of Florence, _Cantate Domino_ (1442); Vatican II, _Lumen Gentium_ 16 (1964), _Dei Verbum_ 22 and _Dignitatis Humanae_ 2 (1965).
 - Gregory VII, _Dictatus Papae_ (1075); Boniface VIII, _Unam Sanctam_ (1302); Thomas Aquinas, _Contra errores Graecorum_.
 - Liutprand of Cremona, _Antapodosis_ and _History of Otto_ (on the 10th-century papacy).
 - On host desecration: Gavin Langmuir, _Toward a Definition of Antisemitism_ (1990); Miri Rubin, _Gentile Tales: The Narrative Assault on Late Medieval Jews_ (1999).
