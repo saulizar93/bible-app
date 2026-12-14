@@ -221,6 +221,8 @@ El Credo original de Nicea:
 
 Nicea no resolvió nada. Durante el medio siglo siguiente, los concilios se contradijeron unos a otros según el emperador que estuviera en el poder: Antioquía (341), Sárdica (343), Sirmio (351, 357 —la «Blasfemia de Sirmio», que decía que el Padre es mayor y prohibía la palabra «sustancia»—), Rímini y Seleucia (359), Constantinopla (360). Atanasio, el campeón de Nicea, fue desterrado **cinco veces**. Después de Rímini, Jerónimo escribió: «**Gimió el mundo entero y se asombró de verse arriano**» (_Diálogo contra los luciferianos_ 19).
 
+**Durante la mayor parte del medio siglo después de Nicea, el Imperio mismo fue arriano.** Constantino, que había presidido Nicea, hizo volver a Arrio del destierro a los pocos años, desterró a Atanasio en 335 y fue bautizado en su lecho de muerte (337) por **Eusebio de Nicomedia**, uno de los principales aliados de Arrio. Su hijo **Constancio II** (337–361) apoyó al partido arriano e hizo imponer su credo, que decía solo que el Hijo es «semejante» al Padre y prohibía la palabra «sustancia», en los concilios de Rímini y Seleucia (359) y de Constantinopla (360). Por eso Jerónimo dijo que el mundo entero «se vio arriano»: la fe oficial de la iglesia imperial era arriana. Los godos fueron evangelizados en esta forma por Ulfilas, ordenado por Eusebio de Nicomedia (hacia 341), y siguieron siendo arrianos durante siglos. En el Oriente, el emperador **Valente** (364–378) volvió a favorecer a los arrianos y desterró a obispos nicenos. Solo cuando **Teodosio** llegó al poder cambió de bando el Imperio: en 380 hizo obligatoria la fe nicena (Edicto de Tesalónica), y en 381 convocó el Concilio de Constantinopla. Así que durante más de cuarenta años después de Nicea, la «ortodoxia» fue simplemente lo que apoyaba el emperador de turno.
+
 ### Los capadocios redefinen las palabras
 
 En las décadas de 360 a 380, **Basilio de Cesarea**, **Gregorio Nacianceno** y **Gregorio de Nisa** dieron a la doctrina su forma clásica mediante una nueva distinción: la _ousía_ (la única esencia divina compartida) y la _hipóstasis_ (cada uno de los tres) **no** son lo mismo (Basilio, _Cartas_ 214, 236). Los términos que Nicea había tratado como uno ahora se separaban.
@@ -276,7 +278,7 @@ Así que, más de mil años después de los apóstoles, las dos iglesias más gr
 | hacia 230               | Orígenes: el Hijo, un «segundo Dios»; orar solo al Padre                                                  |
 | 268                     | El Concilio de Antioquía rechaza _homoousios_                                                             |
 | 325                     | Nicea, bajo Constantino, adopta _homoousios_; «y en el Espíritu Santo»                                    |
-| 341–360                 | Concilios rivales; Rímini (359): «el mundo entero… arriano»                                               |
+| 337–378                 | Los emperadores Constancio II y Valente apoyan a los arrianos; Rímini (359) y Constantinopla (360) imponen un credo arriano: «el mundo entero… se vio arriano» |
 | 360–380                 | Los capadocios separan _ousía_ e _hipóstasis_                                                             |
 | 380                     | Edicto de Tesalónica: todos deben creer en la Trinidad o ser castigados                                   |
 | 381                     | Constantinopla añade el artículo sobre el Espíritu Santo                                                  |
@@ -338,7 +340,7 @@ Pablo está citando lo que YHWH dijo de **sí mismo**: «porque yo soy Dios, y n
 
 > **Juan 17:6:** «**He manifestado tu nombre** a los hombres que del mundo me diste…»
 
-> **Juan 17:11:** «Padre Santo, a los que me has dado, guárdalos en tu nombre…»; en la gran mayoría de los manuscritos griegos, y en muchas traducciones modernas: «guárdalos en **tu nombre, el nombre que me has dado**».
+> **Juan 17:11:** «Padre Santo, a los que me has dado, guárdalos en tu nombre…»; en el Texto Mayoritario, y en el Texto Crítico de las Biblias modernas: «guárdalos en **tu nombre, el nombre que me has dado**».
 
 > **Juan 17:26:** «Y **yo les he dado a conocer tu nombre**, y lo daré a conocer aún…»
 
@@ -348,7 +350,7 @@ Justino dijo que quien afirme que el Padre tiene nombre «delira con una locura 
 
 ### Un solo nombre en la eternidad
 
-> **Apocalipsis 14:1:** «…ciento cuarenta y cuatro mil, que tenían **el nombre de su Padre** escrito en sus frentes». (La mayoría de los manuscritos griegos: «**su nombre y el nombre de su Padre**».)
+> **Apocalipsis 14:1:** «…ciento cuarenta y cuatro mil, que tenían **el nombre de su Padre** escrito en sus frentes». (Texto griego Mayoritario: «**su nombre y el nombre de su Padre**».)
 
 > **Apocalipsis 22:3-4:** «…y **el trono de Dios y del Cordero** estará en ella, y sus siervos **le** servirán; y verán **su** rostro, y **su nombre** estará en sus frentes».
 
@@ -398,7 +400,7 @@ Ni una sola oración, sanidad, predicación o bautismo del Nuevo Testamento se h
 
 > **Mateo 28:18-19:** «Todo poder me es dado en el cielo y en la tierra. Por tanto, id, y enseñad a todas las naciones, bautizándoles en **el nombre** (no «los nombres») del Padre, y del Hijo, y del Espíritu Santo».
 
-Jesús mandó bautizar en un solo **nombre**. Los apóstoles, que oyeron el mandato, lo cumplieron bautizando en el nombre de Jesucristo (Hechos 2:38). Los relatos paralelos de la misma comisión apuntan al mismo nombre: «**en mi nombre**» (Marcos 16:15-17), «**en su nombre** en todas las naciones, comenzando desde Jerusalén» (Lucas 24:47), y Juan 20:21-23. (Eusebio de Cesarea, antes de Nicea, citaba a menudo la comisión como «haced discípulos a todas las naciones **en mi nombre**»; todos los manuscritos conservados de Mateo tienen la fórmula triple, que, tal como la entendieron los apóstoles, describe el único nombre.)
+Jesús mandó bautizar en un solo **nombre**. Los apóstoles, que oyeron el mandato, lo cumplieron bautizando en el nombre de Jesucristo (Hechos 2:38). Los relatos paralelos de la misma comisión apuntan al mismo nombre: «**en mi nombre**» (Marcos 16:15-17), «**en su nombre** en todas las naciones, comenzando desde Jerusalén» (Lucas 24:47), y Juan 20:21-23. (Eusebio de Cesarea, historiado del emperador Constantino, antes de Nicea, citaba a menudo la comisión como «haced discípulos a todas las naciones **en mi nombre**»; todos los manuscritos conservados de Mateo tienen la fórmula triple, que, tal como la entendieron los apóstoles, describe el único nombre.)
 
 ### Cómo se desarrolló la fórmula bautismal
 
@@ -436,7 +438,7 @@ Así que el Padre, el Hijo y el Espíritu Santo comparten **un solo nombre**, y 
 
 # 8. Objeciones comunes
 
-**«Los Padres buscaban las palabras a tientas; los concilios solo aclararon lo que creían los apóstoles».** Aclarar significaría decir lo mismo con más precisión. Pero los concilios revirtieron lo que dijeron los Padres: el «otro Dios… sujeto» de Justino, el «hubo un tiempo en que… el Hijo» no existía de Tertuliano, el «segundo Dios» de Orígenes, el rechazo de _homoousios_ por el Concilio de Antioquía; todo eso se volvió herejía según los criterios posteriores. Una doctrina que condena a todos los que enseñaron antes de que ella se definiera no es una aclaración; es un desarrollo.
+**«Los Padres batallaron para encontrar las palabras adecuadas; los concilios solo aclararon lo que creían los apóstoles».** Aclarar significaría decir lo mismo con más precisión. Pero los concilios revirtieron lo que dijeron los Padres: el «otro Dios… sujeto» de Justino, el «hubo un tiempo en que… el Hijo» no existía de Tertuliano, el «segundo Dios» de Orígenes, el rechazo de _homoousios_ por el Concilio de Antioquía; todo eso se volvió herejía según los criterios posteriores. Una doctrina que condena a todos los que enseñaron antes de que ella se definiera no es una aclaración; es un desarrollo.
 
 **«Tertuliano e Hipólito condenaron a los que decían que el Padre se encarnó».** Es cierto. Pero la alternativa que ellos daban —un Hijo inferior al Padre, que llegó a ser Hijo en la creación o en la encarnación— también fue condenada después. Y ellos mismos nos dicen que los obispos de Roma (Ceferino, Calixto) y «la mayoría de los creyentes» sostenían la Monarquía del único Dios (Unicidad).
 

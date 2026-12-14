@@ -221,6 +221,8 @@ The original Creed of Nicaea:
 
 Nicaea did not settle anything. For the next half century, councils contradicted each other according to which emperor was in power: Antioch (341), Sardica (343), Sirmium (351, 357 — the "Blasphemy of Sirmium," which said the Father is greater and forbade the word "substance"), Rimini and Seleucia (359), Constantinople (360). Athanasius, the champion of Nicaea, was exiled **five times**. After Rimini, Jerome wrote: "**The whole world groaned, and was astonished to find itself Arian**" (_Dialogue against the Luciferians_ 19).
 
+**For most of the half century after Nicaea, the Empire itself was Arian.** Constantine, who had presided at Nicaea, recalled Arius from exile within a few years, exiled Athanasius in 335, and was baptized on his deathbed (337) by **Eusebius of Nicomedia**, a leading ally of Arius. His son **Constantius II** (337–361) backed the Arian party and had its creed, which said only that the Son is "like" the Father and banned the word "substance," imposed at the councils of Rimini and Seleucia (359) and Constantinople (360). That is why Jerome said the whole world "found itself Arian": the official faith of the imperial church was Arian. The Goths were evangelized in this form by Ulfilas, ordained by Eusebius of Nicomedia (c. 341), and remained Arian for centuries. In the East, Emperor **Valens** (364–378) again favored the Arians and exiled Nicene bishops. Only when **Theodosius** came to power did the Empire switch sides: in 380 he made the Nicene faith mandatory (Edict of Thessalonica), and in 381 he called the Council of Constantinople. For more than forty years after Nicaea, then, "orthodoxy" was simply whatever the reigning emperor supported.
+
 ### The Cappadocians redefine the words
 
 In the 360s–380s, **Basil of Caesarea**, **Gregory of Nazianzus** and **Gregory of Nyssa** gave the doctrine its classic form by making a new distinction: _ousia_ (the one shared divine essence) and _hypostasis_ (each of the three) are **not** the same (Basil, _Letters_ 214, 236). The terms Nicaea had treated as one were now divided.
@@ -265,28 +267,28 @@ So, more than a thousand years after the apostles, the two largest churches that
 
 ### Timeline
 
-| Date               | Event                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------- |
-| c. 525 B.C.        | Greek philosophers begin to allegorize Homer's gods                                                  |
-| 4th c. B.C.        | Plato: the highest reality is like the sun, beyond being; the Father of all is impossible to declare |
-| c. 20 B.C.–A.D. 50 | Philo: God has no proper name; the Logos is a "second God"                                           |
-| c. 155             | Justin: the Father is nameless; the Son is "another God" in "the second place"                       |
-| c. 180             | Theophilus: first "triad" (God, Word, Wisdom); Irenaeus: the Father is "above all"                   |
-| c. 213             | Tertullian coins _trinitas_; admits the majority of believers "maintain the Monarchy(Oneness)"       |
-| c. 230             | Origen: the Son a "second God"; pray to the Father only                                              |
-| 268                | Council of Antioch rejects _homoousios_                                                              |
-| 325                | Nicaea, under Constantine, adopts _homoousios_; "and in the Holy Spirit"                             |
-| 341–360            | Rival councils; Rimini (359): "the whole world… Arian"                                               |
-| 360s–380s          | Cappadocians separate _ousia_ and _hypostasis_                                                       |
-| 380                | Edict of Thessalonica: all must believe the Trinity or be punished                                   |
-| 381                | Constantinople adds the article on the Holy Spirit                                                   |
-| 385                | Priscillian executed                                                                                 |
-| c. 400–420         | Augustine: the Spirit from the Father and the Son                                                    |
-| 5th–6th c.         | Athanasian Creed                                                                                     |
-| 589                | Toledo III inserts the filioque                                                                      |
-| 1014               | Rome adopts the filioque                                                                             |
-| 1054               | East–West schism                                                                                     |
-| 1274, 1439         | Lyons II and Florence define the filioque as dogma                                                   |
+| Date               | Event                                                                                                                                                  |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| c. 525 B.C.        | Greek philosophers begin to allegorize Homer's gods                                                                                                    |
+| 4th c. B.C.        | Plato: the highest reality is like the sun, beyond being; the Father of all is impossible to declare                                                   |
+| c. 20 B.C.–A.D. 50 | Philo: God has no proper name; the Logos is a "second God"                                                                                             |
+| c. 155             | Justin: the Father is nameless; the Son is "another God" in "the second place"                                                                         |
+| c. 180             | Theophilus: first "triad" (God, Word, Wisdom); Irenaeus: the Father is "above all"                                                                     |
+| c. 213             | Tertullian coins _trinitas_; admits the majority of believers "maintain the Monarchy(Oneness)"                                                         |
+| c. 230             | Origen: the Son a "second God"; pray to the Father only                                                                                                |
+| 268                | Council of Antioch rejects _homoousios_                                                                                                                |
+| 325                | Nicaea, under Constantine, adopts _homoousios_; "and in the Holy Spirit"                                                                               |
+| 337–378            | Emperors Constantius II and Valens back the Arians; Rimini (359) and Constantinople (360) impose an Arian creed: "the whole world… found itself Arian" |
+| 360s–380s          | Cappadocians separate _ousia_ and _hypostasis_                                                                                                         |
+| 380                | Edict of Thessalonica: all must believe the Trinity or be punished                                                                                     |
+| 381                | Constantinople adds the article on the Holy Spirit                                                                                                     |
+| 385                | Priscillian executed                                                                                                                                   |
+| c. 400–420         | Augustine: the Spirit from the Father and the Son                                                                                                      |
+| 5th–6th c.         | Athanasian Creed                                                                                                                                       |
+| 589                | Toledo III inserts the filioque                                                                                                                        |
+| 1014               | Rome adopts the filioque                                                                                                                               |
+| 1054               | East–West schism                                                                                                                                       |
+| 1274, 1439         | Lyons II and Florence define the filioque as dogma                                                                                                     |
 
 # 7. The Name: the Son inherited the Father's name
 
@@ -338,7 +340,7 @@ Paul is quoting what YHWH said of **Himself**: "I am God, and there is none else
 
 > **John 17:6:** "**I have manifested thy name** unto the men which thou gavest me out of the world…"
 
-> **John 17:11:** "Holy Father, keep through thine own name those whom thou hast given me…" — in the great majority of Greek manuscripts, and in most modern translations: "keep them in **your name, the name which you have given me**."
+> **John 17:11:** "Holy Father, keep through thine own name those whom thou hast given me…" — in the Majority Text, and in the Critical Text of modern Bibles: "keep them in **your name, the name which you have given me**."
 
 > **John 17:26:** "And **I have declared unto them thy name**, and will declare it…"
 
@@ -348,7 +350,7 @@ Justin said that whoever claims the Father has a name "raves with a hopeless mad
 
 ### The one name in eternity
 
-> **Revelation 14:1:** "…an hundred forty and four thousand, having **his Father's name** written in their foreheads." (Most Greek manuscripts: "**his name and his Father's name**.")
+> **Revelation 14:1:** "…an hundred forty and four thousand, having **his Father's name** written in their foreheads." (Majority Text: "**his name and his Father's name**.")
 
 > **Revelation 22:3-4:** "…but **the throne of God and of the Lamb** shall be in it; and his servants shall serve **him**: And they shall see **his** face; and **his name** shall be in their foreheads."
 
@@ -398,7 +400,7 @@ Not a single prayer, healing, sermon or baptism in the New Testament is performe
 
 > **Matthew 28:18-19:** "All power is given unto me in heaven and in earth. Go ye therefore, and teach all nations, baptizing them in **the name** (not "names") of the Father, and of the Son, and of the Holy Ghost."
 
-Jesus commanded baptism in one **name**. The apostles, who heard the command, carried it out by baptizing in the name of Jesus Christ (Acts 2:38). The parallel accounts of the same commission point to the same name: "**in my name**" (Mark 16:15-17), "**in his name** among all nations, beginning at Jerusalem" (Luke 24:47), and John 20:21-23. (Eusebius of Caesarea, before Nicaea, often quoted the commission as "make disciples of all nations **in my name**"; every surviving manuscript of Matthew has the threefold wording, which, as the apostles understood it, describes the one name.)
+Jesus commanded baptism in one **name**. The apostles, who heard the command, carried it out by baptizing in the name of Jesus Christ (Acts 2:38). The parallel accounts of the same commission point to the same name: "**in my name**" (Mark 16:15-17), "**in his name** among all nations, beginning at Jerusalem" (Luke 24:47), and John 20:21-23. (Eusebius of Caesarea, Emperor Constantine's historian, before Nicaea, often quoted the commission as "make disciples of all nations **in my name**"; every surviving manuscript of Matthew has the threefold wording, which, as the apostles understood it, describes the one name.)
 
 ### How the baptismal formula developed
 
@@ -436,7 +438,7 @@ So the Father, the Son and the Holy Spirit share **one name**, and that name is 
 
 # 8. Common objections
 
-**"The Fathers were groping for words; the councils only clarified what the apostles believed."** Clarifying would mean saying the same thing more precisely. But the councils reversed what the Fathers said: Justin's "another God… subject," Tertullian's "there was a time when… the Son" was not, Origen's "second God," the Council of Antioch's rejection of _homoousios_ — all of these became heresy by later standards. A doctrine that condemns everyone who taught before it was defined is not a clarification; it is a development.
+**"The Fathers were struggling for the right words; the councils only clarified what the apostles believed."** Clarifying would mean saying the same thing more precisely. But the councils reversed what the Fathers said: Justin's "another God… subject," Tertullian's "there was a time when… the Son" was not, Origen's "second God," the Council of Antioch's rejection of _homoousios_ — all of these became heresy by later standards. A doctrine that condemns everyone who taught before it was defined is not a clarification; it is a development.
 
 **"Tertullian and Hippolytus condemned those who said the Father became incarnate."** They did. But their own alternative — a Son lower than the Father, who became Son at creation or at the incarnation — was condemned later too. And they themselves tell us that the bishops of Rome (Zephyrinus, Callistus) and "the majority of believers" held to the Monarchy of the one God (Oneness).
 
