@@ -1105,3 +1105,6 @@
 - 2026-12-14: image-veneration (EN/ES): death-penalty bullet adds Aquinas (ST II-II q.64 a.2 common good; q.11 a.3 heretics).
 - 2026-12-14: image-veneration (EN/ES): 'majority could be wrong' list: usury example replaced by selling indulgences (Unigenitus 1343, Leo X 1515/Tetzel, Trent 1562 alms-collectors, Pius V 1567; Acts 8:20; 1 Pet 1:18-19).
 - 2026-12-14: first-bishops-of-rome (EN/ES): after Polycarp's Martyrdom, new paragraph on Ignatius' three recensions (short Syriac, middle, long c. 360–380 + spurious letters), Ephesians 7 'God existing in flesh' rewritten, medieval Latin letters to/from Mary and John; point 2 links to it.
+- 2026-12-14: first-bishops-of-rome (EN/ES): 1 Clem 58:2 quote gets ellipsis + note (Alexandrinus lacks 57:7–63:4; Greek from 1056 Bryennios ms, 1873; versions; 59:4 same; 'faith and hope of the elect' translated as all three/Spirit alone/ambiguous; OT oath form).
+- 2026-12-14: first-bishops-of-rome (EN/ES): corrected 1 Clem 58:2 grammar note — ἥ is a singular relative pronoun attracted to πίστις (not an article); reading is ambiguous.
+- 2026-12-14: first-bishops-of-rome (EN/ES): 1 Clem 58:2 note explains what an oath is and what Clement swears (humble obedience → counted among the saved).

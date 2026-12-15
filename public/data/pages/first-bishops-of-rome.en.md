@@ -133,7 +133,14 @@ The letter known as _1 Clement_ (c. 96) is the earliest Christian writing outsid
 
 > "Let all the Gentiles know that **Thou art God alone**, and Jesus Christ is Thy Son, and we are Thy people and the sheep of Thy pasture." (59:4)
 
-To be fair, Clement also names Father, Son and Spirit together: "Have we not one God, and one Christ, and one Spirit of grace that was poured out upon us?" (46:6), and he swears "as God liveth, and the Lord Jesus Christ liveth, and the Holy Spirit" (58:2). So does the Bible, and so does every Oneness believer. What Clement never says is that they are three persons, co-equal and co-eternal, in one being.
+To be fair, Clement also names Father, Son and Spirit together: "Have we not one God, and one Christ, and one Spirit of grace that was poured out upon us?" (46:6), and he swears "as God liveth, and the Lord Jesus Christ liveth, and the Holy Spirit…" (58:2). So does the Bible, and so does every Oneness believer. What Clement never says is that they are three persons, co-equal and co-eternal, in one being.
+
+**About that oath (58:2).** Two things should be known about it:
+
+- **Its text rests on a later copy.** The oldest Greek manuscript of _1 Clement_, the Codex Alexandrinus (5th century), has lost a leaf covering roughly 57:7 to 63:4, so chapter 58 is missing there. The Greek of this sentence comes from a single manuscript copied in **1056** and discovered by Philotheos Bryennios in Constantinople in **1873**; that is why older English editions, such as the _Ante-Nicene Fathers_, vol. 1, do not have it. Ancient Latin, Syriac and Coptic translations do contain the chapter, so there is no proof that it was added; but the Greek wording we read comes from a copy almost a thousand years after Clement. (The same is true of the prayer in 59:4 quoted above.)
+- **It is translated in different ways.** The sentence continues: "…and the Holy Spirit, **the faith and the hope of the elect**" (_hē te pistis kai hē elpis tōn eklektōn_). Translators disagree about what that phrase describes. Lightfoot makes it all three: "…and the Holy Spirit, **who are** the faith and the hope of the elect." Others make it the Spirit alone: "…and the Holy Spirit (**who is** the faith and hope of the elect)." Others leave it ambiguous with a comma. The Greek allows more than one reading: _hē_ is a relative pronoun ("who/which"), singular, and feminine because it agrees with "faith" (_pistis_), not with "Spirit" (_pneuma_, neuter). Being singular, it most naturally points to the nearest name, the Holy Spirit, but it can also sum up the whole oath. The text itself does not settle it.
+
+Either way the sentence is an **oath**: a solemn promise made by calling on the living God as witness. Clement is not explaining who God is; he is assuring the Corinthians that something will certainly happen. The full sentence says, in substance: "As God lives, and the Lord Jesus Christ lives, and the Holy Spirit…, **so surely** whoever humbly keeps the commandments God has given will be counted among those who are saved through Jesus Christ." This is the Old Testament way of swearing, "**as the LORD liveth**" (1 Samuel 14:39; Jeremiah 4:2), which Clement extends to the Lord Jesus Christ and the Spirit. It names God, the Lord Jesus Christ and the Spirit as what the elect believe in and hope in; it does not call them three co-equal persons.
 
 ### 5–9. Evaristus, Alexander I, Sixtus I, Telesphorus, Hyginus (c. 100–140)
 
@@ -226,7 +233,7 @@ Victor is the first bishop of Rome who clearly acts as a single ruling bishop, a
 
 > "By this Praxeas did a twofold service for the devil at Rome: he drove away prophecy, and he brought in heresy; he put to flight the Paraclete, and **he crucified the Father**." (_Against Praxeas_ 1)
 
-"Crucified the Father" is Tertullian's mocking summary of what Praxeas taught: that the one God, the Father, was in Christ who suffered. The bishop of Rome listened to Praxeas, not to Tertullian's side.
+"Crucified the Father" is Tertullian's mocking summary of what Praxeas taught: that the one God, the Father, was in Christ who suffered. The bishop of Rome listened to Praxeas, not to Tertullian's Trinitarian side.
 
 ### 15. Zephyrinus (c. 199–217)
 
