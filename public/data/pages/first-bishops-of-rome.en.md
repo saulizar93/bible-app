@@ -7,10 +7,10 @@ This page tests both claims against the oldest evidence we have, for the first s
 - **They were not popes.** For most of the second century the church at Rome was led by a group of elders, not by one bishop with authority over the other churches. When a bishop of Rome did try to impose his will on other churches, other bishops refused and rebuked him.
 - **Nothing shows that any of them was a Trinitarian.** For most of them we have no writings at all. The writings that survive from the church of Rome in that period teach one God and His Son, Jesus Christ, without any doctrine of three persons, and baptize "in the name of the Lord."
 - **When we finally learn what the bishops of Rome believed, they were monarchians** — believers in the "monarchy," the oneness of God. The sixteenth bishop on the list, **Callistus**, taught that the Father is the Spirit who dwelt in the Son, and that the Son is the man in whom He dwelt. The man who attacked him for it, **Hippolytus**, defended a plurality of divine persons, set himself up as a rival bishop of Rome, and is remembered by the Catholic Church as **the first antipope**.
-- **Tertullian admits that the majority of believers held the same faith** and were "startled" by his teaching of three.
+- **Tertullian admits that the majority of believers in his time held the same Monarchian (Oneness) faith of Praxeas** and were "startled" by his teaching of God as three persons.
 - **At Nicaea (325), the party that insisted on _homoousios_ was a minority**, and several of the leading defenders of Nicaea were later condemned as "Sabellians" — the label used for believers in one God who is Father, Son and Spirit.
 
-A word about method. For many of these men no writings survive, and we will say so plainly. But silence works both ways: if they had taught three co-equal persons, it would be strange that not one word of it survived, while the writings that did survive from their church do not teach it.
+A word about method. For many of these men no writings survive. But silence works both ways: if they had taught three co-equal persons, it would be strange that not one word of it survived, and even stranger that the writings that did survive do not teach it at all.
 
 Bible quotations are from the King James Version. The Fathers are quoted from the _Ante-Nicene Fathers_ and _Nicene and Post-Nicene Fathers_ translations.
 
@@ -18,7 +18,7 @@ Bible quotations are from the King James Version. The Fathers are quoted from th
 
 ### Peter in the New Testament
 
-The New Testament never says Peter was bishop of Rome, or even that he went there. Paul wrote his letter to the Romans around A.D. 57 and greeted by name more than twenty-five people in Rome (Romans 16) — but not Peter. When Paul arrived in Rome as a prisoner (Acts 28), the believers came out to meet him; Peter is not mentioned. Paul says Peter's mission was to the Jews ("the circumcision"), and his own to the Gentiles:
+The New Testament never says Peter was bishop of Rome, or even that he went there. Paul wrote his letter to the Romans around A.D. 57 and greeted by name more than twenty-five Christian leaders in Rome (Romans 16) — but he never once mentioned Peter. When Paul arrived in Rome as a prisoner (Acts 28), the believers came out to meet him; Peter is not mentioned again. Paul says Peter's mission was to the Jews ("the circumcision"), and his own to the Gentiles:
 
 > **Galatians 2:7-9:** "But contrariwise, when they saw that the gospel of the uncircumcision was committed unto me, as the gospel of the circumcision was unto Peter; (For he that wrought effectually in Peter to the apostleship of the circumcision, the same was mighty in me toward the Gentiles:) And when James, Cephas, and John, who seemed to be pillars, perceived the grace that was given unto me, they gave to me and Barnabas the right hands of fellowship; that we should go unto the heathen, and they unto the circumcision."
 
@@ -36,7 +36,7 @@ The earliest documents from and about the church of Rome show **no single bishop
 - **Ignatius of Antioch** (c. 110) wrote seven letters on his way to martyrdom. In every letter to a church in Asia he speaks of its bishop and urges obedience to him — but his letter **to the Romans** mentions no bishop at all.
 - **The Shepherd of Hermas** (Rome, c. 140) tells Hermas to read his book "in this city with **the elders who preside over the church**" (_Vision_ 2.4.3) — elders, plural.
 
-Many historians, including Catholic scholars such as Francis A. Sullivan, S.J. (_From Apostles to Bishops_, 2001), and Raymond Brown and John Meier (_Antioch and Rome_, 1983), conclude that Rome was led by a college of presbyters until about the middle of the second century, and that a single bishop over the Roman church appears only after that. The early names on the list were real leaders of the Roman church, but they were not "popes."
+Many historians, including Catholic scholars such as Francis A. Sullivan, S.J. (_From Apostles to Bishops_, 2001), and Raymond Brown and John Meier (_Antioch and Rome_, 1983), conclude that Rome was led by a college of presbyters until about the middle of the second century, and that a single bishop over the Roman church appears only after that. The early names on the list were real leaders of the Roman church, but not a single one of them was a universal bishop, much less a "pope."
 
 ### The lists themselves disagree
 

@@ -7,10 +7,10 @@ Esta página pone a prueba ambas afirmaciones con la evidencia más antigua que 
 - **No eran papas.** Durante la mayor parte del siglo II, la iglesia de Roma fue dirigida por un grupo de ancianos, no por un obispo con autoridad sobre las demás iglesias. Cuando un obispo de Roma sí intentó imponer su voluntad a otras iglesias, otros obispos se negaron y lo reprendieron.
 - **Nada muestra que alguno de ellos fuera trinitario.** De la mayoría no tenemos ningún escrito. Los escritos que se conservan de la iglesia de Roma de ese período enseñan un solo Dios y a su Hijo, Jesucristo, sin ninguna doctrina de tres personas, y bautizan «en el nombre del Señor».
 - **Cuando por fin sabemos qué creían los obispos de Roma, eran monarquianos**: creyentes en la «monarquía», la unicidad de Dios. El decimosexto obispo de la lista, **Calixto**, enseñaba que el Padre es el Espíritu que habitaba en el Hijo, y que el Hijo es el hombre en quien Él habitaba. El hombre que lo atacó por ello, **Hipólito**, defendía una pluralidad de personas divinas, se proclamó obispo rival de Roma, y la Iglesia católica lo recuerda como **el primer antipapa**.
-- **Tertuliano admite que la mayoría de los creyentes tenía la misma fe** y se «asustaba» de su enseñanza de tres.
+- **Tertuliano admite que la mayoría de los creyentes de su época sostenían la misma fe monarquiana (de la unicidad) que Praxeas**, y que se sintieron «sorprendidos» por su enseñanza de que Dios consta de tres personas.
 - **En Nicea (325), el grupo que insistió en el término _homoousios_ era una minoría**, y varios de los principales defensores de Nicea fueron condenados después como «sabelianos», la etiqueta que se usaba para los que creían en un solo Dios que es Padre, Hijo y Espíritu.
 
-Una palabra sobre el método. De muchos de estos hombres no se conserva ningún escrito, y lo diremos con claridad. Pero el silencio funciona en ambos sentidos: si hubieran enseñado tres personas coiguales, sería extraño que no se conservara ni una palabra de ello, mientras que los escritos que sí se conservan de su iglesia no lo enseñan.
+Una palabra sobre el método. De muchos de estos hombres no se conserva ningún escrito. Pero el silencio funciona en ambos sentidos: si hubieran enseñado tres personas coiguales, sería extraño que no se conservara ni una sola palabra de ello, y resulta aún más extraño que los escritos que sí sobrevivieron no lo enseñen en absoluto.
 
 Las citas bíblicas son de la Reina-Valera Gómez (RVG). Los Padres de la Iglesia están traducidos de sus ediciones inglesas habituales (_Ante-Nicene Fathers_ y _Nicene and Post-Nicene Fathers_).
 
@@ -18,7 +18,7 @@ Las citas bíblicas son de la Reina-Valera Gómez (RVG). Los Padres de la Iglesi
 
 ### Pedro en el Nuevo Testamento
 
-El Nuevo Testamento nunca dice que Pedro fuera obispo de Roma, ni siquiera que haya ido allí. Pablo escribió su carta a los Romanos hacia el año 57 y saludó por nombre a más de veinticinco personas en Roma (Romanos 16), pero no a Pedro. Cuando Pablo llegó preso a Roma (Hechos 28), los creyentes salieron a recibirlo; Pedro no se menciona. Pablo dice que la misión de Pedro era para los judíos («la circuncisión») y la suya para los gentiles:
+El Nuevo Testamento nunca dice que Pedro fuera obispo de Roma, ni siquiera que haya ido allí. Pablo escribió su carta a los Romanos hacia el año 57 y saludó por nombre a más de veinticinco personas en Roma (Romanos 16), pero no mencionó a Pedro ni una sola vez. Cuando Pablo llegó preso a Roma (Hechos 28), los creyentes salieron a recibirlo; Pedro no se menciona tampoco. Pablo dice que la misión de Pedro era para los judíos («la circuncisión») y la suya para los gentiles:
 
 > **Gálatas 2:7-9:** «Antes por el contrario; cuando vieron que el evangelio de la incircuncisión me había sido encomendado, como a Pedro el evangelio de la circuncisión (Porque el que fue poderoso en Pedro para el apostolado de la circuncisión, fue poderoso también en mí para con los gentiles); y cuando Jacobo, Cefas, y Juan, que parecían ser columnas, percibieron la gracia que me fue dada, nos dieron a mí y a Bernabé las diestras de compañerismo, para que nosotros fuésemos a los gentiles, y ellos a la circuncisión.»
 
@@ -36,7 +36,7 @@ Los documentos más antiguos de la iglesia de Roma, o sobre ella, no muestran **
 - **Ignacio de Antioquía** (hacia 110) escribió siete cartas camino del martirio. En cada carta a una iglesia de Asia habla de su obispo y exhorta a obedecerle, pero su carta **a los Romanos** no menciona a ningún obispo.
 - **El Pastor de Hermas** (Roma, hacia 140) le dice a Hermas que lea su libro «en esta ciudad con **los ancianos que presiden la iglesia**» (_Visión_ 2.4.3): ancianos, en plural.
 
-Muchos historiadores, entre ellos estudiosos católicos como Francis A. Sullivan, S.J. (_From Apostles to Bishops_, 2001), y Raymond Brown y John Meier (_Antioch and Rome_, 1983), concluyen que Roma fue dirigida por un colegio de presbíteros hasta mediados del siglo II, y que un obispo único sobre la iglesia romana aparece solo después. Los primeros nombres de la lista fueron líderes reales de la iglesia de Roma, pero no eran «papas».
+Muchos historiadores, entre ellos estudiosos católicos como Francis A. Sullivan, S.J. (_From Apostles to Bishops_, 2001), y Raymond Brown y John Meier (_Antioch and Rome_, 1983), concluyen que Roma fue dirigida por un colegio de presbíteros hasta mediados del siglo II, y que un obispo único sobre la iglesia romana aparece solo después. Los primeros nombres de la lista fueron líderes reales de la iglesia de Roma, pero ninguno era un obispo universal, y mucho menos un «papa».
 
 ### Las listas mismas no coinciden
 

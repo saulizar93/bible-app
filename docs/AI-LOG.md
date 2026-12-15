@@ -1108,3 +1108,4 @@
 - 2026-12-14: first-bishops-of-rome (EN/ES): 1 Clem 58:2 quote gets ellipsis + note (Alexandrinus lacks 57:7–63:4; Greek from 1056 Bryennios ms, 1873; versions; 59:4 same; 'faith and hope of the elect' translated as all three/Spirit alone/ambiguous; OT oath form).
 - 2026-12-14: first-bishops-of-rome (EN/ES): corrected 1 Clem 58:2 grammar note — ἥ is a singular relative pronoun attracted to πίστις (not an article); reading is ambiguous.
 - 2026-12-14: first-bishops-of-rome (EN/ES): 1 Clem 58:2 note explains what an oath is and what Clement swears (humble obedience → counted among the saved).
+- 2026-12-15: one-true-church (EN/ES): 'The rock' bullet adds Jean de Launoy's count (17 Peter / 44 faith / 16 Christ / 8 apostles of 85), cited by Kenrick at Vatican I; Origen Comm. Matt. 12.10-11 and Cyprian Unity 4 on the minority's meaning.
