@@ -73,7 +73,7 @@ Pedro bautizó en el nombre de Jesucristo, y predicó que no hay otro nombre baj
 
 Pedro oyó a Jesús mandar el bautismo en el único **nombre** del Padre, del Hijo y del Espíritu Santo (Mateo 28:19), y lo obedeció bautizando en el nombre de Jesús. Como judío, confesaba el Shemá: «Jehová nuestro Dios, Jehová uno es» (Deuteronomio 6:4).
 
-En sus dos cartas no hay Trinidad, ni «Dios el Hijo», ni «Hijo eterno», ni «tres personas». Habla de **Dios** y del **Señor Jesucristo** como lo hace Pablo —del único Dios, y del Hijo por medio del cual nos salva—, y llama al Espíritu que estaba en los profetas «el Espíritu de Cristo»:
+En sus dos cartas no hay Trinidad, ni «Dios-Hijo», ni «Hijo eterno», ni «tres personas». Habla de **Dios** y del **Señor Jesucristo** como lo hace Pablo —del único Dios, y del Hijo por medio del cual nos salva—, y llama al Espíritu que estaba en los profetas «el Espíritu de Cristo»:
 
 > **1 Pedro 1:3:** «Bendito sea el Dios y Padre de nuestro Señor Jesucristo, que según su grande misericordia nos hizo renacer para una esperanza viva, por la resurrección de Jesucristo de los muertos;»
 
@@ -177,7 +177,7 @@ Policarpo llama a Jesús «el Hijo de Dios», nunca «Dios el Hijo».
 Hay que notar tres cosas:
 
 1. **No es un escrito de Policarpo.** Es el informe de la iglesia de Esmirna sobre lo que él dijo, pasado por varios copistas.
-2. **La redacción no es segura.** El testigo más antiguo de esta oración, Eusebio (_Historia eclesiástica_ 4.15.35, comienzos del siglo IV), dice: «por medio del cual a ti, con Él, **en** el Espíritu Santo, sea la gloria» (_en pneumati hagiō_): gloria dada a Dios, por medio de Cristo, en el Espíritu, no a tres personas iguales. El «**y** el Espíritu Santo» de los manuscritos (_kai pneumati hagiō_) parece un ajuste posterior, y estudiosos como Hans von Campenhausen (1957) sostuvieron que este y otros pasajes del _Martirio_ fueron revisados y ampliados después de la carta original.
+2. **La redacción no es segura.** El testigo más antiguo de esta oración, Eusebio (_Historia eclesiástica_ 4.15.35, comienzos del siglo IV), dice: «por medio del cual a ti, con Él, **en** el Espíritu Santo, sea la gloria» (_en pneumati hagiō_): gloria dada a Dios, por medio de Cristo, en el Espíritu, no a tres personas iguales. El «**y** el Espíritu Santo» de los manuscritos (_kai pneumati hagiō_) parece un ajuste posterior, y estudiosos como Hans von Campenhausen (1957) sostuvieron que este y otros pasajes del _Martirio_ fueron revisados y ampliados después de la carta original. Esto era común; lo mismo les pasó a las cartas de Ignacio (vea más abajo).
 3. **La carta del propio Policarpo no tiene esa fórmula.** En _A los Filipenses_, que sí escribió, habla como Pablo, de «Dios Todopoderoso» y «el Señor Jesucristo», «el Dios y Padre de nuestro Señor Jesucristo, y Jesucristo mismo, que es el Hijo de Dios».
 
 **La doxología del final.** La frase que más suena a trinitaria en todo el documento es la última:
@@ -196,6 +196,18 @@ Aunque una frase así fuera del siglo II, no sería la Trinidad de los credos:
 Y Juan, el apóstol de quien Policarpo aprendió, escribió:
 
 > **Juan 14:8-9:** «Felipe le dijo: Señor, muéstranos al Padre, y nos basta. Jesús le dijo: ¿Tanto tiempo hace que estoy con vosotros, y aún no me has conocido, Felipe? El que me ha visto a mí, ha visto al Padre; ¿cómo, pues, dices tú: Muéstranos al Padre?»
+
+**Esto no era raro: las cartas de Ignacio.** Las cartas de Ignacio de Antioquía (hacia 110) muestran con cuánta libertad se reescribían los escritos cristianos antiguos para ajustarlos a creencias posteriores. Se conservan en tres formas:
+
+- Una forma **breve** en siríaco, con solo tres cartas (publicada por Cureton, 1845).
+- Una forma **media** de siete cartas en griego, que la mayoría de los estudiosos acepta como de Ignacio (Ussher, 1644; Lightfoot, 1885).
+- Una forma **larga**, en la que un editor del siglo IV (hacia 360–380) reescribió esas siete cartas, añadiendo frases enteras de su propia teología, y agregó seis cartas más bajo el nombre de Ignacio. Durante siglos esta forma larga fue la que la mayoría leía.
+
+Compare un pasaje. La forma media dice: «Hay un solo Médico, que es carne y espíritu, hecho y no hecho, **Dios existiendo en carne**… de María y de Dios… Jesucristo nuestro Señor» (_Efesios_ 7). La forma larga lo reemplaza: «Pero nuestro Médico es el único Dios verdadero, el no engendrado e inaccesible, el Señor de todos, el Padre y Engendrador del Hijo unigénito». «Dios existiendo en carne» fue borrado para ajustarse a una visión posterior del Padre y el Hijo.
+
+En la Edad Media las falsificaciones fueron más lejos: una **carta latina de Ignacio a la Virgen María**, con una **respuesta de María** a Ignacio, y dos cartas al apóstol Juan alabándola. Ningún estudioso hoy las defiende; circularon porque convenían a la devoción a María que para entonces había crecido. Los _Padres antenicenos_ (_Ante-Nicene Fathers_) imprimen todas estas cartas espurias por separado y las señalan como tales (vol. 1).
+
+Así que cuando un texto del siglo II suena como un credo del siglo IV, la primera pregunta no es «¿qué tan antigua era la doctrina?», sino «¿quién copió el texto, y cuándo?»
 
 ### 12. Sotero (hacia 166–174)
 

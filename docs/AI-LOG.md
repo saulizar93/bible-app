@@ -1104,3 +1104,4 @@
 - 2026-12-14: image-veneration (EN/ES): religious-liberty bullet adds Lumen Gentium 16 (Muslims, Jews, salvation by conscience) and Barron's 2018 answer to Ben Shapiro (privileged route, conscience, Newman), vs Florence and John 14:6 / Acts 4:12.
 - 2026-12-14: image-veneration (EN/ES): death-penalty bullet adds Aquinas (ST II-II q.64 a.2 common good; q.11 a.3 heretics).
 - 2026-12-14: image-veneration (EN/ES): 'majority could be wrong' list: usury example replaced by selling indulgences (Unigenitus 1343, Leo X 1515/Tetzel, Trent 1562 alms-collectors, Pius V 1567; Acts 8:20; 1 Pet 1:18-19).
+- 2026-12-14: first-bishops-of-rome (EN/ES): after Polycarp's Martyrdom, new paragraph on Ignatius' three recensions (short Syriac, middle, long c. 360–380 + spurious letters), Ephesians 7 'God existing in flesh' rewritten, medieval Latin letters to/from Mary and John; point 2 links to it.

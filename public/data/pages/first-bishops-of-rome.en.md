@@ -177,7 +177,7 @@ Polycarp calls Jesus "the Son of God," never "God the Son."
 Three things should be noticed:
 
 1. **It is not Polycarp's own writing.** It is the church of Smyrna's report of what he said, passed through several copyists.
-2. **The wording is not secure.** The oldest witness to this prayer, Eusebius (_Church History_ 4.15.35, early 300s), reads "through whom to Thee, with Him, **in** the Holy Spirit, be glory" (_en pneumati hagiō_): glory given to God, through Christ, in the Spirit, not to three co-equal persons. The manuscripts' "**and** the Holy Spirit" (_kai pneumati hagiō_) looks like a later adjustment, and scholars such as Hans von Campenhausen (1957) argued that this and other passages of the Martyrdom were revised and expanded after the original letter.
+2. **The wording is not secure.** The oldest witness to this prayer, Eusebius (_Church History_ 4.15.35, early 300s), reads "through whom to Thee, with Him, **in** the Holy Spirit, be glory" (_en pneumati hagiō_): glory given to God, through Christ, in the Spirit, not to three co-equal persons. The manuscripts' "**and** the Holy Spirit" (_kai pneumati hagiō_) looks like a later adjustment, and scholars such as Hans von Campenhausen (1957) argued that this and other passages of the Martyrdom were revised and expanded after the original letter. This was common; the same happened to the letters of Ignatius (see below).
 3. **Polycarp's own letter has no such formula.** In _To the Philippians_, which he did write, he speaks as Paul does, of "God Almighty" and "the Lord Jesus Christ," "the God and Father of our Lord Jesus Christ, and Jesus Christ Himself, who is the Son of God."
 
 **The doxology at the very end.** The most Trinitarian-sounding line of the whole document is the last one:
@@ -196,6 +196,18 @@ Even if such a line were from the second century, it would not be the Trinity of
 And John, the apostle Polycarp learned from, wrote:
 
 > **John 14:8-9:** "Philip saith unto him, Lord, shew us the Father, and it sufficeth us. Jesus saith unto him, Have I been so long time with you, and yet hast thou not known me, Philip? he that hath seen me hath seen the Father; and how sayest thou then, Shew us the Father?"
+
+**This was not unusual: the letters of Ignatius.** The letters of Ignatius of Antioch (c. 110) show how freely early Christian writings were rewritten to fit later beliefs. They survive in three forms:
+
+- A **short** form in Syriac, with only three letters (published by Cureton, 1845).
+- A **middle** form of seven letters in Greek, which most scholars accept as Ignatius' own (Ussher, 1644; Lightfoot, 1885).
+- A **long** form, in which a fourth-century editor (c. 360–380) rewrote those seven letters, adding whole sentences of his own theology, and added six more letters under Ignatius' name. For centuries this long form was the one most people read.
+
+Compare one passage. The middle form says: "There is one Physician who is possessed both of flesh and spirit; both made and not made; **God existing in flesh**… both of Mary and of God… even Jesus Christ our Lord" (_Ephesians_ 7). The long form replaces it: "But our Physician is the only true God, the unbegotten and unapproachable, the Lord of all, the Father and Begetter of the only-begotten Son." "God existing in flesh" was edited away to fit a later view of the Father and the Son.
+
+In the Middle Ages the forgeries went further: a Latin **letter of Ignatius to the Virgin Mary**, with a **reply from Mary** to Ignatius, and two letters to the apostle John praising her. No scholar today defends them; they circulated because they suited the devotion to Mary that had grown by then. The _Ante-Nicene Fathers_ prints all of these spurious letters separately and labels them as such (vol. 1).
+
+So when a second-century text sounds like a fourth-century creed, the first question is not "how early was the doctrine?" but "who copied the text, and when?"
 
 ### 12. Soter (c. 166–174)
 
