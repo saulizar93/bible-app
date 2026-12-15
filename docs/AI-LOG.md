@@ -1103,3 +1103,4 @@
 - 2026-12-14: image-veneration (EN/ES): 'majority could be wrong' list adds the Latin Vulgate (Trent 1546, Sixtine 1590/Clementine 1592, Gen 3:15 ipsa, Mt 3:2 do penance, Lk 1:28, Divino Afflante Spiritu 1943, Nova Vulgata 1979 ipsum; Douay/Torres Amat vs Straubinger/NABRE).
 - 2026-12-14: image-veneration (EN/ES): religious-liberty bullet adds Lumen Gentium 16 (Muslims, Jews, salvation by conscience) and Barron's 2018 answer to Ben Shapiro (privileged route, conscience, Newman), vs Florence and John 14:6 / Acts 4:12.
 - 2026-12-14: image-veneration (EN/ES): death-penalty bullet adds Aquinas (ST II-II q.64 a.2 common good; q.11 a.3 heretics).
+- 2026-12-14: image-veneration (EN/ES): 'majority could be wrong' list: usury example replaced by selling indulgences (Unigenitus 1343, Leo X 1515/Tetzel, Trent 1562 alms-collectors, Pius V 1567; Acts 8:20; 1 Pet 1:18-19).
