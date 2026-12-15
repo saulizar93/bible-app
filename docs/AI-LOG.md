@@ -1102,3 +1102,4 @@
 - 2026-12-14: image-veneration (EN/ES): 'Nobody venerated them' bullet explains cherubim symbolism (guarding God's holiness Gen 3:24, Exod 26:31; throne Ps 99:1; covering the mercy seat Exod 25:20, Heb 9:5) — symbolic, not venerated.
 - 2026-12-14: image-veneration (EN/ES): 'majority could be wrong' list adds the Latin Vulgate (Trent 1546, Sixtine 1590/Clementine 1592, Gen 3:15 ipsa, Mt 3:2 do penance, Lk 1:28, Divino Afflante Spiritu 1943, Nova Vulgata 1979 ipsum; Douay/Torres Amat vs Straubinger/NABRE).
 - 2026-12-14: image-veneration (EN/ES): religious-liberty bullet adds Lumen Gentium 16 (Muslims, Jews, salvation by conscience) and Barron's 2018 answer to Ben Shapiro (privileged route, conscience, Newman), vs Florence and John 14:6 / Acts 4:12.
+- 2026-12-14: image-veneration (EN/ES): death-penalty bullet adds Aquinas (ST II-II q.64 a.2 common good; q.11 a.3 heretics).
