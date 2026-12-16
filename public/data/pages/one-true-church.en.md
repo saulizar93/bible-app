@@ -204,6 +204,10 @@ They prayed to God, in the name of Jesus, and they called on the Lord Jesus. Not
 
 > **Hebrews 4:16:** "Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need."
 
+> **Hebrews 7:24-25:** "But this man, because he continueth ever, hath an unchangeable priesthood. Wherefore he is able also to save them to the uttermost that come unto God by him, seeing **he ever liveth to make intercession for them**."
+
+Jesus does not merely allow us to come to Him; He **lives forever for this very purpose**, to intercede for those who come to God through Him, and He is able to save them "to the uttermost." Why, then, go through a creature, however holy, when the Creator Himself lives to intercede for us and invites us to come "boldly unto the throne of grace"?
+
 Mary appears in Acts exactly once: **praying with the other believers**, not being prayed to.
 
 > **Acts 1:14:** "These all continued with one accord in prayer and supplication, with the women, and Mary the mother of Jesus, and with his brethren."

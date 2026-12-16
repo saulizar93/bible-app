@@ -204,6 +204,10 @@ Oraban a Dios, en el nombre de Jesús, e invocaban al Señor Jesús. Ni una sola
 
 > **Hebreos 4:16:** «Acerquémonos, pues, confiadamente al trono de la gracia, para alcanzar misericordia y hallar gracia para el oportuno socorro.»
 
+> **Hebreos 7:24-25:** «mas Éste, por cuanto permanece para siempre, tiene un sacerdocio inmutable; por lo cual puede también salvar eternamente a los que por Él se acercan a Dios, **viviendo siempre para interceder por ellos**».
+
+Jesús no solo nos permite acercarnos a Él; **vive para siempre con este mismo propósito**, interceder por los que se acercan a Dios por medio de Él, y puede salvarlos «eternamente». ¿Por qué, entonces, ir por medio de una criatura, por santa que sea, cuando el Creador mismo vive para interceder por nosotros y nos invita a acercarnos «confiadamente al trono de la gracia»?
+
 María aparece en Hechos una sola vez: **orando con los demás creyentes**, no recibiendo oraciones.
 
 > **Hechos 1:14:** «Todos estos perseveraban unánimes en oración y ruego, con las mujeres, y con María la madre de Jesús, y con sus hermanos.»
