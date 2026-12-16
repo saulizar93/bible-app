@@ -296,6 +296,8 @@ El perdón venía por el arrepentimiento, el bautismo y la confesión a Dios; lo
 
 > **Hechos 8:22:** «Arrepiéntete, pues, de esta tu maldad, y ruega a Dios, si quizás te sea perdonado el pensamiento de tu corazón.»
 
+> **Hechos 22:16:** «Ahora, pues, ¿por qué te detienes? Levántate y sé bautizado; y lava tus pecados invocando el nombre del Señor.»
+
 > **1 Juan 1:9:** «Si confesamos nuestros pecados, Él es fiel y justo para perdonar nuestros pecados, y limpiarnos de toda maldad.»
 
 > **Santiago 5:16:** «Confesaos vuestras faltas unos a otros, y orad los unos por los otros, para que seáis sanados. La oración eficaz del justo puede mucho.»
@@ -413,4 +415,4 @@ No juzgamos a las iglesias por sus pecados pasados —todo grupo de personas los
 
 La iglesia verdadera no es un edificio ni una organización. Es la asamblea de personas, en cualquier parte del mundo, que se han arrepentido, han sido bautizadas en el nombre de Jesucristo, han recibido el Espíritu Santo, y perseveran «en la doctrina de los apóstoles, y en la comunión, y en el partimiento del pan, y en las oraciones». Esa iglesia sostiene la verdad como una columna, y la verdad que sostiene es la Palabra de Dios.
 
-«Santifícalos en tu verdad: Tu palabra es verdad». (Juan 17:17)
+«Santifícalos en tu verdad: **Tu palabra** es verdad». (Juan 17:17)

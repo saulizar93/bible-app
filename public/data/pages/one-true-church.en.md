@@ -296,6 +296,8 @@ Forgiveness came through repentance, baptism and confession to God; believers co
 
 > **Acts 8:22:** "Repent therefore of this thy wickedness, and pray God, if perhaps the thought of thine heart may be forgiven thee."
 
+> **Acts 22:16:** "And now why tarriest thou? arise, and be baptized, and wash away thy sins, calling on the name of the Lord."
+
 > **1 John 1:9:** "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness."
 
 > **James 5:16:** "Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much."
@@ -413,4 +415,4 @@ We do not judge churches by their past sins — every group of people has them �
 
 The true church is not a building or an organization. It is the assembly of people, anywhere in the world, who have repented, been baptized in the name of Jesus Christ, received the Holy Ghost, and continue "stedfastly in the apostles' doctrine and fellowship, and in breaking of bread, and in prayers." That church holds up the truth like a pillar — and the truth it holds up is God's Word.
 
-"Sanctify them through thy truth: thy word is truth." (John 17:17)
+"Sanctify them through thy truth: **thy word** is truth." (John 17:17)
