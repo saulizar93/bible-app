@@ -78,7 +78,7 @@ La primera cita es Deuteronomio 25:4. La segunda son las palabras de Jesús tal 
 
 > **Apocalipsis 1:3:** «Bienaventurado **el que lee**, y los que oyen las palabras de esta profecía, y guardan las cosas en ella escritas.»
 
-Incluso el versículo que los católicos citan a favor de la tradición oral apunta a las cartas escritas: «retened la doctrina que os ha sido enseñada, sea por palabra, **o por carta nuestra**» (2 Tesalonicenses 2:15). Lo que los apóstoles enseñaron de palabra, también lo escribieron; y sus escritos son la única forma de su enseñanza que hoy podemos verificar.
+Incluso el versículo que los católicos citan a favor de la tradición oral apunta a las cartas escritas: «retened la doctrina que os ha sido enseñada, sea por palabra, **o por carta nuestra**» (2 Tesalonicenses 2:15). Pablo describe **dos maneras en que les llegó la misma enseñanza**, por su voz mientras estaba con ellos y por su carta, no dos fuentes distintas en las que una añade doctrinas que la otra no tiene. El griego «sea… o» (_eite… eite_) pone los dos medios uno al lado del otro, y la «doctrina» es la misma en ambos. El mismo capítulo lo muestra: acerca del hombre de pecado Pablo dice: «¿No os acordáis que cuando estaba todavía con vosotros, **os decía esto**?» (2 Tesalonicenses 2:5), y luego lo pone por escrito en la misma carta. Lo que los apóstoles enseñaron de palabra, también lo escribieron; y sus escritos son la única forma de su enseñanza que hoy podemos verificar.
 
 **Judas cita a Pedro como palabras de los apóstoles.** «Acordaos de las palabras que antes fueron dichas por los apóstoles de nuestro Señor Jesucristo; de que os decían: En el postrer tiempo habrá burladores» (Judas 17-18), una cita de 2 Pedro 3:3.
 

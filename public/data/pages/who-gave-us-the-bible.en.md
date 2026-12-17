@@ -78,7 +78,7 @@ The first quotation is Deuteronomy 25:4. The second is the words of Jesus as wri
 
 > **Revelation 1:3:** "Blessed is he that **readeth**, and they that hear the words of this prophecy, and keep those things which are written therein."
 
-Even the verse Catholics quote for oral tradition points to the written letters: "hold the traditions which ye have been taught, whether by word, **or our epistle**" (2 Thessalonians 2:15). What the apostles taught by word, they also wrote; and their writings are the only form of their teaching we can verify today.
+Even the verse Catholics quote for oral tradition points to the written letters: "hold the traditions which ye have been taught, whether by word, **or our epistle**" (2 Thessalonians 2:15). Paul is describing **two ways the same teaching reached them**, by his voice while he was with them and by his letter, not two separate sources where one adds doctrines the other lacks. The Greek "whether… or" (_eite… eite_) sets the two means side by side, and the "traditions" are the same in both. The chapter itself shows it: about the man of sin Paul says, "Remember ye not, that, when I was yet with you, **I told you these things**?" (2 Thessalonians 2:5) — and then he writes them down in the same letter. What the apostles taught by word, they also wrote; and their writings are the only form of their teaching we can verify today.
 
 **Jude quotes Peter as the words of the apostles.** "Remember ye the words which were spoken before of the apostles of our Lord Jesus Christ; How that they told you there should be mockers in the last time" (Jude 17-18) — a quotation of 2 Peter 3:3.
 
