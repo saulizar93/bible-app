@@ -1110,3 +1110,5 @@
 - 2026-12-14: first-bishops-of-rome (EN/ES): 1 Clem 58:2 note explains what an oath is and what Clement swears (humble obedience → counted among the saved).
 - 2026-12-15: one-true-church (EN/ES): 'The rock' bullet adds Jean de Launoy's count (17 Peter / 44 faith / 16 Christ / 8 apostles of 85), cited by Kenrick at Vatican I; Origen Comm. Matt. 12.10-11 and Cyprian Unity 4 on the minority's meaning.
 - 2026-12-16: one-true-church (EN/ES): 'To whom they prayed' adds Hebrews 7:24-25 (ever liveth to make intercession) and why go through a creature instead of the Creator who lives to intercede.
+- 2026-12-16: who-gave-us-the-bible (EN/ES): medieval 'exceptions' paragraph (Cyril & Methodius / Stephen V 885; Bede, Lindisfarne gloss, Ælfric for Æthelweard; Bible historiale, Charles V; Alfonso X, Alba Bible) — for elites, not laity.
+- 2026-12-16: who-gave-us-the-bible (EN/ES): exceptions paragraph restructured as bullets by audience (princes/priests, monks, nobleman, kings, great lord) with Moravia, ealdorman, Master of Calatrava explained.

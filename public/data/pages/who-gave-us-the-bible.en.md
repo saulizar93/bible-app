@@ -222,6 +222,16 @@ Then the Western Empire fell. Visigoths sacked Rome in 410 and Vandals in 455; G
 
 At that point the medieval Roman Church had a choice: do for the new nations what Jerome had done for the Romans, or keep the Bible in a language only the clergy could read. With few exceptions, it chose Latin — and when others translated the Bible, it fought them.
 
+The exceptions show the rule. Look at **who** each translation was made for:
+
+- **For princes and priests.** In the 860s the prince of **Moravia**, a Slavic kingdom in central Europe, asked for missionaries, and **Cyril and Methodius** translated the Gospels and the liturgy into Slavonic. It was used by the clergy in church services; the people heard it read, they did not own it. Popes Hadrian II and John VIII allowed it, but Stephen V forbade the Slavonic liturgy in 885, and Methodius's disciples were driven out.
+- **For monks.** In England, **Bede**, a monk, was translating John's Gospel when he died (735), and the **Lindisfarne Gospels**, a monastery's altar book, received a word-by-word Old English gloss between the Latin lines, written by a priest (c. 950–970).
+- **For a nobleman.** **Ælfric**, an abbot, translated parts of Genesis and other books (c. 1000) at the request of **Æthelweard**, an ealdorman (one of the great lords of the English kingdom), with a warning that the unlearned might misuse them.
+- **For kings.** In France, the _Bible historiale_ (1290s) and the translations ordered by **King Charles V** (1360s–70s) were luxury illuminated manuscripts for the royal court and the nobility. In Castile, it was **King Alfonso X** himself who put biblical history into his _General Estoria_ (13th century).
+- **For a great lord.** The **Alba Bible** (1422–1433) was made for **Don Luis de Guzmán**, Master (head) of the Order of Calatrava, a wealthy order of knights that owned castles and towns, which made him one of the most powerful men in Castile.
+
+None of these was made for farmers, craftsmen or servants. Handwritten Bibles were rare and very expensive, few lay people could read, and the councils listed below forbade the laity to own Scripture in their own language. Having _a_ translation somewhere is not the same as the people having the Bible.
+
 # 7. How Rome kept the Bible from the people
 
 These are not Protestant legends; they are papal letters, council canons and official indexes.

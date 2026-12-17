@@ -222,6 +222,16 @@ Luego cayó el Imperio de Occidente. Los visigodos saquearon Roma en 410 y los v
 
 En ese momento la Iglesia romana medieval tenía una opción: hacer por las nuevas naciones lo que Jerónimo había hecho por los romanos, o mantener la Biblia en una lengua que solo el clero podía leer. Con pocas excepciones, eligió el latín, y cuando otros tradujeron la Biblia, los combatió.
 
+Las excepciones confirman la regla. Fíjese **para quién** se hizo cada traducción:
+
+- **Para príncipes y sacerdotes.** En la década de 860 el príncipe de **Moravia**, un reino eslavo de Europa central, pidió misioneros, y **Cirilo y Metodio** tradujeron los Evangelios y la liturgia al eslavo. La usaba el clero en los servicios de la iglesia; el pueblo la oía leer, no la poseía. Los papas Adriano II y Juan VIII lo permitieron, pero Esteban V prohibió la liturgia eslava en 885, y los discípulos de Metodio fueron expulsados.
+- **Para monjes.** En Inglaterra, **Beda**, un monje, estaba traduciendo el Evangelio de Juan cuando murió (735), y los **Evangelios de Lindisfarne**, el libro de altar de un monasterio, recibieron una glosa palabra por palabra en inglés antiguo entre las líneas del latín, escrita por un sacerdote (hacia 950–970).
+- **Para un noble.** **Ælfric**, un abad, tradujo partes del Génesis y de otros libros (hacia 1000) a petición de **Æthelweard**, un _ealdorman_ (uno de los grandes señores del reino inglés), con la advertencia de que los ignorantes podrían usarlas mal.
+- **Para reyes.** En Francia, la _Bible historiale_ (década de 1290) y las traducciones encargadas por el **rey Carlos V** (décadas de 1360–70) eran manuscritos iluminados de lujo para la corte real y la nobleza. En Castilla, fue el **rey Alfonso X** mismo quien incluyó la historia bíblica en su _General Estoria_ (siglo XIII).
+- **Para un gran señor.** La **Biblia de Alba** (1422–1433) se hizo para **don Luis de Guzmán**, maestre (jefe) de la Orden de Calatrava, una rica orden de caballeros dueña de castillos y villas, lo que lo hacía uno de los hombres más poderosos de Castilla.
+
+Ninguna se hizo para campesinos, artesanos o sirvientes. Las Biblias escritas a mano eran raras y muy caras, pocos laicos sabían leer, y los concilios que se citan abajo prohibieron a los laicos poseer la Escritura en su propia lengua. Que existiera _una_ traducción en algún lugar no es lo mismo que el pueblo tuviera la Biblia.
+
 # 7. Cómo Roma le quitó la Biblia al pueblo
 
 No son leyendas protestantes; son cartas papales, cánones de concilios e índices oficiales.
