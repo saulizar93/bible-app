@@ -38,7 +38,7 @@ Jesus also judged religious tradition **by** Scripture, never the other way arou
 
 The apostles spoke the same way. "The Holy Ghost **by the mouth of David** spake" (Acts 1:16; see also Acts 4:25). The writer of Hebrews quotes Psalm 95 with "as the Holy Ghost saith" (Hebrews 3:7). Paul says that "**all scripture** is given by inspiration of God" (2 Timothy 3:16) — literally "God-breathed" (_theopneustos_). Peter says the prophets "spake as they were moved by the Holy Ghost" (2 Peter 1:21).
 
-Notice who held the Old Testament: "unto them [the Jews] were committed the oracles of God" (Romans 3:2). Israel **kept** the Scriptures; Israel did not **create** their authority. And when the leaders of Israel set their traditions above Scripture, Jesus rebuked them with Scripture. If being the custodian of the Scriptures made an institution their master, then the Sanhedrin would have had authority over Jesus. The Catholic argument proves too much.
+Notice who was trusted with the Old Testament: "unto them [the Jews] were committed the oracles of God" (Romans 3:2). Israel **kept** the Scriptures; Israel did not **create** their authority. And when the leaders of Israel set their traditions above Scripture, Jesus rebuked them with Scripture. If being the custodian of the Scriptures made an institution their master, then the Sanhedrin would have had authority over Jesus. The Catholic argument has no real basis.
 
 # 2. The apostles' writings were Scripture from the start
 
@@ -56,7 +56,7 @@ The first quotation is Deuteronomy 25:4. The second is the words of Jesus as wri
 
 "The other scriptures" means Paul's letters were already counted among the Scriptures, and already collected ("all his epistles") in Peter's lifetime.
 
-**The apostles' commands stand beside the prophets.**
+**The apostles' commands stand at the same level of auhority as the prophets.**
 
 > **2 Peter 3:2:** "That ye may be mindful of the words which were spoken before by **the holy prophets**, and of **the commandment of us the apostles** of the Lord and Saviour."
 
@@ -184,7 +184,7 @@ The East, meanwhile, never followed Rome's list. Athanasius (367), Cyril of Jeru
 
 ### The deuterocanonical books were not canonical for over a thousand years
 
-The books Catholics call "deuterocanonical" were never in the Hebrew Scriptures, and the Fathers who knew Hebrew rejected them. **Jerome**, the translator of the Latin Vulgate, wrote in its own prefaces that Wisdom, Sirach, Judith and Tobit "are not in the canon" and that the Church reads them "for the edification of the people, not to give authority to doctrines of the Church." **Pope Gregory the Great** called 1 Maccabees "not canonical." The standard medieval commentary, the _Glossa Ordinaria_, said their authority was not considered sufficient to settle disputed questions or establish Church dogma and it explicitly flagged them as non-canonical. And **Cardinal Cajetan**, the papal legate who confronted Luther, wrote in 1532, in a commentary dedicated to Pope Clement VII, that these books "are not canonical." They became canonical by decree only at the **Council of Trent in 1546**, with an anathema. (The full story, with the quotations, is on the page **Deuterocanonical Books**.)
+The books Catholics call "deuterocanonical" were never in the Hebrew Scriptures, and the Fathers who knew Hebrew rejected them. **Jerome**, the translator of the Latin Vulgate, wrote in its own prefaces that Wisdom, Sirach, Judith and Tobit "are not in the canon" and that the Church reads them "for the edification of the people, not to give authority to doctrines of the Church." **Pope Gregory the Great** called 1 Maccabees "not canonical." The standard medieval commentary, the _Glossa Ordinaria_ (which was virtually used by every medieval Catholic scholar, preacher, and university theologian), said their authority was not considered sufficient to settle disputed questions or establish Church dogma and it explicitly flagged them as non-canonical. And **Cardinal Cajetan**, the papal legate who confronted Luther, wrote in 1532, in a commentary dedicated to Pope Clement VII, that these books "are not canonical." They became canonical by decree only at the **Council of Trent in 1546**, with an anathema. (The full story, with the quotations, is on the page **Deuterocanonical Books**.)
 
 ### Trent tied the canon to the Latin text — modern Catholic Bibles left it
 

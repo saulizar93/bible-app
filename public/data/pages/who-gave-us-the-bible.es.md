@@ -6,7 +6,7 @@ Esta página responde a esa afirmación con la Escritura y con la historia. En r
 
 - **Dios** nos dio la Biblia, por medio de los **profetas**, los **apóstoles** y sus compañeros, en el momento en que la escribieron.
 - **Israel** guardó el Antiguo Testamento, y las **iglesias del primer siglo** recibieron, leyeron y copiaron el Nuevo Testamento como Escritura desde el principio, siglos antes de cualquier concilio en Roma.
-- Los concilios no hicieron inspirados a los libros. A lo sumo **reconocieron** libros que las iglesias ya habían recibido durante generaciones, y Roma les añadió libros que sus propios mayores eruditos habían dicho que no eran canónicos.
+- Los concilios no hicieron inspirados a los libros. Como mucho **reconocieron** libros que las iglesias ya habían recibido durante generaciones, y Roma les añadió libros que sus propios mayores eruditos habían dicho que no eran canónicos.
 - Cuando el latín dejó de ser la lengua del pueblo, la Iglesia romana medieval **mantuvo la Biblia encerrada en latín**, prohibió o restringió las traducciones y quemó a los traductores. Hizo falta la **sangre de mártires protestantes** para devolver las Escrituras a manos de la gente común.
 - Y una vez que la gente tuvo la Biblia, **aprendió a leer**, y los misioneros llegaron a **inventar alfabetos** para que pueblos sin escritura pudieran leer la Palabra de Dios en su propia lengua.
 
@@ -38,7 +38,7 @@ Jesús también juzgó la tradición religiosa **por** la Escritura, nunca al re
 
 Los apóstoles hablaban igual. «La Escritura la cual el Espíritu Santo habló antes **por boca de David**» (Hechos 1:16; véase también Hechos 4:25). El autor de Hebreos cita el Salmo 95 con «como dice el Espíritu Santo» (Hebreos 3:7). Pablo dice que «**toda Escritura** es dada por inspiración de Dios» (2 Timoteo 3:16), literalmente «exhalada por Dios» (_theópneustos_). Pedro dice que los santos hombres de Dios «hablaron siendo guiados por el Espíritu Santo» (2 Pedro 1:21).
 
-Fíjese en quién guardaba el Antiguo Testamento: «a ellos [los judíos] les ha sido confiada la palabra de Dios» (Romanos 3:2). Israel **guardó** las Escrituras; Israel no **creó** su autoridad. Y cuando los líderes de Israel pusieron sus tradiciones por encima de la Escritura, Jesús los reprendió con la Escritura. Si ser el custodio de las Escrituras convirtiera a una institución en su dueña, entonces el Sanedrín habría tenido autoridad sobre Jesús. El argumento católico prueba demasiado.
+Note a quién se le fué confiado el Antiguo Testamento: «a ellos [los judíos] les ha sido confiada la palabra de Dios» (Romanos 3:2). Israel **guardó** las Escrituras; Israel no **creó** su autoridad. Y cuando los líderes de Israel pusieron sus tradiciones por encima de la Escritura, Jesús los reprendió con la Escritura. Si ser el custodio de las Escrituras convirtiera a una institución en su dueña, entonces el Sanedrín habría tenido autoridad sobre Jesús. El argumento católico no tiene una base real.
 
 # 2. Los escritos de los apóstoles fueron Escritura desde el principio
 
@@ -48,7 +48,7 @@ Los escritores del Nuevo Testamento sabían que escribían con la misma autorida
 
 > **1 Timoteo 5:18:** «Porque **la Escritura dice**: No pondrás bozal al buey que trilla. Y: **Digno es el obrero de su jornal.**»
 
-La primera cita es Deuteronomio 25:4. La segunda son las palabras de Jesús tal como están escritas en **Lucas 10:7** («porque el obrero digno es de su salario»). Pablo pone un Evangelio al mismo nivel que la Ley de Moisés y llama a ambos «la Escritura», hacia el año 63 d. C., cuando los apóstoles todavía vivían.
+La primera cita es Deuteronomio 25:4. La segunda son las palabras de Jesús tal como están escritas en **Lucas 10:7** («porque el obrero digno es de su salario»). Pablo pone un Evangelio al mismo nivel que la Ley de Moisés y llama a ambos «la Escritura», alrededor del año 63 d. C., cuando los apóstoles todavía vivían.
 
 **Pedro llama Escritura a las cartas de Pablo.**
 
@@ -56,7 +56,7 @@ La primera cita es Deuteronomio 25:4. La segunda son las palabras de Jesús tal 
 
 «Las otras Escrituras» significa que las cartas de Pablo ya se contaban entre las Escrituras, y ya estaban reunidas («todas sus epístolas») en vida de Pedro.
 
-**Los mandamientos de los apóstoles están al lado de los profetas.**
+**Los mandamientos de los apóstoles están al mismo nivel de autoridad que los profetas.**
 
 > **2 Pedro 3:2:** «para que tengáis memoria de las palabras que antes han sido dichas por **los santos profetas**, y del **mandamiento de nosotros los apóstoles** del Señor y Salvador.»
 
@@ -184,7 +184,7 @@ El Oriente, mientras tanto, nunca siguió la lista de Roma. Atanasio (367), Ciri
 
 ### Los libros deuterocanónicos no fueron canónicos durante más de mil años
 
-Los libros que los católicos llaman «deuterocanónicos» nunca estuvieron en las Escrituras hebreas, y los padres que sabían hebreo los rechazaron. **Jerónimo**, el traductor de la Vulgata latina, escribió en los propios prefacios de esa Biblia que Sabiduría, Eclesiástico, Judit y Tobías «no están en el canon» y que la Iglesia los lee «para edificación del pueblo, no para dar autoridad a las doctrinas de la Iglesia». **El papa Gregorio Magno** llamó a 1 Macabeos «no canónico». El comentario medieval estándar, la _Glosa ordinaria_, señaló que su autoridad no se consideraba suficiente para resolver cuestiones controvertidas o establecer dogmas de la Iglesia, y los calificó explícitamente como no canónicos. Y el **cardenal Cayetano**, el legado papal que enfrentó a Lutero, escribió en 1532, en un comentario dedicado al papa Clemente VII, que estos libros «no son canónicos». Se volvieron canónicos por decreto solo en el **Concilio de Trento, en 1546**, con anatema. (La historia completa, con las citas, está en la página **Libros deuterocanónicos**.)
+Los libros que los católicos llaman «deuterocanónicos» nunca estuvieron en las Escrituras hebreas, y los padres que sabían hebreo los rechazaron. **Jerónimo**, el traductor de la Vulgata latina, escribió en los propios prefacios de esa Biblia que Sabiduría, Eclesiástico, Judit y Tobías «no están en el canon» y que la Iglesia los lee «para edificación del pueblo, no para dar autoridad a las doctrinas de la Iglesia». **El papa Gregorio Magno** llamó a 1 Macabeos «no canónico». El comentario medieval estándar, la _Glosa ordinaria_ (que fue utilizado prácticamente por todos los eruditos, predicadores y teólogos universitarios católicos de la época medieval), señaló que su autoridad no se consideraba suficiente para resolver cuestiones controvertidas o establecer dogmas de la Iglesia, y los calificó explícitamente como no canónicos. Y el **cardenal Cayetano**, el legado papal que enfrentó a Lutero, escribió en 1532, en un comentario dedicado al papa Clemente VII, que estos libros «no son canónicos». Se volvieron canónicos por decreto solo en el **Concilio de Trento, en 1546**, con anatema. (La historia completa, con las citas, está en la página **Libros deuterocanónicos**.)
 
 ### Trento ató el canon al texto latino, y las Biblias católicas modernas lo abandonaron
 
