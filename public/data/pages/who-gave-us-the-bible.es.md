@@ -148,7 +148,7 @@ Ireneo, que de niño había escuchado a Policarpo, cita casi todos los libros de
 | hacia 350     | Cirilo de Jerusalén                   | «No me creas porque yo te digo estas cosas, si no recibes de las Santas Escrituras la prueba» (_Catequesis_ 4.17) |
 | 367           | Atanasio, _Carta festal_ 39           | Enumera exactamente nuestros 27 libros del Nuevo Testamento, 15 años antes que Roma                               |
 
-Atanasio, obispo de Alejandría, escribió en 367 acerca de esos 27 libros:
+Atanasio, obispo de Alejandría, escribió acerca de esos 27 libros en su **Carta Festal 39** (367), la carta anual en la que el obispo de Alejandría anunciaba la fecha de la Pascua a las iglesias de Egipto:
 
 > «Estas son las fuentes de la salvación, para que el que tenga sed se sacie con las palabras vivas que contienen. Solo en ellas se proclama la doctrina de la piedad. **Que nadie les añada, ni les quite nada.**»
 
@@ -166,7 +166,7 @@ Con la Escritura pasa lo mismo. Un libro es inspirado por Dios en el momento en 
 
 El papel de la iglesia es como el de Juan el Bautista. Juan señaló a Jesús —«He aquí el Cordero de Dios» (Juan 1:29)—, pero nadie diría que Juan «nos dio» a Jesús, ni que la autoridad de Jesús dependía de Juan. «Es necesario que Él crezca, y que yo mengüe» (Juan 3:30). Una iglesia que señala a las Escrituras hace su trabajo; una iglesia que dice estar por encima de ellas porque las señaló, ha olvidado ese trabajo.
 
-Incluso el versículo que citan los católicos —la iglesia es «columna y apoyo de la verdad» (1 Timoteo 3:15)— describe una columna. Una columna sostiene algo y lo exhibe; no lo crea. Esta columna debe sostener las Escrituras si quiere permanecer como el apoyo de la verdad, tal como se muestra en el mismo versículo en contexto: «Esto **te escribo**... **para que si tardo, sepas cómo debes conducirte en la casa de Dios**, que es la iglesia del Dios viviente, columna y apoyo de la verdad» (1 Timoteo 3:14-15).
+Incluso el versículo que citan los católicos —la iglesia es «columna y apoyo de la verdad» (1 Timoteo 3:15)— describe una columna. Una columna sostiene algo y lo exhibe; no lo crea. Esta columna debe sostener las Escrituras si quiere permanecer como el apoyo de la verdad, tal como se muestra en el mismo versículo en contexto: «Esto **te escribo** (_Escritura_)... **para que si tardo, sepas cómo debes conducirte en la casa de Dios**, que es la iglesia del Dios viviente, columna y apoyo de la verdad» (1 Timoteo 3:14-15).
 
 # 5. La lista de Roma no es la Biblia católica de hoy
 

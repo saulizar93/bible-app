@@ -148,7 +148,7 @@ Irenaeus, who as a boy had heard Polycarp, quotes nearly every book of the New T
 | c. 350     | Cyril of Jerusalem              | "Do not believe me because I tell thee these things, unless thou receive from the Holy Scriptures the proof" (_Catechetical Lectures_ 4.17) |
 | 367        | Athanasius, _Festal Letter_ 39  | Lists exactly our 27 New Testament books, 15 years before Rome                                                                              |
 
-Athanasius, bishop of Alexandria, wrote of those 27 books in 367:
+Athanasius, bishop of Alexandria, wrote of those 27 books in his **39th Festal Letter** (367), the yearly letter in which the bishop of Alexandria announced the date of Easter to the churches of Egypt:
 
 > "These are fountains of salvation, that they who thirst may be satisfied with the living words they contain. In these alone is proclaimed the doctrine of godliness. **Let no man add to these, neither let him take ought from these.**"
 
@@ -166,7 +166,7 @@ Scripture is the same. A book is God-breathed the moment the prophet or apostle 
 
 The church's role is like that of John the Baptist. John pointed at Jesus — "Behold the Lamb of God" (John 1:29) — but nobody would say John "gave us" Jesus, or that Jesus' authority depended on John. "He must increase, but I must decrease" (John 3:30). A church that points to the Scriptures is doing its job; a church that claims to stand above them because it pointed to them has forgotten that job.
 
-Even the verse Catholics quote — the church is "the pillar and ground of the truth" (1 Timothy 3:15) — describes a pillar. A pillar holds something up and displays it; it does not create it. This pillar must hold Scripture if it wants to remain the ground of truth, as shown in the same verse with context - "These things **write I unto thee**... **that thou mayest know how thou oughtest to behave thyself in the house of God**, which is the church of the living God, the pillar and ground of the truth" (1 Timothy 3:14-15).
+Even the verse Catholics quote — the church is "the pillar and ground of the truth" (1 Timothy 3:15) — describes a pillar. A pillar holds something up and displays it; it does not create it. This pillar must hold Scripture if it wants to remain the ground of truth, as shown in the same verse with context - "These things **write I unto thee** (_Scripture_)... **that thou mayest know how thou oughtest to behave thyself in the house of God**, which is the church of the living God, the pillar and ground of the truth" (1 Timothy 3:14-15).
 
 # 5. Rome's list is not today's Catholic Bible
 

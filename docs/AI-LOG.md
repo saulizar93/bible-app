@@ -1112,3 +1112,4 @@
 - 2026-12-16: one-true-church (EN/ES): 'To whom they prayed' adds Hebrews 7:24-25 (ever liveth to make intercession) and why go through a creature instead of the Creator who lives to intercede.
 - 2026-12-16: who-gave-us-the-bible (EN/ES): medieval 'exceptions' paragraph (Cyril & Methodius / Stephen V 885; Bede, Lindisfarne gloss, Ælfric for Æthelweard; Bible historiale, Charles V; Alfonso X, Alba Bible) — for elites, not laity.
 - 2026-12-16: who-gave-us-the-bible (EN/ES): exceptions paragraph restructured as bullets by audience (princes/priests, monks, nobleman, kings, great lord) with Moravia, ealdorman, Master of Calatrava explained.
+- 2026-12-16: who-gave-us-the-bible (EN/ES): Athanasius quote identified as Festal Letter 39 (367), with a note on what festal letters were.
