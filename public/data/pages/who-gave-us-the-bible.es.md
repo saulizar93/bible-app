@@ -90,7 +90,7 @@ Los escritores de las generaciones que siguieron a los apóstoles citan el Nuevo
 
 ### Clemente de Roma (hacia 96 d. C.)
 
-El mismo obispo de Roma, escribiendo a Corinto, los dirige hacia la carta de Pablo y dice que Pablo la escribió bajo la inspiración del Espíritu:
+Las listas católicas llaman a Clemente el tercer o cuarto papa, pero la carta ni siquiera lleva su nombre: la escribe «la iglesia de Dios que reside en Roma». Historiadores como **Peter Lampe** (_From Paul to Valentinus: Christians at Rome in the First Two Centuries_, en alemán 1987, en inglés 2003) concluyen que en su tiempo Roma no tenía un solo obispo gobernante. Los cristianos se reunían en iglesias separadas en casas, dirigidas por un grupo de ancianos, también llamados obispos, y Clemente era **uno de esos líderes**, probablemente el que escribía a otras iglesias en nombre de todos. _El Pastor de Hermas_, escrito en Roma poco después, dice precisamente eso: «Clemente la enviará a las ciudades de fuera, porque ese es su encargo» (_Visión_ 2.4.3). Un solo obispo sobre la iglesia romana aparece solo hacia mediados del siglo II (vea **Los primeros obispos de Roma**). Así que es la iglesia de Roma, por medio de Clemente, la que dirige a los corintios hacia la carta de Pablo y dice que Pablo la escribió bajo la inspiración del Espíritu:
 
 > «Tomad **la epístola del bienaventurado apóstol Pablo**. ¿Qué os escribió al principio, cuando comenzó a predicarse el evangelio? En verdad, **bajo la inspiración del Espíritu**, os escribió acerca de sí mismo, de Cefas y de Apolos.» (_1 Clemente_ 47:1-3)
 

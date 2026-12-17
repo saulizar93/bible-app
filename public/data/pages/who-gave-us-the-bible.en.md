@@ -90,7 +90,7 @@ The writers of the generations after the apostles quote the New Testament consta
 
 ### Clement of Rome (c. A.D. 96)
 
-The bishop of Rome himself, writing to Corinth, sends them back to Paul's letter and says Paul wrote it under the Spirit's inspiration:
+Catholic lists call Clement the third or fourth pope, but the letter does not even carry his name: it is written by "the church of God which sojourns at Rome." Historians such as **Peter Lampe** (_From Paul to Valentinus: Christians at Rome in the First Two Centuries_, German 1987, English 2003) conclude that Rome in his day had no single ruling bishop. The Christians met in separate house churches, led by a group of elders, also called bishops, and Clement was **one of these leaders**, most likely the one who wrote to other churches on behalf of them all. _The Shepherd of Hermas_, written in Rome a little later, says just that: "Clement shall send it to the cities abroad, for this is his duty" (_Vision_ 2.4.3). A single bishop over the Roman church appears only around the middle of the second century (see **First Bishops of Rome**). So it is the church of Rome, through Clement, that sends the Corinthians back to Paul's letter and says Paul wrote it under the Spirit's inspiration:
 
 > "Take up **the epistle of the blessed Apostle Paul**. What did he write to you at the time when the Gospel first began to be preached? Truly, **under the inspiration of the Spirit**, he wrote to you concerning himself, and Cephas, and Apollos." (_1 Clement_ 47:1-3)
 
