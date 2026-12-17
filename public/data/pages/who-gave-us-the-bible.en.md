@@ -92,7 +92,7 @@ The writers of the generations after the apostles quote the New Testament consta
 
 The bishop of Rome himself, writing to Corinth, sends them back to Paul's letter and says Paul wrote it under the Spirit's inspiration:
 
-> "Take up the epistle of the blessed Apostle Paul. What did he write to you at the time when the Gospel first began to be preached? Truly, **under the inspiration of the Spirit**, he wrote to you concerning himself, and Cephas, and Apollos." (_1 Clement_ 47:1-3)
+> "Take up **the epistle of the blessed Apostle Paul**. What did he write to you at the time when the Gospel first began to be preached? Truly, **under the inspiration of the Spirit**, he wrote to you concerning himself, and Cephas, and Apollos." (_1 Clement_ 47:1-3)
 
 The letter also quotes or echoes Hebrews, Romans, 1 Corinthians and the words of Jesus as found in the Gospels. Note that the church of Rome in A.D. 96 was writing in **Greek**, the common language of the empire.
 
@@ -106,7 +106,7 @@ He reminds the Ephesians of Paul, "who in all his Epistles makes mention of you"
 
 ### Polycarp of Smyrna (c. 110–140)
 
-A disciple of the apostle John, Polycarp quotes Ephesians 4:26 and calls it **Scripture**:
+A supposed disciple of the apostle John, Polycarp quotes Ephesians 4:26 and calls it **Scripture**:
 
 > "For I trust that ye are well versed in **the Sacred Scriptures**… It is declared then **in these Scriptures**, 'Be ye angry, and sin not,' and, 'Let not the sun go down upon your wrath.'" (_To the Philippians_ 12:1)
 

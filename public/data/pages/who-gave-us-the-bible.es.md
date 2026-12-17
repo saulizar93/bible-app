@@ -90,15 +90,15 @@ Los escritores de las generaciones que siguieron a los apóstoles citan el Nuevo
 
 ### Clemente de Roma (hacia 96 d. C.)
 
-El propio obispo de Roma, escribiendo a Corinto, los remite a la carta de Pablo y dice que Pablo la escribió bajo la inspiración del Espíritu:
+El mismo obispo de Roma, escribiendo a Corinto, los dirige hacia la carta de Pablo y dice que Pablo la escribió bajo la inspiración del Espíritu:
 
-> «Tomad la epístola del bienaventurado apóstol Pablo. ¿Qué os escribió al principio, cuando comenzó a predicarse el evangelio? En verdad, **bajo la inspiración del Espíritu**, os escribió acerca de sí mismo, de Cefas y de Apolos.» (_1 Clemente_ 47:1-3)
+> «Tomad **la epístola del bienaventurado apóstol Pablo**. ¿Qué os escribió al principio, cuando comenzó a predicarse el evangelio? En verdad, **bajo la inspiración del Espíritu**, os escribió acerca de sí mismo, de Cefas y de Apolos.» (_1 Clemente_ 47:1-3)
 
-La carta también cita o recuerda Hebreos, Romanos, 1 Corintios y las palabras de Jesús tal como están en los Evangelios. Note que la iglesia de Roma en el año 96 escribía en **griego**, la lengua común del imperio.
+La carta también cita o alude a Hebreos, Romanos, 1 Corintios y las palabras de Jesús tal como están en los Evangelios. Note que la iglesia de Roma en el año 96 escribía en **griego**, la lengua común del imperio.
 
 ### Ignacio de Antioquía (hacia 107–110)
 
-Camino del martirio en Roma, Ignacio distinguió sus propias cartas de la autoridad de los apóstoles:
+En camino hacia su martirio en Roma, Ignacio distinguió sus propias cartas de la autoridad de los apóstoles:
 
 > «No os doy órdenes como Pedro y Pablo. **Ellos eran apóstoles**; yo, un condenado.» (_A los romanos_ 4)
 
@@ -106,7 +106,7 @@ Recuerda a los efesios a Pablo, «quien en todas sus epístolas hace mención de
 
 ### Policarpo de Esmirna (hacia 110–140)
 
-Discípulo del apóstol Juan, Policarpo cita Efesios 4:26 y lo llama **Escritura**:
+Un supuesto discípulo del apóstol Juan, Policarpo cita Efesios 4:26 y lo llama **Escritura**:
 
 > «Confío en que estáis bien versados en **las Sagradas Escrituras**… Se dice, pues, **en estas Escrituras**: “Airaos, y no pequéis”, y: “No se ponga el sol sobre vuestro enojo”.» (_A los filipenses_ 12:1)
 
