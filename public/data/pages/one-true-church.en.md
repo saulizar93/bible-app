@@ -60,9 +60,9 @@ A church is a pillar of the truth **as long as it holds up God's Word**. A pilla
 
 **6. Paul's writings are the Lord's commandments,** and Peter counts them among "the scriptures."
 
-> **1 Corinthians 14:37:** "If any man think himself to be a prophet, or spiritual, let him acknowledge that the things that I write unto you are the commandments of the Lord."
+> **1 Corinthians 14:37:** "If any man think himself to be a prophet, or spiritual, let him acknowledge that the things that I write unto you **are the commandments of the Lord**."
 
-> **2 Peter 3:15-16:** "And account that the longsuffering of our Lord is salvation; even as our beloved brother Paul also according to the wisdom given unto him hath written unto you; As also in all his epistles, speaking in them of these things; in which are some things hard to be understood, which they that are unlearned and unstable wrest, as they do also the other scriptures, unto their own destruction."
+> **2 Peter 3:15-16:** "And account that the longsuffering of our Lord is salvation; even as our beloved brother **Paul also according to the wisdom given unto him hath written unto you**; As also **in all his epistles**, speaking in them of these things; in which are some things hard to be understood, which they that are unlearned and unstable wrest, **as they do also the other scriptures**, unto their own destruction."
 
 **7. The faith was delivered once for all.** It does not change or grow. Anyone who changes it, adds to it or takes from it is under God's curse — not those who refuse the additions.
 

@@ -60,9 +60,9 @@ Una iglesia es columna de la verdad **mientras sostenga la Palabra de Dios**. Un
 
 **6. Los escritos de Pablo son mandamientos del Señor,** y Pedro los cuenta entre «las otras Escrituras».
 
-> **1 Corintios 14:37:** «Si alguno se cree profeta, o espiritual, reconozca que lo que os escribo son mandamientos del Señor.»
+> **1 Corintios 14:37:** «Si alguno se cree profeta, o espiritual, reconozca que lo que os escribo **son mandamientos del Señor**.»
 
-> **2 Pedro 3:15-16:** «Y considerad la paciencia de nuestro Señor por salvación; como también nuestro amado hermano Pablo, según la sabiduría que le ha sido dada, os ha escrito, como también en todas sus epístolas, hablando en ellas de estas cosas; entre las cuales hay algunas difíciles de entender, las cuales los indoctos e inconstantes tuercen, como también las otras Escrituras, para su propia perdición.»
+> **2 Pedro 3:15-16:** «Y considerad la paciencia de nuestro Señor por salvación; como también nuestro amado hermano **Pablo, según la sabiduría que le ha sido dada, os ha escrito**, como también **en todas sus epístolas**, hablando en ellas de estas cosas; entre las cuales hay algunas difíciles de entender, las cuales los indoctos e inconstantes tuercen, **como también las otras Escrituras**, para su propia perdición.»
 
 **7. La fe fue dada una vez para siempre.** No cambia ni crece. Quien la cambia, le añade o le quita, está bajo la maldición de Dios; no quienes rechazan los añadidos.
 
@@ -86,7 +86,7 @@ Una iglesia es columna de la verdad **mientras sostenga la Palabra de Dios**. Un
 
 La palabra griega que se traduce «iglesia» es **_ekklesía_**, de _ek_ («fuera») y _kaléō_ («llamar»): el pueblo **llamado fuera**, una **asamblea** o **congregación**. En Hechos 19 la misma palabra se usa para la asamblea del pueblo de Éfeso (Hechos 19:32, 39, 41), y los judíos reunidos en el desierto también fueron llamados **_ekklesia_** (Hechos 7:38). Nunca significa un edificio, y nunca significa una jerarquía.
 
-**William Tyndale** tradujo _ekklesía_ como «**congregación**» en su Nuevo Testamento inglés (1526). Sir Tomás Moro atacó su traducción precisamente por esto, y por palabras como «anciano» en lugar de «sacerdote» y «arrepentíos» en lugar de «haced penitencia», porque esas palabras socavaban las pretensiones de la institución. Tyndale fue condenado como hereje, estrangulado y quemado en 1536. (En español, Casiodoro de Reina, en la _Biblia del Oso_ de 1569, también usó «congregación» en muchos lugares.)
+**William Tyndale** tradujo _ekklesía_ como «**congregación**» en su Nuevo Testamento inglés (1526). Sir Tomás Moro atacó su traducción precisamente por esto, y por palabras como «anciano» en lugar de «sacerdote» y «arrepentíos» en lugar de «haced penitencia», porque esas palabras desafiaban las pretensiones de la institución. Tyndale fue condenado como hereje, estrangulado y quemado en 1536. (En español, Casiodoro de Reina, en la _Biblia del Oso_ de 1569, también usó «congregación» en muchos lugares.)
 
 Dios no habita en templos hechos de manos. **Nosotros** somos su templo:
 

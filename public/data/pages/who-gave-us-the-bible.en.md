@@ -253,7 +253,7 @@ The Bible came back to the people of Europe through men and women who paid for i
 
 ### Bohemia
 
-- **Jan Hus**, who preached in Czech and followed Wycliffe's teaching on Scripture, came to the Council of Constance under a safe-conduct and was burned on July 6, 1415.
+- **Jan Hus**, who preached in Czech and followed Wycliffe's teaching on Scripture, came to the Council of Constance under a safe-conduct that the church violated, and was then burned on July 6, 1415.
 
 ### Spain — the story of our Spanish Bible
 
@@ -290,7 +290,7 @@ Evangelical missionaries carried it to the ends of the earth, reducing hundreds 
 - **Lisu (Burma and China):** **James O. Fraser** of the China Inland Mission, with Karen evangelist Sara Ba Thaw, created the Fraser alphabet (c. 1915); the Lisu New Testament followed in 1938.
 - **Wycliffe and SIL:** **Cameron Townsend**, an American missionary in Guatemala, translated the New Testament into Kaqchikel when a man asked him, "If your God is so great, why doesn't He speak my language?" In 1934 he started the training camp that became **Wycliffe Bible Translators** and **SIL** (1942) — named after John Wycliffe — and their first field was the indigenous languages of Mexico. As of 2024, the Wycliffe Global Alliance reports a complete Bible in **756** languages, a New Testament in **1,726** more, and portions of Scripture in another **1,274**.
 
-"After this I beheld, and, lo, a great multitude, which no man could number, **of all nations, and kindreds, and people, and tongues**, stood before the throne, and before the Lamb" (Revelation 7:9).
+> **Revelation 7:9:** "After this I beheld, and, lo, a great multitude, which no man could number, **of all nations, and kindreds, and people, and tongues**, stood before the throne, and before the Lamb."
 
 # 11. Common objections
 
@@ -306,4 +306,6 @@ The Catholic Church did not give us the Bible. God gave it, "at sundry times and
 
 At most, the councils **recognized** what the churches already received — and Rome added to it books that Jerome, Gregory the Great and Cardinal Cajetan said were not canonical, tied them to a Latin text that Rome itself later abandoned, and for a thousand years kept the Bible in a language the people could not read, forbidding, burning and punishing those who translated it. The Bible we hold in our own language today was paid for by the blood of men like Tyndale, Hus and Julián Hernández, and carried to the nations by missionaries who taught the world to read.
 
-"To the law and to the testimony: if they speak not according to this word, it is because there is no light in them" (Isaiah 8:20). "Search the scriptures… they are they which testify of me" (John 5:39).
+> **Isaiah 8:20:** "To the law and to the testimony: if they speak not according to this word, it is because there is no light in them."
+
+> **John 5:39:** "Search the scriptures… they are they which testify of me."

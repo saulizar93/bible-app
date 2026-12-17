@@ -253,13 +253,13 @@ La Biblia volvió al pueblo de Europa por medio de hombres y mujeres que la paga
 
 ### Bohemia
 
-- **Jan Hus**, que predicaba en checo y seguía la enseñanza de Wycliffe sobre la Escritura, llegó al Concilio de Constanza con un salvoconducto y fue quemado el 6 de julio de 1415.
+- **Jan Hus**, que predicaba en checo y seguía la enseñanza de Wycliffe sobre la Escritura, llegó al Concilio de Constanza con una promesa de salvoconducto que fue violada por la iglesia, y después fue quemado el 6 de julio de 1415.
 
 ### España: la historia de nuestra Biblia en español
 
 - **Francisco de Enzinas** tradujo el Nuevo Testamento al español (1543) y se lo presentó al emperador Carlos V; fue encarcelado y escapó. Su hermano **Jaime de Enzinas** fue quemado en Roma en 1547.
 - **Juan Pérez de Pineda** publicó un Nuevo Testamento en español en Ginebra (1556) y fue quemado en efigie (significa que un muñeco, una figura o una representación física de una persona es quemada públicamente como una ejecución simbólica o como expresión de un odio intenso).
-- **Julián Hernández** («Julianillo»), un hombre de baja estatura que introducía Nuevos Testamentos en español en Sevilla escondidos en toneles de vino, fue capturado, encarcelado y torturado durante tres años, y quemado en Sevilla el 22 de diciembre de 1560.
+- **Julián Hernández** («Julianillo»), un hombre de baja estatura que introducía Nuevos Testamentos en español en Sevilla escondidos en barriles de vino, fue capturado, encarcelado y torturado durante tres años, y quemado en Sevilla el 22 de diciembre de 1560.
 - **Constantino Ponce de la Fuente**, predicador de la catedral de Sevilla, murió en la cárcel de la Inquisición; sus huesos y su efigie fueron quemados. El **doctor Juan Gil (Egidio)** fue desenterrado y quemado ese mismo año.
 - **Casiodoro de Reina**, monje de San Isidoro del Campo en Sevilla, huyó con otros monjes en 1557. La Inquisición lo quemó en efigie en Sevilla en 1562. Perseguido por toda Europa, terminó la primera Biblia completa en español traducida del hebreo y el griego, la **Biblia del Oso**, impresa en Basilea en **1569**.
 - **Cipriano de Valera**, otro de aquellos monjes, la revisó en Ámsterdam en **1602**. Toda Biblia Reina-Valera —la de 1909, la de 1960, la RVG y la RVO de esta aplicación— desciende de la obra de estos fugitivos.
@@ -290,7 +290,7 @@ Los misioneros evangélicos lo llevaron hasta lo último de la tierra, poniendo 
 - **Lisu (Birmania y China):** **James O. Fraser**, de la Misión al Interior de China, con el evangelista karen Sara Ba Thaw, creó el alfabeto Fraser (hacia 1915); el Nuevo Testamento lisu siguió en 1938.
 - **Wycliffe e ILV:** **Cameron Townsend**, misionero estadounidense en Guatemala, tradujo el Nuevo Testamento al kaqchikel después de que un hombre le preguntara: «Si tu Dios es tan grande, ¿por qué no habla mi idioma?». En 1934 inició el campamento de formación que se convirtió en **Traductores Bíblicos Wycliffe** y el **Instituto Lingüístico de Verano** (1942), con el nombre de Juan Wycliffe, y su primer campo fueron las lenguas indígenas de México. En 2024, la Alianza Global Wycliffe informa que hay una Biblia completa en **756** idiomas, un Nuevo Testamento en otros **1.726** y porciones de la Escritura en otros **1.274**.
 
-«Después de estas cosas miré, y he aquí una gran multitud, la cual ninguno podía contar, **de todas las naciones y tribus y pueblos y lenguas**, que estaban delante del trono y en la presencia del Cordero» (Apocalipsis 7:9).
+> **Apocalipsis 7:9:** «Después de estas cosas miré, y he aquí una gran multitud, la cual ninguno podía contar, **de todas las naciones y tribus y pueblos y lenguas**, que estaban delante del trono y en la presencia del Cordero».
 
 # 11. Objeciones comunes
 
@@ -304,6 +304,8 @@ Los misioneros evangélicos lo llevaron hasta lo último de la tierra, poniendo 
 
 La Iglesia católica no nos dio la Biblia. Dios la dio, «habiendo hablado muchas veces y en muchas maneras en otro tiempo a los padres por los profetas», y «en estos postreros días… por su Hijo» (Hebreos 1:1-2), por medio de los apóstoles que Él escogió y de los compañeros que escribieron con ellos. Israel preservó el Antiguo Testamento; las iglesias apostólicas recibieron, leyeron y copiaron el Nuevo Testamento como Escritura desde el primer siglo, y los padres lo citaron como Escritura mucho antes de cualquier concilio en Roma.
 
-A lo sumo, los concilios **reconocieron** lo que las iglesias ya habían recibido, y Roma le añadió libros que Jerónimo, Gregorio Magno y el cardenal Cayetano dijeron que no eran canónicos, los ató a un texto latino que la misma Roma abandonó después, y durante mil años mantuvo la Biblia en una lengua que el pueblo no podía leer, prohibiendo, quemando y castigando a quienes la traducían. La Biblia que hoy tenemos en nuestra propia lengua se pagó con la sangre de hombres como Tyndale, Hus y Julián Hernández, y la llevaron a las naciones misioneros que enseñaron a leer al mundo.
+Como mucho, los concilios **reconocieron** lo que las iglesias ya habían recibido, y Roma le añadió libros que Jerónimo, Gregorio Magno y el cardenal Cayetano dijeron que no eran canónicos, los ató a un texto latino que la misma Roma abandonó después, y durante mil años mantuvo la Biblia en una lengua que el pueblo no podía leer, prohibiendo, quemando y castigando a quienes la traducían. La Biblia que hoy tenemos en nuestra propia lengua se pagó con la sangre de hombres como Tyndale, Hus y Julián Hernández, y la llevaron a las naciones misioneros que enseñaron a leer al mundo.
 
-«¡A la ley y al testimonio! Si no dijeren conforme a esto, es porque no hay luz en ellos» (Isaías 8:20). «Escudriñad las Escrituras… ellas son las que dan testimonio de mí» (Juan 5:39).
+> **Isaías 8:20:** «¡A la ley y al testimonio! Si no dijeren conforme a esto, es porque no hay luz en ellos».
+
+> **Juan 5:39:** «Escudriñad las Escrituras… ellas son las que dan testimonio de mí».
