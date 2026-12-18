@@ -1126,3 +1126,4 @@
 - 2026-12-18: translations (EN/ES): Catholic turning-point paragraph adds the Spanish side (Nácar-Colunga 1944, Straubinger, Biblia de Jerusalén 1967, Biblia Latinoamericana 1972 for laity; Reina 1569).
 - 2026-12-18: translations (EN/ES): Vulgate-influence list adds Ephesians 5:32 'sacrament' (Douay) vs mystērion.
 - 2026-12-18: translations (EN/ES): Douay-Rheims paragraph explains Trent's 'authentic' (Session 4 decree wording; Pius XII DAS 21 juridical, not critical).
+- 2026-12-18: translations (EN/ES): after Pius XII 'juridical' note, adds Sixtine Vulgate 1590 (Aeternus ille), withdrawn; Clementine 1592; Nova Vulgata 1979.
