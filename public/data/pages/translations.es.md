@@ -81,13 +81,14 @@ La LSV fue publicada por **Covenant Press** el 2 de febrero de 2020 como una rev
 
 ¿Qué tan literal es? Algunos ejemplos que puede comprobar en la aplicación:
 
-- El nombre de Dios se escribe como está en hebreo: «**YHWH** [is] my shepherd» (Salmo 23:1).
-- Las palabras añadidas por la gramática inglesa van entre corchetes: «In **[the]** beginning God created the heavens and the earth» (Génesis 1:1).
-- Se conserva el presente griego: «everyone who **is believing** in Him», «todo aquel que **está creyendo** en Él» (Juan 3:16).
-- _Aiṓnios_ se traduce «continuo»: «**continuous** life», «vida **continua**» (Juan 3:16; Mateo 25:46).
-- _Metanoéō_ se traduce «convertirse»: «**Convert**, and each of you be **immersed** on the Name of Jesus Christ» (Hechos 2:38).
-- _Baptízō_ se traduce «**sumergir**» (_immerse_), su sentido literal, en lugar de la transliteración «bautizar»: «**immersing** them into the Name…» (Mateo 28:19).
-- _Ekklēsía_ se traduce «**asamblea**» (_assembly_) en lugar de «iglesia»: «on this rock I will build My **Assembly**» (Mateo 16:18).
+- El nombre de Dios se escribe como está en hebreo: «**YHWH** [is] my shepherd» (Salmo 23:1). La KJV y la BSB: «The **LORD** is my shepherd», siguiendo la costumbre judía de leer _Adonai_ («Señor») en lugar del Nombre.
+- Las palabras añadidas por la gramática inglesa van entre corchetes: «In **[the]** beginning God created the heavens and the earth» (Génesis 1:1). La KJV imprime esas palabras en cursiva; la BSB no las marca.
+- Se conserva el presente griego: «everyone who **is believing** in Him», «todo aquel que **está creyendo** en Él» (Juan 3:16). La KJV: «whosoever **believeth** in him»; la BSB: «everyone who **believes** in Him» («todo aquel que **cree**»).
+- _Aiṓnios_ se traduce «continuo»: «**continuous** life», «vida **continua**» (Juan 3:16; Mateo 25:46). La KJV: «**everlasting** life», «life **eternal**»; la BSB: «**eternal** life» («vida **eterna**»).
+- _Metanoéō_ se traduce «convertirse»: «**Convert**, and each of you be **immersed** on the Name of Jesus Christ» (Hechos 2:38). La KJV y la BSB: «**Repent**, and be **baptized**… in the name of Jesus Christ» («**Arrepentíos**, y **bautícese**…»).
+- _Baptízō_ se traduce «**sumergir**» (_immerse_), su sentido literal, en lugar de la transliteración «bautizar»: «**immersing** them into the Name…» (Mateo 28:19). La KJV y la BSB: «**baptizing** them in the name…» («**bautizándolos**»).
+- _Ekklēsía_ se traduce «**asamblea**» (_assembly_) en lugar de «iglesia»: «on this rock I will build My **Assembly**» (Mateo 16:18). La KJV y la BSB: «my **church**» («mi **iglesia**»).
+- _Géenna_ se conserva como nombre de lugar, «**Gehena**»: «will be in danger of the **Gehenna** of fire» (Mateo 5:22). La KJV: «**hell** fire»; la BSB: «the fire of **hell**» («el fuego del **infierno**»). La Gehena es el valle de Hinom, fuera de Jerusalén, donde se habían quemado niños a Moloc y que los profetas convirtieron en imagen del juicio (Jeremías 7:31-32); conservar el nombre conserva esa imagen, y la distingue de _Hádēs_, que la KJV también traduce «hell».
 
 La LSV se publica bajo la licencia **Creative Commons Atribución-CompartirIgual 4.0** (CC BY-SA), que permite a cualquiera copiarla, compartirla e incluso venderla, siempre que se dé crédito a la LSV y que cualquier versión adaptada se comparta bajo la misma licencia.
 

@@ -81,13 +81,14 @@ The LSV was published by **Covenant Press** on February 2, 2020, as a thorough r
 
 How literal is it? A few examples you can check in the app:
 
-- God's name is written as it stands in Hebrew: "**YHWH** [is] my shepherd" (Psalm 23:1).
-- Words added for English grammar are put in brackets: "In **[the]** beginning God created the heavens and the earth" (Genesis 1:1).
-- The Greek present tense is kept: "everyone who **is believing** in Him" (John 3:16).
-- _Aiōnios_ is rendered "continuous": "**continuous** life" (John 3:16; Matthew 25:46).
-- _Metanoeō_ is rendered "convert": "**Convert**, and each of you be **immersed** on the Name of Jesus Christ" (Acts 2:38).
-- _Baptizō_ is rendered "**immerse**" — its literal meaning — instead of the transliteration "baptize": "**immersing** them into the Name…" (Matthew 28:19).
-- _Ekklēsia_ is rendered "**assembly**" instead of "church": "on this rock I will build My **Assembly**" (Matthew 16:18).
+- God's name is written as it stands in Hebrew: "**YHWH** [is] my shepherd" (Psalm 23:1). The KJV and BSB: "The **LORD** is my shepherd," following the Jewish custom of reading _Adonai_ ("Lord") in place of the Name.
+- Words added for English grammar are put in brackets: "In **[the]** beginning God created the heavens and the earth" (Genesis 1:1). The KJV prints such words in italics; the BSB does not mark them.
+- The Greek present tense is kept: "everyone who **is believing** in Him" (John 3:16). The KJV: "whosoever **believeth** in him"; the BSB: "everyone who **believes** in Him."
+- _Aiōnios_ is rendered "continuous": "**continuous** life" (John 3:16; Matthew 25:46). The KJV: "**everlasting** life," "life **eternal**"; the BSB: "**eternal** life."
+- _Metanoeō_ is rendered "convert": "**Convert**, and each of you be **immersed** on the Name of Jesus Christ" (Acts 2:38). The KJV and BSB: "**Repent**, and be **baptized**… in the name of Jesus Christ."
+- _Baptizō_ is rendered "**immerse**" — its literal meaning — instead of the transliteration "baptize": "**immersing** them into the Name…" (Matthew 28:19). The KJV and BSB: "**baptizing** them in the name…"
+- _Ekklēsia_ is rendered "**assembly**" instead of "church": "on this rock I will build My **Assembly**" (Matthew 16:18). The KJV: "my **church**"; the BSB: "My **church**."
+- _Geenna_ is kept as a place name, "**Gehenna**": "will be in danger of the **Gehenna** of fire" (Matthew 5:22). The KJV: "**hell** fire"; the BSB: "the fire of **hell**." Gehenna is the Valley of Hinnom outside Jerusalem, where children had been burned to Molech and which the prophets made a picture of judgment (Jeremiah 7:31-32); keeping the name keeps that picture, and distinguishes it from _Hadēs_, which the KJV also translates "hell."
 
 The LSV is released under a **Creative Commons Attribution-ShareAlike 4.0** license (CC BY-SA), which allows anyone to copy, share and even sell it, as long as the LSV is credited and any adapted version is shared under the same license.
 
