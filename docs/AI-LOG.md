@@ -1128,3 +1128,4 @@
 - 2026-12-18: translations (EN/ES): Douay-Rheims paragraph explains Trent's 'authentic' (Session 4 decree wording; Pius XII DAS 21 juridical, not critical).
 - 2026-12-18: translations (EN/ES): after Pius XII 'juridical' note, adds Sixtine Vulgate 1590 (Aeternus ille), withdrawn; Clementine 1592; Nova Vulgata 1979.
 - 2026-12-18: translations (EN/ES): LSV literalness examples now compare KJV/BSB renderings; new Gehenna example (Mt 5:22; Jer 7:31-32; vs Hades).
+- 2026-12-18: translations (EN/ES): 'Church, not congregation' adds ekklēsia = qahal of Israel (Deut 9:10; Acts 7:38 'church in the wilderness'; Ps 22:22 vs Heb 2:12).
