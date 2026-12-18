@@ -1121,3 +1121,4 @@
 - 2026-12-17: InfoPanel.css: on screens ≥1200px the docked info pages panel widens to clamp(320px, 30vw, 560px).
 - 2026-12-17: manipulations (EN/ES): references table — Biblia de Navarra (2004) adds Judit 9:10, Lucas 1:28, 1 Corintios 9:5; every row tagged [Catholic]/[Jehovah's Witness]/[Protestant] (GNT, CEB).
 - 2026-12-17: manipulations (EN/ES): table adds [Catholic] Biblia de la Iglesia en América (2019): Mateo 1:25; 6:7 · Lucas 1:28; 11:28 · 1 Corintios 9:5.
+- 2026-12-17: manipulations (EN/ES): Matthew 6:7 bullet explains battalogeō (from battos 'stammerer', debated), Vulgate 'multum loqui' origin of 'speak much', and polylogia in the next clause.
