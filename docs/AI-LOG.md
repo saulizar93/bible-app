@@ -1116,3 +1116,4 @@
 - 2026-12-16: who-gave-us-the-bible (EN/ES): Clement intro reworded — letter from the church at Rome; Lampe (From Paul to Valentinus) on house churches/collective elders; Clement as correspondent (Hermas Vis. 2.4.3); monarchical bishop mid-2nd c.
 - 2026-12-16: who-gave-us-the-bible (EN/ES): 2 Thess 2:15 — two means (word/letter) of the same teaching, not two complementary sources; eite…eite; 2 Thess 2:5.
 - 2026-12-17: deuterocanonical (EN/ES): section 7 adds recensions — Judith (no Semitic original, three Greek families, Old Latin forms, Syriac), Esther (LXX vs Alpha text), Daniel (Old Greek vs Theodotion), summary line.
+- 2026-12-17: deuterocanonical (EN/ES): Cajetan 'Thomist' explained (school of Aquinas; his Summa commentary in the Leonine edition).

@@ -53,7 +53,7 @@ La opinión de Jerónimo se convirtió en la opinión normal de la iglesia occid
 
 # 5. En plena Reforma, hasta los adversarios de Lutero estaban de acuerdo
 
-El testigo más llamativo es el **cardenal Cayetano** (Tomás de Vio), el legado papal que se enfrentó a **Martín Lutero** en Augsburgo en 1518 y el principal teólogo tomista de su época. En 1532 —catorce años antes de Trento— terminó un comentario sobre los libros históricos del Antiguo Testamento, **dedicado al papa Clemente VII**, y lo cerró con estas palabras:
+El testigo más llamativo es el **cardenal Cayetano** (Tomás de Vio), el legado papal que se enfrentó a **Martín Lutero** en Augsburgo en 1518 y el principal teólogo tomista de su época, es decir, el intérprete más destacado de **Tomás de Aquino** (m. 1274), el teólogo medieval cuya enseñanza la Iglesia católica tiene como norma. El comentario de Cayetano a la _Suma_ de Aquino todavía se imprime junto con ella en la edición oficial leonina. En 1532 —catorce años antes de Trento— terminó un comentario sobre los libros históricos del Antiguo Testamento, **dedicado al papa Clemente VII**, y lo cerró con estas palabras:
 
 > «Aquí terminamos nuestros comentarios sobre los libros históricos del Antiguo Testamento. Porque los demás (es decir, Judit, Tobías y los libros de los Macabeos) san Jerónimo los cuenta fuera de los libros canónicos y los coloca entre los apócrifos, junto con Sabiduría y Eclesiástico… No te inquietes si encuentras estos libros entre los canónicos en los concilios… Estos libros… **no son canónicos, es decir, no tienen carácter de regla para confirmar asuntos de fe**».
 

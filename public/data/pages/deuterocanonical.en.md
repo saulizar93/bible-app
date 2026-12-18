@@ -53,7 +53,7 @@ Jerome's view became the standard view of the learned Western Church through the
 
 # 5. During the Reformation, even Luther's opponents agreed
 
-The most striking witness is **Cardinal Cajetan** (Thomas de Vio), the papal legate who confronted **Martin Luther** at Augsburg in 1518 and the leading Thomist theologian of his day. In 1532 — fourteen years before Trent — he finished a commentary on the historical books of the Old Testament, **dedicated to Pope Clement VII**, and closed it with these words:
+The most striking witness is **Cardinal Cajetan** (Thomas de Vio), the papal legate who confronted **Martin Luther** at Augsburg in 1518 and the leading Thomist theologian of his day — that is, the foremost interpreter of **Thomas Aquinas** (d. 1274), the medieval theologian whose teaching the Catholic Church holds as its standard. Cajetan's commentary on Aquinas' _Summa_ is still printed with it in the official Leonine edition. In 1532 — fourteen years before Trent — he finished a commentary on the historical books of the Old Testament, **dedicated to Pope Clement VII**, and closed it with these words:
 
 > "Here we close our commentaries on the historical books of the Old Testament. For the rest (that is, Judith, Tobit, and the books of Maccabees) are counted by St. Jerome out of the canonical books, and are placed amongst the Apocrypha, along with Wisdom and Ecclesiasticus… Nor be disturbed if you find these books among the canonical ones in councils… These books… **are not canonical, that is, not in the nature of a rule for confirming matters of faith.**"
 
