@@ -229,7 +229,22 @@ The RVG is a revision of the Reina-Valera prepared by **Dr. Humberto Gómez Caba
 - **Revelation 22:14:** RVG "Bienaventurados los que **guardan sus mandamientos**" — RV1960 "Bienaventurados los que **lavan sus ropas**" (the Critical Text reading).
 - **Mark 1:2:** RVG "Como está escrito **en los profetas**" — RV1960 "Como está escrito **en Isaías el profeta**."
 - **Luke 2:22:** RVG "los días de la purificación **de ella**" — RV1960 "de la purificación **de ellos**."
-- **1 Peter 2:2:** RVG "para que por ella crezcáis" — RV1960 adds "para que por ella crezcáis **para salvación**," a phrase absent from the Textus Receptus; it comes from the Critical Text.
+- **1 Peter 2:2:** RVG "la leche no adulterada **de la palabra**, para que por ella crezcáis" — RV1960 "la leche **espiritual** no adulterada"; and the RV1960 adds "para que por ella crezcáis **para salvación**," a phrase absent from the Textus Receptus; it comes from the Critical Text.
+- **Daniel 3:25:** RVG "el parecer del cuarto es semejante **al Hijo de Dios**" — RV1960 "el aspecto del cuarto es semejante **a hijo de los dioses**."
+- **Matthew 5:22:** RVG "cualquiera que **sin razón** se enojare contra su hermano, estará en peligro del juicio" — RV1960 "cualquiera que se enoje contra su hermano, será culpable de juicio."
+- **Mark 2:17:** RVG "No he venido a llamar a justos, sino a pecadores **al arrepentimiento**" — RV1960 "No he venido a llamar a justos, sino a pecadores."
+- **Mark 9:24:** RVG "**Señor**, creo, ayuda mi incredulidad" — RV1960 "Creo; ayuda mi incredulidad."
+- **Mark 11:10:** RVG "que viene **en el nombre del Señor**" — RV1960 "que viene."
+- **Luke 4:41:** RVG "Tú eres **Cristo**, el Hijo de Dios" — RV1960 "Tú eres el Hijo de Dios."
+- **Acts 6:8:** RVG "Y Esteban, lleno de **fe** y de poder" — RV1960 "Y Esteban, lleno de **gracia** y de poder."
+- **Acts 7:30:** RVG "**el Ángel del Señor**" — RV1960 "**un ángel**."
+- **Acts 9:29:** RVG "en el nombre del Señor **Jesús**" — RV1960 "en el nombre del Señor."
+- **Acts 20:28:** RVG "para apacentar la iglesia **de Dios**, la cual Él compró con su propia sangre" — RV1960 "para apacentar la iglesia **del Señor**, la cual él ganó por su propia sangre."
+- **Romans 1:16:** RVG "Porque no me avergüenzo del evangelio **de Cristo**" — RV1960 "Porque no me avergüenzo del evangelio."
+- **1 Corinthians 2:13:** RVG "el Espíritu **Santo**" — RV1960 "el Espíritu."
+- **1 Corinthians 7:5:** RVG "para ocuparos en **ayuno y** oración" — RV1960 "para ocuparos sosegadamente en la oración."
+- **Ephesians 3:9:** RVG "Dios, que creó todas las cosas **por Jesucristo**" — RV1960 "Dios, que creó todas las cosas."
+- **1 John 3:16:** RVG "En esto conocemos el amor **de Dios**" — RV1960 "En esto hemos conocido el amor."
 
 **Why "caridad"?** _Caridad_ is not a mistake for "love." It comes from the Latin _caritas_, the word the Vulgate used for the Greek _agapē_ — the self-giving love of God and of neighbor, as distinct from _erōs_ (desire) or mere affection. Wycliffe, the Douay-Rheims and the KJV all wrote "charity" in 1 Corinthians 13 (the KJV uses "charity" 28 times); Reina's own Bible of 1569 and the RV1909 wrote "caridad." In older English and Spanish the word meant exactly that: the highest Christian love, a love that acts. Over time "charity" and "caridad" came to mean "almsgiving," so most modern versions (including the RV1960) switched to "amor." The RVG and the KJV keep the older word.
 

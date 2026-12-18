@@ -1122,3 +1122,4 @@
 - 2026-12-17: manipulations (EN/ES): references table — Biblia de Navarra (2004) adds Judit 9:10, Lucas 1:28, 1 Corintios 9:5; every row tagged [Catholic]/[Jehovah's Witness]/[Protestant] (GNT, CEB).
 - 2026-12-17: manipulations (EN/ES): table adds [Catholic] Biblia de la Iglesia en América (2019): Mateo 1:25; 6:7 · Lucas 1:28; 11:28 · 1 Corintios 9:5.
 - 2026-12-17: manipulations (EN/ES): Matthew 6:7 bullet explains battalogeō (from battos 'stammerer', debated), Vulgate 'multum loqui' origin of 'speak much', and polylogia in the next clause.
+- 2026-12-18: translations (EN/ES): RVG vs RV1960 list adds 15 examples (Dan 3:25, Mt 5:22, Mk 2:17, 9:24, 11:10, Lk 4:41, Acts 6:8, 7:30, 9:29, 20:28, Rom 1:16, 1 Cor 2:13, 7:5, Eph 3:9, 1 Jn 3:16); 1 Pet 2:2 bullet gains 'leche de la palabra' vs 'espiritual'. RVG text checked against app.
