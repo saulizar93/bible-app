@@ -26,9 +26,11 @@ El mismo evangelio se puede aprender de cualquiera de estos textos: un solo Dios
 
 ### Juan 1:18: la única lectura del CT que rechazo
 
-Hay una lectura del Texto Crítico que sí rechazo, porque pudiera cambiar la doctrina: **Juan 1:18**. El TR y el Texto Mayoritario dicen «el unigénito **Hijo**» (_ho monogenēs huios_); el CT dice «el unigénito **Dios**» (_monogenēs theos_), siguiendo los papiros 66 y 75 y los códices Sinaítico y Vaticano. La BSB, que sigue el CT, añade «que es Él mismo Dios»; la MSB, que sigue el Texto Mayoritario, no lo hace. Puede compararlas lado a lado en esta aplicación.
+Hay una lectura del Texto Crítico que sí rechazo, porque pudiera cambiar la doctrina: **Juan 1:18**. El TR y el Texto Mayoritario dicen «el unigénito **Hijo**» (_ho monogenēs huios_); el CT dice «el unigénito **Dios**» (_monogenēs theos_), siguiendo los papiros 66 y 75 y los códices Sinaítico y Vaticano. La BSB, siguiendo la lectura del CT, adopta un enfoque interpretativo respecto a «Dios engendrado» y lo traduce como: «el Hijo único, **que es Él mismo Dios**»; la MSB, siguiendo el Texto Mayoritario, presenta la lectura más común: «el Hijo único» (o «el unigénito Hijo»). Puedes compararlas una al lado de la otra en esta aplicación.
 
-> **Juan 1:18 (RVG):** «A Dios nadie le vio jamás; el unigénito Hijo, que está en el seno del Padre, Él le ha dado a conocer.»
+> **Juan 1:18 (RVG):** «A Dios nadie le vio jamás; **el unigénito Hijo**, que está en el seno del Padre, Él le ha dado a conocer.»
+
+> **Juan 1:18 (LBLA):** «Nadie ha visto jamás a Dios; **el unigénito Dios**, que está en el seno del Padre, Él le ha dado a conocer.».
 
 Dios no es engendrado. El Dios eterno no tiene principio ni nació; lo que fue engendrado es el Hijo, concebido en María por el Espíritu Santo. Y un Dios no puede «dar a conocer» (explicar, revelar) al Dios invisible; es el hombre Cristo Jesús, el único mediador entre Dios y los hombres (1 Timoteo 2:5), en quien el Dios invisible es visto y conocido. La lectura del TR y del MT concuerda con el resto de la Escritura:
 

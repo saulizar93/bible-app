@@ -26,9 +26,13 @@ The same gospel can be learned from any of these texts: one God who came in the 
 
 ### John 1:18: the one CT reading I reject
 
-There is one Critical Text reading that I do reject, because it could change doctrine: **John 1:18**. The TR and the Majority Text read "the only begotten **Son**" (_ho monogenēs huios_); the CT reads "the only begotten **God**" (_monogenēs theos_), following Papyri 66 and 75 and the codices Sinaiticus and Vaticanus. The BSB, following the CT, adds "who is Himself God"; the MSB, following the Majority Text, does not. You can compare them side by side in this app.
+There is one Critical Text reading that I do reject, because it could change doctrine: **John 1:18**. The TR and the Majority Text read "the only begotten **Son**" (_ho monogenēs huios_); the CT reads "the only begotten **God**" (_monogenēs theos_), following Papyri 66 and 75 and the codices Sinaiticus and Vaticanus. The BSB, following the CT reading, takes an interpretative approach to "begotten God" and renders it as: "the one and only Son, **who is Himself God**;" the MSB, following the Majority Text, has the most common reading: "the one and only Son (_or "the only begotten Son"_)" You can compare them side by side in this app.
 
-> **John 1:18 (KJV):** "No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him."
+> **John 1:18 (KJV):** "No man hath seen God at any time; **the only begotten Son**, which is in the bosom of the Father, he hath declared him."
+
+> **John 1:18 (LSV):** "No one has ever seen God; **the only begotten God** who is on the bosom of the Father—He has expounded Him."
+
+> **John 1:18 (MSB):** "No one has ever seen God, but **the one and only Son**, who is at the Father’s side, has made Him known."
 
 God is not begotten. The eternal God has no beginning and was not born; what was begotten is the Son, conceived in Mary by the Holy Ghost. And a God cannot "declare" (explain, make known) the invisible God to us — it is the man Christ Jesus, the one mediator between God and men (1 Timothy 2:5), in whom the invisible God is seen and known. The TR and MT reading agrees with the rest of Scripture:
 
