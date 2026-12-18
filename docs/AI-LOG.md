@@ -1118,3 +1118,4 @@
 - 2026-12-17: deuterocanonical (EN/ES): section 7 adds recensions — Judith (no Semitic original, three Greek families, Old Latin forms, Syriac), Esther (LXX vs Alpha text), Daniel (Old Greek vs Theodotion), summary line.
 - 2026-12-17: deuterocanonical (EN/ES): Cajetan 'Thomist' explained (school of Aquinas; his Summa commentary in the Leonine edition).
 - 2026-12-17: deuterocanonical (EN/ES): Jerome/Judith/Nicaea parenthetical expanded — Nicaea's creed and 20 canons survive, none on the canon; Jerome misinformed; claim not a Nicene decision.
+- 2026-12-17: InfoPanel.css: on screens ≥1200px the docked info pages panel widens to clamp(320px, 30vw, 560px).

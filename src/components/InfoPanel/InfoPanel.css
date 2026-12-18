@@ -652,3 +652,13 @@
   background-color: rgb(255 150 0 / 0.95);
   color: #000;
 }
+
+/* Wide screens: the docked info pages get more room than the 320px Strong's
+   sidebar, so long pages are comfortable to read even with the Bible panes
+   side by side and the Strong's panel open. */
+@media (min-width: 1200px) {
+  .strongs-panel.info-panel {
+    width: clamp(320px, 30vw, 560px);
+    max-width: 560px;
+  }
+}
