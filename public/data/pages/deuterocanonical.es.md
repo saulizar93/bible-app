@@ -23,7 +23,7 @@ Las primeras listas de libros del Antiguo Testamento, sobre todo las de quienes 
 - **Rufino** (hacia 400) explicó que Sabiduría, Eclesiástico, Tobías, Judit y Macabeos no son libros «canónicos» sino «eclesiásticos»: se leen en la iglesia, «pero no se invocan para confirmar la doctrina» (_Comentario al Símbolo de los Apóstoles_ 38).
 - **Gregorio Nacianceno**, **Epifanio**, **Hilario de Poitiers** y **Juan Damasceno** (siglo VIII) también siguieron el canon hebreo de 22 libros.
 
-Para ser justos, algunas listas incluyen Baruc junto con Jeremías, y los concilios norafricanos de **Hipona (393)** y **Cartago (397)**, dirigidos por **Agustín**, sí enumeraron los libros deuterocanónicos. Pero Agustín no sabía hebreo y dependía de la Septuaginta griega y de la antigua versión latina. Aun él reconoció la diferencia: los libros de los Macabeos «son tenidos por canónicos, no por los judíos, sino por la Iglesia» (_La ciudad de Dios_ 18.36). Los hombres que podían leer de verdad la Biblia hebrea —Orígenes y Jerónimo— sabían que estos libros no estaban en ella.
+Para ser justos, algunas listas incluyen Baruc junto con Jeremías, y los concilios norafricanos de **Hipona (393)** y **Cartago (397)**, dirigidos por **Agustín**, sí enumeraron los libros deuterocanónicos. Pero Agustín no sabía hebreo y dependía de la Septuaginta griega y de la antigua versión latina. Aun él reconoció la diferencia: los libros de los Macabeos «son tenidos por canónicos, no por los judíos, sino por la Iglesia» (_La ciudad de Dios_ 18.36). Los hombres que podían leer de verdad la Biblia hebrea —Orígenes y Jerónimo— sabían que estos libros no eran canónicos.
 
 # 3. Dámaso, Jerónimo y la Vulgata
 
