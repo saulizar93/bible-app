@@ -150,10 +150,11 @@ The words "ni jamás conoceré" ("nor will I ever know") are not in the Greek. T
 ### Matthew 1:25 — "till"
 
 > **KJV:** "And knew her not **till** she had brought forth her firstborn son."
-> **RVG:** "Y no la conoció **hasta que** dio a luz a su hijo primogénito."
-> **Jerusalem Bible** "and, **though he had not had intercourse with her**, she gave birth to a son;"
-> **Torres Amat:** "Y, **sin haberla conocido** o tocado, dio a luz su hijo primogénito."
-> **Straubinger:** "Y **sin que la conociera**, dio ella a luz un hijo."
+> **RVG:** "Y no la conoció **hasta que** (_until_) dio a luz a su hijo primogénito."
+> **Jerusalem Bible:** "and, **though he had not had intercourse with her**, she gave birth to a son;"
+> **New Jerusalem Bible:** "he **had not had intercourse with her** when she gave birth to a son;"
+> **Torres Amat:** "Y, **sin haberla conocido** (_without having known her_) o tocado, dio a luz su hijo primogénito."
+> **Straubinger:** "Y **sin que la conociera** (_without knowing her_), dio ella a luz un hijo."
 
 The Greek **_heōs hou_** means "until." Removing "until" removes the natural implication that Joseph and Mary lived as husband and wife afterwards. (The omission of "firstborn" in Straubinger and other modern Bibles comes from the Critical Text, not from the translator.)
 
@@ -179,7 +180,8 @@ A woman blesses the womb that bore Jesus. He answers with **_menoun_**, a word t
 ### Matthew 15:23 — inventing intercession
 
 > **KJV:** "And his disciples came and besought him, saying, **Send her away**; for she crieth after us."
-> **Torres Amat:** "Y sus discípulos, acercándose, **intercedían**, diciéndole: **Concédele lo que pide**, a fin de que se vaya."
+> **Torres Amat:** "Y sus discípulos, acercándose, **intercedían**, diciéndole: **Concédele lo que pide** (_Grant him what he asks for_), a fin de que se vaya."
+> **Jerusalem Bible:** "And his disciples went and **pleaded with him**. '**Give her what she wants**,' they said 'because she is shouting after us.'"
 
 The Greek **_apolyson autēn_** means "send her away, dismiss her." The disciples wanted her gone; the Torres Amat turns them into intercessors.
 

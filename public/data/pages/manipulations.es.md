@@ -151,6 +151,7 @@ Las palabras «ni jamás conoceré» no están en el griego. Ponen en boca de Ma
 > **RVG:** «Y no la conoció **hasta que** dio a luz a su hijo primogénito».
 > **Torres Amat:** «Y, **sin haberla conocido** o tocado, dio a luz su hijo primogénito».
 > **Straubinger:** «Y **sin que la conociera**, dio ella a luz un hijo».
+> **Biblia Latinoamericana:** «Y **sin que hubieran tenido relaciones**, dio a luz un hijo».
 
 El griego **_héōs hoû_** significa «hasta que». Quitar el «hasta que» quita la implicación natural de que José y María vivieron después como marido y mujer. (La omisión de «primogénito» en Straubinger y en otras Biblias modernas viene del Texto Crítico, no del traductor.)
 
@@ -185,6 +186,7 @@ La Biblia Jerusalén, usada por sus teólogos en Mexico, si lo traduce correctam
 
 > **RVG:** «Y sus discípulos vinieron y le rogaron, diciendo: **Despídela**, pues da voces tras nosotros».
 > **Torres Amat:** «Y sus discípulos, acercándose, **intercedían**, diciéndole: **Concédele lo que pide**, a fin de que se vaya».
+> **Biblia Latinoamericana:** «Entonces sus discípulos se acercaron y le dijeron: "**Atiéndela**, mira cómo grita detrás de nosotros."»
 
 El griego **_apólyson autḗn_** significa «despídela». Los discípulos querían que se fuera; la Torres Amat los convierte en intercesores.
 
