@@ -47,8 +47,8 @@ The New Testament has two different words. **_Hiereus_** means "priest" — a ma
 
 > **KJV — Acts 14:23:** "And when they had ordained them **elders** in every church…"
 > **Douay-Rheims:** "And when they had ordained to them **priests** in every church…"
-> **Torres Amat:** "habiendo ordenado **sacerdotes** en cada una de las iglesias…"
-> **RVG:** "Y cuando les ordenaron **ancianos** en cada iglesia…"
+> **Torres Amat:** "habiendo ordenado **sacerdotes** (_priests_) en cada una de las iglesias…"
+> **RVG:** "Y cuando les ordenaron **ancianos** (_elders_) en cada iglesia…"
 
 > **KJV — James 5:14:** "Is any sick among you? let him call for the **elders** of the church…"
 > **Douay-Rheims:** "Let him bring in the **priests** of the church…"
@@ -120,7 +120,7 @@ Acts 6:8 has a variant, so the Critical Text says that Stephen is also **full of
 Mary is not **full of gace** (πλήρης χάριτος), she was **highly favored** or **endued with grace** (κεχαριτωμένη).
 Notice how **πλήρης χάριτος** is different from **κεχαριτωμένη**.
 
-Even the RSV-2CE (2006), the Catholic edition of a modern Protestant translation, changed the RSV's "O favored one" back to "full of grace" and in the Ignatius Catholic Study Bible Study Note on Luke 1:28, it explains: "The expression _full of grace_ is rooted in Catholic tradition and traced to St. Jerome's tranlation of this verse in the Latin Vulgate. Although fundamentally accurate, it lacks some of the depth of the Greek original." They admit that they translate Scripture with **tradition** rather than Greek grammar.
+Even the RSV-2CE (2006), the Catholic edition of a modern Protestant translation, changed the RSV's "O favored one" back to "full of grace" and in the Ignatius Catholic Study Bible Study Note on Luke 1:28, it explains: "The expression _full of grace_ is rooted in Catholic **tradition** and traced to St. Jerome's tranlation of this verse in the Latin Vulgate. Although fundamentally accurate, **it lacks some of the depth of the Greek original**." They admit that they translate Scripture with **tradition** rather than Greek grammar.
 
 American Protetant pressure and information access has forced Catholicism to be more honest in their translations. Their Bibles improved significantly after Vatican II (1965). In 1966, the **Jerusalem Bible (en)** was first published, and it accurately translated Luke 1:28.
 

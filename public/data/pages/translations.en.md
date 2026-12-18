@@ -229,7 +229,7 @@ The RVG is a revision of the Reina-Valera prepared by **Dr. Humberto Gómez Caba
 - **Revelation 22:14:** RVG "Bienaventurados los que **guardan sus mandamientos**" — RV1960 "Bienaventurados los que **lavan sus ropas**" (the Critical Text reading).
 - **Mark 1:2:** RVG "Como está escrito **en los profetas**" — RV1960 "Como está escrito **en Isaías el profeta**."
 - **Luke 2:22:** RVG "los días de la purificación **de ella**" — RV1960 "de la purificación **de ellos**."
-- **1 Peter 2:2:** RVG "para que por ella crezcáis" — RV1960 adds "para que por ella crezcáis **para salvación**," a phrase absent from the Textus Receptus.
+- **1 Peter 2:2:** RVG "para que por ella crezcáis" — RV1960 adds "para que por ella crezcáis **para salvación**," a phrase absent from the Textus Receptus; it comes from the Critical Text.
 
 **Why "caridad"?** _Caridad_ is not a mistake for "love." It comes from the Latin _caritas_, the word the Vulgate used for the Greek _agapē_ — the self-giving love of God and of neighbor, as distinct from _erōs_ (desire) or mere affection. Wycliffe, the Douay-Rheims and the KJV all wrote "charity" in 1 Corinthians 13 (the KJV uses "charity" 28 times); Reina's own Bible of 1569 and the RV1909 wrote "caridad." In older English and Spanish the word meant exactly that: the highest Christian love, a love that acts. Over time "charity" and "caridad" came to mean "almsgiving," so most modern versions (including the RV1960) switched to "amor." The RVG and the KJV keep the older word.
 

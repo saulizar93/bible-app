@@ -2,8 +2,8 @@ Toda traducción implica decisiones, y los traductores honestos a veces no está
 
 Dos cosas que conviene tener presentes:
 
-- **Decisión de traducción o variante textual.** A veces una Biblia difiere de la RVG porque sigue otra tradición de manuscritos griegos (el Texto Crítico), no porque el traductor haya torcido el sentido. Cuando es así, esta página lo dice; y también me propuse destacar esas diferencias en las notas de estudio de esta aplicación.. Una manipulación es cuando la misma palabra hebrea o griega se traduce de un modo que esa palabra no significa.
-- **Textos citados.** Para evitar infracciones de derechos de autor, procuro utilizar únicamente citas de las traducciones incluidas en esta aplicación: Torres Amat, Douay-Rheims (Challoner), Straubinger, KJV, RVG y LSV; las citas de la Traducción del Nuevo Mundo provienen de la edición actual disponible en jw.org. Cuando una Biblia no se encuentra en la aplicación, sus versículos modificados aparecen en la tabla al final.
+- **Decisión de traducción o variante textual.** A veces una Biblia difiere de la RVG porque sigue otra tradición de manuscritos griegos (el Texto Crítico), no porque el traductor haya torcido el sentido. Cuando es así, esta página lo dice; y también me propuse destacar esas diferencias en las notas de estudio de esta aplicación. Una manipulación es cuando la misma palabra hebrea o griega se traduce de un modo que esa palabra no significa.
+- **Textos citados.** Para evitar infracciones de derechos de autor, procuro utilizar únicamente citas de las traducciones incluidas en esta aplicación: Torres Amat, Douay-Rheims (Challoner), Straubinger, KJV, RVG y LSV; las citas de la Traducción del Nuevo Mundo provienen de la edición actual disponible en jw.org. Cuando una Biblia no se encuentra en la aplicación, sus versículos manipulados aparecen en la tabla al final.
 
 # 1. «Haced penitencia» en lugar de «Arrepentíos»
 
@@ -32,7 +32,7 @@ El patrón recorre toda la Biblia, y en el Antiguo Testamento llega a reemplazar
 > **Torres Amat:** «**haga penitencia** por el pecado».
 
 > **2 Crónicas 33:12 — RVG:** «…**humillado grandemente** en la presencia del Dios de sus padres».
-> **Torres Amat:** «…y **concibió un vivísimo arrepentimiento**…» · **Douay-Rheims:** «**did penance exceedingly**».
+> **Torres Amat:** «…y **concibió un vivísimo arrepentimiento**…» · **Douay-Rheims:** «**did penance exceedingly** (_hizo penitencia en grado sumo_)».
 
 > **Job 24:23 — RVG:** «**Les da seguridad** en que se apoyen…».
 > **Torres Amat:** «Dale Dios **lugar de penitencia**…».
@@ -41,12 +41,12 @@ El arrepentimiento es un don de Dios que se recibe por la fe (Hechos 11:18); la 
 
 # 2. «Sacerdote» en lugar de «anciano»
 
-El Nuevo Testamento usa dos palabras distintas. **_Hiereús_** significa «sacerdote»: un hombre que ofrece sacrificios, como los sacerdotes levíticos. **_Presbýteros_** significa «anciano»: un hombre mayor y maduro que supervisa una congregación. El Nuevo Testamento **nunca** llama _hiereús_ a un dirigente de la iglesia; los únicos sacerdotes en la iglesia son **todos los creyentes** («sacerdocio santo… real sacerdocio», 1 Pedro 2:5, 9; Apocalipsis 1:6), y el único Sumo Sacerdote es Cristo (Hebreos 4:14). Traducir _presbýteros_ como «sacerdote» siembra el sacerdocio católico en textos que describen ancianos.
+El Nuevo Testamento usa dos palabras distintas. **_Hiereús_** significa «sacerdote»: un hombre que ofrece sacrificios, como los sacerdotes levíticos. **_Presbýteros_** significa «anciano»: un hombre mayor y maduro que supervisa una congregación. El Nuevo Testamento **nunca** llama _hiereús_ a un dirigente de la iglesia; los únicos sacerdotes en la iglesia son **todos los creyentes** («sacerdocio santo… real sacerdocio», 1 Pedro 2:5, 9; Apocalipsis 1:6), y el único Sumo Sacerdote es Cristo (Hebreos 4:14). Traducir _presbýteros_ como «sacerdote» inserta el sacerdocio católico en textos que describen ancianos.
 
 > **RVG — Hechos 14:23:** «Y cuando les ordenaron **ancianos** en cada iglesia…».
 > **Torres Amat:** «habiendo ordenado **sacerdotes** en cada una de las iglesias…».
-> **KJV — Acts 14:23:** "And when they had ordained them **elders** in every church…"
-> **Douay-Rheims:** "And when they had ordained to them **priests** in every church…"
+> **KJV — Acts 14:23:** "And when they had ordained them **elders** (_ancianos_) in every church…"
+> **Douay-Rheims:** "And when they had ordained to them **priests** (_sacerdotes_) in every church…"
 
 > **RVG — Santiago 5:14:** «¿Está alguno enfermo entre vosotros? Llame a los **ancianos** de la iglesia…».
 > **Douay-Rheims:** «Let him bring in the **priests** of the church» («Llame a los **sacerdotes** de la iglesia»).
@@ -119,7 +119,7 @@ Hechos 6:8 tiene una variante, por lo que el Texto Crítico dice que Esteban tam
 María no está **llena de gracia** (πλήρης χάριτος), ella fue **graciada** o **muy favorecida** (κεχαριτωμένη).
 Note como **πλήρης χάριτος** es diferente a **κεχαριτωμένη**.
 
-Incluso la RSV-2CE (2006), la edición católica de una traducción protestante moderna, cambió la expresión de la RSV «¡Oh favorecido!» por «lleno de gracia», y en la nota de estudio de la Biblia de Estudio Católica Ignatius sobre Lucas 1:28, explica: «La expresión _lleno de gracia_ tiene sus raíces en la tradición católica y se remonta a la traducción de este versículo de San Jerónimo en la Vulgata latina. Si bien es fundamentalmente precisa, carece de la profundidad del original griego». Admiten que traducen las Escrituras con **tradición** en lugar de gramática griega.
+Incluso la RSV-2CE (2006), la edición católica de una traducción protestante moderna, cambió la expresión de la RSV «¡Oh favorecida!» por «llena de gracia», y en la nota de estudio de la Biblia de Estudio Católica Ignatius sobre Lucas 1:28, explica: «La expresión _llena de gracia_ tiene sus raíces en la **tradición** católica y se remonta a la traducción de este versículo de San Jerónimo en la Vulgata latina. Si bien es fundamentalmente precisa, **carece de la profundidad del original griego**». Admiten que traducen las Escrituras con **tradición** en lugar de gramática griega.
 
 La presión protestante estadounidense y el acceso a la información obligaron al catolicismo a ser más honesto en sus traducciones. Sus Biblias mejoraron significativamente después del Concilio Vaticano II (1965). En 1966, se publicó por primera vez la **Biblia de Jerusalén (en inglés)**, que tradujo con precisión Lucas 1:28.
 
