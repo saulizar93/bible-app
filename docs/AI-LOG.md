@@ -1117,3 +1117,4 @@
 - 2026-12-16: who-gave-us-the-bible (EN/ES): 2 Thess 2:15 — two means (word/letter) of the same teaching, not two complementary sources; eite…eite; 2 Thess 2:5.
 - 2026-12-17: deuterocanonical (EN/ES): section 7 adds recensions — Judith (no Semitic original, three Greek families, Old Latin forms, Syriac), Esther (LXX vs Alpha text), Daniel (Old Greek vs Theodotion), summary line.
 - 2026-12-17: deuterocanonical (EN/ES): Cajetan 'Thomist' explained (school of Aquinas; his Summa commentary in the Leonine edition).
+- 2026-12-17: deuterocanonical (EN/ES): Jerome/Judith/Nicaea parenthetical expanded — Nicaea's creed and 20 canons survive, none on the canon; Jerome misinformed; claim not a Nicene decision.
