@@ -23,7 +23,7 @@ My favorite teachers:
 
 > “Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth” (2 Timothy 2:15).
 
-Scripture itself is not impressed by credentials. When the rulers of Israel saw the boldness of Peter and John, "and perceived that they were **unlearned and ignorant men**, they marvelled; and they took knowledge of them, that **they had been with Jesus**" (Acts 4:13). And the Bereans were called noble not because of their schooling, but because they "**searched the scriptures daily**, whether those things were so" (Acts 17:11).
+Scripture itself is not impressed by human credentials. When the rulers of Israel saw the boldness of Peter and John, "and perceived that they were **unlearned and ignorant men**, they marvelled; and they took knowledge of them, that **they had been with Jesus**" (Acts 4:13). And the Bereans were called noble not because of their schooling, but because they "**searched the scriptures daily**, whether those things were so" (Acts 17:11).
 
 > “I thank thee, O Father, Lord of heaven and earth, because thou hast hid these things from the wise and prudent, and hast revealed them unto babes” (Matthew 11:25).
 

@@ -23,7 +23,7 @@ Mis maestros favoritos:
 
 > «Estudia con diligencia para presentarte a Dios aprobado, como obrero que no tiene de qué avergonzarse, que traza bien la palabra de verdad» (2 Timoteo 2:15).
 
-Las Escrituras mismas no se impresionan con las credenciales. Cuando los gobernantes de Israel vieron la seguridad y confianza de Pedro y Juan, «sabiendo que eran **hombres sin letras e ignorantes**, se maravillaban; y les reconocían que **habían estado con Jesús**» (Hechos 4:13). Y a los de Berea se les llamó nobles no por su formación académica, sino porque recibieron la palabra «**escudriñando cada día las Escrituras** para ver si estas cosas eran así» (Hechos 17:11).
+Las Escrituras mismas no se impresionan con las credenciales humanas. Cuando los gobernantes de Israel vieron la seguridad y confianza de Pedro y Juan, «sabiendo que eran **hombres sin letras e ignorantes**, se maravillaban; y les reconocían que **habían estado con Jesús**» (Hechos 4:13). Y a los de Berea se les llamó nobles no por su formación académica, sino porque recibieron la palabra «**escudriñando cada día las Escrituras** para ver si estas cosas eran así» (Hechos 17:11).
 
 > «Te doy gracias, Padre, Señor del cielo y de la tierra, porque escondiste estas cosas de los sabios y de los entendidos, y las revelaste a los niños». — Jesús (Mateo 11:25)
 
