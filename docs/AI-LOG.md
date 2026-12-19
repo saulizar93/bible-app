@@ -1133,3 +1133,4 @@
 - 2026-12-18: translations (EN/ES): text-type paragraph names Egypt/Alexandria vs Byzantine text linked to Antioch (Acts 11:26, 13:1-3); Alexandrian allegory, Gnostics, Arius; caveat (Athanasius, not every Egyptian copy corrupt).
 - 2026-12-18: translations (EN/ES): Vaticanus vs Sinaiticus disagreements — Hoskier (1914) + examples Lk 23:34, Jn 7:8, Jn 1:4, Mt 13:35.
 - 2026-12-18: translations (EN/ES): Vaticanus vs Sinaiticus list adds Mark 1:1, John 1:34, John 9:38, Mark 16 (B blank column; ℵ replacement leaf); Tischendorf ~14,800 corrections in ℵ.
+- 2026-12-18: translations (EN/ES): TR paragraph adds Erasmus' ~7 manuscripts (1516), Rev 22:16-21 back-translated from Vulgate ('book' vs 'tree' of life, 22:19), Latin-derived readings (Acts 9:6, 8:37, 1 Jn 5:7), TR vs MT ~1,800 mostly minor differences.
