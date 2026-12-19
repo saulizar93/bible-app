@@ -284,9 +284,9 @@ Eusebio, el «padre de la historia de la iglesia», vio pinturas antiguas de Ped
 
 > «…pues los antiguos acostumbraban, como es probable, **según un hábito de los gentiles**, a tributar esta clase de honor indistintamente a quienes consideraban sus libertadores». (_Historia eclesiástica_ 7.18)
 
-Cuando Constancia, la hermana del emperador Constantino, le pidió una imagen de Cristo, Eusebio se negó y la reprendió: la forma glorificada de Cristo no se puede pintar, y una imagen solo de Su forma humana sería como lo que hacen los paganos con las imágenes de sus dioses (_Carta a Constancia_, conservada en escritos posteriores de iconoclastas e iconófilos).
+Cuando Constancia, la hermana del emperador Constantino, le pidió una imagen de Cristo, Eusebio se negó y la reprendió: la forma glorificada de Cristo no se puede pintar, y una imagen solo de Su forma humana sería como lo que hacen los paganos con las imágenes de sus dioses (_Carta a Constancia_, conservada en escritos posteriores de iconoclastas e iconófilos). En sus palabras, el Cristo con quien tenemos que ver es el Cristo resucitado y glorificado, al cual no podemos representar.
 
-Cuando el concilio iconoclasta de 754 citó esta carta, el Segundo Concilio de Nicea (787) no le respondió a Eusebio con la Escritura; en su sexta sesión lo **denunció como hereje arriano**, leyendo sus cartas de la controversia arriana para demostrarlo, y luego echó la misma acusación sobre los iconoclastas. Sin embargo, ese mismo Eusebio sigue siendo la fuente principal de la iglesia para sus tres primeros siglos, citado por autores católicos siempre que su historia los apoya. (Algunos estudiosos dudan de que la carta sea realmente suya, pero el concilio de 787 no lo dudó; atacó al hombre).
+Cuando el concilio iconoclasta de 754 citó esta carta, el Segundo Concilio de Nicea (787) no le respondió a Eusebio con la Escritura; en su sexta sesión lo **denunció como hereje arriano**, leyendo sus cartas de la controversia arriana para demostrarlo, y luego echó la misma acusación sobre los iconoclastas. No se respondió al argumento; se descalificó al mensajero. Sin embargo, ese mismo Eusebio sigue siendo la fuente principal de la iglesia para sus tres primeros siglos, citado por autores católicos siempre que su historia los apoya. (Algunos estudiosos dudan de que la carta sea realmente suya, pero el concilio de 787 no lo dudó; atacó al hombre).
 
 ### Epifanio de Salamina (hacia 394)
 
@@ -294,7 +294,11 @@ Epifanio, obispo de Salamina en Chipre, escribió a Juan de Jerusalén:
 
 > «Encontré allí una cortina colgada en las puertas de dicha iglesia, teñida y bordada. Tenía una imagen, de Cristo o de alguno de los santos; no recuerdo bien de quién era la imagen. Al ver esto, y no queriendo que **en la iglesia de Cristo se colgara una imagen de hombre, contra la enseñanza de las Escrituras**, la rasgué y aconsejé a los guardianes del lugar que la usaran como mortaja para algún pobre». (Carta 51.9, en la traducción latina de Jerónimo)
 
-Otros escritos de Epifanio contra las imágenes fueron citados por los iconoclastas en el siglo VIII; Nicea II los declaró falsificaciones, pero la mayoría de los estudiosos modernos, desde Karl Holl, los consideran auténticos.
+Otros escritos de Epifanio contra las imágenes fueron citados por los iconoclastas en el siglo VIII. En su _Carta al emperador Teodosio_ se quejaba de que no le hacían caso:
+
+> «Muchas veces he dicho a mis colegas en el ministerio que las imágenes deben quitarse, pero no me han aceptado…» (_Carta a Teodosio_, en las Actas de Nicea II, trad. de Richard Price)
+
+Nicea II declaró falsificaciones todos estos escritos, ajenos al santo. Pero la mayoría de los estudiosos modernos, desde Karl Holl, los consideran auténticos, y Richard Price, al traducir y anotar las mismas Actas de ese concilio (2018), observa que esta frase —un obispo que admite que sus colegas no lo escuchaban— «**claramente no es una falsificación iconoclasta**», pues ningún falsificador que quisiera hacer de Epifanio una autoridad inventaría su derrota.
 
 ### Agustín de Hipona (hacia 388–420)
 
@@ -390,6 +394,16 @@ Como no había apoyo para la veneración en los primeros siglos, el concilio se 
 - **Salmos sobre el «rostro» de Dios leídos como si hablaran de rostros pintados**: «Tu rostro buscaré, oh Señor» (Salmo 27:8; 26:8 en la numeración latina), «Todos los ricos del pueblo implorarán tu rostro» (Salmo 45:12; 44:13 en la numeración latina) y «Impresa está sobre nosotros, Señor, la luz de tu rostro» (Salmo 4:6; 4:7 en la numeración latina).
 
 Los teólogos francos de la corte de Carlomagno rechazaron estas leyendas y se burlaron de estas interpretaciones.
+
+### El trabajo de explicarlo todo
+
+Un concilio que solo confirmaba lo que la iglesia siempre había hecho no habría necesitado tanto esfuerzo para "explicar" la evidencia. Nicea II tuvo que:
+
+- descartar a **Eusebio de Cesarea** como hereje arriano en lugar de responder a su carta;
+- declarar falsificaciones todos los escritos de **Epifanio de Salamina** contra las imágenes;
+- responder al florilegio (la colección de citas de los Padres) del **Concilio de Hieria** (754) punto por punto, página tras página, en su larga **sexta sesión**.
+
+Un concilio que solo ratificara un consenso evidente e ininterrumpido no necesitaría una sexta sesión tan larga. Richard Price, que tradujo las Actas de Nicea II, concluye: «la afirmación iconoclasta (de los opositores de imágenes) de que la veneración de las imágenes no se remontaba a la edad de oro de los Padres… sería juzgada hoy por historiadores imparciales como sencillamente correcta» (_The Acts of the Second Council of Nicaea_, p. 43). Como dice James White: «Una práctica apostólica no debería necesitar un siglo de política y de legados disputados para ser reconocida por su propia iglesia».
 
 # 8. El Occidente rechazó Nicea II
 

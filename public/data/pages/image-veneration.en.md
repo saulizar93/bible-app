@@ -282,9 +282,9 @@ Eusebius, the "father of church history," saw old paintings of Peter, Paul and C
 
 > "…the ancients being accustomed, as is likely, **according to a habit of the Gentiles**, to pay this kind of honour indiscriminately to those regarded by them as deliverers." (_Church History_ 7.18)
 
-When Constantia, the emperor Constantine's sister, asked him for an image of Christ, Eusebius refused and rebuked her: Christ's glorified form cannot be painted, and an image of His human form alone would be like the pagans who make images of their gods (_Letter to Constantia_, preserved in later iconoclast and iconophile writings).
+When Constantia, the emperor Constantine's sister, asked him for an image of Christ, Eusebius refused and rebuked her: Christ's glorified form cannot be painted, and an image of His human form alone would be like the pagans who make images of their gods (_Letter to Constantia_, preserved in later iconoclast and iconophile writings). In his words, the Christ with whom we have to do is the risen and glorified Christ, whom we are not able to depict.
 
-When the iconoclast council of 754 quoted this letter, the Second Council of Nicaea (787) did not answer Eusebius from Scripture; in its sixth session it **denounced him as an Arian heretic**, reading out his letters from the Arian controversy to show it, and then pinned the same charge on the iconoclasts. Yet the same Eusebius is still the church's main source for its first three centuries, quoted by Catholic writers whenever his history supports them. (Some scholars question whether the letter is really his, but the council in 787 did not doubt it; it attacked the man.)
+When the iconoclast council of 754 quoted this letter, the Second Council of Nicaea (787) did not answer Eusebius from Scripture; in its sixth session it **denounced him as an Arian heretic**, reading out his letters from the Arian controversy to show it, and then pinned the same charge on the iconoclasts. The argument was not answered; the messenger was disqualified. Yet the same Eusebius is still the church's main source for its first three centuries, quoted by Catholic writers whenever his history supports them. (Some scholars question whether the letter is really his, but the council in 787 did not doubt it; it attacked the man.)
 
 ### Epiphanius of Salamis (c. 394)
 
@@ -292,7 +292,11 @@ Epiphanius, bishop of Salamis in Cyprus, wrote to John of Jerusalem:
 
 > "I found there a curtain hanging on the doors of the said church, dyed and embroidered. It bore an image either of Christ or of one of the saints; I do not rightly remember whose the image was. Seeing this, and being loath that **an image of a man should be hung up in Christ's church contrary to the teaching of the Scriptures**, I tore it asunder and advised the custodians of the place to use it as a winding sheet for some poor person." (Letter 51.9, in Jerome's Latin translation)
 
-Other writings of Epiphanius against images were quoted by the iconoclasts in the eighth century; Nicaea II declared them forgeries, but most modern scholars since Karl Holl consider them genuine.
+Other writings of Epiphanius against images were quoted by the iconoclasts in the eighth century. In his _Letter to the Emperor Theodosius_ he complained that his warnings went unheeded:
+
+> "I have often said to my fellow celebrants that the images ought to be removed, but I have not been accepted by them…" (_Letter to Theodosius_, in the Acts of Nicaea II, trans. Richard Price)
+
+Nicaea II declared all of these writings forgeries, foreign to the saint. But most modern scholars since Karl Holl consider them genuine, and Richard Price, translating and annotating the very Acts of that council (2018), observes that this sentence — a bishop admitting that his colleagues would not listen to him — is "**manifestly not an iconoclast forgery**," since no forger trying to make Epiphanius look like an authority would invent his defeat.
 
 ### Augustine of Hippo (c. 388–420)
 
@@ -388,6 +392,16 @@ Because there was no support for veneration in the first centuries, the council 
 - **Psalms about God's "face" read as if they were about painted faces**: "Thy face, O Lord, will I seek" (Psalm 27:8; 26:8 in the Douay-Rheims), "All the rich among the people shall entreat thy countenance" (Psalm 45:12; 44:13 in the Douay-Rheims), and "The light of thy countenance, O Lord, is signed upon us" (Psalm 4:6; 4:7 in the Douay-Rheims).
 
 The Frankish theologians of Charlemagne's court rejected these legends and mocked these interpretations.
+
+### The labor of explaining it away
+
+A council that was simply confirming what the church had always done would not have needed so much effort to get around the evidence. Nicaea II had to:
+
+- dismiss **Eusebius of Caesarea** as an Arian heretic instead of answering his letter;
+- declare the whole anti-image writings of **Epiphanius of Salamis** forgeries;
+- answer the florilegium (the collection of quotations from the Fathers) of the **Council of Hieria** (754) point by point, page after page, in its long **sixth session**.
+
+A council merely ratifying an obvious, unbroken consensus would not need a sixth session that long. Richard Price, who translated the Acts of Nicaea II, concludes: "the iconoclast claim (those against images) that reverence towards images did not go back to the golden age of the fathers… would be judged by impartial historians today to be simply correct" (_The Acts of the Second Council of Nicaea_, p. 43). As James White puts it, "An apostolic practice should not need a century of politics and contested legates to be recognized by its own church."
 
 # 8. The West rejected Nicaea II
 
