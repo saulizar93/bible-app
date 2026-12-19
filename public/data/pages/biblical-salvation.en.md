@@ -269,7 +269,7 @@ There is no number of people you must help, no number of sacraments you must rec
 
 ### The "treasury of merit"
 
-The Catholic Church teaches that the "treasury of the Church" includes "the prayers and good works of the Blessed Virgin Mary… and of all the saints," whose surplus merits can be applied to others through indulgences (CCC 1476-1477; Clement VI, _Unigenitus_, 1343). But if the saints had **excess** merits left over after entering heaven, there must have been a certain **amount** of merit needed to enter — which is exactly what Scripture denies. No one enters heaven on merit, and no one has merit to spare: "when ye shall have done all those things which are commanded you, say, We are unprofitable servants."
+The Catholic Church teaches that the "treasury of the Church" includes "the prayers and good works of the Blessed Virgin Mary… and of all the saints," whose surplus merits can be applied to others through indulgences (CCC 1476-1477; Clement VI, _Unigenitus_, 1343). But if the saints had **excess** merits left over after entering heaven, there must have been a certain **amount** of merit needed to enter — which is exactly what Scripture denies. No one enters heaven on merit, and no one has merit to spare: "when ye shall have done all those things which are commanded you, say, We are unprofitable servants: we have done that which was our duty to do."
 
 > **Luke 17:10:** "So likewise ye, when ye shall have done all those things which are commanded you, say, We are unprofitable servants: we have done that which was our duty to do."
 
@@ -283,11 +283,11 @@ The Catholic Church teaches that the "treasury of the Church" includes "the pray
 
 Spiritual **gifts** are not the same as the **fruit** of the Spirit. Many will say, "have we not prophesied in thy name… and in thy name done many wonderful works?" and hear, "I never knew you." The church of Corinth came "behind in no gift," yet it was carnal, divided, tolerated fornication, took brothers to court and got drunk at the Lord's supper. Without love, Paul says, the gifts are nothing.
 
-> **Matthew 7:21-23:** "Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that doeth the will of my Father which is in heaven. Many will say to me in that day, Lord, Lord, have we not prophesied in thy name? and in thy name have cast out devils? and in thy name done many wonderful works? And then will I profess unto them, I never knew you: depart from me, ye that work iniquity."
+> **Matthew 7:21-23:** "Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that doeth the will of my Father which is in heaven. Many will say to me in that day, Lord, Lord, have we not prophesied in thy name? and in thy name have cast out devils? and in thy name done many wonderful works? And then will I profess unto them, I never knew you: depart from me, **ye that work iniquity**."
 
 > **1 Corinthians 1:7:** "So that ye come behind in no gift; waiting for the coming of our Lord Jesus Christ:"
 
-> **1 Corinthians 3:1-3:** "And I, brethren, could not speak unto you as unto spiritual, but as unto carnal, even as unto babes in Christ. I have fed you with milk, and not with meat: for hitherto ye were not able to bear it, neither yet now are ye able. For ye are yet carnal: for whereas there is among you envying, and strife, and divisions, are ye not carnal, and walk as men?"
+> **1 Corinthians 3:1-3:** "And I, brethren, could not speak unto you as unto spiritual, but as unto carnal, even as unto babes in Christ. I have fed you with milk, and not with meat: for hitherto ye were not able to bear it, neither yet now are ye able. For **ye are yet carnal**: for whereas there is among you envying, and strife, and divisions, are ye not carnal, and walk as men?"
 
 > **1 Corinthians 5:1-2:** "It is reported commonly that there is fornication among you, and such fornication as is not so much as named among the Gentiles, that one should have his father’s wife. And ye are puffed up, and have not rather mourned, that he that hath done this deed might be taken away from among you."
 

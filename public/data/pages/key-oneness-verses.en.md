@@ -387,9 +387,11 @@ Jesus said that to know Him is to know the Father, to see Him is to see the Fath
 
 > **John 14:18 (BSB):** "I will not leave you as **orphans**; I will come to you."
 
-The one on the throne says, "I will be his God, and he shall be my son" — and that one is Alpha and Omega, Jesus (Revelation 22:13, 16). And Jesus rebukes and chastens as the Father does His son:
+The one on the throne says, "I will be his God, and he shall be my son" (Revelation 21:5,7) — and that one is Alpha and Omega, Jesus (Revelation 21:6-7; 22:13, 16). And Jesus rebukes and chastens as the Father does His son:
 
-> **Revelation 21:6-7:** "And he said unto me, It is done. **I am Alpha and Omega, the beginning and the end**. I will give unto him that is athirst of the fountain of the water of life freely. **He that overcometh** shall inherit all things; and I will be his God, and he **shall be my son**."
+> **Revelation 21:5-7:** "And **he that sat upon the throne** ... said unto me, It is done. **I am Alpha and Omega, the beginning and the end**. I will give unto him that is athirst of the fountain of the water of life freely. **He that overcometh** shall inherit all things; and I will be his God, and he **shall be my son**."
+
+> **Revelation 22:13,16:** "**I am Alpha and Omega, the beginning and the end**, the first and the last... **I Jesus** have sent mine angel to testify unto you these things in the churches. I am the root and the offspring of David, and the bright and morning star."
 
 > **Revelation 3:19:** "**As many as I love, I rebuke and chasten**: be zealous therefore, and repent."
 
@@ -458,12 +460,6 @@ Who raised Jesus from the dead, God (the Father), or the Spirit?
 > **Ephesians 1:17-20:** "That the God of our Lord Jesus Christ, **the Father** of glory, may give unto you the spirit of wisdom and revelation in the knowledge of him: The eyes of your understanding being enlightened; that ye may know what is the hope of his calling, and what the riches of the glory of his inheritance in the saints, And what is the exceeding greatness of his power to us-ward who believe, according to the working of his mighty power, Which he wrought in Christ, when he **raised him from the dead**, and set him at his own right hand in the heavenly places,"
 
 > **Romans 8:11:** "But if **the Spirit** of him that **raised up Jesus from the dead** dwell in you, he that raised up Christ from the dead shall also quicken your mortal bodies by his Spirit that dwelleth in you."
-
-The Spirit we receive is the Spirit of adoption by which we cry "Abba, Father":
-
-> **Romans 8:15-16:** "For ye have not received the spirit of bondage again to fear; but ye have received **the Spirit of adoption**, whereby we cry, Abba, Father. The Spirit itself beareth witness with our spirit, that we are the children of God:"
-
-> **Galatians 4:6:** "And because ye are sons, **God hath sent forth the Spirit of his Son into your hearts**, crying, **Abba, Father**."
 
 Who sanctifies us? "Sanctification of the Spirit" — or "sanctified by God the Father":
 

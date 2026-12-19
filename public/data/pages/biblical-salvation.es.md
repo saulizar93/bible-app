@@ -269,7 +269,7 @@ No hay un número de personas que deba ayudar, ni un número de sacramentos que 
 
 ### El «tesoro de méritos»
 
-La Iglesia Católica enseña que el «tesoro de la Iglesia» incluye «las oraciones y las buenas obras de la Bienaventurada Virgen María… y de todos los santos», cuyos méritos sobrantes pueden aplicarse a otros mediante las indulgencias (CIC 1476-1477; Clemente VI, _Unigenitus_, 1343). Pero si los santos tenían méritos **de sobra** después de entrar al cielo, entonces debía haber una **cantidad** de méritos necesaria para entrar, que es exactamente lo que la Escritura niega. Nadie entra al cielo por mérito, y nadie tiene méritos de sobra: «cuando hubiereis hecho todo lo que os es mandado, decid: Siervos inútiles somos».
+La Iglesia Católica enseña que el «tesoro de la Iglesia» incluye «las oraciones y las buenas obras de la Bienaventurada Virgen María… y de todos los santos», cuyos méritos sobrantes pueden aplicarse a otros mediante las indulgencias (CIC 1476-1477; Clemente VI, _Unigenitus_, 1343). Pero si los santos tenían méritos **de sobra** después de entrar al cielo, entonces debía haber una **cantidad** de méritos necesaria para entrar, que es exactamente lo que la Escritura niega. Nadie entra al cielo por mérito, y nadie tiene méritos de sobra: «cuando hubiereis hecho todo lo que os es mandado, decid: Siervos inútiles somos, porque lo que debíamos hacer, hicimos».
 
 > **Lucas 17:10:** «Así también vosotros, cuando hubiereis hecho todo lo que os es mandado, decid: Siervos inútiles somos, porque lo que debíamos hacer, hicimos.»
 
@@ -283,11 +283,11 @@ La Iglesia Católica enseña que el «tesoro de la Iglesia» incluye «las oraci
 
 Los **dones** espirituales no son lo mismo que el **fruto** del Espíritu. Muchos dirán: «¿no profetizamos en tu nombre… y en tu nombre hicimos muchos milagros?», y oirán: «Nunca os conocí». La iglesia de Corinto no estaba atrás «en ningún don», y sin embargo era carnal, dividida, toleraba la fornicación, llevaba a los hermanos a juicio y se embriagaba en la cena del Señor. Sin amor, dice Pablo, los dones no son nada.
 
-> **Mateo 7:21-23:** «No todo el que me dice: Señor, Señor, entrará en el reino del cielo, sino el que hace la voluntad de mi Padre que está en el cielo. Muchos me dirán en aquel día: Señor, Señor, ¿no profetizamos en tu nombre, y en tu nombre echamos fuera demonios, y en tu nombre hicimos muchos milagros? Y entonces les protestaré: Nunca os conocí; apartaos de mí, obradores de maldad.»
+> **Mateo 7:21-23:** «No todo el que me dice: Señor, Señor, entrará en el reino del cielo, sino el que hace la voluntad de mi Padre que está en el cielo. Muchos me dirán en aquel día: Señor, Señor, ¿no profetizamos en tu nombre, y en tu nombre echamos fuera demonios, y en tu nombre hicimos muchos milagros? Y entonces les protestaré: Nunca os conocí; apartaos de mí, **obradores de maldad**.»
 
 > **1 Corintios 1:7:** «De manera que nada os falta en ningún don; esperando la venida de nuestro Señor Jesucristo;»
 
-> **1 Corintios 3:1-3:** «De manera que yo, hermanos, no pude hablaros como a espirituales, sino como a carnales, como a niños en Cristo. Os di a beber leche, y no carne; porque aún no podíais digerirla, ni aun ahora podéis; porque aún sois carnales; pues habiendo entre vosotros celos, y contiendas, y divisiones, ¿no sois carnales, y andáis como hombres?»
+> **1 Corintios 3:1-3:** «De manera que yo, hermanos, no pude hablaros como a espirituales, sino como a carnales, como a niños en Cristo. Os di a beber leche, y no carne; porque aún no podíais digerirla, ni aun ahora podéis; porque **aún sois carnales**; pues habiendo entre vosotros celos, y contiendas, y divisiones, ¿no sois carnales, y andáis como hombres?»
 
 > **1 Corintios 5:1-2:** «Se oye por todas partes que hay entre vosotros fornicación, y tal fornicación cual ni aun se nombra entre los gentiles; tanto que alguno tiene la esposa de su padre. Y vosotros estáis envanecidos, en vez de haberos entristecido, para que el que cometió tal acción fuese quitado de entre vosotros.»
 

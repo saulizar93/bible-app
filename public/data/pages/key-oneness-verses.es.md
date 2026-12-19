@@ -387,9 +387,11 @@ Jesús dijo que conocerle a Él es conocer al Padre, que verle a Él es ver al P
 
 > **Juan 14:18:** «No os dejaré **huérfanos**; vendré a vosotros.»
 
-El que está en el trono dice: «yo seré su Dios, y él será mi hijo»; y ese es el Alfa y la Omega, Jesús (Apocalipsis 22:13, 16). Y Jesús reprende y castiga como el padre al hijo:
+El que está en el trono dice: «yo seré su Dios, y él será mi hijo» (Apocalipsis 21:5,7); y ese es el Alfa y la Omega, Jesús (Apocalipsis 21:6-7; 22:13, 16). Y Jesús reprende y castiga como el padre al hijo:
 
-> **Apocalipsis 21:6-7:** «Y me dijo: Hecho es. Yo soy **el Alfa y la Omega, el principio y el fin**. Al que tuviere sed, yo le daré de la fuente del agua de vida gratuitamente. **El que venciere**, heredará todas las cosas; y yo seré su Dios, y **él será mi hijo**.»
+> **Apocalipsis 21:5-7:** «Y **el que estaba sentado en el trono** ... me dijo: Hecho es. Yo soy **el Alfa y la Omega, el principio y el fin**. Al que tuviere sed, yo le daré de la fuente del agua de vida gratuitamente. **El que venciere**, heredará todas las cosas; y yo seré su Dios, y **él será mi hijo**.»
+
+> **Apocalipsis 22:13,16:** «**Yo soy el Alfa y la Omega, el principio y el fin**, el primero y el postrero... **Yo Jesús** he enviado mi ángel para daros testimonio de estas cosas en las iglesias. Yo soy la raíz y el linaje de David, y la estrella resplandeciente de la mañana.»
 
 > **Apocalipsis 3:19:** «Yo reprendo y **castigo a todos los que amo**; sé, pues, celoso, y arrepiéntete.»
 
@@ -458,12 +460,6 @@ María concibió «del Espíritu Santo»; así que el Espíritu Santo es el Padr
 > **Efesios 1:17-20:** «para que el Dios de nuestro Señor Jesucristo, **el Padre** de gloria, os dé espíritu de sabiduría y de revelación en el conocimiento de Él; alumbrando los ojos de vuestro entendimiento, para que sepáis cuál es la esperanza de su llamamiento, y cuáles las riquezas de la gloria de su herencia en los santos; y cuál la supereminente grandeza de su poder para con nosotros los que creemos, según la operación del poder de su fortaleza, la cual operó en Cristo, **resucitándole de los muertos**, y sentándole a su diestra en los lugares celestiales,»
 
 > **Romanos 8:11:** «Y si **el Espíritu** de Aquél **que levantó de los muertos a Jesús** mora en vosotros, el que levantó a Cristo de entre los muertos, vivificará también vuestros cuerpos mortales por su Espíritu que mora en vosotros.»
-
-El Espíritu que recibimos es el Espíritu de adopción por el cual clamamos «Abba, Padre»:
-
-> **Romanos 8:15-16:** «Porque no habéis recibido el espíritu de servidumbre para estar otra vez en temor, sino que habéis recibido **el Espíritu de adopción**, por el cual clamamos: Abba Padre. El Espíritu mismo da testimonio a nuestro espíritu que somos hijos de Dios.»
-
-> **Gálatas 4:6:** «Y por cuanto sois hijos, **Dios envió el Espíritu de su Hijo a vuestros corazones**, el cual clama: **Abba, Padre**.»
 
 ¿Quién nos santifica? La «santificación del Espíritu», o «santificados en Dios el Padre»:
 
