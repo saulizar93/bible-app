@@ -1130,3 +1130,4 @@
 - 2026-12-18: translations (EN/ES): LSV literalness examples now compare KJV/BSB renderings; new Gehenna example (Mt 5:22; Jer 7:31-32; vs Hades).
 - 2026-12-18: translations (EN/ES): 'Church, not congregation' adds ekklēsia = qahal of Israel (Deut 9:10; Acts 7:38 'church in the wilderness'; Ps 22:22 vs Heb 2:12).
 - 2026-12-18: manipulations (EN/ES): Acts 9:31 bullet adds 'filled' (Vulgate replebatur) vs eplēthyneto 'multiplied' (Douay, Torres Amat, Latinoamericana, BJL; Straubinger 'aumentando'); Torres Amat 1828/1884 rows merged into one (1823–1825; the text in this app); Latinoamericana 9:31 note.
+- 2026-12-18: translations (EN/ES): text-type paragraph names Egypt/Alexandria vs Byzantine text linked to Antioch (Acts 11:26, 13:1-3); Alexandrian allegory, Gnostics, Arius; caveat (Athanasius, not every Egyptian copy corrupt).
