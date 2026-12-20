@@ -1140,3 +1140,4 @@
 - 2026-12-18: biblical-salvation (EN/ES): section 15 adds helping others, especially the household of faith (Gal 6:10; 2 Cor 9:12; Mt 25:40; 10:42; Heb 6:10; Acts 9:4; 1 Jn 4:20).
 - 2026-12-19: manipulations (EN/ES): table adds [Ecumenical] TLA (2003), Dios Habla Hoy (1996), CEV (1995); [Protestant] NLT (1996), NTV (2010) — mostly 1 Tim 3:16; DHH also Rock verses, Mt 1:25, Lk 1:28.
 - 2026-12-19: new help page 'About this app' / 'Acerca de esta aplicación' (about-app.en/es.md; pages.js entry above About the Author): how the app came to be, translations read, how AI was used, why notes are detailed, curriculum for teachers (Acts 17:11).
+- 2026-12-19: bibliography (EN/ES): photo of the author's library (public/data/pages/images/library.jpg) after the intro line.
