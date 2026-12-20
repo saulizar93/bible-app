@@ -212,8 +212,8 @@ Including a work here does not mean I agree with it. Many were read to understan
 129. {good} _Bible Translations Made Easy_ — Rose Publishing
 130. {average} _Revision Revised_ — John William Burgon
 131. {average} _The Case for Byzantine Priority_ — Maurice Robinson & William Pierpont
-132. {bad} _Why I Preach from the Received Text: An Anthology of Essays by Reformed Ministers_ — Jeffrey T. Riddle (ed.)
-133. {bad} _Certainty of the Words: Biblical Principles of Textual Criticism_ — Charles L. Surrett
+132. {average} _Certainty of the Words: Biblical Principles of Textual Criticism_ — Charles L. Surrett
+133. {bad} _Why I Preach from the Received Text: An Anthology of Essays by Reformed Ministers_ — Jeffrey T. Riddle (ed.)
 134. {bad} _Codex Sinaiticus vs Vaticanus Comparison: A Clear Guide to Early Biblical Manuscripts_ — Caleb Veriton
 
 ## Apologetics
