@@ -113,6 +113,7 @@ export const INFO_PAGES = [
     label: { en: "Key Oneness verses", es: "Versículos clave de la Unicidad" },
   },
   { id: "bibliography", label: { en: "Bibliography", es: "Bibliografía" }, help: true },
+  { id: "tutorial", label: { en: "Tutorial", es: "Tutorial" }, help: true },
   { id: "about-app", label: { en: "About this app", es: "Acerca de esta aplicación" }, help: true },
   { id: "author", label: { en: "About the Author", es: "Acerca del autor" }, help: true },
   // Not a Markdown page: InfoPanel shows the ReportBugForm for this id.
