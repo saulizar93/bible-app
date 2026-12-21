@@ -146,13 +146,37 @@ Some verses have small marks in the text:
 
 ![The asterisk, the note button and the open note](images/tutorial/app-notes.jpg)
 
-## Select, copy and compare verses
+## Two kinds of highlight: aligned and selected
 
-Tap the **text** of a verse (not its number) to select it; tap more verses to add them. A bar appears at the bottom with:
+A verse can be highlighted in two ways, and they look slightly different:
+
+- **Aligned** (tapping the **verse number**, or the **▲ ▼** buttons): the verse is lined up in both panes. Tap the number again to clear it.
+- **Selected** (tapping the **text** of a verse): the verse is chosen for copying, comparing or reading in Greek. Tap more verses to add them. Tap a verse again to unselect it, or tap the **×** in the bottom bar to clear the whole selection.
+
+![An aligned verse (18) and a selected verse (19)](images/tutorial/app-highlights.jpg)
+
+When verses are selected, a bar appears at the bottom. The counter shows how many verses are selected, and the buttons are:
 
 - **Copy:** copies the selected verses with their reference.
-- **Compare:** shows the selected verses in every Bible of the app; tap one to open it in the other pane.
-- **Greek / Hebrew:** shows the original text word by word under each selected verse.
+- **Compare:** shows the selected verses in every Bible of the app.
+- **Greek** (**Hebrew** in the Old Testament): shows the original text word by word under the selected verses.
+- **×:** clears the selection.
+
+Notice the difference in shade: verse 18, which is aligned, has a different tone from verses 19 and 20, which are selected.
+
+![The selection bar, verse 18 aligned and verses 19–20 selected](images/tutorial/app-selection-bar.jpg)
+
+**Copy.** After you tap **Copy**, the button changes to **Copied**. You can now paste the verses, with their reference, anywhere on your phone, like any other text: a message, a note, an email.
+
+![Copied](images/tutorial/app-copied.jpg)
+
+**Compare.** **Compare** shows the selected verses in every translation in the app, one after another (KJV, BSB, MSB, LSV and the rest), so you can see at a glance how each one renders the passage. Tap a translation to open it in the other pane.
+
+![Comparing translations](images/tutorial/app-compare.jpg)
+
+**Greek.** **Greek** opens the interlinear under the selected verses: each Greek word with its transliteration, its English meaning, its Strong's number and its parsing. Tap any Greek word to open its full definition in the Strong's panel.
+
+![The interlinear](images/tutorial/app-interlinear.jpg)
 
 ## Strong's numbers: what the original says
 
@@ -205,7 +229,15 @@ Tap a result to open its entry: the Greek word and its transliteration (_Pétros
 
 ## The study notes
 
-Choose **Notes** as the translation of one pane to read the study notes beside the Bible text. The notes follow the chapter and verse you are reading. Tap a reference inside a note to read that verse in a pop-up, and **Go to passage** to jump there; the **↩ Return to…** button brings you back to the note.
+Choose **Notes** as the translation of one pane to read the study notes beside the Bible text. The notes follow the chapter and verse you are reading.
+
+**References in the notes.** The blue references in a note can be read on the spot: tap one, and the verse opens in a small window, so you do not lose your place. If you want to read it in its full context, tap **Go to passage**.
+
+![A reference opened in a note](images/tutorial/app-refs.jpg)
+
+**Return.** After you go to a passage, a **↩ Return to…** button appears at the bottom (here, "Return to Matthew 16:18"). Tap it to go back to the verse you were studying, after reading the reference in its full context. The **×** dismisses it.
+
+![The Return button](images/tutorial/app-return.jpg)
 
 ## The pages
 
@@ -213,7 +245,15 @@ The **☰** menu at the top holds the study pages: in-depth studies of specific 
 
 ![The study pages](images/tutorial/app-pages.jpg)
 
-The **?** menu holds this tutorial, **About this app**, the **Bibliography**, **About the Author**, and **Report a bug**.
+The **?** menu holds the pages about the app itself:
+
+- **Bibliography:** the Bibles, books and podcasts used in these studies.
+- **Tutorial:** this page.
+- **About this app:** how the app came to be, and how it is meant to be used.
+- **About the Author:** who wrote the notes and pages.
+- **Report a bug:** send a correction or report a problem.
+
+![The ? menu](images/tutorial/app-help-menu.jpg)
 
 Inside a page:
 

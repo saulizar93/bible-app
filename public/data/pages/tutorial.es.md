@@ -146,13 +146,37 @@ Algunos versículos tienen pequeñas marcas en el texto:
 
 ![El asterisco, el botón de nota y la nota abierta](images/tutorial/app-notes.jpg)
 
-## Seleccionar, copiar y comparar versículos
+## Dos tipos de resaltado: alineado y seleccionado
 
-Toque el **texto** de un versículo (no su número) para seleccionarlo; toque más versículos para añadirlos. Abajo aparece una barra con:
+Un versículo se puede resaltar de dos maneras, y se ven un poco distintas:
+
+- **Alineado** (al tocar el **número del versículo**, o con los botones **▲ ▼**): el versículo se alinea en los dos paneles. Toque el número otra vez para quitarlo.
+- **Seleccionado** (al tocar el **texto** de un versículo): el versículo queda elegido para copiarlo, compararlo o leerlo en griego. Toque más versículos para añadirlos. Toque un versículo otra vez para quitarlo de la selección, o toque la **×** de la barra de abajo para borrar toda la selección.
+
+![Un versículo alineado (18) y un versículo seleccionado (19)](images/tutorial/app-highlights.jpg)
+
+Cuando hay versículos seleccionados, aparece una barra abajo. El contador muestra cuántos versículos están seleccionados, y los botones son:
 
 - **Copiar:** copia los versículos seleccionados con su referencia.
-- **Comparar:** muestra los versículos seleccionados en todas las Biblias de la aplicación; toque una para abrirla en el otro panel.
-- **Griego / Hebreo:** muestra el texto original palabra por palabra debajo de cada versículo seleccionado.
+- **Comparar:** muestra los versículos seleccionados en todas las Biblias de la aplicación.
+- **Griego** (**Hebreo** en el Antiguo Testamento): muestra el texto original palabra por palabra debajo de los versículos seleccionados.
+- **×:** borra la selección.
+
+Fíjese en la diferencia de tono: el versículo 18, que está alineado, tiene un tono distinto al de los versículos 19 y 20, que están seleccionados.
+
+![La barra de selección, el versículo 18 alineado y los versículos 19–20 seleccionados](images/tutorial/app-selection-bar.jpg)
+
+**Copiar.** Después de tocar **Copiar**, el botón cambia a **Copiado**. Ahora puede pegar los versículos, con su referencia, en cualquier lugar de su teléfono, como cualquier otro texto: un mensaje, una nota, un correo.
+
+![Copiado](images/tutorial/app-copied.jpg)
+
+**Comparar.** **Comparar** muestra los versículos seleccionados en todas las traducciones de la aplicación, una tras otra (KJV, BSB, MSB, LSV y las demás), para ver de un vistazo cómo traduce cada una el pasaje. Toque una traducción para abrirla en el otro panel.
+
+![Comparar traducciones](images/tutorial/app-compare.jpg)
+
+**Griego.** **Griego** abre el interlineal debajo de los versículos seleccionados: cada palabra griega con su transliteración, su significado, su número Strong y su análisis gramatical. Toque cualquier palabra griega para abrir su definición completa en el panel Strong.
+
+![El interlineal](images/tutorial/app-interlinear.jpg)
 
 ## Números Strong: lo que dice el original
 
@@ -205,7 +229,15 @@ Toque un resultado para abrir su entrada: la palabra griega y su transliteració
 
 ## Las notas de estudio
 
-Elija **Notas** como traducción de uno de los paneles para leer las notas de estudio junto al texto bíblico. Las notas siguen el capítulo y el versículo que está leyendo. Toque una referencia dentro de una nota para leer ese versículo en una ventana, e **Ir al pasaje** para ir allí; el botón **↩ Volver a…** lo regresa a la nota.
+Elija **Notas** como traducción de uno de los paneles para leer las notas de estudio junto al texto bíblico. Las notas siguen el capítulo y el versículo que está leyendo.
+
+**Referencias en las notas.** Las referencias azules de una nota se pueden leer ahí mismo: toque una, y el versículo se abre en una ventana pequeña, sin que pierda su lugar. Si quiere leerlo en su contexto completo, toque **Ir al pasaje**.
+
+![Una referencia abierta en una nota](images/tutorial/app-refs.jpg)
+
+**Volver.** Después de ir a un pasaje, aparece abajo un botón **↩ Volver a…** (aquí, «Return to Matthew 16:18»). Tóquelo para regresar al versículo que estaba estudiando, después de leer la referencia en su contexto completo. La **×** lo descarta.
+
+![El botón Volver](images/tutorial/app-return.jpg)
 
 ## Las páginas
 
@@ -213,7 +245,15 @@ El menú **☰** de arriba contiene las páginas de estudio: estudios a fondo de
 
 ![Las páginas de estudio](images/tutorial/app-pages.jpg)
 
-El menú **?** contiene este tutorial, **Acerca de esta aplicación**, la **Bibliografía**, **Acerca del autor** y **Reportar un error**.
+El menú **?** contiene las páginas sobre la aplicación misma:
+
+- **Bibliografía:** las Biblias, libros y pódcast usados en estos estudios.
+- **Tutorial:** esta página.
+- **Acerca de esta aplicación:** cómo nació la aplicación y cómo está pensada para usarse.
+- **Acerca del autor:** quién escribió las notas y las páginas.
+- **Reportar un error:** enviar una corrección o avisar de un problema.
+
+![El menú ?](images/tutorial/app-help-menu.jpg)
 
 Dentro de una página:
 
