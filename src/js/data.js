@@ -78,7 +78,7 @@ export const PANE_OPTIONS = [
     concord: "", // concordance at data/concord/{greek,hebrew}
     citation: "KJV",
     copyright:
-      "King James Version (1769). Public Domain. Strong's numbers and morphology © 2003–2023 CrossWire Bible Society (KJV2003 Project), licensed for any use. Old Testament Hebrew parsing and words: original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0).",
+      "King James Version (1769). Public Domain. Strong's numbers and morphology © 2003–2023 CrossWire Bible Society (KJV2003 Project), licensed for any use. Old Testament Hebrew parsing and words adapted from the Open Scriptures Hebrew Bible (https://github.com/openscriptures/morphhb, CC BY 4.0), aligned to this translation and corrected by hand.",
   },
   {
     code: "bsb-strong",
@@ -91,7 +91,7 @@ export const PANE_OPTIONS = [
     concord: "bsb-strong/", // data/concord/bsb-strong/{greek,hebrew}
     citation: "BSB",
     copyright:
-      "Berean Standard Bible. Public Domain (CC0). BSB Publishing, LLC. Strong's numbers from the CrossWire SWORD module (bsb-to-sword, v2.0); Greek forms and morphology matched from the KJV2003 Project (CrossWire). Old Testament Hebrew parsing and words: original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0).",
+      "Berean Standard Bible. Public Domain (CC0). BSB Publishing, LLC. Strong's numbers from the CrossWire SWORD module (bsb-to-sword, v2.0); Greek forms and morphology matched from the KJV2003 Project (CrossWire). Old Testament Hebrew parsing and words adapted from the Open Scriptures Hebrew Bible (https://github.com/openscriptures/morphhb, CC BY 4.0), aligned to this translation and corrected by hand.",
   },
   // {
   //   code: "bsb",
@@ -112,7 +112,7 @@ export const PANE_OPTIONS = [
     concord: "msb-strong/", // data/concord/msb-strong/{greek,hebrew}
     citation: "MSB",
     copyright:
-      "Majority Standard Bible. Public Domain (CC0). Berean Bible Translation Committee. Strong's numbers carried over from the Berean Standard Bible where the wording is shared; words unique to the MSB are untagged. Greek forms and morphology matched from the KJV2003 Project (CrossWire). Old Testament Hebrew parsing and words: original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0).",
+      "Majority Standard Bible. Public Domain (CC0). Berean Bible Translation Committee. Strong's numbers carried over from the Berean Standard Bible where the wording is shared; words unique to the MSB are untagged. Greek forms and morphology matched from the KJV2003 Project (CrossWire). Old Testament Hebrew parsing and words adapted from the Open Scriptures Hebrew Bible (https://github.com/openscriptures/morphhb, CC BY 4.0), aligned to this translation and corrected by hand.",
   },
   // {
   //   code: "msb",
@@ -135,7 +135,7 @@ export const PANE_OPTIONS = [
     concord: "", // KJV concordance (same versification)
     citation: "LSV",
     copyright:
-      "Literal Standard Version © 2020 Covenant Press. Licensed under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Old Testament Hebrew parsing and words: original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0).",
+      "Literal Standard Version © 2020 Covenant Press. Licensed under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Old Testament Hebrew parsing and words adapted from the Open Scriptures Hebrew Bible (https://github.com/openscriptures/morphhb, CC BY 4.0), aligned to this translation and corrected by hand.",
   },
   {
     code: "ylt-strong",
@@ -153,7 +153,7 @@ export const PANE_OPTIONS = [
     concord: "", // KJV concordance (same versification)
     citation: "YLT",
     copyright:
-      "Young's Literal Translation, by Robert Young (1862; revised 1887, 1898). Public Domain. Strong's numbers carried over from the KJV (© 2003–2023 CrossWire Bible Society, KJV2003 Project). Old Testament Hebrew parsing and words: original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0).",
+      "Young's Literal Translation, by Robert Young (1862; revised 1887, 1898). Public Domain. Strong's numbers carried over from the KJV (© 2003–2023 CrossWire Bible Society, KJV2003 Project). Old Testament Hebrew parsing and words adapted from the Open Scriptures Hebrew Bible (https://github.com/openscriptures/morphhb, CC BY 4.0), aligned to this translation and corrected by hand.",
   },
   {
     code: "lxx",
@@ -207,7 +207,7 @@ export const PANE_OPTIONS = [
     concord: "rv1909-strong/", // data/concord/rv1909-strong/{greek,hebrew}
     citation: "RV1909",
     copyright:
-      "Reina-Valera 1909. Dominio público. Números de Strong © Rubén Gómez; distribución autorizada a CrossWire Bible Society. Análisis y palabras hebreas del Antiguo Testamento: obra original del Open Scriptures Hebrew Bible, disponible en https://github.com/openscriptures/morphhb (CC BY 4.0).",
+      "Reina-Valera 1909. Dominio público. Números de Strong © Rubén Gómez; distribución autorizada a CrossWire Bible Society. Análisis y palabras hebreas del Antiguo Testamento adaptados del Open Scriptures Hebrew Bible (https://github.com/openscriptures/morphhb, CC BY 4.0), alineados con esta traducción y corregidos a mano.",
   },
   {
     code: "rvg-strong",
@@ -224,7 +224,7 @@ export const PANE_OPTIONS = [
     italics: true,
     citation: "RVG",
     copyright:
-      "Santa Biblia Reina Valera Gómez © 2004, 2010, 2023 Dr. Humberto Gómez Caballero. Derechos reservados. Prohibida su reproducción con fines de lucro. Análisis y palabras hebreas del Antiguo Testamento: obra original del Open Scriptures Hebrew Bible, disponible en https://github.com/openscriptures/morphhb (CC BY 4.0).",
+      "Santa Biblia Reina Valera Gómez © 2004, 2010, 2023 Dr. Humberto Gómez Caballero. Derechos reservados. Prohibida su reproducción con fines de lucro. Análisis y palabras hebreas del Antiguo Testamento adaptados del Open Scriptures Hebrew Bible (https://github.com/openscriptures/morphhb, CC BY 4.0), alineados con esta traducción y corregidos a mano.",
   },
   {
     code: "rvo-strong",
@@ -238,7 +238,8 @@ export const PANE_OPTIONS = [
     italics: true,
     concord: "rvo-strong/", // data/concord/rvo-strong/{greek,hebrew}
     citation: "RVO2026",
-    copyright: "Reina Valera Ojeda. Dominio público.",
+    copyright:
+      "Reina Valera Ojeda: revisión de la Reina-Valera 1909 (dominio público) por Saul Ojeda. Hasta ahora solo el Evangelio de Mateo ha sido revisado a fondo; el resto de la Biblia se irá actualizando a medida que se completen las notas de estudio. Dominio público.",
   },
   {
     code: "torres-amat",
@@ -263,7 +264,7 @@ export const PANE_OPTIONS = [
     concord: "straubinger-strong/", // its own: Catholic versification and independent wording
     citation: "Straubinger",
     copyright:
-      "Biblia Platense, traducción de Mons. Juan Straubinger (1948). Dominio público. Análisis y palabras hebreas del Antiguo Testamento: obra original del Open Scriptures Hebrew Bible, disponible en https://github.com/openscriptures/morphhb (CC BY 4.0).",
+      "Biblia Platense, traducción de Mons. Juan Straubinger (1948). Dominio público. Análisis y palabras hebreas del Antiguo Testamento adaptados del Open Scriptures Hebrew Bible (https://github.com/openscriptures/morphhb, CC BY 4.0), alineados con esta traducción y corregidos a mano.",
   },
   {
     code: "notes:en",
