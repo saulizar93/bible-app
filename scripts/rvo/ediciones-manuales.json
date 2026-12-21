@@ -505,8 +505,7 @@
     "llueve": "que hace llover"
   },
   "Mateo 5:47": {
-    "abrazareis a vuestros hermanos solamente,": "saludáis|G782 solamente|G3440 a vuestros|G5216 hermanos,|G80",
-    "Gentiles?": "gentiles?"
+    "abrazareis a vuestros hermanos solamente,": "saludáis|G782 solamente|G3440 a vuestros|G5216 hermanos,|G80"
   },
   "Mateo 6:1": {
     "ellos:": "ellos;",
@@ -547,7 +546,6 @@
   "Mateo 6:7": {
     "orando,": "cuando oréis,|G4336",
     "no seáis prolijos,": "no|G3361 uséis vanas repeticiones,|G945",
-    "Gentiles;": "gentiles;",
     "parlería": "palabrería"
   },
   "Mateo 6:8": {
@@ -631,7 +629,6 @@
     "congojéis": "preocupéis"
   },
   "Mateo 6:32": {
-    "Gentiles": "gentiles",
     "cosas:": "cosas;",
     "que vuestro": "pero|G3754 vuestro|G5216",
     "de todas estas cosas habéis menester.": "tenéis necesidad|G5535 de todas|G537 estas|G5130 cosas.|G3778"
@@ -753,7 +750,7 @@
   },
   "Mateo 8:6": {
     "Y": "y",
-    "joven yace en casa": "criado|G3816 esta postrado|G906 en|G1722 casa,|G3614"
+    "siervo yace en casa": "criado|G3816 está postrado|G906 en|G1722 casa,|G3614"
   },
   "Mateo 8:8": {
     "debajo de mi techado;": "bajo|G5259 mi|G3450 techo;|G4721",
@@ -1005,17 +1002,97 @@
     "que es dicho": "llamado",
     "Jacobo, hijo de Zebedeo,": "Jacobo|G2385 el|G3588 hijo|it de|G3588 Zebedeo,|G2199"
   },
+  "Mateo 10:3": {
+    "publicano;": "recaudador de impuestos;"
+  },
   "Mateo 10:4": {
     "que también le entregó.": "el que|G2532 lo|G846 traicionó.|G3860"
   },
   "Mateo 10:5": {
     "a los cuales dio mandamiento,": "y les dio instrucciones,|G3853",
-    "el camino de los Gentiles no iréis,": "camino|G3598 de los gentiles|G1483 no|G3361 vayáis,|G565"
+    "el camino de los Gentiles no iréis,": "camino|G3598 de los Gentiles|G1483 no|G3361 vayáis,|G565"
   },
   "Mateo 10:6": {
     "Pero": "sino"
   },
+  "Mateo 10:9": {
+    "aprestéis": "os proveáis de",
+    "vuestras": "vuestros",
+    "bolsas;": "cintos;"
+  },
+  "Mateo 10:10": {
+    "Ni alforja": "ni de|G3361 bolsa|G4082",
+    "ropas de vestir,": "túnicas,",
+    "ni dos": "ni de|G3366 dos|G1417",
+    "ni zapatos,": "ni de|G3366 calzado,|G5266",
+    "ni bordón;": "ni de|G3366 bastón;|G4464"
+  },
+  "Mateo 10:11": {
+    "Pero": "Mas",
+    "ciudad,": "ciudad",
+    "entrareis,": "entréis,",
+    "investigad": "informaos",
+    "quién sea en ella digno,": " quién|G5101 sea|G2076 digno|G514 en|G1722 ella,|G846"
+  },
+  "Mateo 10:12": {
+    "entrando": "al entrar"
+  },
+  "Mateo 10:15": {
+    "digo,": "digo",
+    "que el castigo": "que en|G1722 el día|G2250 del juicio,|G2920",
+    "más tolerable": "más tolerable|G414 el|it castigo|it",
+    "a la tierra": "para la tierra|G1093",
+    "de los de Sodoma": "de Sodoma",
+    "de los de Gomorra en el día del juicio,": "de Gomorra,|G1116",
+    "a aquella": "para aquella"
+  },
+  "Mateo 10:16": {
+    "prudentes": "sabios",
+    "y sencillos": "e|G2532 inocentes|G185"
+  },
+  "Mateo 10:17": {
+    "en concilios,": "a los|G1519 concilios,|G4892"
+  },
+  "Mateo 10:18": {
+    "Y aun a príncipes y a reyes": "y|G2532 aun|G1161 ante|G1909 gobernadores|G2232 y|G2532 reyes|G935",
+    "por testimonio": "para|G1519 testimonio|G3142"
+  },
+  "Mateo 10:19": {
+    "Pero cuando": "Mas|G1161 cuando|G3752",
+    "apuréis": "preocupéis",
+    "será dado qué": "será dado|G1325 lo que|G5101"
+  },
+  "Mateo 10:21": {
+    "al hermano a la muerte,": "a|G1519 la muerte|G2288 al hermano,|G80",
+    "los padres,": "sus padres,"
+  },
+  "Mateo 10:22": {
+    "por mi": "por causa de mi",
+    "pero": "mas",
+    "que soportare": "que perseverare"
+  },
+  "Mateo 10:23": {
+    "Pero": "Y",
+    "acabaréis de andar todas las ciudades": "acabaréis de recorrer todas|G5055 las|G3588 ciudades|G4172",
+    "que no venga": "antes|G3361 que|G302 venga|G2064",
+    "hombre.": "Hombre."
+  },
+  "Mateo 10:25": {
+    "padre de la familia": "padre de familia|G3617"
+  },
+  "Mateo 10:26": {
+    "no los": "no|G3361 les|G846"
+  },
+  "Mateo 10:27": {
+    "predicadlo": "proclamadlo",
+    "los terrados.": "las azoteas.|G1430"
+  },
+
   "Mateo 27:55": { "sirviéndole:": "sirviéndole:|G1247" },
-  "Hechos 19:39": { "otra cosa, en legítima asamblea se pueda decidir.": "otra cosa,|G2087 en|G1722 legítima|G1772 asamblea|G1577 se pueda decidir.|G1956" },
-  "Efesios 1:6": { "con la cual nos hizo aceptos en el Amado:": "con|G1722 la cual|G3739 nos|G1473 hizo aceptos|G5487 en|G1722 el Amado:|G25" }
+  "Hechos 19:39": {
+    "otra cosa, en legítima asamblea se pueda decidir.": "otra cosa,|G2087 en|G1722 legítima|G1772 asamblea|G1577 se pueda decidir.|G1956"
+  },
+  "Efesios 1:6": {
+    "con la cual nos hizo aceptos en el Amado:": "con|G1722 la cual|G3739 nos|G1473 hizo aceptos|G5487 en|G1722 el Amado:|G25"
+  }
 }
