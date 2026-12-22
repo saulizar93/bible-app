@@ -344,7 +344,7 @@
       "Respondiendo Jesús, les dijo: Id, y haced saber a Juan las cosas que oís y veis:",
       "Los ciegos ven, los cojos andan, los leprosos son limpiados, los sordos oyen, los muertos son resucitados, y a los pobres es anunciado el evangelio;",
       "y bienaventurado es el que no se ofenda a causa de mí.",
-      "E idos ellos, comenzó Jesús a decir de Juan a las gentes: ¿Qué salisteis a ver al desierto? ¿una caña que es meneada del viento?",
+      "Mientras ellos se iban, comenzó Jesús a decir de Juan a la gente: ¿Qué salisteis a ver al desierto? ¿Una caña sacudida por el viento?",
       "Pero ¿qué salisteis a ver? ¿un hombre cubierto de delicados vestidos? He aquí, los que traen vestidos delicados, en las casas de los reyes están.",
       "Pero ¿qué salisteis a ver? ¿un profeta? También os digo, y más que profeta.",
       "Porque éste es de quien está escrito: He aquí, yo envío mi mensajero delante de tu faz, que aparejará tu camino delante de ti.",
@@ -31426,14 +31426,22 @@
       ],
       [
         {
-          "t": "E idos",
+          "t": "Mientras",
+          "s": "G1161",
+          "m": "CONJ",
+          "g": "δε"
+        },
+        {
+          "t": "ellos",
+          "s": "G3778",
+          "m": "D-GPM",
+          "g": "τουτων"
+        },
+        {
+          "t": "se iban,",
           "s": "G4198",
           "m": "V-PNP-GPM",
           "g": "πορευομενων"
-        },
-        {
-          "t": "ellos,",
-          "s": "G5130"
         },
         {
           "t": "comenzó",
@@ -31466,11 +31474,11 @@
           "g": "ιωαννου"
         },
         {
-          "t": "a las",
+          "t": "a la",
           "s": "G3588"
         },
         {
-          "t": "gentes:",
+          "t": "gente:",
           "s": "G3793",
           "m": "N-DPM",
           "g": "οχλοις"
@@ -31506,19 +31514,19 @@
           "g": "ερημον"
         },
         {
-          "t": "¿una caña",
+          "t": "¿Una caña",
           "s": "G2563",
           "m": "N-ASM",
           "g": "καλαμον"
         },
         {
-          "t": "que es meneada",
+          "t": "sacudida",
           "s": "G4531",
           "m": "V-PPP-ASM",
           "g": "σαλευομενον"
         },
         {
-          "t": "del viento?",
+          "t": "por el viento?",
           "s": "G417",
           "m": "N-GSM",
           "g": "ανεμου"
