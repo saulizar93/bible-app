@@ -225,6 +225,14 @@ Jesus taught that in the resurrection people "neither marry, nor are given in ma
 - **Rats are a lost tribe of Israel:** "A group of Israelites were lost. Nobody knows what they did. I think they were cursed and changed into rats," because rats will not drink camel's milk but will drink sheep's milk (Sahih al-Bukhari 3305). The Qur'an also says God turned Sabbath-breakers into apes (2:65; 7:166).
 - **Monkeys stoning an adulteress:** a narrator in al-Bukhari's collection says that before Islam he saw a group of monkeys stoning a she-monkey for adultery, and he joined them in stoning her (Sahih al-Bukhari 3849).
 
+### Dogs drive away the angels
+
+- **Angels will not enter.** "Angels (of Mercy) do not enter a house wherein there is a dog or a picture of a living creature" (Sahih al-Bukhari 3225; also 3322, 5949). Gabriel himself once stayed away from Muhammad and explained: "We do not enter a place in which there is a picture or a dog" (Sahih al-Bukhari 5960).
+- **Kill the dogs.** "Allah's Messenger ordered us to kill dogs, and we carried out this order so much so that we also kill the dog coming with a woman from the desert." He later stopped the general killing, but kept one exception: "the jet-black (dog) having two spots (on the eyes), for **it is a devil**" (Sahih Muslim 1572). Keeping a dog except for hunting, herding or farming costs its owner "two qirat" of his reward every day (Sahih Muslim 1574).
+- **A black dog, a donkey or a woman.** A man's prayer is "cut off" if a donkey, **a woman** or a black dog passes in front of him; asked why a black dog and not a red or yellow one, Muhammad said, "The black dog is a devil" (Sahih Muslim 510).
+
+In the Bible, God's protection does not depend on what animals are in the house: "The angel of the LORD encampeth round about them that fear him, and delivereth them" (Psalm 34:7). And God cares for His creatures: "A righteous man regardeth the life of his beast" (Proverbs 12:10); not one sparrow "is forgotten before God" (Luke 12:6).
+
 ### Breastfeeding an adult
 
 Sahla complained that Salim, a grown man who had been raised in her house, still came in to her. Muhammad told her: "**Suckle him** and you would become unlawful for him" (Sahih Muslim 1453). This is the very ruling, breastfeeding a grown man, that Aisha said was in the lost "verse" the sheep ate (Ibn Majah 1944).

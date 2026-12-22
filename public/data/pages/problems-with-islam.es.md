@@ -225,6 +225,14 @@ Jesús enseñó que en la resurrección «ni se casan, ni se dan en casamiento, 
 - **Las ratas son una tribu perdida de Israel:** «Un grupo de israelitas se perdió. Nadie sabe lo que hicieron. Creo que fueron malditos y convertidos en ratas», porque las ratas no beben leche de camella pero sí leche de oveja (Sahih al-Bujari 3305). El Corán dice también que Dios convirtió en monos a los que quebrantaban el sábado (2:65; 7:166).
 - **Monos que lapidan (matan a pedradas) a una adúltera:** un narrador en la colección de al-Bujari dice que antes del islam vio a un grupo de monos lapidando a una mona por adulterio, y que él los acompañó a lapidarla (Sahih al-Bujari 3849).
 
+### Los perros ahuyentan a los ángeles
+
+- **Los ángeles no entran.** «Los ángeles (de la misericordia) no entran en una casa donde hay un perro o la imagen de un ser vivo» (Sahih al-Bujari 3225; también 3322, 5949). El mismo Gabriel se mantuvo una vez alejado de Mahoma y explicó: «No entramos en un lugar donde hay una imagen o un perro» (Sahih al-Bujari 5960).
+- **Matad a los perros.** «El Mensajero de Alá nos ordenó matar a los perros, y cumplimos esta orden a tal punto que matábamos también al perro que venía con una mujer del desierto». Después detuvo la matanza general, pero mantuvo una excepción: «el (perro) negro azabache con dos manchas (sobre los ojos), porque **es un demonio**» (Sahih Muslim 1572). Tener un perro que no sea para la caza, el pastoreo o el campo le cuesta a su dueño «dos quirates» de su recompensa cada día (Sahih Muslim 1574).
+- **Un perro negro, un asno o una mujer.** La oración de un hombre queda «cortada» si pasa delante de él un asno, **una mujer** o un perro negro; cuando le preguntaron por qué un perro negro y no uno rojo o amarillo, Mahoma dijo: «El perro negro es un demonio» (Sahih Muslim 510).
+
+En la Biblia, la protección de Dios no depende de qué animales hay en la casa: «El ángel de Jehová acampa en derredor de los que le temen, y los defiende» (Salmo 34:7). Y Dios cuida de sus criaturas: «El justo atiende a la vida de su bestia» (Proverbios 12:10); ni un solo pajarillo «está olvidado delante de Dios» (Lucas 12:6).
+
 ### Amamantar a un adulto
 
 Sahla se quejó de que Salim, un hombre adulto que se había criado en su casa, todavía entraba donde ella estaba. Mahoma le dijo: «**Amamántalo** y quedarás prohibida para él» (Sahih Muslim 1453). Es precisamente la regla, amamantar a un hombre adulto, que según Aisha estaba en el «verso» perdido que se comió la oveja (Ibn Mayah 1944).
