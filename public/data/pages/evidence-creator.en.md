@@ -167,6 +167,19 @@ Lewis described how this argument turned him around. As an atheist, his main obj
 
 > **Romans 2:14-15:** "For when the Gentiles, which have not the law, do by nature the things contained in the law, these, having not the law, are a law unto themselves: Which shew the work of the law written in their hearts, their conscience also bearing witness, and their thoughts the mean while accusing or else excusing one another;)"
 
+### Four questions
+
+The argument can be put as a short conversation:
+
+- **"Is it always wrong for someone to torture a child to death solely for his own pleasure?"** Almost everyone answers: "Yes." Not "I dislike it," not "my culture disapproves," but **always** wrong, for anyone, anywhere, whether or not anyone agrees.
+- **"Is that wrongness a judgment, a verdict that something is evil?"** Yes.
+- **"Do judgments require a mind?"** Yes. Rocks, chemicals and natural laws do not judge anything; only minds approve, condemn, command and forbid.
+- **"Then if that judgment is true always and for everyone, above every human mind and every culture, whose mind does it come from?"**
+
+It cannot come from me, because then it would only be true for me. It cannot come from society, because then the society that approved of it would make it right. It cannot come from evolution, because then it would be only an instinct that helped us survive, which could have been different and which no one would be *obliged* to obey. A standard that is objective (true whether or not anyone believes it) and unchanging requires a mind that is objective and unchanging: a mind above every human mind, which has always been and always will be. That is what we mean by God. "He is the Rock, his work is perfect: for all his ways are judgment: a God of truth and without iniquity, just and right is he" (Deuteronomy 32:4); "There is one lawgiver, who is able to save and to destroy" (James 4:12).
+
+Whoever answers "yes" to the first question already believes in a moral law that no human mind invented. The only question left is whose law it is.
+
 And every person also knows the other half of the story: we break that law. A little child learns to lie without being taught. Every human institution, sooner or later, is corrupted. We are not only creatures who know right from wrong; we are sinners who need forgiveness.
 
 # 13. The mind that reasons

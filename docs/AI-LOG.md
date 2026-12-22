@@ -1153,3 +1153,4 @@
 - 2026-12-21: data.js: RVO copyright line explains it revises the RV1909 (Matthew fully revised, rest as the notes progress); OSHB credit on KJV/BSB/MSB/LSV/YLT/RV1909/RVG/Straubinger reworded 'adapted from… aligned to this translation and corrected by hand' (URL and CC BY 4.0 kept).
 - 2026-12-22: biblical-salvation (EN/ES): section 14 adds subsection 'How to keep walking: 2 Peter 1:4-10' (the eight qualities, promise and warning, v. 11; not a ladder).
 - 2026-12-22: biblical-salvation (EN/ES): section 14 adds 'Life grows: milk and strong meat (Hebrews 5:11–6:12)' (1 Pet 2:2; Heb 5:11-14, 6:1, 6:4-8, 6:11-12; 1 Cor 3:1-2; Eph 4:14-15; 2 Pet 3:18; tie to 2 Pet 1:10 diligence).
+- 2026-12-22: evidence-creator (EN/ES): section 12 adds subsection 'Four questions' (torturing a child; judgments require minds; objective eternal standard requires an objective eternal mind; not me/society/evolution; Deut 32:4; Jas 4:12).

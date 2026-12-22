@@ -167,6 +167,19 @@ Lewis contó cómo este argumento lo hizo cambiar. Cuando era ateo, su principal
 
 > **Romanos 2:14-15:** «Porque cuando los gentiles que no tienen ley, hacen por naturaleza lo que es de la ley, estos, no teniendo ley, son ley a sí mismos, mostrando ellos, la obra de la ley escrita en sus corazones, dando testimonio su conciencia y sus pensamientos, acusándose o aun excusándose unos a otros,»
 
+### Cuatro preguntas
+
+El argumento se puede plantear como una conversación breve:
+
+- **«¿Está siempre mal que alguien torture a un niño hasta la muerte solo por su propio placer?»** Casi todos responden: «Sí». No «no me gusta», ni «mi cultura lo desaprueba», sino **siempre** mal, para cualquiera, en cualquier lugar, esté de acuerdo alguien o no.
+- **«¿Es ese "estar mal" un juicio, un veredicto de que algo es malo?»** Sí.
+- **«¿Los juicios requieren una mente?»** Sí. Las rocas, las sustancias químicas y las leyes naturales no juzgan nada; solo las mentes aprueban, condenan, mandan y prohíben.
+- **«Entonces, si ese juicio es verdadero siempre y para todos, por encima de toda mente humana y de toda cultura, ¿de qué mente proviene?»**
+
+No puede venir de mí, porque entonces solo sería verdad para mí. No puede venir de la sociedad, porque entonces la sociedad que lo aprobara lo haría correcto. No puede venir de la evolución, porque entonces solo sería un instinto que nos ayudó a sobrevivir, que pudo haber sido distinto y que nadie estaría _obligado_ a obedecer. Una norma que es objetiva (verdadera aunque nadie la crea) e inmutable requiere una mente objetiva e inmutable: una mente por encima de toda mente humana, que siempre ha sido y siempre será. Eso es lo que queremos decir con Dios. «Él es la Roca, cuya obra es perfecta, porque todos sus caminos son rectitud: Dios de verdad, y sin ninguna iniquidad; justo y recto es Él» (Deuteronomio 32:4); «Uno es el dador de la ley, que puede salvar y perder» (Santiago 4:12).
+
+Quien responde «sí» a la primera pregunta ya cree en una ley moral que ninguna mente humana inventó. La única pregunta que queda es quién es el dador de esa ley.
+
 Y toda persona conoce también la otra mitad de la historia: quebrantamos esa ley. Un niño aprende a mentir sin que nadie le enseñe. Toda institución humana, tarde o temprano, se corrompe. No solo somos criaturas que distinguen el bien del mal; somos pecadores que necesitan perdón.
 
 # 13. La mente que razona
