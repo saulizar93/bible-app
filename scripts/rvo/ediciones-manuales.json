@@ -1143,8 +1143,7 @@
   "Mateo 11:2": {
     "oyendo": "al oír",
     "Juan": "Juan,",
-    "prisión": "cárcel,",
-    "Diciendo:": "para preguntarle:"
+    "prisión": "cárcel,"
   },
   "Mateo 11:3": {
     "Diciendo:": "para preguntarle:",
@@ -1171,6 +1170,23 @@
     "¿una caña": "¿Una caña",
     "que es meneada": "sacudida",
     "del viento?": "por el viento?"
+  },
+  "Mateo 11:8": {
+    "Pero ¿qué": "¿O|G235 qué|G5101",
+    "¿un hombre": "¿Un hombre",
+    "delicados vestidos?": "vestiduras|G2440 delicadas?|G3120",
+    "traen": "llevan",
+    "vestidos": "vestiduras",
+    "delicados,": "delicadas,"
+  },
+  "Mateo 11:9": {
+    "Pero": "Entonces,",
+    "¿un": "¿A un",
+    "También": "Sí,",
+    "que profeta.": "que un profeta."
+  },
+  "Mateo 11:10": {
+    "que aparejará": "El cual|G3739 preparará|G2680"
   },
 
   "Mateo 27:55": { "sirviéndole:": "sirviéndole:|G1247" },
