@@ -349,6 +349,39 @@ La gracia no es descuidada. Los que han nacido de Dios no siguen viviendo en pec
 
 > **Hebreos 10:26:** «Porque si pecáremos voluntariamente después de haber recibido el conocimiento de la verdad, ya no queda más sacrificio por el pecado,»
 
+### Cómo seguir caminando: 2 Pedro 1:4-10
+
+Pedro da un plan sencillo para permanecer en Cristo. Comienza con lo que Dios ha dado, «preciosas y grandísimas promesas» que nos hacen «participantes de la naturaleza divina» (v. 4), y luego nos dice que edifiquemos sobre nuestra fe, una cualidad sobre otra, «poniendo toda diligencia»:
+
+> **2 Pedro 1:5-7:** «Vosotros también, poniendo toda diligencia en esto mismo, añadid a vuestra fe, virtud, y a la virtud, conocimiento; y al conocimiento, templanza, y a la templanza, paciencia, y a la paciencia, piedad; y a la piedad, amor fraternal, y al amor fraternal, caridad.»
+
+- **Fe:** el fundamento, confiar en Cristo.
+- **Virtud:** excelencia moral, hacer lo correcto.
+- **Conocimiento:** conocer a Dios y su Palabra.
+- **Templanza:** dominio propio sobre los deseos de la carne.
+- **Paciencia:** perseverancia, mantenerse firme en las pruebas.
+- **Piedad:** una vida vivida en reverencia hacia Dios.
+- **Amor fraternal:** amor por los hermanos, la familia de la fe.
+- **Caridad:** el amor de Dios que se entrega (_agápē_), para todos.
+
+Luego vienen la promesa y la advertencia:
+
+> **2 Pedro 1:8-10:** «Porque si en vosotros hay estas cosas, y abundan, no os dejarán estar ociosos, ni estériles en cuanto al conocimiento de nuestro Señor Jesucristo. Pero el que no tiene estas cosas tiene la vista muy corta, es ciego, y se ha olvidado que fue purificado de sus antiguos pecados. Por lo cual, hermanos, procurad tanto más hacer firme vuestro llamamiento y elección; porque haciendo estas cosas, **no caeréis jamás**.»
+
+Estas cualidades no son una escalera para ganar la salvación; son lo que la naturaleza divina produce en quien sigue caminando con Cristo. El que las descuida se vuelve corto de vista y olvida la limpieza que recibió; el que sigue añadiéndolas «no caerá jamás», y le «será abundantemente administrada la entrada en el reino eterno de nuestro Señor y Salvador Jesucristo» (v. 11).
+
+### La vida crece: leche y alimento sólido (Hebreos 5:11–6:12)
+
+Todo recién nacido comienza con leche, y está bien: «desead, como niños recién nacidos, la leche no adulterada de **la Palabra**, para que por ella crezcáis» (1 Pedro 2:2). Pero la leche es para crecer, no para quedarse siendo bebé. El autor de Hebreos reprende a creyentes que llevaban suficiente tiempo en la fe como para enseñar a otros, pero todavía necesitaban que les enseñaran lo básico:
+
+> **Hebreos 5:12-14:** «Porque **debiendo ser ya maestros**, por causa del tiempo, tenéis necesidad de que se os vuelva enseñar cuáles son los primeros rudimentos de **las palabras de Dios**; y habéis llegado a ser tales que tenéis necesidad de leche, y no de alimento sólido. Y todo el que participa de la leche es inhábil en **la palabra de la justicia**, porque es niño; mas el alimento sólido es para los que han alcanzado madurez, para los que por el uso tienen los sentidos ejercitados en el discernimiento del bien y el mal.»
+
+Su problema no era la falta de maestros, sino la falta de hambre: se habían hecho «tardos para oír» (5:11). Pablo dijo lo mismo a los corintios: «yo, hermanos, no pude hablaros como a espirituales, sino como a carnales, como a niños en Cristo. Os di a beber leche, y no carne» (1 Corintios 3:1-2).
+
+Donde está la vida de Dios, **hay crecimiento**. Un niño sano no se queda siendo bebé, y una rama unida a la vid no se queda sin hojas. Quien ha nacido del Espíritu tiene hambre de **la Palabra**, quiere entenderla por sí mismo, y con el tiempo llega a poder enseñarla, en lugar de dejar el conocimiento de Dios a otros y vivir de lo que ellos le dicen. Hebreos llama a esto seguir adelante: «dejando los rudimentos de la doctrina de Cristo, vamos adelante a la perfección» (6:1). Pablo señala el peligro de quedarse pequeño: «para que ya no seamos niños fluctuantes, llevados por doquiera de todo viento de doctrina... Antes hablando la verdad en amor, **crezcamos en todas las cosas, en Aquél que es la cabeza**, en Cristo» (Efesios 4:14-15). Y Pedro cierra su carta con el mismo mandato: «Mas **creced en la gracia** y en el conocimiento de nuestro Señor y Salvador Jesucristo» (2 Pedro 3:18).
+
+Un creyente que nunca crece, que después de años todavía no puede alimentarse por sí mismo de **la Palabra**, debe tomarlo como una advertencia, no como un consuelo; Hebreos sigue esta reprensión con su advertencia más severa contra apartarse (6:4-8). Pero el crecimiento trae **seguridad**. El autor desea que cada uno «muestre la misma **diligencia** hasta el fin, para la **plena certeza de la esperanza**: Que no os hagáis perezosos, sino que sigáis el ejemplo de aquellos que por la fe y la paciencia heredan las promesas» (Hebreos 6:11-12). Es la misma «diligencia» que pedía Pedro: «procurad tanto más hacer firme vuestro llamamiento y elección; porque haciendo estas cosas, no caeréis jamás» (2 Pedro 1:10). El crecimiento no gana la salvación; es la evidencia de que la naturaleza divina está viva en nosotros, y el fundamento de una esperanza segura.
+
 # 15. Sus obras, no las nuestras
 
 Aun las buenas obras que hacemos son de Él: «creados en Cristo Jesús para buenas obras, las cuales Dios preparó de antemano para que anduviésemos en ellas». Él obra en nosotros así el querer como el hacer. La salvación es aceptar a Cristo, permanecer en Él y dejar que su gracia nos transforme.

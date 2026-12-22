@@ -349,6 +349,39 @@ Grace is not careless. Those who are born of God do not go on living in sin, and
 
 > **Hebrews 10:26:** "For if we sin wilfully after that we have received the knowledge of the truth, there remaineth no more sacrifice for sins,"
 
+### How to keep walking: 2 Peter 1:4-10
+
+Peter gives a simple plan for staying in Christ. It starts with what God has given, "exceeding great and precious promises" that make us "partakers of the divine nature" (v. 4), and then tells us to build on our faith, one quality upon another, "giving all diligence":
+
+> **2 Peter 1:5-7:** "And beside this, giving all diligence, add to your faith virtue; and to virtue knowledge; And to knowledge temperance; and to temperance patience; and to patience godliness; And to godliness brotherly kindness; and to brotherly kindness charity."
+
+- **Faith:** the foundation, trusting Christ.
+- **Virtue:** moral excellence, doing what is right.
+- **Knowledge:** knowing God and His Word.
+- **Temperance:** self-control over the desires of the flesh.
+- **Patience:** endurance, holding on through trials.
+- **Godliness:** a life lived in reverence toward God.
+- **Brotherly kindness:** love for the brethren, the household of faith.
+- **Charity:** the self-giving love of God (_agapē_), for everyone.
+
+Then come the promise and the warning:
+
+> **2 Peter 1:8-10:** "For if these things be in you, and abound, they make you that ye shall neither be barren nor unfruitful in the knowledge of our Lord Jesus Christ. But he that lacketh these things is blind, and cannot see afar off, and hath forgotten that he was purged from his old sins. Wherefore the rather, brethren, give diligence to make your calling and election sure: for if ye do these things, **ye shall never fall**."
+
+These qualities are not a ladder to earn salvation; they are what the divine nature produces in someone who keeps walking with Christ. The one who neglects them grows short-sighted and forgets the cleansing he received; the one who keeps adding them "shall never fall," and "an entrance shall be ministered unto you abundantly into the everlasting kingdom of our Lord and Saviour Jesus Christ" (v. 11).
+
+### Life grows: milk and strong meat (Hebrews 5:11–6:12)
+
+Every newborn starts with milk, and that is right: "As newborn babes, desire the sincere milk of **the Word**, that ye may grow thereby" (1 Peter 2:2). But milk is for growing, not for staying a baby. The writer of Hebrews rebukes believers who had been in the faith long enough to teach others, yet still needed to be taught the basics:
+
+> **Hebrews 5:12-14:** "For when for the time **ye ought to be teachers**, ye have need that one teach you again which be the first principles of **the oracles of God**; and are become such as have need of milk, and not of strong meat. For every one that useth milk is unskilful in **the word of righteousness**: for he is a babe. But strong meat belongeth to them that are of full age, even those who by reason of use have their senses exercised to discern both good and evil."
+
+Their problem was not a lack of teachers but a lack of hunger: they had become "dull of hearing" (5:11). Paul said the same to the Corinthians: "I... could not speak unto you as unto spiritual, but as unto carnal, even as unto babes in Christ. I have fed you with milk, and not with meat" (1 Corinthians 3:1-2).
+
+Where the life of God is, **there is growth**. A healthy child does not stay an infant, and a branch joined to the vine does not stay bare. Someone born of the Spirit hungers **for the Word**, wants to understand it for himself, and in time becomes able to teach it, instead of leaving the knowledge of God to others and living on what they tell him. Hebrews calls this going on: "leaving the principles of the doctrine of Christ, let us go on unto perfection" (6:1). Paul names the danger of staying small: "that we henceforth be no more children, tossed to and fro, and carried about with every wind of doctrine... But speaking the truth in love, may **grow up into him in all things**" (Ephesians 4:14-15). And Peter closes his letter with the same command: "But **grow in grace**, and in the knowledge of our Lord and Saviour Jesus Christ" (2 Peter 3:18).
+
+A believer who never grows, who after years still cannot feed himself from **the Word**, should take it as a warning, not a comfort; Hebrews follows this rebuke with its sternest warning against falling away (6:4-8). But growth brings **assurance**. The writer wants every one of them to "shew the same **diligence** to the **full assurance of hope unto the end**: That ye be not slothful, but followers of them who through faith and patience inherit the promises" (Hebrews 6:11-12). It is the same "diligence" Peter asked for: "give diligence to make your calling and election sure: for if ye do these things, ye shall never fall" (2 Peter 1:10). Growth does not earn salvation; it is the evidence that the divine nature is alive in us, and the ground of a confident hope.
+
 # 15. His works, not ours
 
 Even the good works we do are His: "created in Christ Jesus unto good works, which God hath before ordained that we should walk in them." He works in us both to will and to do. Salvation is accepting Christ, abiding in Him, and letting His grace transform us.
