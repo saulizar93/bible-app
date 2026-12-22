@@ -229,6 +229,66 @@ Jesus taught that in the resurrection people "neither marry, nor are given in ma
 
 Sahla complained that Salim, a grown man who had been raised in her house, still came in to her. Muhammad told her: "**Suckle him** and you would become unlawful for him" (Sahih Muslim 1453). This is the very ruling, breastfeeding a grown man, that Aisha said was in the lost "verse" the sheep ate (Ibn Majah 1944).
 
+# 12. Women: half a witness, "deficient in intelligence"
+
+The Qur'an makes a woman's testimony worth half a man's: "if two men be not (at hand) then a man and two women" (2:282). Muhammad explained why:
+
+> "Isn't the witness of a woman equal to half of that of a man?" The women said, "Yes." He said, "**This is because of the deficiency of a woman's mind.**" (Sahih al-Bukhari 2658)
+
+In the fuller account, he told a gathering of women: "Give alms, as I have seen that the **majority of the dwellers of Hell-fire were you (women)**… You curse frequently and are ungrateful to your husbands. I have not seen anyone more **deficient in intelligence and religion** than you." Their deficiency in religion, he said, is that they do not pray or fast while menstruating (Sahih al-Bukhari 304). Add the husband's permission to beat his wife (4:34, section 9), a daughter's inheritance at half her brother's (4:11), and up to four wives for a man but one husband for a woman (4:3).
+
+Christianity gives the opposite verdict. Women were the last at the cross and the first at the empty tomb, and the risen Christ sent a woman, Mary Magdalene, as the first witness of His resurrection (John 20:17-18), in a culture where a woman's testimony counted for little. Husbands are to honor their wives "as being heirs together of the grace of life" (1 Peter 3:7), and before God "there is neither male nor female: for ye are all one in Christ Jesus" (Galatians 3:28).
+
+# 13. Slaves, concubines and skin color
+
+**Muhammad owned, bought and sold slaves.** A slave came to pledge himself to Muhammad, and when his master came for him, Muhammad said, "Sell him to me. And **he bought him for two black slaves**" (Sahih Muslim 1602). Muhammad also had a slave woman as a concubine. When his wives Aisha and Hafsah pressed him until he swore off her, a revelation rebuked him: "O Prophet! Why do you forbid (for yourself) that which Allah has allowed to you" (Sunan an-Nasa'i 3959; Qur'an 66:1). The next verse releases him from his oath: "Allah hath made lawful for you (Muslims) absolution from your oaths" (66:2). His companions continued the trade: "We used to sell our slave women and **the mothers of our children** when the Prophet was still living among us, and we did not see anything wrong with that" (Sunan Ibn Majah 2517, graded _sahih_). The Qur'an repeatedly permits sex with "those whom your right hands possess" (4:24; 23:5-6; 33:50).
+
+**Black skin in the hadith.** In a dream Muhammad "saw a **black woman** with unkempt hair going out of Medina," and he interpreted her as "the **epidemic** of Medina" leaving the city (Sahih al-Bukhari 7039). Telling Muslims to obey even the lowliest ruler, he said: "even if he was an Ethiopian (black) slave **whose head looks like a raisin**" (Sahih al-Bukhari 7142); the point is obedience, but the image chosen for the lowest of men is a black slave. Muslim apologists answer that Islam teaches that no Arab is better than a non-Arab except by piety, and that Bilal, an Ethiopian, gave the call to prayer. That is true, but the Arab slave trade that followed the conquests carried millions of Africans across the Sahara and the Indian Ocean for over a thousand years, and Saudi Arabia did not abolish slavery until 1962 and Mauritania until 1981.
+
+# 14. Faith by the sword: compulsion, apostasy and blasphemy
+
+Section 9 quoted the command to fight the People of the Book "until they pay the tribute readily, being brought low" (9:29). Other verses go further:
+
+> "Then, when the sacred months have passed, **slay the idolaters wherever ye find them**, and take them (captive), and besiege them, and prepare for them each ambush. But if they repent and establish worship and pay the poor-due, then leave their way free." (9:5)
+
+> "O ye who believe! Fight those of the disbelievers who are near to you, and let them find harshness in you." (9:123)
+
+> "I will throw fear into the hearts of those who disbelieve. Then **smite the necks** and smite of them each finger." (8:12; compare 47:4)
+
+> "The only reward of those who make war upon Allah and His messenger and strive after corruption in the land will be that they will be killed or crucified, or have their hands and feet on alternate sides cut off." (5:33)
+
+To be fair, some verses limit fighting to those who fight first: "Fight in the way of Allah against those who fight against you, but begin not hostilities" (2:190). But Muslim tradition itself regarded 9:5, among the last chapters revealed, as the "verse of the sword," which many classical commentators held to have abrogated the earlier, gentler verses. Muslims are told not to take disbelievers as friends (3:28; 5:51), the idolaters are called "unclean" and barred from the sacred mosque (9:28), and of Jews and Christians the Qur'an says: "Allah (Himself) fighteth against them. How perverse are they!" (9:30).
+
+The hadith show how this was understood:
+
+- **Brought in chains.** Commenting on "Ye are the best community" (3:110), Abu Hurayrah said: "the best of peoples for the people, as **you bring them with chains on their necks till they embrace Islam**" (Sahih al-Bukhari 4557).
+- **Death for leaving Islam.** "**Whoever changed his Islamic religion, then kill him**" (Sahih al-Bukhari 6922). Classical Islamic law, in all four Sunni schools, prescribed death for the adult male apostate, and apostasy is still a capital crime in several Muslim countries today.
+- **Death for insulting Muhammad.** A blind man killed his slave concubine, the mother of his two sons, with a dagger because she insulted Muhammad. Muhammad said: "Oh be witness, **no retaliation is payable for her blood**" (Sunan Abi Dawud 4361, graded _sahih_). The poet Ka'b ibn al-Ashraf was assassinated at Muhammad's request for his verses against him (Sahih al-Bukhari 4037).
+
+A faith that must be enforced by the sword, and protected from criticism by death, cannot bear examination. Jesus forbade His disciples even to call down fire on a village that rejected Him: "Ye know not what manner of spirit ye are of. For the Son of man is not come to destroy men's lives, but to save them" (Luke 9:55-56). "My kingdom is not of this world: if my kingdom were of this world, then would my servants fight" (John 18:36). Christians are told: "avenge not yourselves… Vengeance is mine; I will repay, saith the Lord" (Romans 12:19). And when Christians later persecuted dissenters, as the page **Church History** shows, they did it against the commands of their Lord; Muslims who do it are following the example of theirs.
+
+# 15. A god who wants sin
+
+> "By Him in Whose Hand is my life, **if you were not to commit sin, Allah would sweep you out of existence** and He would replace (you by) those people who would commit sin and seek forgiveness from Allah, and He would have pardoned them." (Sahih Muslim 2749)
+
+The God of the Bible does not need sin in order to show mercy, and He commands holiness: "Be ye holy; for I am holy" (1 Peter 1:16). He does not forgive by simply overlooking sin, but by paying for it Himself: "God was in Christ, reconciling the world unto himself" (2 Corinthians 5:19).
+
+# 16. The opposite: all one in Christ
+
+Islam divides humanity into ranks: believer over unbeliever, man over woman, free over slave, Arab conqueror over the conquered paying tribute. The gospel tears those ranks down at the foot of the cross:
+
+> **Galatians 3:28:** "There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus."
+
+> **Colossians 3:11:** "Where there is neither Greek nor Jew, circumcision nor uncircumcision, Barbarian, Scythian, bond nor free: but Christ is all, and in all."
+
+- **The king and the servant:** "whosoever will be great among you, shall be your minister: And whosoever of you will be the chiefest, shall be servant of all" (Mark 10:43-44). The King of kings washed His disciples' feet.
+- **The rich and the poor:** "if ye have respect to persons, ye commit sin" (James 2:9).
+- **The child and the old:** "Suffer little children, and forbid them not, to come unto me: for of such is the kingdom of heaven" (Matthew 19:14).
+- **The man and the woman:** "heirs together of the grace of life" (1 Peter 3:7).
+- **Every nation and color:** "of one blood all nations of men" (Acts 17:26), and in heaven, "a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues" (Revelation 7:9).
+
+Muhammad offered his followers paradise for fighting; Jesus offered His enemies forgiveness from the cross: "Father, forgive them; for they know not what they do" (Luke 23:34).
+
 # Conclusion
 
 Christianity rests on public events, many eyewitnesses who died for what they saw, and documents written within their lifetimes. Islam rests on one man's private experience, which he himself first feared came from a demon; on a book that confirms the Scriptures it then contradicts; on writings about Jesus 600 years after Jesus lived; on biographies of Muhammad written two to three centuries after he died; and on a text whose own sources describe lost verses, burned copies and an eaten page. The Qur'an denies the cross that every first-century witness, Christian & non-Christian, affirms.
@@ -242,7 +302,7 @@ Jesus did not point to a future prophet. He said:
 # Sources
 
 - The Qur'an: quotations from Marmaduke Pickthall, _The Meaning of the Glorious Koran_ (1930).
-- Sahih al-Bukhari, Sahih Muslim, Jami' at-Tirmidhi, Sunan Ibn Majah — numbering as on sunnah.com (English translation by Muhammad Muhsin Khan for al-Bukhari).
+- Sahih al-Bukhari, Sahih Muslim, Jami' at-Tirmidhi, Sunan Ibn Majah, Sunan an-Nasa'i, Sunan Abi Dawud — numbering as on sunnah.com (English translation by Muhammad Muhsin Khan for al-Bukhari).
 - Ibn Ishaq, _Sirat Rasul Allah_, trans. A. Guillaume, _The Life of Muhammad_ (Oxford, 1955), pp. 71-72, 105-107; al-Tabari, _History_, vol. 6.
 - Nabeel Qureshi, _Seeking Allah, Finding Jesus_ (2014) and _No God but One: Allah or Jesus?_ (2016).
 - David Wood, "The Islamic Dilemma" (Acts17Apologetics).

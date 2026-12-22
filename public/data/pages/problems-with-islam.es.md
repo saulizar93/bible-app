@@ -229,6 +229,66 @@ Jesús enseñó que en la resurrección «ni se casan, ni se dan en casamiento, 
 
 Sahla se quejó de que Salim, un hombre adulto que se había criado en su casa, todavía entraba donde ella estaba. Mahoma le dijo: «**Amamántalo** y quedarás prohibida para él» (Sahih Muslim 1453). Es precisamente la regla, amamantar a un hombre adulto, que según Aisha estaba en el «verso» perdido que se comió la oveja (Ibn Mayah 1944).
 
+# 12. La mujer: media testigo, «deficiente en inteligencia»
+
+El Corán hace que el testimonio de una mujer valga la mitad que el de un hombre: «si no hay dos hombres, entonces un hombre y dos mujeres» (2:282). Mahoma explicó por qué:
+
+> «¿No es el testimonio de una mujer igual a la mitad del de un hombre?». Las mujeres dijeron: «Sí». Él dijo: «**Esto se debe a la deficiencia de la mente de la mujer**». (Sahih al-Bujari 2658)
+
+En el relato más completo, dijo a un grupo de mujeres: «Dad limosna, porque he visto que **la mayoría de los habitantes del fuego del infierno erais vosotras** (las mujeres)… Maldecís con frecuencia y sois ingratas con vuestros maridos. No he visto a nadie más **deficiente en inteligencia y en religión** que vosotras». Su deficiencia en religión, dijo, es que no oran ni ayunan durante la menstruación (Sahih al-Bujari 304). Añádase el permiso del marido para golpear a su esposa (4:34, sección 9), la herencia de la hija, que es la mitad de la de su hermano (4:11), y hasta cuatro esposas para el hombre pero un solo marido para la mujer (4:3).
+
+El cristianismo da el veredicto contrario. Las mujeres fueron las últimas en la cruz y las primeras en la tumba vacía, y Cristo resucitado envió a una mujer, María Magdalena, como el primer testigo de su resurrección (Juan 20:17-18), en una cultura donde el testimonio de una mujer valía poco. Los maridos deben honrar a sus esposas «como a coherederas de la gracia de vida» (1 Pedro 3:7), y delante de Dios «no hay varón ni mujer; porque todos vosotros sois uno en Cristo Jesús» (Gálatas 3:28).
+
+# 13. Esclavos, concubinas y color de piel
+
+**Mahoma tuvo, compró y vendió esclavos.** Un esclavo vino a jurarle lealtad, y cuando su amo vino por él, Mahoma dijo: «Véndemelo». Y **lo compró por dos esclavos negros** (Sahih Muslim 1602). Mahoma también tenía una esclava como concubina. Cuando sus esposas Aisha y Hafsa lo presionaron hasta que juró dejarla, una revelación lo reprendió: «¡Oh Profeta! ¿Por qué te prohíbes lo que Alá te ha permitido?» (Sunan an-Nasa'i 3959; Corán 66:1). El versículo siguiente lo libera de su juramento: «Alá os ha hecho lícito (a los musulmanes) liberaros de vuestros juramentos» (66:2). Sus compañeros siguieron con el comercio: «Solíamos vender a nuestras esclavas y a **las madres de nuestros hijos** cuando el Profeta todavía vivía entre nosotros, y no veíamos nada malo en ello» (Sunan Ibn Mayah 2517, clasificado _sahih_). El Corán permite repetidamente las relaciones sexuales con «las que posee vuestra diestra» (4:24; 23:5-6; 33:50).
+
+**La piel negra en los hadices.** En un sueño Mahoma «vio a una **mujer negra** de cabello desgreñado saliendo de Medina», y la interpretó como «la **epidemia** de Medina» que salía de la ciudad (Sahih al-Bujari 7039). Al mandar a los musulmanes obedecer aun al gobernante más bajo, dijo: «aunque sea un esclavo etíope (negro) **cuya cabeza parezca una pasa**» (Sahih al-Bujari 7142); el punto es la obediencia, pero la imagen escogida para el más bajo de los hombres es un esclavo negro. Los apologistas musulmanes responden que el islam enseña que ningún árabe es mejor que un no árabe sino por la piedad, y que Bilal, un etíope, hacía el llamado a la oración. Es cierto, pero el comercio árabe de esclavos que siguió a las conquistas llevó a millones de africanos a través del Sahara y del océano Índico durante más de mil años, y Arabia Saudita no abolió la esclavitud hasta 1962, ni Mauritania hasta 1981.
+
+# 14. La fe por la espada: imposición, apostasía y blasfemia
+
+La sección 9 citó el mandato de combatir a la Gente del Libro «hasta que paguen el tributo de buena gana, estando humillados» (9:29). Otros versículos van más lejos:
+
+> «Y cuando hayan pasado los meses sagrados, **matad a los idólatras dondequiera que los encontréis**, capturadlos, sitiadlos y tendedles toda clase de emboscadas. Pero si se arrepienten, establecen la oración y pagan el azaque, dejadlos ir en paz». (9:5)
+
+> «¡Oh, creyentes! Combatid a los incrédulos que estén cerca de vosotros, y que encuentren dureza en vosotros». (9:123)
+
+> «Infundiré terror en los corazones de los que no creen. **Golpeadles en el cuello** y golpeadles en cada dedo». (8:12; compare 47:4)
+
+> «La única recompensa de los que hacen la guerra contra Alá y su mensajero y se afanan por corromper en la tierra será que sean muertos o crucificados, o que se les corten las manos y los pies alternados». (5:33)
+
+Para ser justos, algunos versículos limitan la lucha a los que atacan primero: «Combatid por la causa de Alá contra quienes os combaten, pero no seáis los agresores» (2:190). Pero la propia tradición musulmana consideró el 9:5, de los últimos capítulos revelados, como el «versículo de la espada», que muchos comentaristas clásicos sostuvieron que abrogaba los versículos anteriores, más suaves. A los musulmanes se les dice que no tomen a los incrédulos como amigos (3:28; 5:51), a los idólatras se les llama «impuros» y se les prohíbe la mezquita sagrada (9:28), y de los judíos y los cristianos el Corán dice: «Alá mismo los combate. ¡Cuán perversos son!» (9:30).
+
+Los hadices muestran cómo se entendía esto:
+
+- **Traídos con cadenas.** Comentando «Sois la mejor comunidad» (3:110), Abu Huraira dijo: «los mejores pueblos para la gente, pues **los traéis con cadenas al cuello hasta que abrazan el islam**» (Sahih al-Bujari 4557).
+- **Muerte por dejar el islam.** «**Quien cambie su religión islámica, matadlo**» (Sahih al-Bujari 6922). La ley islámica clásica, en las cuatro escuelas sunníes, prescribía la muerte para el apóstata varón adulto, y la apostasía sigue siendo un crimen capital en varios países musulmanes hoy.
+- **Muerte por insultar a Mahoma.** Un hombre ciego mató con una daga a su esclava concubina, la madre de sus dos hijos, porque ella insultaba a Mahoma. Mahoma dijo: «Sed testigos: **no se debe compensación por su sangre**» (Sunan Abi Dawud 4361, clasificado _sahih_). El poeta Ka'b ibn al-Ashraf fue asesinado a petición de Mahoma por sus versos contra él (Sahih al-Bujari 4037).
+
+Una fe que tiene que imponerse con la espada, y protegerse de la crítica con la muerte, no soporta el examen. Jesús prohibió a sus discípulos incluso hacer descender fuego sobre una aldea que lo rechazó: «Vosotros no sabéis de qué espíritu sois; porque el Hijo del Hombre no ha venido para perder las almas de los hombres, sino para salvarlas» (Lucas 9:55-56). «Mi reino no es de este mundo; si mi reino fuera de este mundo, mis servidores pelearían» (Juan 18:36). A los cristianos se les dice: «no os venguéis vosotros mismos… Mía es la venganza, yo pagaré, dice el Señor» (Romanos 12:19). Y cuando los cristianos persiguieron después a los disidentes, como muestra la página **Historia de la Iglesia**, lo hicieron contra los mandamientos de su Señor; los musulmanes que lo hacen siguen el ejemplo del suyo.
+
+# 15. Un dios que quiere el pecado
+
+> «Por Aquel en cuya mano está mi vida, **si no cometierais pecado, Alá os haría desaparecer** y os reemplazaría por gente que cometiera pecado y pidiera perdón a Alá, y Él los perdonaría». (Sahih Muslim 2749)
+
+El Dios de la Biblia no necesita el pecado para mostrar misericordia, y manda la santidad: «Sed santos, porque yo soy santo» (1 Pedro 1:16). No perdona simplemente pasando por alto el pecado, sino pagándolo Él mismo: «Dios estaba en Cristo reconciliando consigo al mundo» (2 Corintios 5:19).
+
+# 16. Lo contrario: todos uno en Cristo
+
+El islam divide a la humanidad en rangos: el creyente sobre el incrédulo, el hombre sobre la mujer, el libre sobre el esclavo, el conquistador árabe sobre el conquistado que paga tributo. El evangelio derriba esos rangos al pie de la cruz:
+
+> **Gálatas 3:28:** «Ya no hay judío ni griego; no hay esclavo ni libre; no hay varón ni mujer; porque todos vosotros sois uno en Cristo Jesús.»
+
+> **Colosenses 3:11:** «donde no hay griego ni judío, circuncisión ni incircuncisión, bárbaro ni escita, siervo ni libre; sino que Cristo es el todo, y en todos.»
+
+- **El rey y el siervo:** «el que quisiere ser grande entre vosotros, será vuestro servidor; y el que de vosotros quisiere ser el primero, será siervo de todos» (Marcos 10:43-44). El Rey de reyes lavó los pies de sus discípulos.
+- **El rico y el pobre:** «si hacéis acepción de personas, cometéis pecado» (Santiago 2:9).
+- **El niño y el anciano:** «Dejad a los niños venir a mí, y no se los impidáis, porque de los tales es el reino del cielo» (Mateo 19:14).
+- **El hombre y la mujer:** «coherederas de la gracia de vida» (1 Pedro 3:7).
+- **Toda nación y color:** «de una sangre ha hecho todo el linaje de los hombres» (Hechos 17:26), y en el cielo, «una gran multitud, la cual ninguno podía contar, de todas las naciones y tribus y pueblos y lenguas» (Apocalipsis 7:9).
+
+Mahoma ofreció a sus seguidores el paraíso por combatir; Jesús ofreció a sus enemigos el perdón desde la cruz: «Padre, perdónalos, porque no saben lo que hacen» (Lucas 23:34).
+
 # Conclusión
 
 El cristianismo esta basado en hechos públicos, en muchos testigos oculares que murieron por lo que vieron, y en documentos escritos en vida de ellos. El islam esta basado en la experiencia privada de un solo hombre, que él mismo temió al principio que viniera de un demonio; en un libro que confirma las Escrituras y luego las contradice; en historias de Jesús escritas 600 años después de los eventos de Jesús; en biografías de Mahoma escritos de dos a tres siglos después de que viviera; y en un texto cuyas propias fuentes describen versos perdidos, copias quemadas y una hoja comida. El Corán niega la cruz que afirma cada testigo, cristiano y no cristiano, del siglo I.
@@ -242,7 +302,7 @@ Jesús no señaló a un profeta futuro. Él dijo:
 # Fuentes
 
 - El Corán: traducción propia al español a partir de Marmaduke Pickthall, _The Meaning of the Glorious Koran_ (1930).
-- Sahih al-Bujari, Sahih Muslim, Jami at-Tirmidhi, Sunan Ibn Mayah: numeración de sunnah.com (citas traducidas de la versión inglesa de Muhammad Muhsin Khan para al-Bujari).
+- Sahih al-Bujari, Sahih Muslim, Jami at-Tirmidhi, Sunan Ibn Mayah, Sunan an-Nasa'i, Sunan Abi Dawud: numeración de sunnah.com (citas traducidas de la versión inglesa de Muhammad Muhsin Khan para al-Bujari).
 - Ibn Ishaq, _Sirat Rasul Allah_, trad. A. Guillaume, _The Life of Muhammad_ (Oxford, 1955), pp. 71-72, 105-107; al-Tabari, _Historia_, vol. 6.
 - Nabeel Qureshi, _Buscando a Alá, encontrando a Jesús_ (2014) y _No God but One: Allah or Jesus?_ (2016).
 - David Wood, «El dilema islámico» (Acts17Apologetics).
