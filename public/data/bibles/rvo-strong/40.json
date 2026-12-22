@@ -338,7 +338,7 @@
       "Y cualquiera que diere a uno de estos pequeños tan solo un vaso de agua fría, en nombre de discípulo, de cierto os digo que no perderá su recompensa."
     ],
     "11": [
-      "Y fue, que acabando Jesús de dar mandamientos a sus doce discípulos, se fue de allí a enseñar y a predicar en las ciudades de ellos.",
+      "Cuando Jesús terminó de dar instrucciones a sus doce discípulos, se fue de allí a enseñar y a predicar en las ciudades de ellos.",
       "Y oyendo Juan en la prisión los hechos de Cristo, le envió dos de sus discípulos,",
       "Diciendo: ¿Eres tú aquél que había de venir, o esperaremos a otro?",
       "Y respondiendo Jesús, les dijo: Id, y haced saber a Juan las cosas que oís y veis:",
@@ -31020,22 +31020,10 @@
     "11": [
       [
         {
-          "t": "Y",
-          "s": "G2532",
-          "m": "CONJ",
-          "g": "και"
-        },
-        {
-          "t": "fue,",
-          "s": "G1096",
-          "m": "V-2ADI-3S",
-          "g": "εγενετο"
-        },
-        {
-          "t": "que acabando",
-          "s": "G5055",
-          "m": "V-AAI-3S",
-          "g": "ετελεσεν"
+          "t": "Cuando",
+          "s": "G3753",
+          "m": "ADV",
+          "g": "οτε"
         },
         {
           "t": "Jesús",
@@ -31044,7 +31032,13 @@
           "g": "ιησους"
         },
         {
-          "t": "de dar mandamientos",
+          "t": "terminó",
+          "s": "G5055",
+          "m": "V-AAI-3S",
+          "g": "ετελεσεν"
+        },
+        {
+          "t": "de dar instrucciones",
           "s": "G1299",
           "m": "V-PAP-NSM",
           "g": "διατασσων"
