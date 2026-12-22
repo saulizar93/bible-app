@@ -321,21 +321,21 @@
       "Bástale al discípulo ser como su maestro, y al siervo como su señor. Si al padre de familia llamaron Belcebú, ¿cuánto más a los de su casa?",
       "Así que, no les temáis; porque nada hay encubierto, que no haya de ser manifestado; ni oculto, que no haya de saberse.",
       "Lo que os digo en tinieblas, decidlo en la luz; y lo que oís al oído proclamadlo desde las azoteas.",
-      "Y no temáis a los que matan el cuerpo, pero al alma no pueden matar: temed antes a aquel que puede destruir el alma y el cuerpo en el infierno.",
-      "¿No se venden dos pajarillos por un cuarto? Con todo, ni uno de ellos cae a tierra sin vuestro Padre.",
-      "Pues aun vuestros cabellos están todos contados.",
-      "Así que, no temáis: más valéis vosotros que muchos pajarillos.",
+      "Y no temáis a los que matan el cuerpo, mas el alma no pueden matar; temed más bien a Aquél que puede destruir el alma y el cuerpo en el infierno.",
+      "¿No se venden dos pajarillos por un cuarto? Y sin embargo, ni uno de ellos caerá a tierra sin permiso de vuestro Padre.",
+      "Pues aun los cabellos de vuestra cabeza están todos contados.",
+      "Así que, no temáis; vosotros valéis más que muchos pajarillos.",
       "Cualquiera pues, que me confesare delante de los hombres, le confesaré yo también delante de mi Padre que está en los cielos.",
       "Y cualquiera que me negare delante de los hombres, le negaré yo también delante de mi Padre que está en los cielos.",
-      "No penséis que he venido para meter paz en la tierra: no he venido para meter paz, sino espada.",
-      "Porque he venido para hacer disensión del hombre contra su padre, y de la hija contra su madre, y de la nuera contra su suegra.",
-      "Y los enemigos del hombre serán los de su casa.",
+      "No penséis que he venido para traer paz a la tierra; no he venido para traer paz, sino espada.",
+      "Porque he venido para poner en disensión al hombre contra su padre, a la hija contra su madre, y a la nuera contra su suegra;",
+      "Y los enemigos del hombre serán los de su propia casa.",
       "El que ama padre o madre más que a mí, no es digno de mí; y el que ama hijo o hija más que a mí, no es digno de mí.",
-      "Y el que no toma su cruz, y sigue en pos de mí, no es digno de mí.",
+      "Y el que no toma su cruz y sigue en pos de mí, no es digno de mí.",
       "El que hallare su vida, la perderá; y el que perdiere su vida por causa de mí, la hallará.",
-      "El que os recibe a vosotros, a mí recibe; y el que a mí recibe, recibe al que me envió.",
-      "El que recibe profeta en nombre de profeta, merced de profeta recibirá; y el que recibe justo en nombre de justo, merced de justo recibirá.",
-      "Y cualquiera que diere a uno de estos pequeñitos un vaso de agua fría solamente, en nombre de discípulo, de cierto os digo, que no perderá su recompensa."
+      "El que os recibe a vosotros, a mí me recibe; y el que me recibe a mí, recibe al que me envió.",
+      "El que recibe a un profeta en nombre de profeta, recompensa de profeta recibirá; y el que recibe a un justo en nombre de justo, recompensa de justo recibirá.",
+      "Y cualquiera que diere a uno de estos pequeños tan solo un vaso de agua fría, en nombre de discípulo, de cierto os digo que no perderá su recompensa."
     ],
     "11": [
       "Y fue, que acabando Jesús de dar mandamientos a sus doce discípulos, se fue de allí a enseñar y a predicar en las ciudades de ellos.",
@@ -27492,7 +27492,7 @@
           "s": "G2581",
           "m": "N-NSM",
           "g": "κανανιτης",
-          "n": "El término «cananista» o «cananeo» (del griego Kananaios) no hace referencia a la tierra de Canaán, sino que es la transliteración directa de la palabra aramea qan’ana, que significa «celoso» o «fervoroso». Por esta razón, en los evangelios de Lucas y los Hechos de los Apóstoles ese mismo título se tradujo literalmente al griego como «zelote» (zelotēs), manteniendo exactamente el mismo significado de un hombre apasionado por la Ley de Dios o vinculado a la facción política que resistía a Roma."
+          "n": "El término «cananista» o «cananeo» (del griego Kananaios) no hace referencia a la tierra de Canaán, sino que es la transliteración directa de la palabra aramea qan'ana, que significa «celoso» o «fervoroso». Por esta razón, en los evangelios de Lucas y los Hechos de los Apóstoles ese mismo título se tradujo literalmente al griego como «zelote» (zelotēs), manteniendo exactamente el mismo significado de un hombre apasionado por la Ley de Dios o vinculado a la facción política que resistía a Roma."
         },
         {
           "t": "y",
@@ -29679,13 +29679,13 @@
           "g": "σωμα"
         },
         {
-          "t": "pero",
+          "t": "mas",
           "s": "G1161",
           "m": "CONJ",
           "g": "δε"
         },
         {
-          "t": "al alma",
+          "t": "el alma",
           "s": "G5590",
           "m": "N-ASF",
           "g": "ψυχην"
@@ -29703,7 +29703,7 @@
           "g": "δυναμενων"
         },
         {
-          "t": "matar:",
+          "t": "matar;",
           "s": "G615",
           "m": "V-AAN",
           "g": "αποκτειναι"
@@ -29715,13 +29715,13 @@
           "g": "φοβηθητε"
         },
         {
-          "t": "antes",
+          "t": "más bien",
           "s": "G3123",
           "m": "ADV",
           "g": "μαλλον"
         },
         {
-          "t": "a aquel",
+          "t": "a Aquél",
           "s": "G3588"
         },
         {
@@ -29796,13 +29796,18 @@
           "t": "por un cuarto?",
           "s": "G787",
           "m": "N-GSN",
-          "g": "ασσαριου"
+          "g": "ασσαριου",
+          "n": "Un «cuarto» traduce la palabra griega assárion (el 'as' romano). Moneda de cobre que equivale a 1/16 de un denario (una moneda de plata que era el salario diario de un trabajador)."
         },
         {
-          "t": "Con"
+          "t": "Y",
+          "s": "G2532",
+          "m": "CONJ",
+          "g": "και"
         },
         {
-          "t": "todo,"
+          "t": "sin embargo,",
+          "it": 1
         },
         {
           "t": "ni",
@@ -29829,7 +29834,7 @@
           "g": "αυτων"
         },
         {
-          "t": "cae",
+          "t": "caerá",
           "s": "G4098",
           "m": "V-FDI-3S",
           "g": "πεσειται"
@@ -29851,6 +29856,10 @@
           "s": "G427",
           "m": "PREP",
           "g": "ανευ"
+        },
+        {
+          "t": "permiso de",
+          "it": 1
         },
         {
           "t": "vuestro",
@@ -29877,14 +29886,20 @@
           "g": "και"
         },
         {
-          "t": "vuestros",
-          "s": "G5216"
-        },
-        {
-          "t": "cabellos",
+          "t": "los cabellos",
           "s": "G2359",
           "m": "N-NPF",
           "g": "τριχες"
+        },
+        {
+          "t": "de vuestra",
+          "s": "G5216"
+        },
+        {
+          "t": "cabeza",
+          "s": "G2776",
+          "m": "N-GSF",
+          "g": "κεφαλης"
         },
         {
           "t": "están",
@@ -29917,20 +29932,20 @@
           "g": "μη"
         },
         {
-          "t": "temáis:",
+          "t": "temáis;",
           "s": "G5399",
           "m": "V-AOM-2P",
           "g": "φοβηθητε"
         },
         {
-          "t": "más valéis",
+          "t": "vosotros",
+          "s": "G5210"
+        },
+        {
+          "t": "valéis más",
           "s": "G1308",
           "m": "V-PAI-2P",
           "g": "διαφερετε"
-        },
-        {
-          "t": "vosotros",
-          "s": "G5210"
         },
         {
           "t": "que",
@@ -30187,7 +30202,7 @@
           "g": "ηλθον"
         },
         {
-          "t": "para meter",
+          "t": "para traer",
           "s": "G906",
           "m": "V-2AAN",
           "g": "βαλειν"
@@ -30199,7 +30214,7 @@
           "g": "ειρηνην"
         },
         {
-          "t": "en",
+          "t": "a",
           "s": "G1909",
           "m": "PREP",
           "g": "επι"
@@ -30209,7 +30224,7 @@
           "s": "G3588"
         },
         {
-          "t": "tierra:",
+          "t": "tierra;",
           "s": "G1093",
           "m": "N-ASF",
           "g": "γην"
@@ -30227,7 +30242,13 @@
           "g": "ηλθον"
         },
         {
-          "t": "para meter",
+          "t": "para",
+          "s": "G906",
+          "m": "V-2AAN",
+          "g": "βαλειν"
+        },
+        {
+          "t": "traer",
           "s": "G906",
           "m": "V-2AAN",
           "g": "βαλειν"
@@ -30265,13 +30286,19 @@
           "g": "ηλθον"
         },
         {
-          "t": "para hacer disensión",
+          "t": "para",
           "s": "G1369",
           "m": "V-AAN",
           "g": "διχασαι"
         },
         {
-          "t": "del hombre",
+          "t": "poner en disensión",
+          "s": "G1369",
+          "m": "V-AAN",
+          "g": "διχασαι"
+        },
+        {
+          "t": "al hombre",
           "s": "G444",
           "m": "N-ASM",
           "g": "ανθρωπον"
@@ -30295,13 +30322,7 @@
           "g": "πατρος"
         },
         {
-          "t": "y",
-          "s": "G2532",
-          "m": "CONJ",
-          "g": "και"
-        },
-        {
-          "t": "de la hija",
+          "t": "a la hija",
           "s": "G2364",
           "m": "N-ASF",
           "g": "θυγατερα"
@@ -30331,7 +30352,7 @@
           "g": "και"
         },
         {
-          "t": "de la nuera",
+          "t": "a la nuera",
           "s": "G3565",
           "m": "N-ASF",
           "g": "νυμφην"
@@ -30349,7 +30370,7 @@
           "g": "αυτης"
         },
         {
-          "t": "suegra.",
+          "t": "suegra;",
           "s": "G3994",
           "m": "N-GSF",
           "g": "πενθερας"
@@ -30393,7 +30414,7 @@
           "g": "αυτου"
         },
         {
-          "t": "casa.",
+          "t": "propia casa.",
           "s": "G3615",
           "m": "N-NPM",
           "g": "οικιακοι"
@@ -30549,7 +30570,7 @@
           "g": "αυτου"
         },
         {
-          "t": "cruz,",
+          "t": "cruz",
           "s": "G4716",
           "m": "N-ASM",
           "g": "σταυρον"
@@ -30703,10 +30724,10 @@
           "s": "G1691"
         },
         {
-          "t": "recibe;",
+          "t": "me recibe;",
           "s": "G1209",
-          "m": "V-PNI-3S",
-          "g": "δεχεται"
+          "m": "V-PNP-NSM",
+          "g": "δεχομενος"
         },
         {
           "t": "y",
@@ -30719,14 +30740,14 @@
           "s": "G3588"
         },
         {
-          "t": "que a mí",
-          "s": "G1691"
-        },
-        {
-          "t": "recibe,",
+          "t": "que me recibe",
           "s": "G1209",
           "m": "V-PNP-NSM",
           "g": "δεχομενος"
+        },
+        {
+          "t": "a mí,",
+          "s": "G1691"
         },
         {
           "t": "recibe",
@@ -30751,13 +30772,19 @@
           "s": "G3588"
         },
         {
-          "t": "que recibe",
+          "t": "que",
           "s": "G1209",
           "m": "V-PNP-NSM",
           "g": "δεχομενος"
         },
         {
-          "t": "profeta",
+          "t": "recibe",
+          "s": "G1209",
+          "m": "V-PNP-NSM",
+          "g": "δεχομενος"
+        },
+        {
+          "t": "a un profeta",
           "s": "G4396",
           "m": "N-ASM",
           "g": "προφητην"
@@ -30781,7 +30808,7 @@
           "g": "προφητου"
         },
         {
-          "t": "merced",
+          "t": "recompensa",
           "s": "G3408",
           "m": "N-ASM",
           "g": "μισθον"
@@ -30789,8 +30816,8 @@
         {
           "t": "de profeta",
           "s": "G4396",
-          "m": "N-GSM",
-          "g": "προφητου"
+          "m": "N-ASM",
+          "g": "προφητην"
         },
         {
           "t": "recibirá;",
@@ -30809,13 +30836,19 @@
           "s": "G3588"
         },
         {
-          "t": "que recibe",
+          "t": "que",
           "s": "G1209",
           "m": "V-PNP-NSM",
           "g": "δεχομενος"
         },
         {
-          "t": "justo",
+          "t": "recibe",
+          "s": "G1209",
+          "m": "V-PNP-NSM",
+          "g": "δεχομενος"
+        },
+        {
+          "t": "a un justo",
           "s": "G1342",
           "m": "A-ASM",
           "g": "δικαιον"
@@ -30839,7 +30872,7 @@
           "g": "δικαιου"
         },
         {
-          "t": "merced",
+          "t": "recompensa",
           "s": "G3408",
           "m": "N-ASM",
           "g": "μισθον"
@@ -30847,8 +30880,8 @@
         {
           "t": "de justo",
           "s": "G1342",
-          "m": "A-GSM",
-          "g": "δικαιου"
+          "m": "A-ASM",
+          "g": "δικαιον"
         },
         {
           "t": "recibirá.",
@@ -30891,10 +30924,16 @@
           "s": "G5130"
         },
         {
-          "t": "pequeñitos",
+          "t": "pequeños",
           "s": "G3398",
           "m": "A-GPM",
           "g": "μικρων"
+        },
+        {
+          "t": "tan solo",
+          "s": "G3440",
+          "m": "ADV",
+          "g": "μονον"
         },
         {
           "t": "un vaso",
@@ -30903,16 +30942,16 @@
           "g": "ποτηριον"
         },
         {
-          "t": "de agua fría",
+          "t": "de agua",
           "s": "G5593",
           "m": "A-GSN",
           "g": "ψυχρου"
         },
         {
-          "t": "solamente,",
-          "s": "G3440",
-          "m": "ADV",
-          "g": "μονον"
+          "t": "fría,",
+          "s": "G5593",
+          "m": "A-GSN",
+          "g": "ψυχρου"
         },
         {
           "t": "en",
@@ -30943,7 +30982,7 @@
           "s": "G5213"
         },
         {
-          "t": "digo,",
+          "t": "digo",
           "s": "G3004",
           "m": "V-PAI-1S",
           "g": "λεγω"
