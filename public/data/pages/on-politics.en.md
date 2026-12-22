@@ -413,6 +413,20 @@ Popular culture freely mocks Christianity in a way it rarely mocks Islam, Buddhi
 
 > **John 15:18-19:** "If the world hate you, ye know that it hated me before it hated you. If ye were of the world, the world would love his own: but because ye are not of the world, but I have chosen you out of the world, therefore the world hateth you."
 
+## Political correctness: speech that pleases instead of telling the truth
+
+"Political correctness" is the habit of choosing words not because they are true but because they are approved: softening, renaming or avoiding whatever might offend. It can look like kindness, but at its core it asks a person to say what he does not believe, or to stay silent about what he does believe, in order to be accepted.
+
+Jordan Peterson describes this kind of speech in _12 Rules for Life_ (Rule 8, "Tell the truth — or, at least, don't lie"): "You can use words to manipulate the world into delivering what you want. This is what it means to 'act politically.' This is spin." He goes on to say that it is the speech of people who falsify themselves to please, flatter and get what they want (to win approval, avoid conflict, appear right or impose an ideology), and he calls such calculated living what the psychologist Alfred Adler named "life-lies."
+
+Scripture commands the opposite. A servant of Christ cannot make the approval of men his goal: "for if I yet pleased men, I should not be the servant of Christ" (Galatians 1:10). We are to put away lying and "speak every man truth with his neighbour" (Ephesians 4:25), and to speak it "in love" (4:15), "with grace, seasoned with salt" (Colossians 4:6). Love and truth go together; love never requires a lie. And Scripture pronounces a woe on the very thing political correctness demands: "Woe unto them that call evil good, and good evil; that put darkness for light, and light for darkness" (Isaiah 5:20). "The fear of man bringeth a snare" (Proverbs 29:25). Paul warned that a time would come when people "will not endure sound doctrine" and would gather teachers to tell them what their "itching ears" wanted to hear (2 Timothy 4:3); the preacher's answer is not to soften the message, but to "preach the word; be instant in season, out of season" (4:2).
+
+**Compelled speech.** Peterson first became widely known in 2016 for refusing to accept that the law could require him to use the pronouns others chose for themselves, when Canada was debating its Bill C-16. He famously said: "Your delusions do not constitute my moral obligations." A Christian should treat every person with courtesy and compassion, but no one is obliged to affirm as true what God's Word says is not. "Male and female created he them" (Genesis 1:27). We can refuse to mock anyone and still refuse to say what is false, because "we ought to obey God rather than men" (Acts 5:29).
+
+> **Galatians 1:10:** "For do I now persuade men, or God? or do I seek to please men? for if I yet pleased men, I should not be the servant of Christ."
+
+> **Isaiah 5:20:** "Woe unto them that call evil good, and good evil; that put darkness for light, and light for darkness; that put bitter for sweet, and sweet for bitter!"
+
 ## Silencing the gospel
 
 When the gospel is labeled hate, the next step is to silence it:
@@ -657,7 +671,7 @@ Christians submit to government, pray for their leaders, and may vote to protect
 # Sources
 
 - Gregory of Nyssa, _Homilies on Ecclesiastes_ 4; Patrick, _Letter to Coroticus_; _Didache_ 2.2; _Epistle to Diognetus_ 5; _Oxyrhynchus Papyri_ 744; Codex Theodosianus 9.14.1 (Valentinian I, 374); Rodney Stark, _The Rise of Christianity_ (1996).
-- Jordan B. Peterson, _12 Rules for Life_ (2018), Rules 2 and 6; Adam Smith, _The Theory of Moral Sentiments_ (1759), 2.2.3.
+- Jordan B. Peterson, _12 Rules for Life_ (2018), Rules 2, 6 and 8; Adam Smith, _The Theory of Moral Sentiments_ (1759), 2.2.3.
 - Centers for Disease Control and Prevention, "Fast Facts: HIV in the United States" (2022 data); Gallup, LGBTQ+ identification (2012-2024); Eric Kaufmann, "Why Are Fewer Young People Identifying as Trans?" (2025); Dr. Hilary Cass, _Independent Review of Gender Identity Services for Children and Young People_ (2024); Y. J. Weisberg et al., "Gender Differences in Personality across the Ten Aspects of the Big Five" (2011); R. Su, J. Rounds and P. Armstrong, "Men and Things, Women and People" (2009).
 - A. Ganna et al., "Large-scale GWAS reveals insights into the genetic architecture of same-sex sexual behavior," _Science_ 365 (2019); N. Långström, Q. Rahman, E. Carlström and P. Lichtenstein, "Genetic and Environmental Effects on Same-sex Sexual Behavior: A Population Study of Twins in Sweden," _Archives of Sexual Behavior_ 39 (2010): 75–80.
 - _Calvary Chapel Dayton Valley v. Sisolak_ (2020), Gorsuch dissenting; _Roman Catholic Diocese of Brooklyn v. Cuomo_ (2020); Constitution of Mexico, Article 33.

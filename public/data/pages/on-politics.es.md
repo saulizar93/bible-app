@@ -413,6 +413,20 @@ La cultura popular se burla libremente del cristianismo de una manera en que rar
 
 > **Juan 15:18-19:** «Si el mundo os aborrece, sabed que a mí me aborreció antes que a vosotros. Si fuerais del mundo, el mundo amaría lo suyo; mas porque no sois del mundo, antes yo os elegí del mundo, por eso el mundo os aborrece.»
 
+## La corrección política: hablar para agradar en lugar de decir la verdad
+
+La «corrección política» es la costumbre de escoger las palabras no porque sean verdaderas, sino porque están aprobadas: suavizar, cambiar el nombre o evitar todo lo que pueda ofender. Puede parecer bondad, pero en el fondo le pide a una persona que diga lo que no cree, o que calle lo que sí cree, para ser aceptada.
+
+Jordan Peterson describe esta manera de hablar en _12 reglas para vivir_ (regla 8, «Di la verdad o, al menos, no mientas»): «Puedes usar las palabras para manipular el mundo y conseguir que te dé lo que quieres. Esto es lo que significa "actuar políticamente". Esto es propaganda». Añade que es el lenguaje de quienes se falsean a sí mismos para agradar, adular y conseguir lo que quieren (ganar aprobación, evitar conflictos, parecer que tienen razón o imponer una ideología), y llama a esa vida calculada lo que el psicólogo Alfred Adler llamó «mentiras vitales».
+
+La Escritura manda lo contrario. Un siervo de Cristo no puede hacer de la aprobación de los hombres su meta: «Pues si todavía agradara a los hombres, no sería siervo de Cristo» (Gálatas 1:10). Debemos desechar la mentira y hablar «verdad cada uno con su prójimo» (Efesios 4:25), y hablarla «en amor» (4:15), «con gracia, sazonada con sal» (Colosenses 4:6). El amor y la verdad van juntos; el amor nunca exige una mentira. Y la Escritura pronuncia un ¡ay! sobre lo mismo que exige la corrección política: «¡Ay de los que a lo malo dicen bueno, y a lo bueno malo; que hacen de la luz tinieblas, y de las tinieblas luz!» (Isaías 5:20). «El temor del hombre trae lazo» (Proverbios 29:25). Pablo advirtió que vendría tiempo cuando «no sufrirán la sana doctrina» y se amontonarían maestros que les dijeran lo que su «comezón de oír» quería (2 Timoteo 4:3); la respuesta del predicador no es suavizar el mensaje, sino «Predica la palabra; insta a tiempo y fuera de tiempo» (4:2).
+
+**El discurso obligado.** Peterson se hizo conocido en 2016 por negarse a aceptar que la ley pudiera obligarlo a usar los pronombres que otros eligieran para sí mismos, cuando Canadá debatía su proyecto de ley C-16. Una de sus conocidas frases era: «Tus delirios no constituyen mis obligaciones morales». Un cristiano debe tratar a toda persona con cortesía y compasión, pero nadie está obligado a afirmar como verdadero lo que la Palabra de Dios dice que no lo es. «Varón y hembra los creó» (Génesis 1:27). Podemos no burlarnos de nadie y aun así negarnos a decir lo que es falso, porque «es necesario obedecer a Dios antes que a los hombres» (Hechos 5:29).
+
+> **Gálatas 1:10:** «Qué, ¿persuado yo ahora a los hombres, o a Dios? ¿Acaso busco agradar a los hombres? Pues si todavía agradara a los hombres, no sería siervo de Cristo.»
+
+> **Isaías 5:20:** «¡Ay de los que a lo malo dicen bueno, y a lo bueno malo; que hacen de la luz tinieblas, y de las tinieblas luz; que ponen lo amargo por dulce, y lo dulce por amargo!»
+
 ## Silenciar el evangelio
 
 Cuando al evangelio se le llama odio, el siguiente paso es silenciarlo:
@@ -657,7 +671,7 @@ Los cristianos se someten al gobierno, oran por sus líderes, y pueden votar par
 # Fuentes
 
 - Gregorio de Nisa, _Homilías sobre Eclesiastés_ 4; Patricio, _Carta a Corótico_; _Didajé_ 2.2; _Epístola a Diogneto_ 5; _Papiros de Oxirrinco_ 744; Código Teodosiano 9.14.1 (Valentiniano I, 374); Rodney Stark, _La expansión del cristianismo_ (1996).
-- Jordan B. Peterson, _12 reglas para vivir_ (2018), reglas 2 y 6; Adam Smith, _La teoría de los sentimientos morales_ (1759), 2.2.3.
+- Jordan B. Peterson, _12 reglas para vivir_ (2018), reglas 2, 6 y 8; Adam Smith, _La teoría de los sentimientos morales_ (1759), 2.2.3.
 - Centros para el Control y la Prevención de Enfermedades (CDC), «Fast Facts: HIV in the United States» (datos de 2022); Gallup, identificación LGBTQ+ (2012-2024); Eric Kaufmann, «Why Are Fewer Young People Identifying as Trans?» (2025); Dra. Hilary Cass, _Independent Review of Gender Identity Services for Children and Young People_ (2024); Y. J. Weisberg et al., «Gender Differences in Personality across the Ten Aspects of the Big Five» (2011); R. Su, J. Rounds y P. Armstrong, «Men and Things, Women and People» (2009).
 - A. Ganna et al., «Large-scale GWAS reveals insights into the genetic architecture of same-sex sexual behavior», _Science_ 365 (2019); N. Långström, Q. Rahman, E. Carlström y P. Lichtenstein, «Genetic and Environmental Effects on Same-sex Sexual Behavior: A Population Study of Twins in Sweden», _Archives of Sexual Behavior_ 39 (2010): 75–80.
 - _Calvary Chapel Dayton Valley v. Sisolak_ (2020), voto disidente de Gorsuch; _Roman Catholic Diocese of Brooklyn v. Cuomo_ (2020); Constitución Política de los Estados Unidos Mexicanos, artículo 33.
