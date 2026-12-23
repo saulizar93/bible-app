@@ -1160,3 +1160,5 @@
 - 2026-12-22: lexicon G4624 (σκανδαλίζω) expanded, EN/ES: skandalon trap-stick; KJV 'offend' = cause to stumble (BSB cause to sin / stumble / take offense / fall away); active (Mt 5:29, 18:6, 17:27, 1 Cor 8:13) vs passive (Mt 13:57, Jn 6:61, 66, Mt 13:21, 24:10, 26:31-33, Jn 16:1, Mt 11:6); Rom 9:33, 1 Pet 2:8, 1 Cor 1:23; 30 uses; renderings.
 - 2026-12-22: evidence-creator (EN/ES): section 6 adds 'In the beginning was the Word: information first' (Jn 1:1-3, 14; Ps 33:6; Heb 11:3; Ps 139:16; non-coding/regulatory DNA, ENCODE 2012, hedged; simulations GTA/The Sims; selection can't explain first code, see section 8).
 - 2026-12-22: manifest.json reset (node scripts/build-manifest.mjs --reset): all 27 packs back to v1 before public release.
+- 2026-12-22: Lexicon rendering/form filters (KJV renderings, Greek/Hebrew forms) changed from dotted-underline links to pill buttons; selected one filled (LexiconPanel.jsx/.css).
+- 2026-12-22: New ? menu page Contact (contact.en/es.md, pages.js after author); InfoPanel links now accept mailto:.

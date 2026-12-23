@@ -729,9 +729,8 @@ function WordPage({
         <>
           <h4 className="strongs-sub">{t.rendered(bibleLabel)}</h4>
           <Clamp lines={3} t={t}>
-            {renderings.map(([w, n], i) => (
+            {renderings.map(([w, n]) => (
               <span key={w}>
-                {i > 0 && ", "}
                 <button
                   type="button"
                   className={word === w ? "lexicon-chip on" : "lexicon-chip"}
@@ -751,9 +750,8 @@ function WordPage({
         <>
           <h4 className="strongs-sub">{t.forms(isHeb)}</h4>
           <Clamp lines={3} t={t}>
-            {forms.map(([f, n], i) => (
+            {forms.map(([f, n]) => (
               <span key={f}>
-                {i > 0 && ", "}
                 <button
                   type="button"
                   lang={isHeb ? "hbo" : "grc"}

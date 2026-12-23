@@ -175,6 +175,7 @@
 }
 .lexicon-rend {
   margin: 0 0 4px;
+  line-height: 2.1; /* room for the pill buttons */
 }
 /* cut to --lines lines with "…" (Clamp in LexiconPanel.jsx) */
 .lexicon-rend.clamp {
@@ -212,17 +213,18 @@
 }
 
 /* renderings on the word page: each one filters the verses below */
+/* rendering / form filters: small pill buttons; the selected one is filled */
 .lexicon-chip {
-  display: inline;
-  padding: 0 2px;
-  margin: 0;
-  border: 0;
-  border-radius: 4px;
+  display: inline-block;
+  padding: 1px 9px;
+  margin: 2px 4px 2px 0;
+  border: 1px solid var(--line);
+  border-radius: 999px;
   background: none;
   color: inherit;
   font: inherit;
-  text-decoration: underline dotted;
-  text-underline-offset: 3px;
+  line-height: 1.5;
+  vertical-align: middle;
   cursor: pointer;
 }
 .lexicon-chip:hover {
@@ -230,8 +232,8 @@
 }
 .lexicon-chip.on {
   background: var(--fg);
+  border-color: var(--fg);
   color: var(--bg);
-  text-decoration: none;
 }
 .lexicon-filter {
   margin: 0 0 8px;
@@ -261,4 +263,9 @@
 .lexicon-chip.hebrew i {
   font: italic 0.85em ui-sans-serif, system-ui, sans-serif;
   color: var(--dim);
+}
+.lexicon-chip.on.greek i,
+.lexicon-chip.on.hebrew i {
+  color: inherit;
+  opacity: 0.8;
 }

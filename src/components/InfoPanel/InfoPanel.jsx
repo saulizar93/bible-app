@@ -694,7 +694,7 @@ function inline(text) {
   const out = [];
   // **bold**, *italic* or _italic_ (underscores only at word edges, so snake_case stays), [link](url)
   const re =
-    /\*\*(.+?)\*\*|\*(.+?)\*|(?<![\w])_(.+?)_(?![\w])|\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
+    /\*\*(.+?)\*\*|\*(.+?)\*|(?<![\w])_(.+?)_(?![\w])|\[([^\]]+)\]\(((?:https?:\/\/|mailto:)[^)\s]+)\)/g;
   let last = 0;
   let m;
   while ((m = re.exec(text))) {

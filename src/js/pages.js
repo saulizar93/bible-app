@@ -131,6 +131,11 @@ export const INFO_PAGES = [
     label: { en: "About the Author", es: "Acerca del autor" },
     help: true,
   },
+  {
+    id: "contact",
+    label: { en: "Contact", es: "Contacto" },
+    help: true,
+  },
   // Not a Markdown page: InfoPanel shows the ReportBugForm for this id.
   {
     id: "report",
