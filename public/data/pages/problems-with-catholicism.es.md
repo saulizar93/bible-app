@@ -366,6 +366,25 @@ El Concilio Vaticano I declaró que «esta Sede de San Pedro permanece siempre l
 
 Según la norma de los credos posteriores, la enseñanza de Ceferino y Calixto es la «herejía» del monarquianismo, que Roma condena. Sin embargo, Roma cuenta a ambos como papas y honra a ambos como santos, y la catacumba más visitada de Roma lleva el nombre de Calixto. O estos papas enseñaron herejía, y la Sede de Pedro no siempre ha estado libre de error; o enseñaron la fe apostólica, y Roma se ha apartado de ella. Como sostiene esta aplicación, lo segundo es la verdad: los obispos de Roma hacia el año 200 todavía confesaban al único Dios revelado en Jesucristo.
 
+### Un error que nunca se puede reformar
+
+La reforma no es algo que sucedió una sola vez en el siglo XVI. Es un trabajo constante, porque el pueblo de Dios siempre vuelve a olvidar su ley. Una generación después de Josué, «se levantó después de ellos otra generación, que no conocía a Jehová» (Jueces 2:10). En los días del rey Josías el libro de la ley se había perdido dentro del mismo templo, y cuando fue hallado y leído, el rey rasgó sus vestiduras y reformó la nación conforme a él:
+
+> **2 Reyes 22:8, 11, 13:** «Entonces dijo el sumo sacerdote Hilcías a Safán, el escriba: He hallado el libro de la ley en la casa de Jehová… Y sucedió que cuando el rey hubo oído las palabras del libro de la ley, rasgó sus vestiduras… porque grande es la ira de Jehová que se ha encendido contra nosotros, por cuanto nuestros padres no escucharon las palabras de este libro».
+
+Jesús hizo lo mismo con los líderes religiosos de su tiempo: midió sus tradiciones con la Palabra escrita y les mandó dejar lo que la contradecía.
+
+> **Marcos 7:9, 13:** «Bien invalidáis el mandamiento de Dios para guardar vuestra tradición… invalidando la palabra de Dios por vuestra tradición que disteis».
+
+Aun una iglesia fundada por los apóstoles podía caer y necesitar volver: «Recuerda, por tanto, de dónde has caído, y arrepiéntete, y haz las primeras obras» (Apocalipsis 2:5). El remedio es siempre el mismo: volver a las Escrituras, admitir el error y apartarse de él.
+
+La doctrina católica se ha cerrado esa puerta a sí misma. El Concilio Vaticano I definió que las definiciones _ex cathedra_ del papa «son **irreformables** por sí mismas, y no por el consentimiento de la Iglesia» (_Pastor Aeternus_, cap. 4). El mismo concilio declaró que el sentido de un dogma «que una vez declaró la santa madre Iglesia» debe conservarse para siempre, y que nunca se puede abandonar «bajo el pretexto o en nombre de una comprensión más profunda» (_Dei Filius_, cap. 4). Y el Concilio de Trento puso un anatema a más de cien de sus cánones. Así que, cuando una enseñanza definida está equivocada, Roma no puede corregirla sin admitir que su infalibilidad nunca fue real. Dos ejemplos:
+
+- **Las indulgencias.** La venta de indulgencias encendió la Reforma, y Trento respondió condenando «con anatema a quienes afirman que son inútiles, o niegan que haya en la Iglesia potestad para concederlas» (Sesión 25, _Decreto sobre las indulgencias_). Roma dejó de venderlas, pero nunca podrá decir que el sistema mismo estaba equivocado.
+- **La sumisión al papa.** Bonifacio VIII definió solemnemente: «Declaramos, decimos, definimos y pronunciamos que es absolutamente necesario para la salvación que toda criatura humana esté sujeta al Romano Pontífice» (_Unam Sanctam_, 1302). Hoy la Iglesia católica enseña que los que están fuera de ella pueden salvarse (_Lumen Gentium_ 16), así que tiene que dar explicaciones para esquivar la antigua definición en vez de admitir simplemente que estaba equivocada.
+
+Una iglesia que puede decir «nos equivocamos» puede reformarse. Una iglesia que se ha declarado incapaz de errar **se ha atado infaliblemente a sus errores**. Esa es la consecuencia de darle infalibilidad a un hombre pecador. Dios nunca se la dio a ningún hombre: «Maldito el hombre que confía en el hombre, y pone carne por su brazo» (Jeremías 17:5). Solo su Palabra está libre de error, y solo la Palabra puede reformar a la iglesia.
+
 ### Galileo
 
 La iglesia que se llama a sí misma la única intérprete auténtica de la Escritura usó la Escritura para condenar una verdad científica. En 1616 los teólogos del Santo Oficio declararon «formalmente herética» la afirmación de que el sol está inmóvil en el centro del mundo, porque contradecía textos como Josué 10:13. En 1633 **Galileo** fue declarado «vehementemente sospechoso de herejía», obligado a retractarse y mantenido bajo arresto domiciliario hasta su muerte. Su libro permaneció en el Índice de Libros Prohibidos hasta 1835, y solo en **1992** Juan Pablo II reconoció que los jueces se habían equivocado.

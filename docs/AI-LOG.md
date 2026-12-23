@@ -1167,3 +1167,4 @@
 - 2026-12-22: Report a bug: iOS zoom fix (textarea/email font-size ≥16px; blur on send; viewport reset to scale 1 after sending).
 - 2026-12-22: pages.js: Evidence for a Creator and Evidence for Jesus moved to the top of the hamburger menu.
 - 2026-12-23: first-bishops-of-rome.en/es.md intro: infallibility paragraphs (Pastor Aeternus ch. 4 'unblemished by any error', CCC 234, ex cathedra objection, Zephyrinus 9.6 and Callistus 9.7).
+- 2026-12-23: problems-with-catholicism.en/es.md section 10: new subsection 'An error that can never be reformed' (Judges 2:10, 2 Kings 22, Mark 7, Rev 2:5; Pastor Aeternus 'irreformable', Dei Filius 4, Trent indulgences, Unam Sanctam vs LG 16, Jer 17:5).

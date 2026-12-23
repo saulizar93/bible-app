@@ -366,6 +366,25 @@ The First Vatican Council declared that "this See of St. Peter always remains un
 
 By the standard of the later creeds, the teaching of Zephyrinus and Callistus is the "heresy" of monarchianism, which Rome condemns. Yet Rome lists both men as popes and honours both as saints, and the most visited catacomb in Rome bears Callistus's name. Either these popes taught heresy, and the See of Peter has not always been free from error; or they taught the apostolic faith, and Rome has departed from it. As this app argues, the second is the truth: the bishops of Rome around the year 200 still confessed the one God revealed in Jesus Christ.
 
+### An error that can never be reformed
+
+Reformation is not something that happened once in the sixteenth century. It is constant work, because God's people keep forgetting His law. One generation after Joshua, "there arose another generation after them, which knew not the LORD" (Judges 2:10). In the days of King Josiah the book of the law had been lost inside the temple itself, and when it was found and read, the king tore his clothes and reformed the nation by it:
+
+> **2 Kings 22:8, 11, 13:** "And Hilkiah the high priest said unto Shaphan the scribe, I have found the book of the law in the house of the LORD… And it came to pass, when the king had heard the words of the book of the law, that he rent his clothes… for great is the wrath of the LORD that is kindled against us, because our fathers have not hearkened unto the words of this book."
+
+Jesus did the same with the religious leaders of His day: He measured their traditions by the written Word and told them to drop what contradicted it.
+
+> **Mark 7:9, 13:** "Full well ye reject the commandment of God, that ye may keep your own tradition… Making the word of God of none effect through your tradition, which ye have delivered."
+
+Even a church founded by the apostles could fall and need to come back: "Remember therefore from whence thou art fallen, and repent, and do the first works" (Revelation 2:5). The remedy is always the same: go back to the Scriptures, admit the error, and turn from it.
+
+Catholic doctrine has made that impossible for itself. The First Vatican Council defined that the pope's _ex cathedra_ definitions "are of themselves, and not by the consent of the Church, **irreformable**" (_Pastor Aeternus_, ch. 4). The same council declared that the meaning of a dogma "which has once been declared by holy mother Church" must be kept for ever, and that it may never be abandoned "under the pretext or in the name of a more profound understanding" (_Dei Filius_, ch. 4). And the Council of Trent attached an anathema to more than a hundred of its canons. So when a defined teaching is wrong, Rome cannot correct it without admitting that its infallibility was never real. Two examples:
+
+- **Indulgences.** The sale of indulgences sparked the Reformation, and Trent responded by condemning "with anathema those who assert that they are useless, or who deny that there is in the Church the power of granting them" (Session 25, _Decree on Indulgences_). Rome stopped selling them, but it can never say that the system itself was wrong.
+- **Submission to the pope.** Boniface VIII solemnly defined: "We declare, we proclaim, we define that it is absolutely necessary for salvation that every human creature be subject to the Roman Pontiff" (_Unam Sanctam_, 1302). Today the Catholic Church teaches that people outside it can be saved (_Lumen Gentium_ 16), so it has to explain the old definition away rather than simply admit it was wrong.
+
+A church that can say "we were wrong" can reform. A church that has declared itself unable to err has **bound itself to its errors infallibly**. That is the consequence of giving infallibility to a sinful man. God never gave it to any man: "Cursed be the man that trusteth in man, and maketh flesh his arm" (Jeremiah 17:5). Only His Word is without error, and only the Word can reform the church.
+
 ### Galileo
 
 The church that calls itself the only authentic interpreter of Scripture used Scripture to condemn a scientific truth. In 1616 the theologians of the Holy Office declared that the sun stands still at the center of the world to be "formally heretical," because it contradicted texts like Joshua 10:13. In 1633 **Galileo** was found "vehemently suspected of heresy," forced to recant, and kept under house arrest until his death. His book stayed on the Index of Forbidden Books until 1835, and only in **1992** did John Paul II acknowledge that the judges had erred.
