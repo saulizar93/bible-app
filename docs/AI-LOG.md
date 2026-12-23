@@ -1162,3 +1162,4 @@
 - 2026-12-22: manifest.json reset (node scripts/build-manifest.mjs --reset): all 27 packs back to v1 before public release.
 - 2026-12-22: Lexicon rendering/form filters (KJV renderings, Greek/Hebrew forms) changed from dotted-underline links to pill buttons; selected one filled (LexiconPanel.jsx/.css).
 - 2026-12-22: New ? menu page Contact (contact.en/es.md, pages.js after author); InfoPanel links now accept mailto:.
+- 2026-12-22: about-app.en/es.md: new last section on the static PWA, no data stored, free hosting, no app stores, costs.

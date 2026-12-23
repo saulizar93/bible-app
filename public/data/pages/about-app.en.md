@@ -1,6 +1,6 @@
 ## How this app came to be
 
-In my search for the unadulterated truth, I studied theology from the best Catholic, Protestant, Trinitarian and Oneness theologians. Then I read the entire Bible with both the Trinity and Oneness in mind, putting each view to the test with every verse I read. Once I understood every point of view and the arguments each one uses, I could clearly see which one had the most actual evidence for its claims.
+In my search for the unadulterated information, I studied theology from the best Catholic, Protestant, Trinitarian and Oneness theologians. Then I read the entire Bible with both the Trinity and Oneness in mind, putting each view to the test with every verse I read. Once I understood every point of view and the arguments each one uses, I could clearly see which one had the most actual evidence for its claims.
 
 I recommend that everyone do the same. Read a book on Trinitarian theology, such as _The Forgotten Trinity_ by James White, and a Oneness book, such as _The Oneness of God_ by David K. Bernard. Learn both points of view, then read the entire Bible and put each view to the test. Once you do, you will see that the Oneness position does far better than the Trinitarian position. It is not even close. Read the **Baptism** page, for example, to see how overwhelming the evidence for the Oneness position is on baptism, which is the usual doorway through which people move from a Trinitarian to a Oneness position.
 
@@ -39,3 +39,11 @@ This app is meant for **teachers**: people who love to read so that they can tea
 9. **Every other page** in this app can become a study topic of its own.
 
 In the near future I plan to finish the notes on Mark and Genesis and teach each chapter the same way. The goal is to teach people to **search** the Scriptures, not merely read them: "These were more noble than those in Thessalonica, in that they received the word with all readiness of mind, and searched the scriptures daily, whether those things were so" (Acts 17:11).
+
+## How the app is built, and why it is free
+
+This is a **progressive web app** (PWA) built with React. It is a static site: just files served from free hosting, with no server and no database behind it. That means the app **does not collect or store any of your information**. There are no accounts, no sign-ins and no tracking. The only things it saves are your settings and any Bibles you download for offline reading, and those stay on your own device.
+
+That is also why the app has no bookmarks, personal notes or other features that would need to keep your data on a server. Those features require a backend, and a backend costs money every month. I am funding this project out of my own pocket, so I look for ways to host it for free. For the same reason the app is not in the App Store or the Google Play Store: publishing there costs money too, and you can install it straight from your browser instead (see the **Tutorial**).
+
+Books and good Bibles are already expensive, and I do not want to add to that burden. I have built this in my free time. So far my only expenses have been about $15 a year for the domain name, and a lot of money on books. What matters to me is making this information available to everyone, not making a profit.

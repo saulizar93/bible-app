@@ -1,6 +1,6 @@
 ## Cómo nació esta aplicación
 
-En mi búsqueda de la verdad no adulterada, estudié teología de los mejores teólogos católicos, protestantes, trinitarios y unicitarios. Luego leí la Biblia entera teniendo en mente tanto la Trinidad como la Unicidad, poniendo a prueba cada postura con cada versículo que leía. Una vez que entendí cada punto de vista y los argumentos que usa cada uno, pude ver con claridad cuál tenía más evidencia real a su favor.
+En mi búsqueda de la información no adulterada, estudié teología de los mejores teólogos católicos, protestantes, trinitarios y unicitarios. Luego leí la Biblia entera teniendo en mente tanto la Trinidad como la Unicidad, poniendo a prueba cada postura con cada versículo que leía. Una vez que entendí cada punto de vista y los argumentos que usa cada uno, pude ver con claridad cuál tenía más evidencia real a su favor.
 
 Recomiendo que todos hagan lo mismo. Lean un libro de teología trinitaria, como _The Forgotten Trinity_ de James White, y un libro unicitario, como _La unicidad de Dios_ de David K. Bernard. Aprendan ambos puntos de vista, y luego lean la Biblia entera poniendo a prueba cada postura. Cuando lo hagan, verán que la postura unicitaria sale muchísimo mejor que la trinitaria. No hay comparación. Lean la página **El bautismo**, por ejemplo, para ver cuán abrumadora es la evidencia a favor de la postura unicitaria sobre el bautismo, que suele ser la puerta por la que las personas pasan de una postura trinitaria a una unicitaria.
 
@@ -39,3 +39,11 @@ Esta aplicación está pensada para **maestros**: personas a quienes les encanta
 9. **Cada una de las demás páginas** de esta aplicación puede convertirse en un tema de estudio.
 
 En un futuro cercano planeo terminar las notas de Marcos y de Génesis, y enseñar cada capítulo de la misma manera. La meta es enseñar a **escudriñar** las Escrituras, no solo a leerlas: «Y estos eran más nobles que los que estaban en Tesalónica, pues recibieron la palabra con toda solicitud, escudriñando cada día las Escrituras para ver si estas cosas eran así» (Hechos 17:11).
+
+## Cómo está hecha la aplicación, y por qué es gratuita
+
+Esta es una **aplicación web progresiva** (PWA) hecha con React. Es un sitio estático: solo archivos servidos desde un hospedaje gratuito, sin servidor ni base de datos detrás. Eso significa que la aplicación **no recopila ni guarda ninguna información suya**. No hay cuentas, ni inicios de sesión, ni rastreo. Lo único que guarda son sus ajustes y las Biblias que descargue para leer sin conexión, y eso se queda en su propio dispositivo.
+
+Por eso mismo la aplicación no tiene marcadores, notas personales ni otras funciones que necesitarían guardar sus datos en un servidor. Esas funciones requieren un servidor (backend), y un servidor cuesta dinero cada mes. Financio este proyecto de mi propio bolsillo, así que busco maneras de hospedarlo gratis. Por la misma razón la aplicación no está en la App Store ni en Google Play: publicar allí también cuesta dinero, y usted puede instalarla directamente desde su navegador (vea el **Tutorial**).
+
+Los libros y las buenas Biblias ya son caros, y no quiero añadir a esa carga. He hecho esto en mi tiempo libre. Hasta ahora mis únicos gastos han sido unos $15 al año por el nombre de dominio, y mucho dinero en libros. Lo que me importa es que esta información esté al alcance de todos, no obtener ganancias.
