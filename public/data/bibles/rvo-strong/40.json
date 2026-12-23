@@ -348,7 +348,7 @@
       "¿O qué salisteis a ver? ¿Un hombre cubierto de vestiduras delicadas? He aquí, los que llevan vestiduras delicadas, en las casas de los reyes están.",
       "Entonces, ¿qué salisteis a ver? ¿A un profeta? Sí, os digo, y más que un profeta.",
       "Porque éste es de quien está escrito: He aquí, yo envío mi mensajero delante de tu faz, El cual preparará tu camino delante de ti.",
-      "De cierto os digo, que no se levantó entre los que nacen de mujeres otro mayor que Juan el Bautista; pero el que es muy más pequeño en el reino de los cielos, mayor es que él.",
+      "De cierto os digo, que entre los que nacen de mujer no se ha levantado otro mayor que Juan el Bautista; pero el que es más pequeño en el reino de los cielos, mayor es que él.",
       "Desde los días de Juan el Bautista hasta ahora, al reino de los cielos se hace fuerza, y los valientes lo arrebatan.",
       "Porque todos los profetas y la ley hasta Juan profetizaron.",
       "Y si queréis recibir, él es aquel Elías que había de venir.",
@@ -31862,18 +31862,6 @@
           "it": 1
         },
         {
-          "t": "no",
-          "s": "G3756",
-          "m": "PRT-N",
-          "g": "ουκ"
-        },
-        {
-          "t": "se levantó",
-          "s": "G1453",
-          "m": "V-RPI-3S",
-          "g": "εγηγερται"
-        },
-        {
           "t": "entre",
           "s": "G1722",
           "m": "PREP",
@@ -31886,10 +31874,22 @@
           "g": "γεννητοις"
         },
         {
-          "t": "de mujeres",
+          "t": "de mujer",
           "s": "G1135",
           "m": "N-GPF",
           "g": "γυναικων"
+        },
+        {
+          "t": "no",
+          "s": "G3756",
+          "m": "PRT-N",
+          "g": "ουκ"
+        },
+        {
+          "t": "se ha levantado",
+          "s": "G1453",
+          "m": "V-RPI-3S",
+          "g": "εγηγερται"
         },
         {
           "t": "otro mayor",
@@ -31924,7 +31924,7 @@
           "s": "G2076"
         },
         {
-          "t": "muy más pequeño",
+          "t": "más pequeño",
           "s": "G3398",
           "m": "A-NSM-C",
           "g": "μικροτερος"
