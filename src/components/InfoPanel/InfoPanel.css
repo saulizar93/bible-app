@@ -168,6 +168,9 @@
   background: var(--bg);
   color: var(--fg);
   font: inherit;
+  /* keep at 16px or more: smaller text makes iOS zoom in on focus, and the zoom
+     stays after the report is sent (top-bar buttons pushed off screen) */
+  font-size: max(16px, calc(15px * var(--reading-scale, 1)));
   resize: vertical;
 }
 .report-context {

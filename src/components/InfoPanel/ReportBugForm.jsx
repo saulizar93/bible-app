@@ -128,13 +128,27 @@ export default function ReportBugForm({ lang = "en", context = "" }) {
       setStatus((s) => (s === "sending" ? "idle" : s));
       setError((m) => m || t.failed);
     }, 60000);
+    document.activeElement?.blur?.(); // close the keyboard
     formRef.current.submit();
   };
 
   const onFrameLoad = () => {
     if (status !== "sending") return; // initial about:blank load
     clearTimeout(timer.current);
+    unzoom();
     setStatus("sent");
+  };
+
+  // If the phone zoomed in while typing (iOS), close the keyboard and zoom back
+  // out: briefly capping the viewport's scale at 1 makes iOS reset it, then the
+  // original setting is restored so pinch-zoom still works.
+  const unzoom = () => {
+    document.activeElement?.blur?.();
+    const vp = document.querySelector('meta[name="viewport"]');
+    if (!vp) return;
+    const orig = vp.getAttribute("content");
+    vp.setAttribute("content", `${orig}, maximum-scale=1`);
+    setTimeout(() => vp.setAttribute("content", orig), 400);
   };
 
   const reset = () => {
