@@ -348,8 +348,8 @@
       "¿O qué salisteis a ver? ¿Un hombre cubierto de vestiduras delicadas? He aquí, los que llevan vestiduras delicadas, en las casas de los reyes están.",
       "Entonces, ¿qué salisteis a ver? ¿A un profeta? Sí, os digo, y más que un profeta.",
       "Porque éste es de quien está escrito: He aquí, yo envío mi mensajero delante de tu faz, El cual preparará tu camino delante de ti.",
-      "De cierto os digo, que entre los que nacen de mujer no se ha levantado otro mayor que Juan el Bautista; pero el que es más pequeño en el reino de los cielos, mayor es que él.",
-      "Desde los días de Juan el Bautista hasta ahora, al reino de los cielos se hace fuerza, y los valientes lo arrebatan.",
+      "De cierto os digo: Entre los que nacen de mujer no se ha levantado otro mayor que Juan el Bautista; pero el que es más pequeño en el reino de los cielos, mayor es que él.",
+      "Desde los días de Juan el Bautista hasta ahora, el reino de los cielos sufre violencia, y los violentos lo arrebatan.",
       "Porque todos los profetas y la ley hasta Juan profetizaron.",
       "Y si queréis recibir, él es aquel Elías que había de venir.",
       "El que tiene oídos para oir, oiga.",
@@ -31852,17 +31852,13 @@
           "s": "G5213"
         },
         {
-          "t": "digo,",
+          "t": "digo:",
           "s": "G3004",
           "m": "V-PAI-1S",
           "g": "λεγω"
         },
         {
-          "t": "que",
-          "it": 1
-        },
-        {
-          "t": "entre",
+          "t": "Entre",
           "s": "G1722",
           "m": "PREP",
           "g": "εν"
@@ -32014,7 +32010,7 @@
           "g": "αρτι"
         },
         {
-          "t": "al reino",
+          "t": "el reino",
           "s": "G932",
           "m": "N-NSF",
           "g": "βασιλεια"
@@ -32030,7 +32026,7 @@
           "g": "ουρανων"
         },
         {
-          "t": "se hace fuerza,",
+          "t": "sufre violencia,",
           "s": "G971",
           "m": "V-PPI-3S",
           "g": "βιαζεται"
@@ -32046,7 +32042,7 @@
           "s": "G3588"
         },
         {
-          "t": "valientes",
+          "t": "violentos",
           "s": "G973",
           "m": "N-NPM",
           "g": "βιασται"
