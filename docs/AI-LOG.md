@@ -1165,3 +1165,4 @@
 - 2026-12-22: about-app.en/es.md: new last section on the static PWA, no data stored, free hosting, no app stores, costs.
 - 2026-12-22: index.html: meta description + Open Graph/Twitter tags for link previews (icon-512.png, "Bible App with Oneness Study Notes").
 - 2026-12-22: Report a bug: iOS zoom fix (textarea/email font-size ≥16px; blur on send; viewport reset to scale 1 after sending).
+- 2026-12-22: pages.js: Evidence for a Creator and Evidence for Jesus moved to the top of the hamburger menu.

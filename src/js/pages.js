@@ -4,6 +4,14 @@
  *  To add a page: add an entry here and create its two .md files. */
 export const INFO_PAGES = [
   {
+    id: "evidence-creator",
+    label: { en: "Evidence for a Creator", es: "Evidencia de un Creador" },
+  },
+  {
+    id: "evidence-jesus",
+    label: { en: "Evidence for Jesus", es: "Evidencia de Jesús" },
+  },
+  {
     id: "translations",
     label: {
       en: "Bible Translations",
@@ -71,14 +79,6 @@ export const INFO_PAGES = [
   {
     id: "baptism",
     label: { en: "Baptism", es: "El bautismo" },
-  },
-  {
-    id: "evidence-creator",
-    label: { en: "Evidence for a Creator", es: "Evidencia de un Creador" },
-  },
-  {
-    id: "evidence-jesus",
-    label: { en: "Evidence for Jesus", es: "Evidencia de Jesús" },
   },
   {
     id: "problems-with-catholicism",
