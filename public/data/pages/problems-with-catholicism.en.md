@@ -139,6 +139,31 @@ From 537 to 752 a newly elected pope had to wait for the **emperor's confirmatio
 
 The **Great Schism of 1054** was between Rome and **Constantinople** (Cardinal Humbert and Patriarch Michael Cerularius), over papal authority and the _filioque_; Alexandria's main split had come earlier, after Chalcedon (451).
 
+### No apostolic succession, only apostolic doctrine
+
+Catholic teaching holds that the bishops "have by divine institution taken the place of the apostles" (_Lumen Gentium_ 20; _Catechism_ 862), so that grace and authority pass from the apostles down an unbroken chain of ordinations. The New Testament knows nothing of such a chain.
+
+- **An apostle had to be an eyewitness of the risen Christ.** When Judas had to be replaced, the candidate had to be one of the men who had been with Jesus "beginning from the baptism of John, unto that same day that he was taken up from us," to be "a witness with us of his resurrection" (Acts 1:21-22). Paul based his own apostleship on the same thing: "Am I not an apostle?… have I not seen Jesus Christ our Lord?" (1 Corinthians 9:1). No bishop since the first century can meet that requirement. And when James was killed (Acts 12:2), no one was chosen to take his place.
+- **What the apostles handed on was their teaching.** "The things that thou hast heard of me among many witnesses, **the same commit thou to faithful men**, who shall be able to teach others also" (2 Timothy 2:2). The succession Paul cares about is a succession of faithful teaching, not of office. Even Tertullian, who appealed to the lists of bishops against the heretics, said that churches founded long after the apostles "are accounted as not less apostolic because they are **akin in doctrine**" (_Prescription Against Heretics_ 32).
+
+The apostles also warned that the danger would come from **inside** the leadership. Paul told the elders of Ephesus:
+
+> **Acts 20:29-30:** "For I know this, that after my departing shall grievous wolves enter in among you, not sparing the flock. **Also of your own selves shall men arise**, speaking perverse things, to draw away disciples after them."
+
+And he warned Timothy that some would depart from the faith, teaching what Rome would later impose on its clergy and its calendar:
+
+> **1 Timothy 4:1-3:** "Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils; Speaking lies in hypocrisy; having their conscience seared with a hot iron; **Forbidding to marry, and commanding to abstain from meats**, which God hath created to be received with thanksgiving of them which believe and know the truth."
+
+> **2 Timothy 4:3-4:** "For the time will come when they will not endure sound doctrine; but after their own lusts shall they heap to themselves teachers, having itching ears; And they shall turn away their ears from the truth, and shall be turned unto fables."
+
+Paul even included himself and the other apostles in the test:
+
+> **Galatians 1:8-9:** "But though **we**, or an angel from heaven, preach any other gospel unto you than that which we have preached unto you, let him be accursed. As we said before, so say I now again, If any man preach any other gospel unto you than that ye have received, let him be accursed."
+
+If an apostle who preached a different gospel would be accursed, then so is any pope or bishop who contradicts what the apostles taught, however long the chain of ordinations behind him. Succession cannot make a false gospel true. The test is the apostles' teaching, written in the New Testament.
+
+And if we follow the chain Rome actually has, it does not run back cleanly to the apostles. It runs through the popes Rome itself lists as valid: through the "pornocracy" of the tenth century, when the papacy was controlled by Theodora and Marozia, and Sergius III, John XI and John XII sat on the throne; through Benedict IX, who **sold** the papacy in 1045; through Alexander VI (Rodrigo Borgia), who bought his election and fathered children as a cardinal and as pope (see the **Church History** page). That is the real succession of the Roman papacy: a chain that passes through men who, by the apostles' own standard, had no part in the apostles' faith (1 Corinthians 6:9-10; Galatians 5:19-21).
+
 # 4. Paganism absorbed
 
 In 601 Pope Gregory the Great instructed missionaries in England not to destroy pagan temples but to sprinkle them with holy water, set up altars and relics in them, and replace the pagan sacrificial feasts with Christian festivals, so that the people would keep coming to "the places to which they have been accustomed" (Bede, _Ecclesiastical History_ 1.30). In 609 the Pantheon in Rome, the temple of all the gods, was consecrated as the church of **St. Mary and the Martyrs**. Statues, processions, patron saints for every trade and city, holy water and votive offerings (object or action dedicated to a saint, or sacred place to fulfill a vow) filled the space the old gods had occupied (see **Image veneration**).

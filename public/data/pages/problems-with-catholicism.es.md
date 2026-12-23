@@ -139,6 +139,31 @@ Del 537 al 752 un papa recién elegido tenía que esperar la **confirmación del
 
 El **Gran Cisma de 1054** fue entre Roma y **Constantinopla** (el cardenal Humberto y el patriarca Miguel Cerulario), por la autoridad papal y el _filioque_; la separación principal de Alejandría había ocurrido antes, después de Calcedonia (451).
 
+### No hay sucesión apostólica, solo doctrina apostólica
+
+La enseñanza católica sostiene que los obispos «han sucedido, por institución divina, a los apóstoles» (_Lumen Gentium_ 20; _Catecismo_ 862), de modo que la gracia y la autoridad pasan de los apóstoles por una cadena ininterrumpida de ordenaciones. El Nuevo Testamento no sabe nada de tal cadena.
+
+- **Un apóstol tenía que ser testigo ocular de Cristo resucitado.** Cuando hubo que reemplazar a Judas, el candidato tenía que ser uno de los hombres que habían estado con Jesús «desde el bautismo de Juan hasta el día que fue recibido arriba de entre nosotros», para ser «testigo con nosotros de su resurrección» (Hechos 1:21-22). Pablo basó su propio apostolado en lo mismo: «¿No soy apóstol?… ¿No he visto a Jesucristo nuestro Señor?» (1 Corintios 9:1). Ningún obispo desde el primer siglo puede cumplir ese requisito. Y cuando mataron a Jacobo (Hechos 12:2), nadie fue escogido para ocupar su lugar.
+- **Lo que los apóstoles transmitieron fue su enseñanza.** «Lo que has oído de mí ante muchos testigos, **esto encarga a hombres fieles** que sean idóneos para enseñar también a otros» (2 Timoteo 2:2). La sucesión que le importa a Pablo es una sucesión de enseñanza fiel, no de cargo. Aun Tertuliano, que apelaba a las listas de obispos contra los herejes, dijo que las iglesias fundadas mucho después de los apóstoles «no son tenidas por menos apostólicas, porque son **afines en la doctrina**» (_Prescripción contra los herejes_ 32).
+
+Los apóstoles también advirtieron que el peligro vendría **desde dentro** del liderazgo. Pablo dijo a los ancianos de Éfeso:
+
+> **Hechos 20:29-30:** «Porque yo sé esto, que después de mi partida entrarán en medio de vosotros lobos rapaces, que no perdonarán al rebaño. **Y de vosotros mismos se levantarán hombres** que hablen cosas perversas, para llevar discípulos tras sí».
+
+Y advirtió a Timoteo que algunos apostatarían de la fe, enseñando lo que Roma después impondría a su clero y a su calendario:
+
+> **1 Timoteo 4:1-3:** «Pero el Espíritu dice expresamente que en los postreros tiempos algunos apostatarán de la fe, escuchando a espíritus engañadores y a doctrinas de demonios; que con hipocresía hablarán mentiras; teniendo cauterizada su conciencia; **prohibirán casarse, y mandarán abstenerse de alimentos** que Dios creó para que con acción de gracias participasen de ellos los creyentes que han conocido la verdad».
+
+> **2 Timoteo 4:3-4:** «Porque vendrá tiempo cuando no sufrirán la sana doctrina; antes, teniendo comezón de oír, se amontonarán maestros conforme a sus propias concupiscencias, y apartarán de la verdad sus oídos y se volverán a las fábulas».
+
+Pablo incluso se incluyó a sí mismo y a los demás apóstoles en la prueba:
+
+> **Gálatas 1:8-9:** «Mas si aun **nosotros**, o un ángel del cielo os predica algún otro evangelio del que os hemos predicado, sea anatema. Como antes hemos dicho, así ahora digo otra vez: Si alguno os predica otro evangelio del que habéis recibido, sea anatema».
+
+Si un apóstol que predicara otro evangelio sería anatema, también lo es cualquier papa u obispo que contradiga lo que enseñaron los apóstoles, por larga que sea la cadena de ordenaciones detrás de él. La sucesión no puede hacer verdadero un evangelio falso. La prueba es la enseñanza de los apóstoles, escrita en el Nuevo Testamento.
+
+Y si seguimos la cadena que Roma realmente tiene, no llega limpiamente hasta los apóstoles. Pasa por los papas que Roma misma considera válidos: por la «pornocracia» del siglo X, cuando el papado estaba controlado por Teodora y Marozia, y Sergio III, Juan XI y Juan XII ocuparon el trono; por Benedicto IX, que **vendió** el papado en 1045; por Alejandro VI (Rodrigo Borgia), que compró su elección y tuvo hijos siendo cardenal y siendo papa (vea la página **Historia de la Iglesia**). Esa es la verdadera sucesión del papado romano: una cadena que pasa por hombres que, según la propia norma de los apóstoles, no tenían parte en la fe de los apóstoles (1 Corintios 6:9-10; Gálatas 5:19-21).
+
 # 4. El paganismo absorbido
 
 En 601 el papa Gregorio Magno instruyó a los misioneros en Inglaterra que no destruyeran los templos paganos, sino que los rociaran con agua bendita, pusieran en ellos altares y reliquias, y reemplazaran las fiestas de sacrificios paganos con fiestas cristianas, para que el pueblo siguiera acudiendo a «los lugares a los que está acostumbrado» (Beda, _Historia eclesiástica_ 1.30). En 609 el Panteón de Roma, el templo de todos los dioses, fue consagrado como iglesia de **Santa María y los Mártires**. Estatuas, procesiones, santos patronos para cada oficio y ciudad, agua bendita y ofrendas votivas (objeto o acción dedicado a un santo o un lugar sagrado para cumplir un voto) llenaron el espacio que habían ocupado los antiguos dioses (vea **Veneración de imágenes**).
