@@ -1170,3 +1170,4 @@
 - 2026-12-23: problems-with-catholicism.en/es.md section 10: new subsection 'An error that can never be reformed' (Judges 2:10, 2 Kings 22, Mark 7, Rev 2:5; Pastor Aeternus 'irreformable', Dei Filius 4, Trent indulgences, Unam Sanctam vs LG 16, Jer 17:5).
 - 2026-12-23: problems-with-catholicism.en/es.md section 3: new subsection 'Not so among you: lording it over the church' (Mt 20:25-27, Mt 23:8-10, 1 Pet 5:3, 2 Cor 1:24, 3 Jn 9-10; CCC 882, CIC 1404, Unam Sanctam, Trent 23 ch. 4, Vehementer Nos 8).
 - 2026-12-23: eucharist.en/es.md 'What a literal reading would mean': new bullet on John 6:53 'drink his blood' vs communion in one kind (concomitance, Trent 21 ch. 1).
+- 2026-12-23: problems-with-catholicism.en/es.md section 3: new subsection 'No apostolic succession, only apostolic doctrine' (Acts 1:21-22, 1 Cor 9:1, 2 Tim 2:2, Tertullian Prescr. 32, Acts 20:29-30, 1 Tim 4:1-3, 2 Tim 4:3-4, Gal 1:8-9; pornocracy, Benedict IX, Alexander VI).

@@ -35,6 +35,10 @@ export const INFO_PAGES = [
     label: { en: "The One True Church", es: "La única iglesia verdadera" },
   },
   {
+    id: "baptism",
+    label: { en: "Baptism", es: "El bautismo" },
+  },
+  {
     id: "first-bishops-of-rome",
     label: { en: "First Bishops of Rome", es: "Los primeros obispos de Roma" },
   },
@@ -75,10 +79,6 @@ export const INFO_PAGES = [
       en: "Questions for Trinitarians",
       es: "Preguntas para trinitarios",
     },
-  },
-  {
-    id: "baptism",
-    label: { en: "Baptism", es: "El bautismo" },
   },
   {
     id: "problems-with-catholicism",
