@@ -10,6 +10,8 @@ This page tests both claims against the oldest evidence we have, for the first s
 - **Tertullian admits that the majority of believers in his time held the same Monarchian (Oneness) faith of Praxeas** and were "startled" by his teaching of God as three persons.
 - **At Nicaea (325), the party that insisted on _homoousios_ was a minority**, and several of the leading defenders of Nicaea were later condemned as "Sabellians" — the label used for believers in one God who is Father, Son and Spirit.
 
+**Why this matters: infallibility.** In 1870 the First Vatican Council defined that the pope is infallible when he defines a doctrine of faith or morals, and in the same chapter it declared that "this see of St. Peter always remains unblemished by any error," because Christ prayed that Peter's faith would not fail (Luke 22:32; _Pastor Aeternus_, ch. 4). And the Catholic Church calls the Trinity "the central mystery of Christian faith and life" (_Catechism_ 234). So it takes only **one** bishop of Rome who taught something other than the orthodox Trinitarian doctrine to prove that the see of Peter did not always remain free from error, and that papal infallibility in matters of faith and morals is one more false claim in the pile.
+
 A word about method. For many of these men no writings survive. But silence works both ways: if they had taught three co-equal persons, it would be strange that not one word of it survived, and even stranger that the writings that did survive do not teach it at all.
 
 Bible quotations are from the King James Version. The Fathers are quoted from the _Ante-Nicene Fathers_ and _Nicene and Post-Nicene Fathers_ translations.

@@ -1166,3 +1166,4 @@
 - 2026-12-22: index.html: meta description + Open Graph/Twitter tags for link previews (icon-512.png, "Bible App with Oneness Study Notes").
 - 2026-12-22: Report a bug: iOS zoom fix (textarea/email font-size ≥16px; blur on send; viewport reset to scale 1 after sending).
 - 2026-12-22: pages.js: Evidence for a Creator and Evidence for Jesus moved to the top of the hamburger menu.
+- 2026-12-23: first-bishops-of-rome.en/es.md intro: infallibility paragraphs (Pastor Aeternus ch. 4 'unblemished by any error', CCC 234, ex cathedra objection, Zephyrinus 9.6 and Callistus 9.7).
