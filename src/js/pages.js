@@ -82,7 +82,10 @@ export const INFO_PAGES = [
   },
   {
     id: "problems-with-catholicism",
-    label: { en: "Problems with Catholicism", es: "Problemas con el catolicismo" },
+    label: {
+      en: "Problems with Catholicism",
+      es: "Problemas con el catolicismo",
+    },
   },
   {
     id: "problems-with-islam",
@@ -112,10 +115,22 @@ export const INFO_PAGES = [
     id: "key-oneness-verses",
     label: { en: "Key Oneness verses", es: "Versículos clave de la Unicidad" },
   },
-  { id: "bibliography", label: { en: "Bibliography", es: "Bibliografía" }, help: true },
+  {
+    id: "bibliography",
+    label: { en: "Bibliography", es: "Bibliografía" },
+    help: true,
+  },
   { id: "tutorial", label: { en: "Tutorial", es: "Tutorial" }, help: true },
-  { id: "about-app", label: { en: "About this app", es: "Acerca de esta aplicación" }, help: true },
-  { id: "author", label: { en: "About the Author", es: "Acerca del autor" }, help: true },
+  {
+    id: "about-app",
+    label: { en: "About this app", es: "Acerca de este app" },
+    help: true,
+  },
+  {
+    id: "author",
+    label: { en: "About the Author", es: "Acerca del autor" },
+    help: true,
+  },
   // Not a Markdown page: InfoPanel shows the ReportBugForm for this id.
   {
     id: "report",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "packs": {
   "bible:bsb": {
    "v": 1,
@@ -18,7 +18,7 @@
    "sig": "aef8e0b7fa2c"
   },
   "bible:kjv-strong": {
-   "v": 3,
+   "v": 1,
    "sig": "250eee02d1e1"
   },
   "bible:lsv-strong": {
@@ -26,7 +26,7 @@
    "sig": "e9f308d96eab"
   },
   "bible:lxx": {
-   "v": 5,
+   "v": 1,
    "sig": "13868f256738"
   },
   "bible:msb": {
@@ -34,7 +34,7 @@
    "sig": "8bb3d5640569"
   },
   "bible:msb-strong": {
-   "v": 2,
+   "v": 1,
    "sig": "ea697b3ff803"
   },
   "bible:rv1909": {
@@ -42,20 +42,20 @@
    "sig": "05a667461374"
   },
   "bible:rv1909-strong": {
-   "v": 6,
-   "sig": "976f07149b5c"
+   "v": 1,
+   "sig": "b69fcac96d74"
   },
   "bible:rvg-strong": {
-   "v": 10,
-   "sig": "61e2420b29e7"
+   "v": 1,
+   "sig": "836f8f01bbd3"
   },
   "bible:rvo-strong": {
-   "v": 8,
-   "sig": "828890ae2373"
+   "v": 1,
+   "sig": "ff780dbb4b64"
   },
   "bible:straubinger-strong": {
-   "v": 7,
-   "sig": "d8ff01a076fc"
+   "v": 1,
+   "sig": "811cbc630806"
   },
   "bible:torres-amat": {
    "v": 1,
@@ -66,47 +66,47 @@
    "sig": "d8ecfda1088e"
   },
   "concord:bsb-strong": {
-   "v": 2,
+   "v": 1,
    "sig": "f54414744059"
   },
   "concord:lxx": {
-   "v": 4,
+   "v": 1,
    "sig": "acb2585042d4"
   },
   "concord:msb-strong": {
-   "v": 3,
+   "v": 1,
    "sig": "61cab4947f1e"
   },
   "concord:root": {
-   "v": 2,
+   "v": 1,
    "sig": "e78d1f44546c"
   },
   "concord:rv1909-strong": {
-   "v": 7,
-   "sig": "b8f647fed8e3"
+   "v": 1,
+   "sig": "fb1d23d6b0ab"
   },
   "concord:rvg-strong": {
-   "v": 11,
-   "sig": "bd4a379da0e2"
+   "v": 1,
+   "sig": "377a40638693"
   },
   "concord:rvo-strong": {
-   "v": 6,
+   "v": 1,
    "sig": "d1d5e6af8bf4"
   },
   "concord:straubinger-strong": {
-   "v": 8,
-   "sig": "8dc53310f994"
+   "v": 1,
+   "sig": "57c02f303ba6"
   },
   "lexicon": {
-   "v": 24,
-   "sig": "4365d37a7e95"
+   "v": 1,
+   "sig": "3a7d2e6c7d6d"
   },
   "notes:en": {
-   "v": 4,
+   "v": 1,
    "sig": "66f89d2b843d"
   },
   "notes:es": {
-   "v": 4,
+   "v": 1,
    "sig": "23817a705612"
   }
  },
@@ -712,7 +712,7 @@
   "bibles/rv1909-strong/38.json": "e882da6d14",
   "bibles/rv1909-strong/39.json": "42edc5eb15",
   "bibles/rv1909-strong/4.json": "798377d9f0",
-  "bibles/rv1909-strong/40.json": "e344cbbde3",
+  "bibles/rv1909-strong/40.json": "3e03b4e5af",
   "bibles/rv1909-strong/41.json": "3c9d11c8be",
   "bibles/rv1909-strong/42.json": "b4c181aa66",
   "bibles/rv1909-strong/43.json": "116a94f889",
@@ -844,7 +844,7 @@
   "bibles/rvg-strong/38.json": "c8f8cbed42",
   "bibles/rvg-strong/39.json": "f6828d98d2",
   "bibles/rvg-strong/4.json": "75e2313c58",
-  "bibles/rvg-strong/40.json": "a70d398a76",
+  "bibles/rvg-strong/40.json": "f58288eed1",
   "bibles/rvg-strong/41.json": "1cbdff7c2a",
   "bibles/rvg-strong/42.json": "ce8c26edee",
   "bibles/rvg-strong/43.json": "0658e31c81",
@@ -910,7 +910,7 @@
   "bibles/rvo-strong/38.json": "80aea5414b",
   "bibles/rvo-strong/39.json": "81afbabf5d",
   "bibles/rvo-strong/4.json": "932332571e",
-  "bibles/rvo-strong/40.json": "6a05618990",
+  "bibles/rvo-strong/40.json": "916eb47b64",
   "bibles/rvo-strong/41.json": "de3167b950",
   "bibles/rvo-strong/42.json": "3533ec2979",
   "bibles/rvo-strong/43.json": "02873c2f21",
@@ -976,7 +976,7 @@
   "bibles/straubinger-strong/38.json": "2e61729b7c",
   "bibles/straubinger-strong/39.json": "b221f97d88",
   "bibles/straubinger-strong/4.json": "42e8bf0f2c",
-  "bibles/straubinger-strong/40.json": "33b8e83df8",
+  "bibles/straubinger-strong/40.json": "801bc1033c",
   "bibles/straubinger-strong/41.json": "4ca48281a2",
   "bibles/straubinger-strong/42.json": "10e8c0d700",
   "bibles/straubinger-strong/43.json": "22abadeadd",
@@ -1204,7 +1204,7 @@
   "strongs/greek/3001.json": "aad4d5c800",
   "strongs/greek/3501.json": "d8777a7538",
   "strongs/greek/4001.json": "2fd66da4a1",
-  "strongs/greek/4501.json": "088dc3a57f",
+  "strongs/greek/4501.json": "eefa2248fe",
   "strongs/greek/5001.json": "7f54ad96b7",
   "strongs/greek/501.json": "5960862132",
   "strongs/greek/5501.json": "b56b5e09ec",
@@ -1452,13 +1452,13 @@
   "concord/rv1909-strong/greek/2001.json": "388dcf5324",
   "concord/rv1909-strong/greek/2501.json": "6a6464971d",
   "concord/rv1909-strong/greek/3001.json": "0513a50145",
-  "concord/rv1909-strong/greek/3501.json": "a2d2e6d829",
+  "concord/rv1909-strong/greek/3501.json": "291586f4b5",
   "concord/rv1909-strong/greek/4001.json": "c0be64c096",
   "concord/rv1909-strong/greek/4501.json": "e72e97fecf",
-  "concord/rv1909-strong/greek/5001.json": "e6325dd41d",
+  "concord/rv1909-strong/greek/5001.json": "3c77692393",
   "concord/rv1909-strong/greek/501.json": "770a754351",
   "concord/rv1909-strong/greek/5501.json": "559fc7d3a9",
-  "concord/rv1909-strong/greek/renderings.json": "570c76e65b",
+  "concord/rv1909-strong/greek/renderings.json": "cc307d1558",
   "concord/rv1909-strong/hebrew/1.json": "9b9cb2bf92",
   "concord/rv1909-strong/hebrew/1001.json": "c8f3cf1780",
   "concord/rv1909-strong/hebrew/1501.json": "0fedc0d657",
@@ -1484,15 +1484,15 @@
   "concord/rvg-strong/greek/11501.json": "4f8f7a8113",
   "concord/rvg-strong/greek/1501.json": "7540cdf591",
   "concord/rvg-strong/greek/2001.json": "318e214eea",
-  "concord/rvg-strong/greek/2501.json": "ab13160d03",
+  "concord/rvg-strong/greek/2501.json": "41cce83afb",
   "concord/rvg-strong/greek/3001.json": "e6e20875b9",
-  "concord/rvg-strong/greek/3501.json": "2794bf49ff",
+  "concord/rvg-strong/greek/3501.json": "e2a9399c04",
   "concord/rvg-strong/greek/4001.json": "d16e0ae1fe",
   "concord/rvg-strong/greek/4501.json": "0f421109c5",
-  "concord/rvg-strong/greek/5001.json": "ecc3a1e83c",
+  "concord/rvg-strong/greek/5001.json": "ea6bfe8e09",
   "concord/rvg-strong/greek/501.json": "ca20a2c0c5",
   "concord/rvg-strong/greek/5501.json": "2d6fc53220",
-  "concord/rvg-strong/greek/renderings.json": "c1eba4a7f1",
+  "concord/rvg-strong/greek/renderings.json": "02e5494038",
   "concord/rvg-strong/hebrew/1.json": "81906da436",
   "concord/rvg-strong/hebrew/1001.json": "f752d2c385",
   "concord/rvg-strong/hebrew/1501.json": "ceeb61dd33",
@@ -1548,19 +1548,19 @@
   "concord/rvo-strong/hebrew/8501.json": "08e7e6a83b",
   "concord/rvo-strong/hebrew/renderings.json": "8cde528190",
   "concord/straubinger-strong/greek/1.json": "26466de6ea",
-  "concord/straubinger-strong/greek/1001.json": "112655c12c",
+  "concord/straubinger-strong/greek/1001.json": "54f478e3b6",
   "concord/straubinger-strong/greek/11501.json": "4f8f7a8113",
   "concord/straubinger-strong/greek/1501.json": "583f7738f4",
   "concord/straubinger-strong/greek/2001.json": "20257a69a3",
   "concord/straubinger-strong/greek/2501.json": "aeeba37ddf",
   "concord/straubinger-strong/greek/3001.json": "7603a9b887",
-  "concord/straubinger-strong/greek/3501.json": "b9277ab558",
-  "concord/straubinger-strong/greek/4001.json": "948a851cb5",
+  "concord/straubinger-strong/greek/3501.json": "359c704138",
+  "concord/straubinger-strong/greek/4001.json": "e57cbd802e",
   "concord/straubinger-strong/greek/4501.json": "84214553e4",
-  "concord/straubinger-strong/greek/5001.json": "3129e752b9",
+  "concord/straubinger-strong/greek/5001.json": "a881faf298",
   "concord/straubinger-strong/greek/501.json": "6d0b17177e",
   "concord/straubinger-strong/greek/5501.json": "e457cc323a",
-  "concord/straubinger-strong/greek/renderings.json": "74b6ac2207",
+  "concord/straubinger-strong/greek/renderings.json": "ce6d1d1b39",
   "concord/straubinger-strong/hebrew/1.json": "f7b90fa73c",
   "concord/straubinger-strong/hebrew/1001.json": "5d6e38efc8",
   "concord/straubinger-strong/hebrew/1501.json": "e16b47d3d4",
