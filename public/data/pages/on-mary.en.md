@@ -136,6 +136,31 @@ Paul teaches that husband and wife must not "defraud" one another, except "with 
 
 > **1 Corinthians 7:3-5:** "Let the husband render unto the wife due benevolence: and likewise also the wife unto the husband. The wife hath not power of her own body, but the husband: and likewise also the husband hath not power of his own body, but the wife. Defraud ye not one the other, except it be with consent for a time, that ye may give yourselves to fasting and prayer; and come together again, that Satan tempt you not for your incontinency."
 
+## "Virgin even in childbirth": a second miracle
+
+Rome does not stop at saying Mary had no other children. It also teaches that her body remained physically intact **while giving birth**, as if Jesus had never passed through the birth canal:
+
+> **_Catechism of the Catholic Church_ 499:** "The deepening of faith in the virginal motherhood led the Church to confess Mary's real and perpetual virginity even in the act of giving birth to the Son of God made man. In fact, Christ's birth 'did not diminish his mother's **virginal integrity** but sanctified it.'"
+
+The Lateran Synod of 649 (canon 3) says she "incorruptibly" bore Him, "her virginity remaining indestructible even after His birth." Thomas Aquinas explains what that means: Christ "came forth from the **closed womb** of His mother," without opening the passage, and therefore "there was no pain in that birth, as neither was there any corruption" (_Summa Theologiae_ III, q. 35, a. 6). The Catholic theologian Ludwig Ott writes that the Fathers generally understood this virginity as the hymen remaining uninjured and the birth being "without pains."
+
+How did the baby get out? Catholic Answers' Jimmy Akin describes the proposal that "he passed from her womb **the way he passed through the walls of his sealed tomb**" ("Did Jesus Have a Miraculous Birth?", 2026; compare John 20:19). The idea comes from the same apocryphal novel that invented Mary's perpetual virginity, the _Protoevangelium of James_ (about 150). There, a cloud overshadows the cave, "a great light shone in the cave, so that the eyes could not bear it," the light fades "until the infant **appeared**," and the baby goes and takes his mother's breast (ch. 19). Then a midwife named Salome insists on examining Mary with her finger to verify that she is still a virgin, and her hand begins to burn away for having doubted (ch. 20). The story then says that an angel instructs Salome to touch and carry the infant Jesus, after which her hand is immediately healed.
+
+So Catholics are asked to believe in **two** miracles. The Bible teaches one: the virgin **conception** (Matthew 1:18-25; Luke 1:34-35). The second, that Jesus passed from inside the womb to outside it without passing through His mother's body, is found nowhere in Scripture. Akin himself admits that every argument for it from Scripture is "inconclusive," and Ott says it "cannot be inferred" from the virgin birth itself.
+
+Scripture says the opposite. Luke applies to Jesus the law of the firstborn: "Every male that **openeth the womb** shall be called holy to the Lord" (Luke 2:23). And Mary kept "the days of her purification according to the law of Moses" (Luke 2:22), the law for a woman after an ordinary birth (Leviticus 12; see "Mary brought a sin offering" above).
+
+And the teaching traps Rome in a dilemma with its own favorite text, Revelation 12, which Catholics read as a picture of Mary:
+
+> **Revelation 12:2:** "And she being with child cried, **travailing in birth, and pained to be delivered**."
+
+- **If Mary gave birth without pain**, as Aquinas, the _Catechism of the Council of Trent_ and most of Catholic tradition teach, then the woman of Revelation 12, who cries out in labor pains, is **not Mary**.
+- **If Mary did feel labor pains**, then the reason tradition gave for her painless birth falls apart. Aquinas and the _Catechism of Trent_ teach that she was free of the pain of childbirth because she was free of the curse of Eve: "in sorrow thou shalt bring forth children" (Genesis 3:16). Pain in childbirth is the consequence of sin that God laid on women after the fall. If she bore it, she was under the same curse as every daughter of Eve.
+
+Catholic apologists usually answer that the pains of Revelation 12 are symbolic, of Israel's suffering, or of Mary's sorrow at the cross. But then the woman is not simply Mary after all, and the text cannot be used as a portrait of her. (Some also quote Isaiah 66:7, "Before she travailed, she brought forth," but the next verse says who is giving birth: "as soon as **Zion** travailed, she brought forth her children," a nation "born at once.")
+
+The simplest reading is the biblical one: Mary was a virgin when she conceived, and she gave birth as every mother does.
+
 # 4. Nobody in the Bible prayed to Mary
 
 Mary appears in the Gospels and once in Acts. She is never prayed to, never asked to intercede, never venerated (one woman tried and Jesus shut it down in Luke 11:27-28), and never mentioned by name in a single epistle. Paul refers to her once, as "a woman" (Galatians 4:4). Her last appearance is in Acts 1:14, where she is **praying with** the disciples, one believer among about 120, waiting like everyone else to be filled with the Holy Spirit:
@@ -471,3 +496,4 @@ The Mary of Rome is a different person: sinless, ever-virgin, crowned Queen of H
 - Stafford Poole, _Our Lady of Guadalupe: The Origins and Sources of a Mexican National Symbol, 1531-1797_ (1995); David Brading, _Mexican Phoenix: Our Lady of Guadalupe_ (2001); Jody Brant Smith, _The Image of Guadalupe_ (1983), with Philip Callahan's infrared study.
 - Stephen Shoemaker, _Ancient Traditions of the Virgin Mary's Dormition and Assumption_ (2002); Gavin Ortlund, _What It Means to Be Protestant_ (2024); Marina Warner, _Alone of All Her Sex: The Myth and the Cult of the Virgin Mary_ (1976).
 - The Qur'an: Marmaduke Pickthall, _The Meaning of the Glorious Koran_ (1930).
+- Lateran Synod (649), canon 3; Thomas Aquinas, _Summa Theologiae_ III, q. 35, a. 6; _Catechism of the Council of Trent_, on the Creed, article 3; Ludwig Ott, _Fundamentals of Catholic Dogma_; Jimmy Akin, "Did Jesus Have a Miraculous Birth?", _The Jimmy Akin Podcast_, Catholic Answers (2026), https://www.catholic.com/audio/tjap/did-jesus-have-a-miraculous-birth.

@@ -136,6 +136,31 @@ Pablo enseña que marido y mujer no deben «defraudarse» el uno al otro, «a no
 
 > **1 Corintios 7:3-5:** «El marido pague a su esposa la debida benevolencia; y asimismo la esposa a su marido. La esposa no tiene potestad de su propio cuerpo, sino el marido; e igualmente tampoco el marido tiene potestad de su propio cuerpo, sino la esposa. No os defraudéis el uno al otro, a no ser por algún tiempo de mutuo consentimiento, para ocuparos en ayuno y oración; y volved a juntaros en uno, para que no os tiente Satanás a causa de vuestra incontinencia.»
 
+## «Virgen aun en el parto»: un segundo milagro
+
+Roma no se detiene en decir que María no tuvo otros hijos. También enseña que su cuerpo permaneció físicamente intacto **al dar a luz**, como si Jesús nunca hubiera pasado por el canal de parto:
+
+> **_Catecismo de la Iglesia Católica_ 499:** «La profundización de la fe en la maternidad virginal ha llevado a la Iglesia a confesar la virginidad real y perpetua de María incluso en el parto del Hijo de Dios hecho hombre. En efecto, el nacimiento de Cristo "lejos de disminuir consagró la **integridad virginal**" de su madre».
+
+El Sínodo de Letrán de 649 (canon 3) dice que ella lo dio a luz «incorruptiblemente», «permaneciendo indisoluble su virginidad aun después del parto». Tomás de Aquino explica lo que eso significa: Cristo «salió del **seno cerrado** de su madre», sin abrir el paso, y por eso «no hubo dolor en aquel parto, como tampoco hubo corrupción» (_Suma Teológica_ III, q. 35, a. 6). El teólogo católico Ludwig Ott escribe que los Padres entendían generalmente esta virginidad como que el himen quedó sin lesión y que el parto fue «sin dolores».
+
+¿Cómo salió el niño? Jimmy Akin, de Catholic Answers, describe la propuesta de que «pasó de su seno **de la manera en que pasó a través de las paredes de su tumba sellada**» («Did Jesus Have a Miraculous Birth?», 2026; compare Juan 20:19). La idea viene de la misma novela apócrifa que inventó la virginidad perpetua de María, el _Protoevangelio de Santiago_ (cerca del año 150). Allí una nube cubre la cueva, «una gran luz brilló en la cueva, de modo que los ojos no podían soportarla», la luz se va apagando «hasta que **apareció** el niño», y el niño va y toma el pecho de su madre (cap. 19). Luego una partera llamada Salomé insiste en examinar a María con su dedo para comprobar que sigue siendo virgen, y su mano comienza a quemarse por haber dudado (cap. 20). El relato cuenta entonces que un ángel indica a Salomé que toque y sostenga al niño Jesús, tras lo cual su mano queda sanada al instante.
+
+Así que a los católicos se les pide creer en **dos** milagros. La Biblia enseña uno: la **concepción** virginal (Mateo 1:18-25; Lucas 1:34-35). El segundo, que Jesús pasó de dentro del seno a fuera sin pasar por el cuerpo de su madre, no se encuentra en ninguna parte de la Escritura. El mismo Akin admite que todo argumento bíblico a favor es «inconcluso», y Ott dice que «no se puede deducir» del nacimiento virginal en sí.
+
+La Escritura dice lo contrario. Lucas aplica a Jesús la ley del primogénito: «Todo varón que **abriere la matriz**, será llamado santo al Señor» (Lucas 2:23). Y María cumplió «los días de la purificación de ella, conforme a la ley de Moisés» (Lucas 2:22), la ley para una mujer después de un parto común (Levítico 12; vea «María presentó una ofrenda por el pecado» más arriba).
+
+Y esta enseñanza atrapa a Roma en un dilema con su propio texto favorito, Apocalipsis 12, que los católicos leen como una imagen de María:
+
+> **Apocalipsis 12:2:** «Y estando embarazada, **clamaba con dolores de parto, y angustia por dar a luz**».
+
+- **Si María dio a luz sin dolor**, como enseñan Tomás de Aquino, el _Catecismo del Concilio de Trento_ y la mayor parte de la tradición católica, entonces la mujer de Apocalipsis 12, que clama con dolores de parto, **no es María**.
+- **Si María sí sintió dolores de parto**, entonces se cae la razón que la tradición dio para su parto sin dolor. Tomás de Aquino y el _Catecismo de Trento_ enseñan que estuvo libre del dolor del parto porque estuvo libre de la maldición de Eva: «con dolor darás a luz los hijos» (Génesis 3:16). El dolor del parto es la consecuencia del pecado que Dios impuso a las mujeres después de la caída. Si ella lo sufrió, estaba bajo la misma maldición que toda hija de Eva.
+
+Los apologistas católicos suelen responder que los dolores de Apocalipsis 12 son simbólicos, del sufrimiento de Israel o del dolor de María al pie de la cruz. Pero entonces la mujer no es simplemente María, y el texto no puede usarse como su retrato. (Algunos también citan Isaías 66:7, «Antes que estuviese de parto, dio a luz», pero el versículo siguiente dice quién da a luz: «en cuanto **Sión** estuvo de parto, dio a luz sus hijos», una nación que nace «de una vez».)
+
+La lectura más sencilla es la bíblica: María era virgen cuando concibió, y dio a luz como toda madre.
+
 # 4. Nadie en la Biblia oró a María
 
 María aparece en los Evangelios y una vez en Hechos. Nunca se le ora, nunca se le pide que interceda, nunca se le venera (una mujer intentó y Jesús la corrigió en Lucas 11:27-28), y nunca se le menciona por nombre en ninguna epístola. Pablo se refiere a ella una vez, como «mujer» (Gálatas 4:4). Su última aparición es en Hechos 1:14, donde está **orando con** los discípulos, una creyente entre unos 120, esperando como todos los demás ser llena del Espíritu Santo:
@@ -471,3 +496,4 @@ La María de Roma es otra persona: sin pecado, siempre virgen, coronada Reina de
 - Stafford Poole, _Our Lady of Guadalupe: The Origins and Sources of a Mexican National Symbol, 1531-1797_ (1995); David Brading, _La Virgen de Guadalupe: imagen y tradición_ (2002); Jody Brant Smith, _The Image of Guadalupe_ (1983), con el estudio infrarrojo de Philip Callahan.
 - Stephen Shoemaker, _Ancient Traditions of the Virgin Mary's Dormition and Assumption_ (2002); Gavin Ortlund, _What It Means to Be Protestant_ (2024); Marina Warner, _Tú sola entre las mujeres: el mito y el culto de la Virgen María_ (1976).
 - El Corán: traducción propia a partir de Marmaduke Pickthall, _The Meaning of the Glorious Koran_ (1930).
+- Sínodo de Letrán (649), canon 3; Tomás de Aquino, _Suma Teológica_ III, q. 35, a. 6; _Catecismo del Concilio de Trento_, sobre el Credo, artículo 3; Ludwig Ott, _Manual de teología dogmática_; Jimmy Akin, «Did Jesus Have a Miraculous Birth?», _The Jimmy Akin Podcast_, Catholic Answers (2026), https://www.catholic.com/audio/tjap/did-jesus-have-a-miraculous-birth.

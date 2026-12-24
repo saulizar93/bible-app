@@ -1172,3 +1172,4 @@
 - 2026-12-23: eucharist.en/es.md 'What a literal reading would mean': new bullet on John 6:53 'drink his blood' vs communion in one kind (concomitance, Trent 21 ch. 1).
 - 2026-12-23: problems-with-catholicism.en/es.md section 3: new subsection 'No apostolic succession, only apostolic doctrine' (Acts 1:21-22, 1 Cor 9:1, 2 Tim 2:2, Tertullian Prescr. 32, Acts 20:29-30, 1 Tim 4:1-3, 2 Tim 4:3-4, Gal 1:8-9; pornocracy, Benedict IX, Alexander VI).
 - 2026-12-23: Lexicon G86 (Hades) and G1067 (Gehenna) definitions expanded EN/ES (Sheol, 11/12 NT uses, temporary vs final, Hinnom/Tophet, Kimhi garbage-dump note).
+- 2026-12-24: on-mary.en/es.md section 3: new subsection 'Virgin even in childbirth: a second miracle' (CCC 499, Lateran 649, Aquinas III q35 a6, Ott, Akin/Catholic Answers, Protoevangelium 19-20, Lk 2:22-23, Rev 12:2 dilemma, Isa 66:7-8); sources added.
