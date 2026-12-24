@@ -350,22 +350,22 @@
       "Porque éste es de quien está escrito: He aquí, yo envío mi mensajero delante de tu faz, El cual preparará tu camino delante de ti.",
       "De cierto os digo: Entre los que nacen de mujer no se ha levantado otro mayor que Juan el Bautista; pero el que es más pequeño en el reino de los cielos, mayor es que él.",
       "Desde los días de Juan el Bautista hasta ahora, el reino de los cielos sufre violencia, y los violentos lo arrebatan.",
-      "Porque todos los profetas y la ley hasta Juan profetizaron.",
-      "Y si queréis recibir, él es aquel Elías que había de venir.",
+      "Porque todos los profetas y la ley profetizaron hasta Juan.",
+      "Y si queréis recibirlo, él es aquel Elías que había de venir.",
       "El que tiene oídos para oir, oiga.",
-      "Pero ¿a quién compararé esta generación? Es semejante a los muchachos que se sientan en las plazas, y dan voces a sus compañeros,",
-      "Y dicen: Os tañimos flauta, y no bailasteis; os endechamos, y no lamentasteis.",
+      "Pero, ¿a qué compararé esta generación? Es semejante a los muchachos que se sientan en las plazas, y dan voces a sus compañeros,",
+      "diciendo: Os tocamos flauta y no bailasteis; os entonamos cantos fúnebres, y no lamentasteis.",
       "Porque vino Juan, que ni comía ni bebía, y dicen: Demonio tiene.",
-      "Vino el Hijo del hombre, que come y bebe, y dicen: He aquí un hombre comilón, y bebedor de vino, amigo de publicanos y de pecadores. Pero la sabiduría es justificada por sus hijos.",
-      "Entonces comenzó a reconvenir a las ciudades en las cuales habían sido hechas muy muchas de sus maravillas, porque no se habían arrepentido, diciendo:",
-      "¡Ay de ti, Corazín! ¡Ay de ti, Betsaida! porque si en Tiro y en Sidón fueran hechas las maravillas que han sido hechas en vosotras, en otro tiempo se hubieran arrepentido en saco y en ceniza.",
-      "Por tanto os digo, que a Tiro y a Sidón será más tolerable el castigo en el día del juicio, que a vosotras.",
-      "Y tú, Capernaúm, que eres levantada hasta el cielo, hasta los infiernos serás abajada; porque si en los de Sodoma fueran hechas las maravillas que han sido hechas en ti, hubieran quedado hasta el día de hoy.",
-      "Por tanto os digo, que a la tierra de los de Sodoma será más tolerable el castigo en el día del juicio, que a ti.",
-      "En aquel tiempo, respondiendo Jesús, dijo: Te alabo, Padre, Señor del cielo y de la tierra, que hayas escondido estas cosas de los sabios y de los entendidos, y las hayas revelado a los niños.",
-      "Así, Padre, pues que así agradó en tus ojos.",
-      "Todas las cosas me son entregadas de mi Padre: y nadie conoció al Hijo, sino el Padre; ni al Padre conoció alguno, sino el Hijo, y aquel a quien el Hijo lo quisiere revelar.",
-      "Venid a mí todos los que estáis trabajados y cargados, que yo os haré descansar.",
+      "Vino el Hijo del hombre, que come y bebe, y dicen: He aquí un hombre glotón y bebedor de vino, amigo de publicanos y de pecadores. Pero la sabiduría es justificada por sus hijos.",
+      "Entonces comenzó a reprochar a las ciudades en las que había hecho la mayoría de sus milagros, porque no se habían arrepentido, diciendo:",
+      "¡Ay de ti, Corazín! ¡Ay de ti, Betsaida! porque si en Tiro y en Sidón se hubieran hecho los milagros que han sido hechos en vosotras, hace tiempo que se hubieran arrepentido en saco y en ceniza.",
+      "Por tanto os digo, que para Tiro y para Sidón será más tolerable el castigo en el día del juicio, que para vosotras.",
+      "Y tú, Capernaúm, que has sido exaltada hasta el cielo, hasta el Hades serás abajada; porque si en Sodoma se hubieran hecho los milagros que se hicieron en ti, habría permanecido hasta el día de hoy.",
+      "Por tanto os digo, que para la tierra de Sodoma será más tolerable el castigo en el día del juicio, que para ti.",
+      "En aquel tiempo, respondiendo Jesús, dijo: Te alabo, Padre, Señor del cielo y de la tierra, porque ocultaste estas cosas de los sabios y de los entendidos, y las has revelado a los niños.",
+      "Sí, Padre, porque así fue de agrado ante tus ojos.",
+      "Todas las cosas me han sido entregadas por mi Padre: y nadie conoce al Hijo, sino el Padre; ni nadie conoce al Padre, sino el Hijo, y aquel a quien el Hijo le quisiere revelar.",
+      "Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar.",
       "Llevad mi yugo sobre vosotros, y aprended de mí, que soy manso y humilde de corazón; y hallaréis descanso para vuestras almas.",
       "Porque mi yugo es fácil, y ligera mi carga."
     ],
@@ -32100,22 +32100,22 @@
           "g": "νομος"
         },
         {
+          "t": "profetizaron",
+          "s": "G4395",
+          "m": "V-AAI-3P",
+          "g": "προεφητευσαν"
+        },
+        {
           "t": "hasta",
           "s": "G2193",
           "m": "ADV",
           "g": "εως"
         },
         {
-          "t": "Juan",
+          "t": "Juan.",
           "s": "G2491",
           "m": "N-GSM",
           "g": "ιωαννου"
-        },
-        {
-          "t": "profetizaron.",
-          "s": "G4395",
-          "m": "V-AAI-3P",
-          "g": "προεφητευσαν"
         }
       ],
       [
@@ -32138,7 +32138,7 @@
           "g": "θελετε"
         },
         {
-          "t": "recibir,",
+          "t": "recibirlo,",
           "s": "G1209",
           "m": "V-ADN",
           "g": "δεξασθαι"
@@ -32210,13 +32210,13 @@
       ],
       [
         {
-          "t": "Pero",
+          "t": "Pero,",
           "s": "G1161",
           "m": "CONJ",
           "g": "δε"
         },
         {
-          "t": "¿a quién",
+          "t": "¿a qué",
           "s": "G5101",
           "m": "I-DSN",
           "g": "τινι"
@@ -32300,13 +32300,7 @@
       ],
       [
         {
-          "t": "Y",
-          "s": "G2532",
-          "m": "CONJ",
-          "g": "και"
-        },
-        {
-          "t": "dicen:",
+          "t": "diciendo:",
           "s": "G3004",
           "m": "V-PAP-DPN",
           "g": "λεγουσιν"
@@ -32316,7 +32310,7 @@
           "s": "G5213"
         },
         {
-          "t": "tañimos flauta,",
+          "t": "tocamos flauta",
           "s": "G832",
           "m": "V-AAI-1P",
           "g": "ηυλησαμεν"
@@ -32344,7 +32338,7 @@
           "s": "G5213"
         },
         {
-          "t": "endechamos,",
+          "t": "entonamos cantos fúnebres,",
           "s": "G2354",
           "m": "V-AAI-1P",
           "g": "εθρηνησαμεν"
@@ -32504,7 +32498,7 @@
           "g": "ανθρωπος"
         },
         {
-          "t": "comilón,",
+          "t": "glotón",
           "s": "G5314",
           "m": "N-NSM",
           "g": "φαγος"
@@ -32606,7 +32600,7 @@
           "g": "ηρξατο"
         },
         {
-          "t": "a reconvenir",
+          "t": "a reprochar",
           "s": "G3679",
           "m": "V-PAN",
           "g": "ονειδιζειν"
@@ -32630,19 +32624,19 @@
           "s": "G3588"
         },
         {
-          "t": "cuales",
+          "t": "que",
           "s": "G3739",
           "m": "R-DPF",
           "g": "αις"
         },
         {
-          "t": "habían sido hechas",
+          "t": "había hecho",
           "s": "G1096",
           "m": "V-2ADI-3P",
           "g": "εγενοντο"
         },
         {
-          "t": "muy muchas",
+          "t": "la mayoría",
           "s": "G4118",
           "m": "A-NPF-S",
           "g": "πλεισται"
@@ -32654,7 +32648,7 @@
           "g": "αυτου"
         },
         {
-          "t": "maravillas,",
+          "t": "milagros,",
           "s": "G1411",
           "m": "N-NPF",
           "g": "δυναμεις"
@@ -32750,17 +32744,17 @@
           "g": "σιδωνι"
         },
         {
-          "t": "fueran hechas",
+          "t": "se hubieran hecho",
           "s": "G1096",
           "m": "V-2ADP-NPF",
           "g": "γενομεναι"
         },
         {
-          "t": "las",
+          "t": "los",
           "s": "G3588"
         },
         {
-          "t": "maravillas",
+          "t": "milagros",
           "s": "G1411",
           "m": "N-NPF",
           "g": "δυναμεις"
@@ -32770,7 +32764,7 @@
           "s": "G3588"
         },
         {
-          "t": "han sido hechas",
+          "t": "han sido hechos",
           "s": "G1096",
           "m": "V-2ADI-3P",
           "g": "εγενοντο"
@@ -32786,7 +32780,7 @@
           "s": "G5213"
         },
         {
-          "t": "en otro tiempo",
+          "t": "hace tiempo que",
           "s": "G3819",
           "m": "ADV",
           "g": "παλαι"
@@ -32844,7 +32838,7 @@
           "it": 1
         },
         {
-          "t": "a Tiro",
+          "t": "para Tiro",
           "s": "G5183"
         },
         {
@@ -32854,7 +32848,7 @@
           "g": "και"
         },
         {
-          "t": "a Sidón",
+          "t": "para Sidón",
           "s": "G4605",
           "m": "N-DSF",
           "g": "σιδωνι"
@@ -32902,7 +32896,7 @@
           "g": "η"
         },
         {
-          "t": "a vosotras.",
+          "t": "para vosotras.",
           "s": "G5213"
         }
       ],
@@ -32926,7 +32920,7 @@
           "g": "καπερναουμ"
         },
         {
-          "t": "que eres levantada",
+          "t": "que has sido exaltada",
           "s": "G5312",
           "m": "V-APP-NSF",
           "g": "υψωθεισα"
@@ -32954,11 +32948,11 @@
           "g": "εως"
         },
         {
-          "t": "los",
+          "t": "el",
           "s": "G3588"
         },
         {
-          "t": "infiernos",
+          "t": "Hades",
           "s": "G86",
           "m": "N-GSM",
           "g": "αδου"
@@ -32988,27 +32982,23 @@
           "g": "εν"
         },
         {
-          "t": "los",
-          "s": "G3588"
-        },
-        {
-          "t": "de Sodoma",
+          "t": "Sodoma",
           "s": "G4670",
           "m": "N-DPN",
           "g": "σοδομοις"
         },
         {
-          "t": "fueran hechas",
+          "t": "se hubieran hecho",
           "s": "G1096",
           "m": "V-2ADP-NPF",
           "g": "γενομεναι"
         },
         {
-          "t": "las",
+          "t": "los",
           "s": "G3588"
         },
         {
-          "t": "maravillas",
+          "t": "milagros",
           "s": "G1411",
           "m": "N-NPF",
           "g": "δυναμεις"
@@ -33018,10 +33008,10 @@
           "s": "G3588"
         },
         {
-          "t": "han sido hechas",
+          "t": "se hicieron",
           "s": "G1096",
-          "m": "V-2ADI-3P",
-          "g": "εγενοντο"
+          "m": "V-2ADP-NPF",
+          "g": "γενομεναι"
         },
         {
           "t": "en",
@@ -33034,7 +33024,7 @@
           "s": "G4671"
         },
         {
-          "t": "hubieran quedado",
+          "t": "habría permanecido",
           "s": "G3306",
           "m": "V-AAI-3P",
           "g": "εμειναν"
@@ -33080,13 +33070,13 @@
           "g": "οτι"
         },
         {
-          "t": "a la tierra",
+          "t": "para la tierra",
           "s": "G1093",
           "m": "N-DSF",
           "g": "γη"
         },
         {
-          "t": "de los de Sodoma",
+          "t": "de Sodoma",
           "s": "G4670",
           "m": "N-GPN",
           "g": "σοδομων"
@@ -33134,7 +33124,7 @@
           "g": "η"
         },
         {
-          "t": "a ti.",
+          "t": "para ti.",
           "s": "G4671"
         }
       ],
@@ -33222,7 +33212,7 @@
           "g": "γης"
         },
         {
-          "t": "que hayas escondido",
+          "t": "porque ocultaste",
           "s": "G613",
           "m": "V-AAI-2S",
           "g": "απεκρυψας"
@@ -33274,7 +33264,7 @@
           "g": "αυτα"
         },
         {
-          "t": "hayas revelado",
+          "t": "has revelado",
           "s": "G601",
           "m": "V-AAI-2S",
           "g": "απεκαλυψας"
@@ -33288,7 +33278,7 @@
       ],
       [
         {
-          "t": "Así,",
+          "t": "Sí,",
           "s": "G3779",
           "m": "ADV",
           "g": "ουτως"
@@ -33300,29 +33290,31 @@
           "g": "πατηρ"
         },
         {
-          "t": "pues",
+          "t": "porque",
           "s": "G3754",
           "m": "CONJ",
           "g": "οτι"
         },
         {
-          "t": "que así",
+          "t": "así",
           "s": "G3779",
           "m": "ADV",
           "g": "ουτως"
         },
         {
-          "t": "agradó",
+          "t": "fue",
           "s": "G1096",
           "m": "V-2ADI-3S",
           "g": "εγενετο"
         },
         {
-          "t": "en tus",
-          "s": "G4675"
+          "t": "de agrado",
+          "s": "G2107",
+          "m": "N-NSF",
+          "g": "ευδοκια"
         },
         {
-          "t": "ojos.",
+          "t": "ante tus ojos.",
           "s": "G1715",
           "m": "PREP",
           "g": "εμπροσθεν"
@@ -33340,13 +33332,13 @@
           "s": "G3427"
         },
         {
-          "t": "son entregadas",
+          "t": "han sido entregadas",
           "s": "G3860",
           "m": "V-API-3S",
           "g": "παρεδοθη"
         },
         {
-          "t": "de mi",
+          "t": "por mi",
           "s": "G3450"
         },
         {
@@ -33368,7 +33360,7 @@
           "g": "ουδεις"
         },
         {
-          "t": "conoció",
+          "t": "conoce",
           "s": "G1921",
           "m": "V-PAI-3S",
           "g": "επιγινωσκει"
@@ -33406,26 +33398,26 @@
           "g": "ουδε"
         },
         {
-          "t": "al",
-          "s": "G3588"
+          "t": "nadie",
+          "s": "G5100",
+          "m": "X-NSM",
+          "g": "τις"
         },
         {
-          "t": "Padre",
-          "s": "G3962",
-          "m": "N-ASM",
-          "g": "πατερα"
-        },
-        {
-          "t": "conoció",
+          "t": "conoce",
           "s": "G1921",
           "m": "V-PAI-3S",
           "g": "επιγινωσκει"
         },
         {
-          "t": "alguno,",
-          "s": "G5100",
-          "m": "X-NSM",
-          "g": "τις"
+          "t": "al",
+          "s": "G3588"
+        },
+        {
+          "t": "Padre,",
+          "s": "G3962",
+          "m": "N-GSM",
+          "g": "πατρος"
         },
         {
           "t": "sino",
@@ -33464,7 +33456,7 @@
           "g": "υιος"
         },
         {
-          "t": "lo",
+          "t": "le",
           "it": 1
         },
         {
@@ -33526,7 +33518,7 @@
           "g": "πεφορτισμενοι"
         },
         {
-          "t": "que yo",
+          "t": "y yo",
           "s": "G2504",
           "m": "P-1NS-K",
           "g": "καγω"
