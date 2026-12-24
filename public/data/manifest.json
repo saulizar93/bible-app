@@ -102,12 +102,12 @@
    "sig": "3a7d2e6c7d6d"
   },
   "notes:en": {
-   "v": 1,
-   "sig": "66f89d2b843d"
+   "v": 2,
+   "sig": "c627c1bba6b8"
   },
   "notes:es": {
-   "v": 1,
-   "sig": "23817a705612"
+   "v": 2,
+   "sig": "e0d7dff59bdc"
   }
  },
  "files": {
@@ -1140,7 +1140,7 @@
   "bibles/ylt-strong/7.json": "9c46965d29",
   "bibles/ylt-strong/8.json": "49d6d5ccd3",
   "bibles/ylt-strong/9.json": "77edb8e7c6",
-  "notes/en/40/1.json": "1f60a91c1e",
+  "notes/en/40/1.json": "f7db48948f",
   "notes/en/40/10.json": "bab17aedbf",
   "notes/en/40/11.json": "3f31c1ee4d",
   "notes/en/40/12.json": "5348dd0d76",
@@ -1168,7 +1168,7 @@
   "notes/en/40/7.json": "df5432aebe",
   "notes/en/40/8.json": "8b4bd864fe",
   "notes/en/40/9.json": "df9f2dd24a",
-  "notes/es/40/1.json": "c8fcb37eb9",
+  "notes/es/40/1.json": "d8059422f6",
   "notes/es/40/10.json": "2f5de9747a",
   "notes/es/40/11.json": "2c247f63b4",
   "notes/es/40/12.json": "f91741fd96",
