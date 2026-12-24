@@ -188,7 +188,7 @@ El argumento se puede plantear como una conversación breve:
 
 No puede venir de mí, porque entonces solo sería verdad para mí. No puede venir de la sociedad, porque entonces la sociedad que lo aprobara lo haría correcto. No puede venir de la evolución, porque entonces solo sería un instinto que nos ayudó a sobrevivir, que pudo haber sido distinto y que nadie estaría _obligado_ a obedecer. Una norma que es objetiva (verdadera aunque nadie la crea) e inmutable requiere una mente objetiva e inmutable: una mente por encima de toda mente humana, que siempre ha sido y siempre será. Eso es lo que queremos decir con Dios. «Él es la Roca, cuya obra es perfecta, porque todos sus caminos son rectitud: Dios de verdad, y sin ninguna iniquidad; justo y recto es Él» (Deuteronomio 32:4); «Uno es el dador de la ley, que puede salvar y perder» (Santiago 4:12).
 
-Quien responde «sí» a la primera pregunta ya cree en una ley moral que ninguna mente humana inventó. La única pregunta que queda es quién es el dador de esa ley.
+Quien responde «sí» a la primera pregunta ya cree en una ley moral que ninguna mente humana inventó. La única pregunta que queda es quién es el dador de esa ley. En el momento en que reconoces que algo es objetivamente incorrecto, reconoces implícitamente la existencia de un Dador de Ley Moral.
 
 Y toda persona conoce también la otra mitad de la historia: quebrantamos esa ley. Un niño aprende a mentir sin que nadie le enseñe. Toda institución humana, tarde o temprano, se corrompe. No solo somos criaturas que distinguen el bien del mal; somos pecadores que necesitan perdón.
 

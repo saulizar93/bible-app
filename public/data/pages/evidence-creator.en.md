@@ -188,7 +188,7 @@ The argument can be put as a short conversation:
 
 It cannot come from me, because then it would only be true for me. It cannot come from society, because then the society that approved of it would make it right. It cannot come from evolution, because then it would be only an instinct that helped us survive, which could have been different and which no one would be _obliged_ to obey. A standard that is objective (true whether or not anyone believes it) and unchanging requires a mind that is objective and unchanging: a mind above every human mind, which has always been and always will be. That is what we mean by God. "He is the Rock, his work is perfect: for all his ways are judgment: a God of truth and without iniquity, just and right is he" (Deuteronomy 32:4); "There is one lawgiver, who is able to save and to destroy" (James 4:12).
 
-Whoever answers "yes" to the first question already believes in a moral law that no human mind invented. The only question left is whose law it is.
+Whoever answers "yes" to the first question already believes in a moral law that no human mind invented. The only question left is whose law it is. The moment you acknowledge that something is objectively wrong, you implicitly acknowledge the existence of a Moral Law Giver.
 
 And every person also knows the other half of the story: we break that law. A little child learns to lie without being taught. Every human institution, sooner or later, is corrupted. We are not only creatures who know right from wrong; we are sinners who need forgiveness.
 
