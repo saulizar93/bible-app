@@ -501,7 +501,10 @@ def apply_manual(words):
         for j, w in enumerate(nw):
             m = next((i for i, (x, _) in enumerate(olds) if i not in used and _key(x) == _key(w)), None)
             if m is None:
-                tag = repl[-1][1] if repl else olds[min(j, len(olds) - 1)][1]
+                # a brand-new word joins the word before it, but never a supplied (|it)
+                # word: "sin|it embargo,|it no son…" must not put "no" in italics
+                prev = [t for _, t in repl if not (isinstance(t, tuple) and t[0] == 'it')]
+                tag = prev[-1] if prev else olds[min(j, len(olds) - 1)][1]
             else:
                 used.add(m); tag = olds[m][1]
             if marks[j] == 'it':

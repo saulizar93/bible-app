@@ -370,11 +370,11 @@
       "Porque mi yugo es fácil, y ligera mi carga."
     ],
     "12": [
-      "En aquel tiempo iba Jesús por los sembrados en sábado; y sus discípulos tenían hambre, y comenzaron a coger espigas, y a comer.",
-      "Y viéndolo los Fariseos, le dijeron: He aquí tus discípulos hacen lo que no es lícito hacer en sábado.",
-      "Y él les dijo: ¿No habéis leído qué hizo David, teniendo él hambre y los que con él estaban:",
-      "Cómo entró en la casa de Dios, y comió los panes de la proposición, que no le era lícito comer, ni a los que estaban con él, sino a solos los sacerdotes?",
-      "O ¿no habéis leído en la ley, que los sábados en el templo los sacerdotes profanan el sábado, y son sin culpa?",
+      "En aquel tiempo iba Jesús por los sembrados en sábado; y sus discípulos tuvieron hambre, y comenzaron a arrancar espigas y a comer.",
+      "Y viéndolo los fariseos, le dijeron: He aquí tus discípulos hacen lo que no es lícito hacer en sábado.",
+      "Pero Él les dijo: ¿No habéis leído lo que hizo David cuando él y los que con él estaban tuvieron hambre;",
+      "cómo entró en la casa de Dios, y comió del pan de la proposición que no le era lícito comer, ni a los que estaban con él, sino sólo a los sacerdotes?",
+      "¿O no habéis leído en la ley, cómo los sábados en el templo los sacerdotes quebrantan el sábado y, sin embargo, no son culpables?",
       "Pues os digo que uno mayor que el templo está aquí.",
       "Pero si supieseis qué es: Misericordia quiero y no sacrificio, no condenaríais a los inocentes:",
       "Porque Señor es del sábado el Hijo del hombre.",
@@ -33782,7 +33782,7 @@
           "g": "μαθηται"
         },
         {
-          "t": "tenían hambre,",
+          "t": "tuvieron hambre,",
           "s": "G3983",
           "m": "V-AAI-3P",
           "g": "επεινασαν"
@@ -33800,13 +33800,13 @@
           "g": "ηρξαντο"
         },
         {
-          "t": "a coger",
+          "t": "a arrancar",
           "s": "G5089",
           "m": "V-PAN",
           "g": "τιλλειν"
         },
         {
-          "t": "espigas,",
+          "t": "espigas",
           "s": "G4719",
           "m": "N-APM",
           "g": "σταχυας"
@@ -33840,7 +33840,7 @@
           "s": "G3588"
         },
         {
-          "t": "Fariseos,",
+          "t": "fariseos,",
           "s": "G5330",
           "m": "N-NPM",
           "g": "φαρισαιοι"
@@ -33914,13 +33914,13 @@
       ],
       [
         {
-          "t": "Y",
+          "t": "Pero",
           "s": "G2532",
           "m": "CONJ",
           "g": "και"
         },
         {
-          "t": "él",
+          "t": "Él",
           "s": "G3588",
           "m": "T-NSM",
           "g": "ο"
@@ -33948,28 +33948,28 @@
           "g": "ανεγνωτε"
         },
         {
-          "t": "qué hizo",
+          "t": "lo que hizo",
           "s": "G4160",
           "m": "V-AAI-3S",
           "g": "εποιησεν"
         },
         {
-          "t": "David,",
+          "t": "David",
           "s": "G1138",
           "m": "N-PRI",
           "g": "δαβιδ"
         },
         {
-          "t": "teniendo él",
-          "s": "G846",
-          "m": "P-NSM",
-          "g": "αυτος"
+          "t": "cuando",
+          "s": "G3753",
+          "m": "ADV",
+          "g": "οτε"
         },
         {
-          "t": "hambre",
-          "s": "G3983",
-          "m": "V-AAI-3S",
-          "g": "επεινασεν"
+          "t": "él",
+          "s": "G846",
+          "m": "P-DPM",
+          "g": "αυτοις"
         },
         {
           "t": "y",
@@ -33980,8 +33980,8 @@
         {
           "t": "los",
           "s": "G3588",
-          "m": "T-NPM",
-          "g": "οι"
+          "m": "T-NSM",
+          "g": "ο"
         },
         {
           "t": "que con",
@@ -33992,16 +33992,25 @@
         {
           "t": "él",
           "s": "G846",
-          "m": "P-GSM",
-          "g": "αυτου"
+          "m": "P-DPM",
+          "g": "αυτοις"
         },
         {
-          "t": "estaban:"
+          "t": "estaban",
+          "s": "G3588",
+          "m": "T-NSM",
+          "g": "ο"
+        },
+        {
+          "t": "tuvieron hambre;",
+          "s": "G3983",
+          "m": "V-AAI-3S",
+          "g": "επεινασεν"
         }
       ],
       [
         {
-          "t": "Cómo",
+          "t": "cómo",
           "s": "G4459",
           "m": "ADV",
           "g": "πως"
@@ -34049,13 +34058,13 @@
           "g": "εφαγεν"
         },
         {
-          "t": "los",
+          "t": "del",
           "s": "G3588",
           "m": "T-DPM",
           "g": "τοις"
         },
         {
-          "t": "panes",
+          "t": "pan",
           "s": "G740"
         },
         {
@@ -34065,7 +34074,7 @@
           "g": "τοις"
         },
         {
-          "t": "proposición,",
+          "t": "proposición",
           "s": "G4286",
           "m": "N-GSF",
           "g": "προθεσεως"
@@ -34127,13 +34136,13 @@
           "s": "G3361"
         },
         {
-          "t": "a solos",
+          "t": "sólo",
           "s": "G3441",
           "m": "A-DPM",
           "g": "μονοις"
         },
         {
-          "t": "los",
+          "t": "a los",
           "s": "G3588",
           "m": "T-DPM",
           "g": "τοις"
@@ -34147,13 +34156,13 @@
       ],
       [
         {
-          "t": "O",
+          "t": "¿O",
           "s": "G2228",
           "m": "PRT",
           "g": "η"
         },
         {
-          "t": "¿no",
+          "t": "no",
           "s": "G3756",
           "m": "PRT-N",
           "g": "ουκ"
@@ -34181,7 +34190,7 @@
           "g": "νομω"
         },
         {
-          "t": "que los",
+          "t": "cómo los",
           "s": "G3588"
         },
         {
@@ -34211,7 +34220,7 @@
           "g": "ιερεις"
         },
         {
-          "t": "profanan",
+          "t": "quebrantan",
           "s": "G953",
           "m": "V-PAI-3P",
           "g": "βεβηλουσιν"
@@ -34221,23 +34230,23 @@
           "s": "G3588"
         },
         {
-          "t": "sábado,",
+          "t": "sábado",
           "s": "G4521",
-          "m": "N-ASN",
-          "g": "σαββατον"
+          "m": "N-DPN",
+          "g": "σαββασιν"
         },
         {
-          "t": "y",
+          "t": "y,",
           "s": "G2532",
           "m": "CONJ",
           "g": "και"
         },
         {
-          "t": "son",
-          "s": "G1526"
+          "t": "sin embargo,",
+          "it": 1
         },
         {
-          "t": "sin culpa?",
+          "t": "no son culpables?",
           "s": "G338",
           "m": "A-NPM",
           "g": "αναιτιοι"
