@@ -1,0 +1,34 @@
+Oneness Study Bible (onenessstudybible.com)
+Copyright (c) 2026 Saul Ojeda
+
+STUDY NOTES AND PAGES
+The study notes (public/data/notes/) and the info pages (public/data/pages/),
+in English and Spanish, including their images unless noted otherwise, are
+licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives
+4.0 International License (CC BY-NC-ND 4.0).
+
+  Summary:  https://creativecommons.org/licenses/by-nc-nd/4.0/
+  Full legal text:  https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+You may copy and redistribute this material in any medium or format, provided
+you give appropriate credit (Saul Ojeda, Oneness Study Bible,
+onenessstudybible.com), you do not use it for commercial purposes, and you do
+not distribute modified versions of it.
+
+REINA VALERA OJEDA (RVO)
+The Reina Valera Ojeda (public/data/bibles/rvo-strong/ and scripts/rvo/) is a
+revision of the Reina-Valera 1909, which is in the public domain. The revision
+(the changes made to the 1909 text, its translator's notes and its tagging) is
+licensed under the same CC BY-NC-ND 4.0 license as the study notes: free to
+use and share with credit, not for commercial purposes, and no modified
+versions. The underlying 1909 text remains in the public domain.
+
+BIBLE TEXTS AND OTHER DATA
+The other Bible translations, Strong's numbers, lexicon data and Greek and Hebrew
+texts in public/data/ belong to their respective owners or are in the public
+domain. Their terms are listed in the app under each translation
+(src/js/data.js) and are not changed by this file.
+
+SOURCE CODE
+All rights reserved, except where a file states otherwise. To ask about using
+the code, contact onenessstudybible@gmail.com.

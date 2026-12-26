@@ -1176,3 +1176,5 @@
 - 2026-12-24: Lexicon G2409 (hiereus) expanded EN/ES: sacrificial priest, kohen, 4 NT uses, Heb 7:23-24 aparabatos, Heb 10:11-12, believers' priesthood, never used of church leaders; priest < presbyteros.
 - 2026-12-24: Lexicon G953 (bebeloo) expanded EN/ES (threshold etymology, LXX halal uses, Mt 12:5-6, Acts 24:6, Heb 12:16).
 - 2026-12-24: scripts/rvo/transform.py apply_manual: a new unmarked word no longer inherits the token of a preceding |it word (Mt 12:5 'no son culpables?' now all G338, only 'sin embargo,' italic). Rebuilt rvo-strong; only 40.json changed.
+- 2026-12-26: Copyright notice + CC BY-NC-ND 4.0 for notes and pages: data.js notes credit lines (EN/ES), new 'Copyright and sharing' section in about-app.en/es.md, new LICENSE file at repo root.
+- 2026-12-26: RVO credit line: 'Dominio público' replaced by © 2026 Saul Ojeda (revision) + CC BY-NC-ND 4.0; LICENSE and about-app 'Copyright and sharing' updated to cover the RVO revision.

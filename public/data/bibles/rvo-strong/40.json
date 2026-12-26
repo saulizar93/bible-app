@@ -376,8 +376,8 @@
       "cómo entró en la casa de Dios, y comió del pan de la proposición que no le era lícito comer, ni a los que estaban con él, sino sólo a los sacerdotes?",
       "¿O no habéis leído en la ley, cómo los sábados en el templo los sacerdotes quebrantan el sábado y, sin embargo, no son culpables?",
       "Pues os digo que uno mayor que el templo está aquí.",
-      "Pero si supieseis qué es: Misericordia quiero y no sacrificio, no condenaríais a los inocentes:",
-      "Porque Señor es del sábado el Hijo del hombre.",
+      "Pero si supieseis qué significa: Misericordia quiero y no sacrificio, no condenaríais a los inocentes;",
+      "porque el Hijo del Hombre es Señor del día de reposo.",
       "Y partiéndose de allí, vino a la sinagoga de ellos.",
       "Y he aquí había allí uno que tenía una mano seca: y le preguntaron, diciendo: ¿Es lícito curar en sábado? por acusarle.",
       "Y él les dijo: ¿Qué hombre habrá de vosotros, que tenga una oveja, y si cayere ésta en una fosa en sábado, no le eche mano, y la levante?",
@@ -34326,13 +34326,10 @@
           "g": "εγνωκειτε"
         },
         {
-          "t": "qué",
-          "s": "G5101",
-          "m": "I-NSN",
-          "g": "τι"
-        },
-        {
-          "t": "es:"
+          "t": "qué significa:",
+          "s": "G1510",
+          "m": "V-PAI-3S",
+          "g": "εστιν"
         },
         {
           "t": "Misericordia",
@@ -34381,7 +34378,7 @@
           "s": "G3588"
         },
         {
-          "t": "inocentes:",
+          "t": "inocentes;",
           "s": "G338",
           "m": "A-APM",
           "g": "αναιτιους"
@@ -34389,30 +34386,10 @@
       ],
       [
         {
-          "t": "Porque",
+          "t": "porque",
           "s": "G1063",
           "m": "CONJ",
           "g": "γαρ"
-        },
-        {
-          "t": "Señor",
-          "s": "G2962",
-          "m": "N-NSM",
-          "g": "κυριος"
-        },
-        {
-          "t": "es",
-          "s": "G2076"
-        },
-        {
-          "t": "del",
-          "s": "G3588"
-        },
-        {
-          "t": "sábado",
-          "s": "G4521",
-          "m": "N-GSN",
-          "g": "σαββατου"
         },
         {
           "t": "el",
@@ -34429,10 +34406,30 @@
           "s": "G3588"
         },
         {
-          "t": "hombre.",
+          "t": "Hombre",
           "s": "G444",
           "m": "N-GSM",
           "g": "ανθρωπου"
+        },
+        {
+          "t": "es",
+          "s": "G2076"
+        },
+        {
+          "t": "Señor",
+          "s": "G2962",
+          "m": "N-NSM",
+          "g": "κυριος"
+        },
+        {
+          "t": "del",
+          "s": "G3588"
+        },
+        {
+          "t": "día de reposo.",
+          "s": "G4521",
+          "m": "N-GSN",
+          "g": "σαββατου"
         }
       ],
       [

@@ -239,7 +239,7 @@ export const PANE_OPTIONS = [
     concord: "rvo-strong/", // data/concord/rvo-strong/{greek,hebrew}
     citation: "RVO2026",
     copyright:
-      "Reina Valera Ojeda: revisión de la Reina-Valera 1909 (dominio público) por Saul Ojeda. Hasta ahora solo el Evangelio de Mateo ha sido revisado a fondo; el resto de la Biblia se irá actualizando a medida que se completen las notas de estudio. Dominio público.",
+      "Reina Valera Ojeda: revisión de la Reina-Valera 1909 (dominio público) por Saul Ojeda. Hasta ahora solo el Evangelio de Mateo ha sido revisado a fondo; el resto de la Biblia se irá actualizando a medida que se completen las notas de estudio. © 2026 Saul Ojeda (la revisión). Licencia CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es): puede usarla y compartirla libremente dando crédito, pero no venderla ni publicar versiones modificadas.",
   },
   {
     code: "torres-amat",
@@ -273,7 +273,7 @@ export const PANE_OPTIONS = [
     kind: "notes",
     lang: "en",
     citation: "Notes (EN)",
-    copyright: "Oneness Study Notes written by Saul Ojeda (2026) using the King James Version (KJV).",
+    copyright: "Oneness Study Notes written by Saul Ojeda (2026) using the King James Version (KJV). © 2026 Saul Ojeda. Licensed under CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/): you may share them freely with credit, but not sell them or publish altered versions.",
   },
   {
     code: "notes:es",
@@ -283,7 +283,7 @@ export const PANE_OPTIONS = [
     lang: "es",
     citation: "Notas (ES)",
     copyright:
-      "Notas de estudio de la Unicidad escritas originalmente en inglés por Saul Ojeda con la Biblia King James (KJV), y traducidas al español a mano y con ayuda de IA usando la Reina Valera Gómez (RVG).",
+      "Notas de estudio de la Unicidad escritas originalmente en inglés por Saul Ojeda con la Biblia King James (KJV), y traducidas al español a mano y con ayuda de IA usando la Reina Valera Gómez (RVG). © 2026 Saul Ojeda. Licencia CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es): puede compartirlas libremente dando crédito, pero no venderlas ni publicar versiones modificadas.",
   },
 ];
 /** Label for a note (`n` on a token): the RVO's own notes are the translator's;

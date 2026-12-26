@@ -47,3 +47,15 @@ Esta es una **aplicación web progresiva** (PWA) hecha con React. Es un sitio es
 Por eso mismo la aplicación no tiene marcadores, notas personales ni otras funciones que necesitarían guardar sus datos en un servidor. Esas funciones requieren un servidor (backend), y un servidor cuesta dinero cada mes. Financio este proyecto de mi propio bolsillo, así que busco maneras de hospedarlo gratis. Por la misma razón la aplicación no está en la App Store ni en Google Play: publicar allí también cuesta dinero, y usted puede instalarla directamente desde su navegador (vea el **Tutorial**).
 
 Los libros y las buenas Biblias ya son caros, y no quiero añadir a esa carga. He hecho esto en mi tiempo libre. Hasta ahora mis únicos gastos han sido unos $15 al año por el nombre de dominio, y mucho dinero en libros. Lo que me importa es que esta información esté al alcance de todos, no obtener ganancias.
+
+## Derechos de autor y cómo compartir
+
+Las notas de estudio, las páginas de esta aplicación y sus traducciones, y la revisión Reina Valera Ojeda (RVO), son © 2026 Saul Ojeda, y se distribuyen bajo la [licencia Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es) (CC BY-NC-ND 4.0). Eso significa:
+
+- **Usted puede** copiarlas y compartirlas libremente, impresas o en internet, en un estudio bíblico, una clase o un sermón, siempre que me dé crédito (Saul Ojeda, Oneness Study Bible, onenessstudybible.com).
+- **Usted no puede** venderlas ni usarlas con fines de lucro.
+- **Usted no puede** publicar versiones modificadas. Citarlas está bien; reescribirlas y presentar el resultado como el original, no.
+
+Quiero que este material esté al alcance de todos gratuitamente, y la licencia está para que siga siendo así. Si desea usarlo de una manera que la licencia no permite, escríbame (vea la página **Contacto**).
+
+La RVO es una revisión de la Reina-Valera 1909, que sigue siendo de dominio público; la licencia cubre mi revisión. Las demás traducciones de la Biblia en esta aplicación pertenecen a sus propios dueños o son de dominio público; los términos de cada una se muestran debajo del último versículo de cada capítulo.

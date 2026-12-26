@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-26",
  "packs": {
   "bible:bsb": {
    "v": 1,
@@ -50,8 +50,8 @@
    "sig": "836f8f01bbd3"
   },
   "bible:rvo-strong": {
-   "v": 1,
-   "sig": "ff780dbb4b64"
+   "v": 2,
+   "sig": "8ab8f875ce8e"
   },
   "bible:straubinger-strong": {
    "v": 1,
@@ -98,8 +98,8 @@
    "sig": "57c02f303ba6"
   },
   "lexicon": {
-   "v": 1,
-   "sig": "3a7d2e6c7d6d"
+   "v": 2,
+   "sig": "15a9afd18ee9"
   },
   "notes:en": {
    "v": 2,
@@ -910,7 +910,7 @@
   "bibles/rvo-strong/38.json": "80aea5414b",
   "bibles/rvo-strong/39.json": "81afbabf5d",
   "bibles/rvo-strong/4.json": "932332571e",
-  "bibles/rvo-strong/40.json": "916eb47b64",
+  "bibles/rvo-strong/40.json": "518b96d608",
   "bibles/rvo-strong/41.json": "de3167b950",
   "bibles/rvo-strong/42.json": "3533ec2979",
   "bibles/rvo-strong/43.json": "02873c2f21",
@@ -1196,17 +1196,17 @@
   "notes/es/40/7.json": "03ba60ff1e",
   "notes/es/40/8.json": "27e3477d9e",
   "notes/es/40/9.json": "5dc4aa1f9f",
-  "strongs/greek/1.json": "643a4a8686",
-  "strongs/greek/1001.json": "aab2583535",
+  "strongs/greek/1.json": "099e6bba35",
+  "strongs/greek/1001.json": "6aec64bddc",
   "strongs/greek/1501.json": "8741151491",
-  "strongs/greek/2001.json": "8664544c69",
+  "strongs/greek/2001.json": "4bfeedf2da",
   "strongs/greek/2501.json": "a191cc7c1d",
   "strongs/greek/3001.json": "aad4d5c800",
   "strongs/greek/3501.json": "d8777a7538",
   "strongs/greek/4001.json": "2fd66da4a1",
   "strongs/greek/4501.json": "eefa2248fe",
   "strongs/greek/5001.json": "7f54ad96b7",
-  "strongs/greek/501.json": "5960862132",
+  "strongs/greek/501.json": "9ef1258e87",
   "strongs/greek/5501.json": "b56b5e09ec",
   "strongs/hebrew/1.json": "2a82e969f9",
   "strongs/hebrew/1001.json": "ef0fbe4326",

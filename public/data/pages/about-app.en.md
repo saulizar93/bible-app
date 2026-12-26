@@ -47,3 +47,15 @@ This is a **progressive web app** (PWA) built with React. It is a static site: j
 That is also why the app has no bookmarks, personal notes or other features that would need to keep your data on a server. Those features require a backend, and a backend costs money every month. I am funding this project out of my own pocket, so I look for ways to host it for free. For the same reason the app is not in the App Store or the Google Play Store: publishing there costs money too, and you can install it straight from your browser instead (see the **Tutorial**).
 
 Books and good Bibles are already expensive, and I do not want to add to that burden. I have built this in my free time. So far my only expenses have been about $15 a year for the domain name, and a lot of money on books. What matters to me is making this information available to everyone, not making a profit.
+
+## Copyright and sharing
+
+The study notes, the pages of this app and their translations, and the Reina Valera Ojeda (RVO) revision, are © 2026 Saul Ojeda, and they are licensed under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0). That means:
+
+- **You may** copy and share them freely, in print or online, in a Bible study, a class or a sermon, as long as you credit me (Saul Ojeda, Oneness Study Bible, onenessstudybible.com).
+- **You may not** sell them or use them for profit.
+- **You may not** publish altered versions of them. Quoting them is fine; rewriting them and presenting the result as the original is not.
+
+I want this material to be available to everyone for free, and the license is there to keep it that way. If you would like to use it in a way the license does not allow, write to me (see the **Contact** page).
+
+The RVO is a revision of the Reina-Valera 1909, which remains in the public domain; the license covers my revision of it. The other Bible translations in this app belong to their own owners or are in the public domain; each one's terms are shown under the last verse of every chapter.
