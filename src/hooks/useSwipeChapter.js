@@ -1,8 +1,8 @@
 import { useEffect, useRef } from "react";
 
 /* Swipe across the reading panes to change chapter (touch screens).
- * Finger moving left-to-right = next chapter, right-to-left = previous
- * (as the author asked; flip NEXT_ON_RIGHT to reverse it).
+ * Finger moving right-to-left = next chapter, left-to-right = previous, like
+ * turning a page (NEXT_ON_RIGHT = false; set it to true to reverse it).
  * Only a quick, clearly horizontal one-finger swipe counts, so vertical scrolling,
  * text selection and pinch-zoom are left alone. Ignored when the swipe starts:
  *  - near the left/right screen edge (iOS/Android use those for "back"),

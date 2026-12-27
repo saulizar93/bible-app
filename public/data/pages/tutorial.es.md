@@ -117,6 +117,8 @@ Algunos botones transparentes flotan sobre el texto:
 
 ![El botón + hace volver el segundo panel](images/tutorial/app-plus.jpg)
 
+**Deslice para cambiar de capítulo.** En un teléfono o tableta también puede deslizar el dedo sobre el texto: deslice hacia la **izquierda** (el dedo va de derecha a izquierda) para el capítulo **siguiente**, y hacia la **derecha** para el **anterior**, como al pasar las páginas de un libro. Haga un deslizamiento rápido hacia el lado; el desplazamiento hacia arriba y hacia abajo no se ve afectado. Los deslizamientos que empiezan justo en el borde de la pantalla se ignoran, para no estorbar el gesto de «atrás» del teléfono.
+
 ## Elegir libro y capítulo
 
 Toque el **nombre del libro y el capítulo** de arriba (aquí, «Matthew 6») para abrir el selector de libros.

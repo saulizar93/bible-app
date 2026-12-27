@@ -1179,3 +1179,4 @@
 - 2026-12-26: Copyright notice + CC BY-NC-ND 4.0 for notes and pages: data.js notes credit lines (EN/ES), new 'Copyright and sharing' section in about-app.en/es.md, new LICENSE file at repo root.
 - 2026-12-26: RVO credit line: 'Dominio público' replaced by © 2026 Saul Ojeda (revision) + CC BY-NC-ND 4.0; LICENSE and about-app 'Copyright and sharing' updated to cover the RVO revision.
 - 2026-12-27: Swipe to change chapter: new src/hooks/useSwipeChapter.js on .content-row in App.jsx (left-to-right = next, right-to-left = previous; NEXT_ON_RIGHT flips it; ignores edges, panels, form fields, sideways-scrolling areas, pinch/zoom, text selection).
+- 2026-12-27: tutorial.en/es.md: 'Swipe to change chapter' paragraph after the + button; useSwipeChapter.js header comment updated for NEXT_ON_RIGHT = false.

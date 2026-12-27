@@ -117,6 +117,8 @@ A few see-through buttons float over the text:
 
 ![The + button brings back the second pane](images/tutorial/app-plus.jpg)
 
+**Swipe to change chapter.** On a phone or tablet you can also swipe across the text: swipe **left** (finger moving from right to left) for the **next** chapter, and **right** for the **previous** one, like turning the pages of a book. Use a quick sideways swipe; scrolling up and down is not affected. Swipes that start at the very edge of the screen are ignored, so they do not get in the way of your phone's "back" gesture.
+
 ## Choose a book and chapter
 
 Tap the **book name and chapter** at the top (here, "Matthew 6") to open the book picker.
