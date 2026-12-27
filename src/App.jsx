@@ -1,4 +1,5 @@
-import { useState, useCallback, useEffect, useMemo, startTransition } from "react";
+import { useState, useCallback, useEffect, useMemo, useRef, startTransition } from "react";
+import useSwipeChapter from "./hooks/useSwipeChapter.js";
 import { BOOKS, byId, parseRef, suggest } from "./js/books.js";
 import { usePrefetchNextChapter } from "./hooks/usePrefetchNextChapter.js";
 import { loadBook, PANE_OPTIONS, optionFor } from "./js/data.js";
@@ -355,6 +356,10 @@ export default function App() {
     go({ book: BOOKS[n - 1].id, chapter: c, verse: 1 });
   };
 
+  // Swipe sideways across the panes for the next / previous chapter (touch screens).
+  const contentRef = useRef(null);
+  useSwipeChapter(contentRef, step);
+
   const pick = (o) => {
     go({
       book: o.id,
@@ -584,7 +589,7 @@ export default function App() {
         />
       )}
 
-      <div className="content-row">
+      <div className="content-row" ref={contentRef}>
         <SplitPanes
           hideSecond={bottomHidden}
           overlay={

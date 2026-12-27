@@ -377,7 +377,7 @@
       "¿O no habéis leído en la ley, cómo los sábados en el templo los sacerdotes quebrantan el sábado y, sin embargo, no son culpables?",
       "Pues os digo que uno mayor que el templo está aquí.",
       "Pero si supieseis qué significa: Misericordia quiero y no sacrificio, no condenaríais a los inocentes;",
-      "porque el Hijo del Hombre es Señor del día de reposo.",
+      "porque el Hijo del Hombre es Señor aun del día de reposo.",
       "Y partiéndose de allí, vino a la sinagoga de ellos.",
       "Y he aquí había allí uno que tenía una mano seca: y le preguntaron, diciendo: ¿Es lícito curar en sábado? por acusarle.",
       "Y él les dijo: ¿Qué hombre habrá de vosotros, que tenga una oveja, y si cayere ésta en una fosa en sábado, no le eche mano, y la levante?",
@@ -34420,6 +34420,12 @@
           "s": "G2962",
           "m": "N-NSM",
           "g": "κυριος"
+        },
+        {
+          "t": "aun",
+          "s": "G2532",
+          "m": "CONJ",
+          "g": "και"
         },
         {
           "t": "del",

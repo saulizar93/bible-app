@@ -1178,3 +1178,4 @@
 - 2026-12-24: scripts/rvo/transform.py apply_manual: a new unmarked word no longer inherits the token of a preceding |it word (Mt 12:5 'no son culpables?' now all G338, only 'sin embargo,' italic). Rebuilt rvo-strong; only 40.json changed.
 - 2026-12-26: Copyright notice + CC BY-NC-ND 4.0 for notes and pages: data.js notes credit lines (EN/ES), new 'Copyright and sharing' section in about-app.en/es.md, new LICENSE file at repo root.
 - 2026-12-26: RVO credit line: 'Dominio público' replaced by © 2026 Saul Ojeda (revision) + CC BY-NC-ND 4.0; LICENSE and about-app 'Copyright and sharing' updated to cover the RVO revision.
+- 2026-12-27: Swipe to change chapter: new src/hooks/useSwipeChapter.js on .content-row in App.jsx (left-to-right = next, right-to-left = previous; NEXT_ON_RIGHT flips it; ignores edges, panels, form fields, sideways-scrolling areas, pinch/zoom, text selection).
