@@ -44,7 +44,7 @@ And the conclusion of the argument closes the door completely: once sins are for
 
 > **Hebrews 10:17-18:** "And their sins and iniquities will I remember no more. Now where remission of these is, there is no more offering for sin."
 
-Rome answers that the Mass does not add a new sacrifice but "re-presents" the one sacrifice of the cross. But Trent itself calls the Mass "truly propitiatory" and says it is "offered for the sins, punishments, satisfactions and other necessities of the faithful who are living, and for those who are departed in Christ" (Session 22, ch. 2). A sacrifice offered again and again for sins is exactly what Hebrews says no longer exists.
+Rome answers that the Mass does not add a new sacrifice but "re-presents" the one sacrifice of the cross. But Trent itself calls the Mass "truly propitiatory" and says it is "offered for the sins, punishments, satisfactions and other necessities of the faithful who are living, and for those who are departed in Christ" (Session 22, ch. 2). **A sacrifice offered again and again for sins is exactly what Hebrews says no longer exists.**
 
 # 2. Without shedding of blood, no remission
 
@@ -56,7 +56,7 @@ Trent says that in the Mass "the same Christ who once offered Himself in a blood
 
 If the Mass is unbloody, it cannot remit sins. If it remits sins, it must shed blood, and then Christ suffers again, which Hebrews says is impossible (9:25-26). Either way, the claim collapses. Forgiveness comes from the blood shed **once** on the cross, received by faith through water baptism (Acts 2:38; 8:37; 22:16; Galatians 3:27):
 
-> **Romans 3:24-25:** "Being justified freely by his grace through the redemption that is in Christ Jesus: Whom God hath set forth to be a **propitiation through faith in his blood**, to declare his righteousness for the remission of sins that are past, through the forbearance of God;"
+> **Romans 3:24-26:** "Being justified freely by his grace through the redemption that is in Christ Jesus: Whom God hath set forth to be a **propitiation through faith in his blood**, to declare his righteousness for the remission of sins that are past, through the forbearance of God; To declare, I say, at this time his righteousness: that he might be just, and **the justifier of him which believeth in Jesus**."
 
 > **1 John 1:7:** "But if we walk in the light, as he is in the light, we have fellowship one with another, and **the blood of Jesus Christ his Son cleanseth us from all sin**."
 
@@ -74,23 +74,23 @@ If the Mass is unbloody, it cannot remit sins. If it remits sins, it must shed b
 
 **Before the Law**, God gave Noah, the father of all nations, permission to eat meat, but not its blood:
 
-> **Genesis 9:3-4:** "Every moving thing that liveth shall be meat for you; even as the green herb have I given you all things. But flesh with the life thereof, which is the blood thereof, shall ye not eat."
+> **Genesis 9:3-4:** "Every moving thing that liveth shall be meat for you; even as the green herb have I given you all things. But flesh with the life thereof, which is **the blood thereof, shall ye not eat.**"
 
 **Under the Law**, the ban was repeated many times, with the reason: the life is in the blood, and the blood is given for atonement on the altar, not for food. Whoever ate blood was to be cut off.
 
-> **Leviticus 17:10-12:** "And whatsoever man there be of the house of Israel, or of the strangers that sojourn among you, that eateth any manner of blood; I will even set my face against that soul that eateth blood, and will cut him off from among his people. For the life of the flesh is in the blood: and I have given it to you upon the altar to make an atonement for your souls: for it is the blood that maketh an atonement for the soul. Therefore I said unto the children of Israel, No soul of you shall eat blood, neither shall any stranger that sojourneth among you eat blood."
+> **Leviticus 17:10-12:** "And whatsoever man there be of the house of Israel, or of the strangers that sojourn among you, **that eateth any manner of blood**; I will even set my face against that soul that eateth blood, and will cut him off from among his people. For the life of the flesh is in the blood: and I have given it to you upon the altar to make an atonement for your souls: for it is the blood that maketh an atonement for the soul. Therefore I said unto the children of Israel, No soul of you shall eat blood, neither shall any stranger that sojourneth among you eat blood."
 
-> **Leviticus 17:14:** "For it is the life of all flesh; the blood of it is for the life thereof: therefore I said unto the children of Israel, Ye shall eat the blood of no manner of flesh: for the life of all flesh is the blood thereof: whosoever eateth it shall be cut off."
+> **Leviticus 17:14:** "For it is the life of all flesh; the blood of it is for the life thereof: therefore I said unto the children of Israel, **Ye shall eat the blood of no manner of flesh**: for the life of all flesh is the blood thereof: whosoever eateth it shall be cut off."
 
-> **Deuteronomy 12:23:** "Only be sure that thou eat not the blood: for the blood is the life; and thou mayest not eat the life with the flesh."
+> **Deuteronomy 12:23:** "Only be sure that thou **eat not the blood**: for the blood is the life; and thou mayest not eat the life with the flesh."
 
 **After the Law**, when the apostles decided what to require of Gentile believers, who were free from the Law of Moses, they still kept the prohibition of blood. They wrote it three times:
 
-> **Acts 15:19-20:** "Wherefore my sentence is, that we trouble not them, which from among the Gentiles are turned to God: But that we write unto them, that they abstain from pollutions of idols, and from fornication, and from things strangled, and from blood."
+> **Acts 15:19-20:** "Wherefore my sentence is, that we trouble not them, which from among the Gentiles are turned to God: But that we write unto them, that **they abstain** from pollutions of idols, and from fornication, and from things strangled, and **from blood**."
 
-> **Acts 15:28-29:** "For it seemed good to the Holy Ghost, and to us, to lay upon you no greater burden than these necessary things; That ye abstain from meats offered to idols, and from blood, and from things strangled, and from fornication: from which if ye keep yourselves, ye shall do well. Fare ye well."
+> **Acts 15:28-29:** "For it seemed good to the Holy Ghost, and to us, to lay upon you no greater burden than these necessary things; That ye **abstain** from meats offered to idols, and **from blood**, and from things strangled, and from fornication: from which if ye keep yourselves, ye shall do well. Fare ye well."
 
-> **Acts 21:25:** "As touching the Gentiles which believe, we have written and concluded that they observe no such thing, save only that they keep themselves from things offered to idols, and from blood, and from strangled, and from fornication."
+> **Acts 21:25:** "As touching the Gentiles which believe, we have written and concluded that they observe no such thing, save only that they **keep themselves** from things offered to idols, and **from blood**, and from strangled, and from fornication."
 
 If the apostles had been drinking literal blood at every Lord's Supper, they could not have written that decree. And for a Jew of the first century the idea was **repulsive**. Years after the Last Supper, Peter could still say that he had never eaten anything unclean:
 
@@ -98,7 +98,7 @@ If the apostles had been drinking literal blood at every Lord's Supper, they cou
 
 When Jesus spoke of eating His flesh and drinking His blood in John 6, many of His disciples were offended and left Him, because they took him literally, as if they had to become cannibals. Jesus then explained that He was speaking of spirit and life (see section 5).
 
-> **John 6:60-61:** "Many therefore of his disciples, when they had heard this, said, This is an hard saying; who can hear it? When Jesus knew in himself that his disciples murmured at it, he said unto them, Doth this offend you?"
+> **John 6:60-61,63:** "Many therefore of his disciples, when they had heard this, said, This is an hard saying; who can hear it? When Jesus knew in himself that his disciples murmured at it, he said unto them, Doth this offend you?...It is the spirit that quickeneth; the flesh profiteth nothing: **the words that I speak unto you, they are spirit, and they are life**."
 
 > **John 6:66:** "From that time many of his disciples went back, and walked no more with him."
 

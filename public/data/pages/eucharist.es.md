@@ -9,7 +9,7 @@ La Iglesia católica romana enseña que, al pronunciar las palabras de la consag
 Esta página examina esa enseñanza a la luz de la Escritura y de la historia. En resumen:
 
 - **Hebreos** dice que Cristo ofreció **un solo** sacrificio, **una sola vez**, y que donde hay perdón de pecados «no hay más ofrenda por el pecado».
-- Un sacrificio por el pecado exige **derramamiento de sangre**, así que un sacrificio «incruento» no puede quitar el pecado.
+- Un sacrificio por el pecado exige **derramamiento de sangre**, así que un sacrificio « (sin sangre)» no puede quitar el pecado.
 - Dios **prohibió beber sangre** antes de la Ley, bajo la Ley y después de la Ley, también a los cristianos gentiles.
 - En la mesa Jesús habló en **figuras**, como lo hizo durante todo su ministerio, y llamó a la copa «este fruto de la vid» después de haber dicho «esto es mi sangre».
 - En **Juan 6**, «comer» se define como **venir** a Jesús y «beber» como **creer** en Él.
@@ -44,7 +44,7 @@ Y la conclusión del argumento cierra la puerta por completo: una vez perdonados
 
 > **Hebreos 10:17-18:** «y nunca más me acordaré de sus pecados e iniquidades. Pues donde hay remisión de estos, no hay más ofrenda por el pecado.»
 
-Roma responde que la misa no añade un sacrificio nuevo, sino que «hace presente» el único sacrificio de la cruz. Pero el mismo Trento llama a la misa «verdaderamente propiciatoria» y dice que «se ofrece por los pecados, penas, satisfacciones y otras necesidades de los fieles vivos, y por los difuntos en Cristo» (sesión 22, cap. 2). Un sacrificio que se ofrece una y otra vez por los pecados es justo lo que Hebreos dice que ya no existe.
+Roma responde que la misa no añade un sacrificio nuevo, sino que «hace presente» el único sacrificio de la cruz. Pero el mismo Trento llama a la misa «verdaderamente propiciatoria» y dice que «se ofrece por los pecados, penas, satisfacciones y otras necesidades de los fieles vivos, y por los difuntos en Cristo» (sesión 22, cap. 2). **Un sacrificio que se ofrece una y otra vez por los pecados es justo lo que Hebreos dice que ya no existe.**
 
 # 2. Sin derramamiento de sangre, no hay remisión
 
@@ -56,7 +56,7 @@ Trento dice que en la misa «el mismo Cristo que se ofreció una vez de manera c
 
 Si la misa es incruenta (sin sangre), no puede remitir pecados. Si remite pecados, tiene que derramar sangre, y entonces Cristo padece otra vez, lo cual Hebreos dice que es imposible (9:25-26). De cualquier manera, la afirmación se derrumba. El perdón viene de la sangre derramada **una sola vez** en la cruz, recibida por la fe mediante el agua del bautismo (Hechos 2:38; 8:37; 22:16; Gálatas 3:27):
 
-> **Romanos 3:24-25:** «siendo justificados gratuitamente por su gracia mediante la redención que es en Cristo Jesús; a quien Dios ha puesto en propiciación **por medio de la fe en su sangre**, para manifestar su justicia por la remisión de los pecados pasados, en la paciencia de Dios,»
+> **Romanos 3:24-26:** «siendo justificados gratuitamente por su gracia mediante la redención que es en Cristo Jesús; a quien Dios ha puesto en propiciación **por medio de la fe en su sangre**, para manifestar su justicia por la remisión de los pecados pasados, en la paciencia de Dios, para manifestar su justicia en este tiempo; para que Él sea justo, y el que **justifica al que cree en Jesús**.»
 
 > **1 Juan 1:7:** «mas si andamos en luz, como Él está en luz, tenemos comunión unos con otros, y **la sangre de Jesucristo su Hijo nos limpia de todo pecado**.»
 
@@ -74,23 +74,23 @@ Si la misa es incruenta (sin sangre), no puede remitir pecados. Si remite pecado
 
 **Antes de la Ley**, Dios le dio a Noé, padre de todas las naciones, permiso de comer carne, pero no su sangre:
 
-> **Génesis 9:3-4:** «Todo lo que se mueve y vive, os será para mantenimiento; así como las legumbres y plantas verdes; os lo he dado todo. Pero carne con su vida, que es su sangre, no comeréis.»
+> **Génesis 9:3-4:** «Todo lo que se mueve y vive, os será para mantenimiento; así como las legumbres y plantas verdes; os lo he dado todo. Pero carne con su vida, que es **su sangre, no comeréis**.»
 
 **Bajo la Ley**, la prohibición se repitió muchas veces, con su razón: la vida está en la sangre, y la sangre se da para expiación sobre el altar, no como alimento. El que comiera sangre debía ser cortado de su pueblo.
 
-> **Levítico 17:10-12:** «Y cualquier varón de la casa de Israel, o de los extranjeros que peregrinan entre ellos, que comiere alguna sangre, yo pondré mi rostro contra esa alma que comiere sangre, y le cortaré de entre su pueblo. Porque la vida de la carne en la sangre está; y yo os la he dado para expiar vuestras almas sobre el altar: porque es la sangre lo que hace expiación por el alma. Por tanto, he dicho a los hijos de Israel: Ninguna alma de vosotros comerá sangre, ni el extranjero que peregrina entre vosotros comerá sangre.»
+> **Levítico 17:10-12:** «Y cualquier varón de la casa de Israel, o de los extranjeros que peregrinan entre ellos, que **comiere alguna sangre**, yo pondré mi rostro contra esa alma que comiere sangre, y le cortaré de entre su pueblo. Porque la vida de la carne en la sangre está; y yo os la he dado para expiar vuestras almas sobre el altar: porque es la sangre lo que hace expiación por el alma. Por tanto, he dicho a los hijos de Israel: Ninguna alma de vosotros comerá sangre, ni el extranjero que peregrina entre vosotros comerá sangre.»
 
-> **Levítico 17:14:** «Porque es la vida de toda carne; su vida está en su sangre: por tanto, he dicho a los hijos de Israel: No comeréis la sangre de ninguna carne, porque la vida de toda carne es su sangre; cualquiera que la comiere será cortado.»
+> **Levítico 17:14:** «Porque es la vida de toda carne; su vida está en su sangre: por tanto, he dicho a los hijos de Israel: **No comeréis la sangre** de ninguna carne, porque la vida de toda carne es su sangre; cualquiera que la comiere será cortado.»
 
-> **Deuteronomio 12:23:** «Sólo asegúrate de no comer sangre; porque la sangre es la vida; y no has de comer la vida juntamente con su carne.»
+> **Deuteronomio 12:23:** «Sólo asegúrate de **no comer sangre**; porque la sangre es la vida; y no has de comer la vida juntamente con su carne.»
 
 **Después de la Ley**, cuando los apóstoles decidieron qué exigir a los creyentes gentiles, que estaban libres de la ley de Moisés, mantuvieron la prohibición de la sangre. La escribieron tres veces:
 
-> **Hechos 15:19-20:** «Por lo cual yo juzgo, que no se moleste a los que de los gentiles se convierten a Dios; sino que les escribamos que se abstengan de las contaminaciones de los ídolos, y de fornicación, y de estrangulado y de sangre.»
+> **Hechos 15:19-20:** «Por lo cual yo juzgo, que no se moleste a los que de los gentiles se convierten a Dios; sino que les escribamos que **se abstengan** de las contaminaciones de los ídolos, y de fornicación, y de estrangulado y **de sangre**.»
 
-> **Hechos 15:28-29:** «Pues ha parecido bien al Espíritu Santo, y a nosotros, no imponeros ninguna carga más que estas cosas necesarias. Que os abstengáis de lo sacrificado a ídolos, y de sangre, y de estrangulado y de fornicación; de las cuales cosas si os guardareis, bien haréis. Pasadlo bien.»
+> **Hechos 15:28-29:** «Pues ha parecido bien al Espíritu Santo, y a nosotros, no imponeros ninguna carga más que estas cosas necesarias. Que **os abstengáis** de lo sacrificado a ídolos, y **de sangre**, y de estrangulado y de fornicación; de las cuales cosas si os guardareis, bien haréis. Pasadlo bien.»
 
-> **Hechos 21:25:** «Pero en cuanto a los gentiles que han creído, nosotros hemos escrito y acordado que no guarden nada de esto; solamente que se abstengan de lo que fue sacrificado a los ídolos, y de sangre, y de estrangulado y de fornicación.»
+> **Hechos 21:25:** «Pero en cuanto a los gentiles que han creído, nosotros hemos escrito y acordado que no guarden nada de esto; solamente que **se abstengan** de lo que fue sacrificado a los ídolos, y **de sangre**, y de estrangulado y de fornicación.»
 
 Si los apóstoles hubieran bebido sangre literal en cada Cena del Señor, no habrían podido escribir ese decreto. Y para un judío del siglo I la idea era **repugnante**. Años después de la última cena, Pedro todavía podía decir que nunca había comido nada inmundo:
 
@@ -98,7 +98,7 @@ Si los apóstoles hubieran bebido sangre literal en cada Cena del Señor, no hab
 
 Cuando Jesús habló de comer su carne y beber su sangre en Juan 6, muchos de sus discípulos se escandalizaron y lo dejaron, porque lo tomaron literalmente, como si tendrían que convertirse en caníbales. Jesús explicó entonces que hablaba de espíritu y de vida (vea la sección 5).
 
-> **Juan 6:60-61:** «Entonces muchos de sus discípulos al oírlo, dijeron: Dura es esta palabra; ¿quién la puede oír? Y sabiendo Jesús en sí mismo que sus discípulos murmuraban de esto, les dijo: ¿Esto os escandaliza?»
+> **Juan 6:60-61,63:** «Entonces muchos de sus discípulos al oírlo, dijeron: Dura es esta palabra; ¿quién la puede oír? Y sabiendo Jesús en sí mismo que sus discípulos murmuraban de esto, les dijo: ¿Esto os escandaliza?...El Espíritu es el que da vida; la carne para nada aprovecha; **las palabras que yo os hablo son espíritu y son vida**.»
 
 > **Juan 6:66:** «Desde entonces muchos de sus discípulos volvieron atrás, y ya no andaban con Él.»
 
