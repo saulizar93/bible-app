@@ -15,24 +15,33 @@ const MANIFEST_KEY = "manifest";
 /** Load the manifest before the app renders (src/main.jsx). Online: the server's
  *  copy (saved for later); offline or slow: the last saved copy. */
 export async function initData() {
+  // With a saved copy, wait at most 1.5 s for the server's (a slow connection must not
+  // hold up the start); without one, up to 6 s. A late answer is still saved for next time.
+  let saved;
   try {
-    const ctrl = new AbortController();
-    const timer = setTimeout(() => ctrl.abort(), 4000);
-    const res = await fetch(`${import.meta.env.BASE_URL}data/manifest.json`, {
-      cache: "no-cache",
-      signal: ctrl.signal,
-    });
-    clearTimeout(timer);
-    if (!res.ok) throw new Error(String(res.status));
-    manifest = await res.json();
-    manifestFresh = true;
-    set(MANIFEST_KEY, manifest).catch(() => {});
+    saved = await get(MANIFEST_KEY);
   } catch {
-    try {
-      manifest = (await get(MANIFEST_KEY)) || manifest;
-    } catch {
-      /* storage blocked: keep the empty manifest; files load from the network */
-    }
+    /* storage blocked */
+  }
+  const fresh = fetch(`${import.meta.env.BASE_URL}data/manifest.json`, { cache: "no-cache" })
+    .then((res) => {
+      if (!res.ok) throw new Error(String(res.status));
+      return res.json();
+    })
+    .then((m) => {
+      set(MANIFEST_KEY, m).catch(() => {});
+      return m;
+    });
+  fresh.catch(() => {});
+  const SLOW = {};
+  const wait = new Promise((r) => setTimeout(() => r(SLOW), saved ? 1500 : 6000));
+  try {
+    const m = await Promise.race([fresh, wait]);
+    if (m === SLOW) throw new Error("slow");
+    manifest = m;
+    manifestFresh = true;
+  } catch {
+    manifest = saved || manifest; // offline or slow: last saved copy (or empty)
   }
   // Tidy up after the app has started.
   setTimeout(() => pruneOldVersions().catch(() => {}), 3000);
@@ -332,37 +341,53 @@ function cachedFetch(key, url) {
       }
     }
 
-    let res;
-    try {
-      res = await fetch(url, DEV ? { cache: "no-store" } : undefined);
-    } catch (e) {
-      // Offline and this version isn't stored: use an older stored copy if there is one.
-      const old = await anyStoredVersion(key);
-      if (old !== undefined) return old;
-      throw e;
-    }
-    if (res.status === 404) return null; // "nothing written yet" — not an error
-    if (!res.ok) {
-      const old = await anyStoredVersion(key);
-      if (old !== undefined) return old;
-      throw new Error(`${url}: ${res.status}`);
-    }
-    let data;
-    try {
-      data = await res.json();
-    } catch {
-      // Some dev servers (Vite's SPA fallback among them) return index.html
-      // with a 200 status for a missing file instead of a real 404 — treat
-      // "not valid JSON" the same as "not found" rather than throwing.
-      return null;
-    }
-    if (!DEV) set(key, data).catch(() => {});
-    return data;
+    const net = fetchFresh(key, url);
+    if (DEV) return net;
+    // This version isn't stored (the file was updated, or never downloaded). If an
+    // older copy is stored, don't make the reader wait more than 4 s for the new one:
+    // show the old copy now; the new one is still saved when it arrives.
+    const SLOW = {};
+    const first = await Promise.race([net, new Promise((r) => setTimeout(() => r(SLOW), 4000))]);
+    if (first !== SLOW) return first;
+    const old = await anyStoredVersion(key);
+    if (old === undefined) return net;
+    net.catch(() => {});
+    return old;
   })();
 
   mem.set(key, promise); // dedupe concurrent requests for the same key
   promise.catch(() => mem.delete(key));
   return promise;
+}
+
+/** Download one file into storage under `key` (cachedFetch). */
+async function fetchFresh(key, url) {
+  let res;
+  try {
+    res = await fetch(url, DEV ? { cache: "no-store" } : undefined);
+  } catch (e) {
+    // Offline and this version isn't stored: use an older stored copy if there is one.
+    const old = await anyStoredVersion(key);
+    if (old !== undefined) return old;
+    throw e;
+  }
+  if (res.status === 404) return null; // "nothing written yet" — not an error
+  if (!res.ok) {
+    const old = await anyStoredVersion(key);
+    if (old !== undefined) return old;
+    throw new Error(`${url}: ${res.status}`);
+  }
+  let data;
+  try {
+    data = await res.json();
+  } catch {
+    // Some dev servers (Vite's SPA fallback among them) return index.html
+    // with a 200 status for a missing file instead of a real 404 — treat
+    // "not valid JSON" the same as "not found" rather than throwing.
+    return null;
+  }
+  if (!DEV) set(key, data).catch(() => {});
+  return data;
 }
 
 /* Cache keys + URLs for every kind of data file (shared with src/offline.js). */

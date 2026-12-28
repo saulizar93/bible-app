@@ -62,17 +62,25 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== SCOPE.origin || !url.pathname.startsWith(SCOPE.pathname)) return;
   if (isAppData(url)) return;
 
-  // Pages: network first (to pick up new deployments), cached shell offline.
+  // Pages: the network's copy if it answers within 2.5 s (to pick up new deployments);
+  // otherwise the saved shell at once, so a slow connection never holds up the start.
+  // A late network answer still replaces the saved shell for the next launch.
   if (req.mode === "navigate") {
     event.respondWith(
       (async () => {
-        try {
-          const res = await fetch(req);
-          const cache = await caches.open(CACHE);
-          cache.put(SCOPE.href, res.clone());
+        const cache = await caches.open(CACHE);
+        const network = fetch(req).then((res) => {
+          if (res.ok) cache.put(SCOPE.href, res.clone());
           return res;
+        });
+        event.waitUntil(network.catch(() => {}));
+        const cached = await cache.match(SCOPE.href);
+        if (!cached) return network.catch(() => Response.error());
+        const slow = new Promise((r) => setTimeout(() => r(null), 2500));
+        try {
+          return (await Promise.race([network, slow])) || cached;
         } catch {
-          return (await caches.match(SCOPE.href)) || Response.error();
+          return cached; // offline
         }
       })(),
     );
