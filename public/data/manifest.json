@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "packs": {
   "bible:bsb": {
    "v": 1,
@@ -50,8 +50,8 @@
    "sig": "836f8f01bbd3"
   },
   "bible:rvo-strong": {
-   "v": 2,
-   "sig": "8ab8f875ce8e"
+   "v": 3,
+   "sig": "e4576b42a0a0"
   },
   "bible:straubinger-strong": {
    "v": 1,
@@ -910,7 +910,7 @@
   "bibles/rvo-strong/38.json": "80aea5414b",
   "bibles/rvo-strong/39.json": "81afbabf5d",
   "bibles/rvo-strong/4.json": "932332571e",
-  "bibles/rvo-strong/40.json": "518b96d608",
+  "bibles/rvo-strong/40.json": "e239b13c46",
   "bibles/rvo-strong/41.json": "de3167b950",
   "bibles/rvo-strong/42.json": "3533ec2979",
   "bibles/rvo-strong/43.json": "02873c2f21",

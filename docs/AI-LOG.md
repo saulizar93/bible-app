@@ -1181,3 +1181,4 @@
 - 2026-12-27: Swipe to change chapter: new src/hooks/useSwipeChapter.js on .content-row in App.jsx (left-to-right = next, right-to-left = previous; NEXT_ON_RIGHT flips it; ignores edges, panels, form fields, sideways-scrolling areas, pinch/zoom, text selection).
 - 2026-12-27: tutorial.en/es.md: 'Swipe to change chapter' paragraph after the + button; useSwipeChapter.js header comment updated for NEXT_ON_RIGHT = false.
 - 2026-12-27: Faster start on slow connections: sw.js navigation waits max 2.5 s for the network, else serves the cached shell (network copy still saved); initData waits max 1.5 s for manifest.json when a saved copy exists (6 s otherwise), late answer saved for next launch; cachedFetch shows the stored older copy of an updated file after 4 s (new copy saved when it arrives; fetch logic moved to fetchFresh).
+- 2026-12-28: index.html: start-up screen (app icon, pulsing, title, theme colors) inside #root until React renders.
