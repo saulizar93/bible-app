@@ -477,6 +477,23 @@ def attach_notes(toks):
 def _key(w):
     return strip_acc(split_punct(w)[1].lower())
 
+def _find_phrase(texts, ow):
+    """Where the words `ow` start in `texts`, and how many words of `texts` they cover.
+    A word of `ow` may also match two consecutive words that are one word in the verse
+    text because their tokens are joined: "sabiéndolo" = "sabiéndo" (G1097) + "lo" (G846)."""
+    for i in range(len(texts)):
+        p = i
+        for w in ow:
+            if p < len(texts) and texts[p] == w:
+                p += 1
+            elif p + 1 < len(texts) and texts[p] + texts[p + 1] == w:
+                p += 2
+            else:
+                break
+        else:
+            return i, p - i
+    return None, 0
+
 def apply_manual(words):
     """Replace whole-word phrases in the verse. Each new word keeps the Strong's token of the
     old word it matches (same word, ignoring case/accents/punctuation), so reordered words
@@ -491,11 +508,11 @@ def apply_manual(words):
         marks = [w.split('|', 1)[1] if '|' in w else None for w in nw]
         nw = [w.split('|', 1)[0] for w in nw]
         texts = [w for w, _ in words]
-        pos = next((i for i in range(len(texts) - len(ow) + 1) if texts[i:i + len(ow)] == ow), None)
+        pos, span = _find_phrase(texts, ow)
         if pos is None:
             print(f'  ! {cur["ref"]}: no encuentro «{old}» en «{" ".join(texts)}»')
             continue
-        olds = words[pos:pos + len(ow)]
+        olds = words[pos:pos + span]
         used = set()
         repl = []
         for j, w in enumerate(nw):
@@ -539,7 +556,7 @@ def apply_manual(words):
                     continue
                 elif last is not None and not any(marks[k:]):
                     repl[k][1] = last
-        words = words[:pos] + repl + words[pos + len(ow):]
+        words = words[:pos] + repl + words[pos + span:]
         log('edición manual', old, new)
         manual_done.add((cur['ref'], old))
     return words

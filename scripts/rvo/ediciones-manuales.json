@@ -424,7 +424,7 @@
     "enseñare,": "los enseñare,"
   },
   "Mateo 5:20": {
-    "de los Fariseos,": "fariseos,|G5330"
+    "de los Fariseos,": "Fariseos,|G5330"
   },
   "Mateo 5:21": {
     "culpado": "culpable",
@@ -884,9 +884,6 @@
     "casa,": "la casa|G3614 de|it Mateo,|it",
     "que muchos": "muchos"
   },
-  "Mateo 9:11": {
-    "Fariseos,": "fariseos,"
-  },
   "Mateo 9:12": {
     "oyéndolo": "oyendo esto"
   },
@@ -901,7 +898,6 @@
   },
   "Mateo 9:14": {
     "Entonces los discípulos de Juan vienen a él,": "Entonces|G5119 vinieron|G4334 a Él|G846 los|G3588 discípulos|G3101 de Juan,|G2491",
-    "Fariseos": "fariseos",
     "muchas veces, y": "seguido,|G4183 pero|G1161"
   },
   "Mateo 9:15": {
@@ -980,9 +976,6 @@
     "gentes": "multitudes",
     "maravillaron, diciendo:": "maravillaban,|G2296 y decían:|G3004",
     "vista": "visto"
-  },
-  "Mateo 9:34": {
-    "Fariseos": "fariseos"
   },
   "Mateo 9:35": {
     "rodeaba Jesús por": "Jesús|G2424 recorría|G4013"
@@ -1264,9 +1257,6 @@
     "a coger": "a arrancar",
     "espigas,": "espigas"
   },
-  "Mateo 12:2": {
-    "Fariseos,": "fariseos,"
-  },
   "Mateo 12:3": {
     "Y él": "Pero|G2532 Él|G3588",
     "qué hizo": "lo que hizo",
@@ -1306,6 +1296,25 @@
     "él": "Él",
     "cayere ésta": "ésta|G5124 cayere|G1706",
     "una fosa": "un|G1520 hoyo|G999"
+  },
+  "Mateo 12:12": {
+    "Así que,": "Por lo tanto,",
+    "lícito es en los sábados hacer bien.": "es lícito|G1832 hacer|G4160 el bien|G2573 en el día de reposo.|G4521"
+  },
+  "Mateo 12:13": {
+    "fue restituida": "le fue restaurada"
+  },
+  "Mateo 12:14": {
+    "Y salidos": "Entonces|G1161 salieron|G1831",
+    "Fariseos,": "Fariseos",
+    "consultaron": "y tomaron|G2983 consejo|G4824",
+    "él": "Él|G846",
+    "destruirle.": "destruirle.|G622"
+  },
+  "Mateo 12:15": {
+    "Pero sabiéndolo": "Sabiendo|G1097 esto|it",
+    "allí:": "allí;",
+    "le siguieron muchas gentes,": "grandes|G4183 multitudes|G3793 le|G846 seguían,|G190"
   },
 
   "Mateo 27:55": { "sirviéndole:": "sirviéndole:|G1247" },

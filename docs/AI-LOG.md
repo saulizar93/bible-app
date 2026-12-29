@@ -1183,3 +1183,4 @@
 - 2026-12-27: Faster start on slow connections: sw.js navigation waits max 2.5 s for the network, else serves the cached shell (network copy still saved); initData waits max 1.5 s for manifest.json when a saved copy exists (6 s otherwise), late answer saved for next launch; cachedFetch shows the stored older copy of an updated file after 4 s (new copy saved when it arrives; fetch logic moved to fetchFresh).
 - 2026-12-28: index.html: start-up screen (app icon, pulsing, title, theme colors) inside #root until React renders.
 - 2026-12-28: InfoPanel: removed the ▲/▼ heading-navigation buttons (JSX, jumpHeading, headingCount, CSS); tutorial.en/es.md line about them removed.
+- 2026-12-29: scripts/rvo/transform.py: manual edits can match a word split across joined tokens (new _find_phrase; e.g. Mt 12:15 'sabiéndolo' = 'sabiéndo' G1097 + 'lo' G846). Rebuilt rvo-strong.
