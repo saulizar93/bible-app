@@ -378,9 +378,9 @@
       "Pues os digo que uno mayor que el templo está aquí.",
       "Pero si supieseis qué significa: Misericordia quiero y no sacrificio, no condenaríais a los inocentes;",
       "porque el Hijo del Hombre es Señor aun del día de reposo.",
-      "Y partiéndose de allí, vino a la sinagoga de ellos.",
-      "Y he aquí había allí uno que tenía una mano seca: y le preguntaron, diciendo: ¿Es lícito curar en sábado? por acusarle.",
-      "Y él les dijo: ¿Qué hombre habrá de vosotros, que tenga una oveja, y si cayere ésta en una fosa en sábado, no le eche mano, y la levante?",
+      "Y partiendo de allí, vino a la sinagoga de ellos.",
+      "Y he aquí había allí uno que tenía seca una mano; y para poder acusarle, le preguntaron, diciendo: ¿Es lícito curar en sábado?",
+      "Y Él les dijo: ¿Qué hombre habrá de vosotros, que tenga una oveja, y si ésta cayere en un hoyo en sábado, no le eche mano, y la levante?",
       "Pues ¿cuánto más vale un hombre que una oveja? Así que, lícito es en los sábados hacer bien.",
       "Entonces dijo a aquel hombre: Extiende tu mano. Y él la extendió, y fue restituida sana como la otra.",
       "Y salidos los Fariseos, consultaron contra él para destruirle.",
@@ -34446,7 +34446,7 @@
           "g": "και"
         },
         {
-          "t": "partiéndose",
+          "t": "partiendo",
           "s": "G3327",
           "m": "V-2AAP-NSM",
           "g": "μεταβας"
@@ -34518,22 +34518,34 @@
           "g": "εχων"
         },
         {
-          "t": "una mano",
-          "s": "G5495",
-          "m": "N-ASF",
-          "g": "χειρα"
-        },
-        {
-          "t": "seca:",
+          "t": "seca",
           "s": "G3584",
           "m": "A-ASF",
           "g": "ξηραν"
+        },
+        {
+          "t": "una mano;",
+          "s": "G5495",
+          "m": "N-ASF",
+          "g": "χειρα"
         },
         {
           "t": "y",
           "s": "G2532",
           "m": "CONJ",
           "g": "και"
+        },
+        {
+          "t": "para",
+          "s": "G2443",
+          "m": "CONJ",
+          "g": "ινα"
+        },
+        {
+          "t": "poder acusarle,",
+          "s": "G2723",
+          "m": "V-AAS-3P",
+          "g": "κατηγορησωσιν"
         },
         {
           "t": "le",
@@ -34574,12 +34586,6 @@
           "s": "G4521",
           "m": "N-DPN",
           "g": "σαββασιν"
-        },
-        {
-          "t": "por acusarle.",
-          "s": "G846",
-          "m": "P-GSM",
-          "g": "αυτου"
         }
       ],
       [
@@ -34590,7 +34596,7 @@
           "g": "και"
         },
         {
-          "t": "él les",
+          "t": "Él les",
           "s": "G846",
           "m": "P-DPM",
           "g": "αυτοις"
@@ -34662,14 +34668,14 @@
           "g": "εαν"
         },
         {
+          "t": "ésta",
+          "s": "G5124"
+        },
+        {
           "t": "cayere",
           "s": "G1706",
           "m": "V-2AAS-3S",
           "g": "εμπεση"
-        },
-        {
-          "t": "ésta",
-          "s": "G5124"
         },
         {
           "t": "en",
@@ -34678,13 +34684,13 @@
           "g": "εις"
         },
         {
-          "t": "una",
+          "t": "un",
           "s": "G1520",
           "m": "A-ASN",
           "g": "εν"
         },
         {
-          "t": "fosa",
+          "t": "hoyo",
           "s": "G999",
           "m": "N-ASM",
           "g": "βοθυνον"
