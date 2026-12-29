@@ -384,10 +384,10 @@
       "Pues ¿cuánto más vale un hombre que una oveja? Por lo tanto, es lícito hacer el bien en el día de reposo.",
       "Entonces dijo a aquel hombre: Extiende tu mano. Y él la extendió, y le fue restaurada sana como la otra.",
       "Entonces salieron los Fariseos y tomaron consejo contra Él para destruirle.",
-      "Sabiendo esto Jesús, se apartó de allí; y grandes multitudes le seguían, y sanaba a todos.",
-      "Y él les encargaba eficazmente que no le descubriesen:",
-      "Para que se cumpliese lo que estaba dicho por el profeta Isaías, que dijo:",
-      "He aquí mi siervo, al cual he escogido; mi Amado, en el cual se agrada mi alma: pondré mi Espíritu sobre él, y a los Gentiles anunciará juicio.",
+      "Sabiendo esto Jesús, se apartó de allí; y grandes multitudes le seguían, y sanaba a todos,",
+      "y les encargó que no lo diesen a conocer;",
+      "para que se cumpliese lo que fue dicho por el profeta Isaías, cuando dijo:",
+      "He aquí mi siervo, a quien he escogido; mi Amado, en quien se agrada mi alma; Pondré mi Espíritu sobre Él, y a los Gentiles anunciará juicio.",
       "No contenderá, ni voceará: ni nadie oirá en las calles su voz.",
       "La caña cascada no quebrará, y el pábilo que humea no apagará, hasta que saque a victoria el juicio.",
       "Y en su nombre esperarán los Gentiles.",
@@ -35018,7 +35018,7 @@
           "g": "εθεραπευσεν"
         },
         {
-          "t": "a todos.",
+          "t": "a todos,",
           "s": "G3956",
           "m": "A-APM",
           "g": "παντας"
@@ -35026,25 +35026,25 @@
       ],
       [
         {
-          "t": "Y",
+          "t": "y",
           "s": "G2532",
           "m": "CONJ",
           "g": "και"
         },
         {
-          "t": "él les",
+          "t": "les",
           "s": "G846",
           "m": "P-DPM",
           "g": "αυτοις"
         },
         {
-          "t": "encargaba",
+          "t": "encargó",
           "s": "G2008",
           "m": "V-AAI-3S",
           "g": "επετιμησεν"
         },
         {
-          "t": "eficazmente que",
+          "t": "que",
           "s": "G2443",
           "m": "CONJ",
           "g": "ινα"
@@ -35056,21 +35056,27 @@
           "g": "μη"
         },
         {
-          "t": "le",
+          "t": "lo",
           "s": "G846",
-          "m": "P-ASM",
-          "g": "αυτον"
+          "m": "P-DPM",
+          "g": "αυτοις"
         },
         {
-          "t": "descubriesen:",
+          "t": "diesen",
           "s": "G4160",
           "m": "V-AAS-3P",
           "g": "ποιησωσιν"
+        },
+        {
+          "t": "a conocer;",
+          "s": "G5318",
+          "m": "A-ASM",
+          "g": "φανερον"
         }
       ],
       [
         {
-          "t": "Para que",
+          "t": "para que",
           "s": "G3704",
           "m": "ADV",
           "g": "οπως"
@@ -35092,7 +35098,7 @@
           "g": "οπως"
         },
         {
-          "t": "estaba dicho",
+          "t": "fue dicho",
           "s": "G4483"
         },
         {
@@ -35118,13 +35124,7 @@
           "g": "ησαιου"
         },
         {
-          "t": "que",
-          "s": "G3704",
-          "m": "ADV",
-          "g": "οπως"
-        },
-        {
-          "t": "dijo:",
+          "t": "cuando dijo:",
           "s": "G3004",
           "m": "V-PAP-GSM",
           "g": "λεγοντος"
@@ -35146,7 +35146,7 @@
           "g": "παις"
         },
         {
-          "t": "al cual",
+          "t": "a quien",
           "s": "G3739",
           "m": "R-ASM",
           "g": "ον"
@@ -35174,7 +35174,7 @@
           "g": "εις"
         },
         {
-          "t": "el cual",
+          "t": "quien",
           "s": "G3739",
           "m": "R-ASM",
           "g": "ον"
@@ -35190,13 +35190,13 @@
           "s": "G3450"
         },
         {
-          "t": "alma:",
+          "t": "alma;",
           "s": "G5590",
           "m": "N-NSF",
           "g": "ψυχη"
         },
         {
-          "t": "pondré",
+          "t": "Pondré",
           "s": "G5087",
           "m": "V-FAI-1S",
           "g": "θησω"
@@ -35218,7 +35218,7 @@
           "g": "επ"
         },
         {
-          "t": "él,",
+          "t": "Él,",
           "s": "G846",
           "m": "P-ASM",
           "g": "αυτον"
