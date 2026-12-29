@@ -239,7 +239,7 @@ BOOK_GLOSSARY = {
         'vagabond': 'wanderer',
         'instructer': 'forger ("an instructer of every artificer" = a forger of every kind of tool)',
         'artificer': 'tool, instrument (of bronze and iron)',
-        'begat': 'became the father of', 'beget': 'father, become the father of',
+        'beget': 'father, become the father of',
         'begettest': 'father, become the father of',
         'gopher': 'an unknown kind of wood (Hebrew gōper), perhaps cypress',
         'sevens': 'in sevens (seven of each kind, or seven pairs)',

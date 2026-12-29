@@ -5079,13 +5079,7 @@
         { "t": "was born", "s": "H3205", "m": "HC/VNw3ms", "g": "וַיִּוָּלֵד" },
         { "t": "Irad:", "s": "H5897", "m": "HNp", "g": "עִירָד וְעִירָד" },
         { "t": "and Irad", "s": "H5897", "m": "HNp", "g": "עִירָד וְעִירָד" },
-        {
-          "t": "begat",
-          "s": "H3205",
-          "m": "HVqp3ms",
-          "g": "יָלַד",
-          "n": "begat: became the father of."
-        },
+        { "t": "begat", "s": "H3205", "m": "HVqp3ms", "g": "יָלַד" },
         {
           "t": "Mehujael:",
           "s": "H4232",
@@ -5420,13 +5414,7 @@
         { "t": "an hundred", "s": "H3967", "m": "HC/Acbsc", "g": "וּמְאַת" },
         { "t": "and thirty", "s": "H7970", "m": "HAcbpa", "g": "שְׁלֹשִׁים" },
         { "t": "years,", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
-        {
-          "t": "and begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "and begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "a", "it": 1 },
         { "t": "son", "it": 1 },
         {
@@ -5468,8 +5456,7 @@
           "t": "and he begat",
           "s": "H3205",
           "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
+          "g": "וַיּוֹלֶד"
         },
         { "t": "sons", "s": "H1121", "m": "HNcmpa", "g": "בָּנִים" },
         {
@@ -5500,26 +5487,14 @@
         { "t": "an hundred", "s": "H3967", "m": "HC/Acbsc", "g": "וּמְאַת" },
         { "t": "and five", "s": "H2568", "m": "HAcfsa", "g": "חָמֵשׁ" },
         { "t": "years,", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
-        {
-          "t": "and begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "and begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "Enos:", "s": "H583", "m": "HNp", "g": "אֱנוֹשׁ" }
       ],
       [
         { "t": "And Seth", "s": "H8352", "m": "HNp", "g": "שֵׁת" },
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "after", "s": "H310", "m": "HR", "g": "אַחֲרֵי" },
-        {
-          "t": "he begat",
-          "s": "H3205",
-          "m": "HVhc/Sp3ms",
-          "g": "הוֹלִידוֹ",
-          "n": "begat: became the father of."
-        },
+        { "t": "he begat", "s": "H3205", "m": "HVhc/Sp3ms", "g": "הוֹלִידוֹ" },
         { "t": "Enos", "s": "H583", "m": "HNp", "g": "אֱנוֹשׁ" },
         { "t": "eight", "s": "H8083", "m": "HC/Acfsa", "g": "וּשְׁמֹנֶה" },
         { "t": "hundred", "s": "H3967", "m": "HAcbpa", "g": "מֵאוֹת" },
@@ -5548,26 +5523,14 @@
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "ninety", "s": "H8673", "m": "HAcbpa", "g": "תִּשְׁעִים" },
         { "t": "years,", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
-        {
-          "t": "and begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "and begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "Cainan:", "s": "H7018", "m": "HNp", "g": "קֵינָן" }
       ],
       [
         { "t": "And Enos", "s": "H583", "m": "HNp", "g": "אֱנוֹשׁ" },
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "after", "s": "H310", "m": "HR", "g": "אַחֲרֵי" },
-        {
-          "t": "he begat",
-          "s": "H3205",
-          "m": "HVhc/Sp3ms",
-          "g": "הוֹלִידוֹ",
-          "n": "begat: became the father of."
-        },
+        { "t": "he begat", "s": "H3205", "m": "HVhc/Sp3ms", "g": "הוֹלִידוֹ" },
         { "t": "Cainan", "s": "H7018", "m": "HNp", "g": "קֵינָן" },
         { "t": "eight", "s": "H8083", "m": "HC/Acfsa", "g": "וּשְׁמֹנֶה" },
         { "t": "hundred", "s": "H3967", "m": "HAcbpa", "g": "מֵאוֹת" },
@@ -5596,26 +5559,14 @@
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "seventy", "s": "H7657", "m": "HAcbpa", "g": "שִׁבְעִים" },
         { "t": "years,", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
-        {
-          "t": "and begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "and begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "Mahalaleel:", "s": "H4111", "m": "HNp", "g": "מַהֲלַלְאֵל" }
       ],
       [
         { "t": "And Cainan", "s": "H7018", "m": "HNp", "g": "קֵינָן" },
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "after", "s": "H310", "m": "HR", "g": "אַחֲרֵי" },
-        {
-          "t": "he begat",
-          "s": "H3205",
-          "m": "HVhc/Sp3ms",
-          "g": "הוֹלִידוֹ",
-          "n": "begat: became the father of."
-        },
+        { "t": "he begat", "s": "H3205", "m": "HVhc/Sp3ms", "g": "הוֹלִידוֹ" },
         { "t": "Mahalaleel", "s": "H4111", "m": "HNp", "g": "מַהֲלַלְאֵל" },
         { "t": "eight", "s": "H8083", "m": "HC/Acfsa", "g": "וּשְׁמֹנֶה" },
         { "t": "hundred", "s": "H3967", "m": "HAcbpa", "g": "מֵאוֹת" },
@@ -5645,26 +5596,14 @@
         { "t": "sixty", "s": "H8346", "m": "HC/Acbpa", "g": "וְשִׁשִּׁים" },
         { "t": "and five", "s": "H2568", "m": "HAcfsa", "g": "חָמֵשׁ" },
         { "t": "years,", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
-        {
-          "t": "and begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "and begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "Jared:", "s": "H3382", "m": "HNp", "g": "יָרֶד" }
       ],
       [
         { "t": "And Mahalaleel", "s": "H4111", "m": "HNp", "g": "מַהֲלַלְאֵל" },
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "after", "s": "H310", "m": "HR", "g": "אַחֲרֵי" },
-        {
-          "t": "he begat",
-          "s": "H3205",
-          "m": "HVhc/Sp3ms",
-          "g": "הוֹלִידוֹ",
-          "n": "begat: became the father of."
-        },
+        { "t": "he begat", "s": "H3205", "m": "HVhc/Sp3ms", "g": "הוֹלִידוֹ" },
         { "t": "Jared", "s": "H3382", "m": "HNp", "g": "יֶרֶד" },
         { "t": "eight", "s": "H8083", "m": "HC/Acfsa", "g": "וּשְׁמֹנֶה" },
         { "t": "hundred", "s": "H3967", "m": "HAcbpa", "g": "מֵאוֹת" },
@@ -5700,8 +5639,7 @@
           "t": "and he begat",
           "s": "H3205",
           "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
+          "g": "וַיּוֹלֶד"
         },
         { "t": "Enoch:", "s": "H2585", "m": "HNp", "g": "חֲנוֹךְ" }
       ],
@@ -5709,13 +5647,7 @@
         { "t": "And Jared", "s": "H3382", "m": "HNp", "g": "יֶרֶד" },
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "after", "s": "H310", "m": "HR", "g": "אַחֲרֵי" },
-        {
-          "t": "he begat",
-          "s": "H3205",
-          "m": "HVhc/Sp3ms",
-          "g": "הוֹלִידוֹ",
-          "n": "begat: became the father of."
-        },
+        { "t": "he begat", "s": "H3205", "m": "HVhc/Sp3ms", "g": "הוֹלִידוֹ" },
         { "t": "Enoch", "s": "H2585", "m": "HNp", "g": "חֲנוֹךְ" },
         { "t": "eight", "s": "H8083", "m": "HAcfsa", "g": "שְׁמֹנֶה" },
         { "t": "hundred", "s": "H3967", "m": "HAcbpa", "g": "מֵאוֹת" },
@@ -5745,13 +5677,7 @@
         { "t": "sixty", "s": "H8346", "m": "HC/Acbpa", "g": "וְשִׁשִּׁים" },
         { "t": "and five", "s": "H2568", "m": "HAcfsa", "g": "חָמֵשׁ" },
         { "t": "years,", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
-        {
-          "t": "and begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "and begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "Methuselah:", "s": "H4968", "m": "HNp", "g": "מְתוּשָׁלַח" }
       ],
       [
@@ -5765,13 +5691,7 @@
         { "t": "with", "s": "H854", "m": "HR", "g": "אֶת" },
         { "t": "God", "s": "H430", "m": "HTd/Ncmpa", "g": "הָאֱלֹהִים" },
         { "t": "after", "s": "H310", "m": "HR", "g": "אַחֲרֵי" },
-        {
-          "t": "he begat",
-          "s": "H3205",
-          "m": "HVhc/Sp3ms",
-          "g": "הוֹלִידוֹ",
-          "n": "begat: became the father of."
-        },
+        { "t": "he begat", "s": "H3205", "m": "HVhc/Sp3ms", "g": "הוֹלִידוֹ" },
         { "t": "Methuselah", "s": "H4968", "m": "HNp", "g": "מְתוּשֶׁלַח" },
         { "t": "three", "s": "H7969", "m": "HAcfsa", "g": "שְׁלֹשׁ" },
         { "t": "hundred", "s": "H3967", "m": "HAcbpa", "g": "מֵאוֹת" },
@@ -5817,26 +5737,14 @@
         { "t": "eighty", "s": "H8084", "m": "HC/Acbpa", "g": "וּשְׁמֹנִים" },
         { "t": "and seven", "s": "H7651", "m": "HAcfsa", "g": "שֶׁבַע" },
         { "t": "years,", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
-        {
-          "t": "and begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "and begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "Lamech:", "s": "H3929", "m": "HNp", "g": "לָמֶךְ" }
       ],
       [
         { "t": "And Methuselah", "s": "H4968", "m": "HNp", "g": "מְתוּשֶׁלַח" },
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "after", "s": "H310", "m": "HR", "g": "אַחֲרֵי" },
-        {
-          "t": "he begat",
-          "s": "H3205",
-          "m": "HVhc/Sp3ms",
-          "g": "הוֹלִידוֹ",
-          "n": "begat: became the father of."
-        },
+        { "t": "he begat", "s": "H3205", "m": "HVhc/Sp3ms", "g": "הוֹלִידוֹ" },
         { "t": "Lamech", "s": "H3929", "m": "HNp", "g": "לֶמֶךְ" },
         { "t": "seven", "s": "H7651", "m": "HC/Acfsa", "g": "וּשְׁבַע" },
         { "t": "hundred", "s": "H3967", "m": "HAcbpa", "g": "מֵאוֹת" },
@@ -5869,13 +5777,7 @@
         { "t": "eighty", "s": "H8084", "m": "HC/Acbpa", "g": "וּשְׁמֹנִים" },
         { "t": "and two", "s": "H8147", "m": "HAcfda", "g": "שְׁתַּיִם" },
         { "t": "years,", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
-        {
-          "t": "and begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "and begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "a son:", "s": "H1121", "m": "HNcmsa", "g": "בֵּן" }
       ],
       [
@@ -5939,13 +5841,7 @@
         { "t": "And Lamech", "s": "H3929", "m": "HNp", "g": "לֶמֶךְ" },
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "after", "s": "H310", "m": "HR", "g": "אַחֲרֵי" },
-        {
-          "t": "he begat",
-          "s": "H3205",
-          "m": "HVhc/Sp3ms",
-          "g": "הוֹלִידוֹ",
-          "n": "begat: became the father of."
-        },
+        { "t": "he begat", "s": "H3205", "m": "HVhc/Sp3ms", "g": "הוֹלִידוֹ" },
         { "t": "Noah", "s": "H5146", "m": "HNp", "g": "נֹחַ" },
         { "t": "five", "s": "H2568", "m": "HAcfsa", "g": "חָמֵשׁ" },
         { "t": "hundred", "s": "H3967", "m": "HAcbpa", "g": "מֵאֹת" },
@@ -5978,13 +5874,7 @@
         { "t": "years", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
         { "t": "old:", "s": "H1121", "m": "HNcmsc", "g": "בֶּן" },
         { "t": "and Noah", "s": "H5146", "m": "HNp", "g": "נֹחַ" },
-        {
-          "t": "begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "Shem,", "s": "H8035", "m": "HNp", "g": "שֵׁם" },
         { "t": "Ham,", "s": "H2526", "m": "HNp", "g": "חָם" },
         { "t": "and Japheth.", "s": "H3315", "m": "HNp", "g": "יָפֶת" }
@@ -6313,13 +6203,7 @@
       ],
       [
         { "t": "And Noah", "s": "H5146", "m": "HNp", "g": "נֹחַ" },
-        {
-          "t": "begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "three", "s": "H7969", "m": "HAcmsa", "g": "שְׁלֹשָׁה" },
         { "t": "sons,", "s": "H1121", "m": "HNcmpa", "g": "בָנִים" },
         { "t": "Shem,", "s": "H8035", "m": "HNp", "g": "שֵׁם" },
@@ -9473,13 +9357,7 @@
       ],
       [
         { "t": "And Cush", "s": "H3568", "m": "HC/Np", "g": "וְכוּשׁ" },
-        {
-          "t": "begat",
-          "s": "H3205",
-          "m": "HVqp3ms",
-          "g": "יָלַד",
-          "n": "begat: became the father of."
-        },
+        { "t": "begat", "s": "H3205", "m": "HVqp3ms", "g": "יָלַד" },
         { "t": "Nimrod:", "s": "H5248", "m": "HNp", "g": "נִמְרֹד" },
         { "t": "he began", "s": "H2490", "m": "HVhp3ms", "g": "הֵחֵל" },
         { "t": "to be", "s": "H1961", "m": "HR/Vqc", "g": "לִהְיוֹת" },
@@ -9563,13 +9441,7 @@
       ],
       [
         { "t": "And Mizraim", "s": "H4714", "m": "HC/Np", "g": "וּמִצְרַיִם" },
-        {
-          "t": "begat",
-          "s": "H3205",
-          "m": "HVqp3ms",
-          "g": "יָלַד",
-          "n": "begat: became the father of."
-        },
+        { "t": "begat", "s": "H3205", "m": "HVqp3ms", "g": "יָלַד" },
         { "t": "Ludim,", "s": "H3866", "m": "HNgmpa", "g": "לוּדִים" },
         { "t": "and Anamim,", "s": "H6047", "m": "HNgmpa", "g": "עֲנָמִים" },
         { "t": "and Lehabim,", "s": "H3853", "m": "HNgmpa", "g": "לְהָבִים" },
@@ -9614,13 +9486,7 @@
       ],
       [
         { "t": "And Canaan", "s": "H3667", "m": "HC/Np", "g": "וּכְנַעַן" },
-        {
-          "t": "begat",
-          "s": "H3205",
-          "m": "HVqp3ms",
-          "g": "יָלַד",
-          "n": "begat: became the father of."
-        },
+        { "t": "begat", "s": "H3205", "m": "HVqp3ms", "g": "יָלַד" },
         { "t": "Sidon", "s": "H6721", "m": "HNp", "g": "צִידֹן" },
         {
           "t": "his firstborn,",
@@ -9823,13 +9689,7 @@
           "m": "HC/Np",
           "g": "וְאַרְפַּכְשַׁד"
         },
-        {
-          "t": "begat",
-          "s": "H3205",
-          "m": "HVqp3ms",
-          "g": "יָלַד",
-          "n": "begat: became the father of."
-        },
+        { "t": "begat", "s": "H3205", "m": "HVqp3ms", "g": "יָלַד" },
         { "t": "Salah;", "s": "H7974", "m": "HNp", "g": "שָׁלַח וְשֶׁלַח" },
         { "t": "and Salah", "s": "H7974", "m": "HNp", "g": "שָׁלַח וְשֶׁלַח" },
         { "t": "begat", "s": "H3205", "m": "HVqp3ms", "g": "יָלַד" },
@@ -9869,13 +9729,7 @@
       ],
       [
         { "t": "And Joktan", "s": "H3355", "m": "HC/Np", "g": "וְיָקְטָן" },
-        {
-          "t": "begat",
-          "s": "H3205",
-          "m": "HVqp3ms",
-          "g": "יָלַד",
-          "n": "begat: became the father of."
-        },
+        { "t": "begat", "s": "H3205", "m": "HVqp3ms", "g": "יָלַד" },
         { "t": "Almodad,", "s": "H486", "m": "HNp", "g": "אַלְמוֹדָד" },
         { "t": "and Sheleph,", "s": "H8026", "m": "HNp", "g": "שָׁלֶף" },
         {
@@ -10353,13 +10207,7 @@
         { "t": "an hundred", "s": "H3967", "m": "HAcfsc", "g": "מְאַת" },
         { "t": "years", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
         { "t": "old,", "s": "H1121", "m": "HNcmsc", "g": "בֶּן" },
-        {
-          "t": "and begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "and begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "Arphaxad", "s": "H775", "m": "HNp", "g": "אַרְפַּכְשָׁד" },
         { "t": "two years", "s": "H8141", "m": "HAcfda", "g": "שְׁנָתַיִם" },
         { "t": "after", "s": "H310", "m": "HR", "g": "אַחַר" },
@@ -10369,13 +10217,7 @@
         { "t": "And Shem", "s": "H8035", "m": "HNp", "g": "שֵׁם" },
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "after", "s": "H310", "m": "HR", "g": "אַחֲרֵי" },
-        {
-          "t": "he begat",
-          "s": "H3205",
-          "m": "HVhc/Sp3ms",
-          "g": "הוֹלִידוֹ",
-          "n": "begat: became the father of."
-        },
+        { "t": "he begat", "s": "H3205", "m": "HVhc/Sp3ms", "g": "הוֹלִידוֹ" },
         { "t": "Arphaxad", "s": "H775", "m": "HNp", "g": "אַרְפַּכְשָׁד" },
         { "t": "five", "s": "H2568", "m": "HAcfsa", "g": "חֲמֵשׁ" },
         { "t": "hundred", "s": "H3967", "m": "HAcbpa", "g": "מֵאוֹת" },
@@ -10405,26 +10247,14 @@
           "g": "וּשְׁלֹשִׁים"
         },
         { "t": "years,", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
-        {
-          "t": "and begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "and begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "Salah:", "s": "H7974", "m": "HNp", "g": "שָׁלַח" }
       ],
       [
         { "t": "And Arphaxad", "s": "H775", "m": "HNp", "g": "אַרְפַּכְשַׁד" },
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "after", "s": "H310", "m": "HR", "g": "אַחֲרֵי" },
-        {
-          "t": "he begat",
-          "s": "H3205",
-          "m": "HVhc/Sp3ms",
-          "g": "הוֹלִידוֹ",
-          "n": "begat: became the father of."
-        },
+        { "t": "he begat", "s": "H3205", "m": "HVhc/Sp3ms", "g": "הוֹלִידוֹ" },
         { "t": "Salah", "s": "H7974", "m": "HNp", "g": "שֶׁלַח" },
         { "t": "four", "s": "H702", "m": "HC/Acfsa", "g": "וְאַרְבַּע" },
         { "t": "hundred", "s": "H3967", "m": "HAcbpa", "g": "מֵאוֹת" },
@@ -10444,26 +10274,14 @@
         { "t": "lived", "s": "H2425", "m": "TH8804" },
         { "t": "thirty", "s": "H7970", "m": "HAcbpa", "g": "שְׁלֹשִׁים" },
         { "t": "years,", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
-        {
-          "t": "and begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "and begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "Eber:", "s": "H5677", "m": "HNp", "g": "עֵבֶר" }
       ],
       [
         { "t": "And Salah", "s": "H7974", "m": "HNp", "g": "שֶׁלַח" },
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "after", "s": "H310", "m": "HR", "g": "אַחֲרֵי" },
-        {
-          "t": "he begat",
-          "s": "H3205",
-          "m": "HVhc/Sp3ms",
-          "g": "הוֹלִידוֹ",
-          "n": "begat: became the father of."
-        },
+        { "t": "he begat", "s": "H3205", "m": "HVhc/Sp3ms", "g": "הוֹלִידוֹ" },
         { "t": "Eber", "s": "H5677", "m": "HNp", "g": "עֵבֶר" },
         { "t": "four", "s": "H702", "m": "HC/Acfsa", "g": "וְאַרְבַּע" },
         { "t": "hundred", "s": "H3967", "m": "HAcbpa", "g": "מֵאוֹת" },
@@ -10489,26 +10307,14 @@
           "g": "וּשְׁלֹשִׁים"
         },
         { "t": "years,", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
-        {
-          "t": "and begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "and begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "Peleg:", "s": "H6389", "m": "HNp", "g": "פָּלֶג" }
       ],
       [
         { "t": "And Eber", "s": "H5677", "m": "HNp", "g": "עֵבֶר" },
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "after", "s": "H310", "m": "HR", "g": "אַחֲרֵי" },
-        {
-          "t": "he begat",
-          "s": "H3205",
-          "m": "HVhc/Sp3ms",
-          "g": "הוֹלִידוֹ",
-          "n": "begat: became the father of."
-        },
+        { "t": "he begat", "s": "H3205", "m": "HVhc/Sp3ms", "g": "הוֹלִידוֹ" },
         { "t": "Peleg", "s": "H6389", "m": "HNp", "g": "פֶּלֶג" },
         { "t": "four", "s": "H702", "m": "HC/Acfsa", "g": "וְאַרְבַּע" },
         { "t": "hundred", "s": "H3967", "m": "HAcbpa", "g": "מֵאוֹת" },
@@ -10528,26 +10334,14 @@
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "thirty", "s": "H7970", "m": "HAcbpa", "g": "שְׁלֹשִׁים" },
         { "t": "years,", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
-        {
-          "t": "and begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "and begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "Reu:", "s": "H7466", "m": "HNp", "g": "רְעוּ" }
       ],
       [
         { "t": "And Peleg", "s": "H6389", "m": "HNp", "g": "פֶלֶג" },
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "after", "s": "H310", "m": "HR", "g": "אַחֲרֵי" },
-        {
-          "t": "he begat",
-          "s": "H3205",
-          "m": "HVhc/Sp3ms",
-          "g": "הוֹלִידוֹ",
-          "n": "begat: became the father of."
-        },
+        { "t": "he begat", "s": "H3205", "m": "HVhc/Sp3ms", "g": "הוֹלִידוֹ" },
         { "t": "Reu", "s": "H7466", "m": "HNp", "g": "רְעוּ" },
         {
           "t": "two hundred",
@@ -10577,26 +10371,14 @@
           "g": "וּשְׁלֹשִׁים"
         },
         { "t": "years,", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
-        {
-          "t": "and begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "and begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "Serug:", "s": "H8286", "m": "HNp", "g": "שְׂרוּג" }
       ],
       [
         { "t": "And Reu", "s": "H7466", "m": "HNp", "g": "רְעוּ" },
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "after", "s": "H310", "m": "HR", "g": "אַחֲרֵי" },
-        {
-          "t": "he begat",
-          "s": "H3205",
-          "m": "HVhc/Sp3ms",
-          "g": "הוֹלִידוֹ",
-          "n": "begat: became the father of."
-        },
+        { "t": "he begat", "s": "H3205", "m": "HVhc/Sp3ms", "g": "הוֹלִידוֹ" },
         { "t": "Serug", "s": "H8286", "m": "HNp", "g": "שְׂרוּג" },
         {
           "t": "two hundred",
@@ -10620,26 +10402,14 @@
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "thirty", "s": "H7970", "m": "HAcbpa", "g": "שְׁלֹשִׁים" },
         { "t": "years,", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
-        {
-          "t": "and begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "and begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "Nahor:", "s": "H5152", "m": "HNp", "g": "נָחוֹר" }
       ],
       [
         { "t": "And Serug", "s": "H8286", "m": "HNp", "g": "שְׂרוּג" },
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "after", "s": "H310", "m": "HR", "g": "אַחֲרֵי" },
-        {
-          "t": "he begat",
-          "s": "H3205",
-          "m": "HVhc/Sp3ms",
-          "g": "הוֹלִידוֹ",
-          "n": "begat: became the father of."
-        },
+        { "t": "he begat", "s": "H3205", "m": "HVhc/Sp3ms", "g": "הוֹלִידוֹ" },
         { "t": "Nahor", "s": "H5152", "m": "HNp", "g": "נָחוֹר" },
         { "t": "two hundred", "s": "H3967", "m": "HAcbda", "g": "מָאתַיִם" },
         { "t": "years,", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
@@ -10663,26 +10433,14 @@
           "g": "וְעֶשְׂרִים"
         },
         { "t": "years,", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
-        {
-          "t": "and begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "and begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "Terah:", "s": "H8646", "m": "HNp", "g": "תָּרַח" }
       ],
       [
         { "t": "And Nahor", "s": "H5152", "m": "HNp", "g": "נָחוֹר" },
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "after", "s": "H310", "m": "HR", "g": "אַחֲרֵי" },
-        {
-          "t": "he begat",
-          "s": "H3205",
-          "m": "HVhc/Sp3ms",
-          "g": "הוֹלִידוֹ",
-          "n": "begat: became the father of."
-        },
+        { "t": "he begat", "s": "H3205", "m": "HVhc/Sp3ms", "g": "הוֹלִידוֹ" },
         { "t": "Terah", "s": "H8646", "m": "HNp", "g": "תֶּרַח" },
         { "t": "an hundred", "s": "H3967", "m": "HC/Acbsc", "g": "וּמְאַת" },
         { "t": "and nineteen", "s": "H6240", "m": "HAcfsa", "g": "עֶשְׂרֵה" },
@@ -10701,13 +10459,7 @@
         { "t": "lived", "s": "H2421", "m": "HC/Vqw3ms", "g": "וַיְחִי" },
         { "t": "seventy", "s": "H7657", "m": "HAcbpa", "g": "שִׁבְעִים" },
         { "t": "years,", "s": "H8141", "m": "HNcfsa", "g": "שָׁנָה" },
-        {
-          "t": "and begat",
-          "s": "H3205",
-          "m": "HC/Vhw3ms",
-          "g": "וַיּוֹלֶד",
-          "n": "begat: became the father of."
-        },
+        { "t": "and begat", "s": "H3205", "m": "HC/Vhw3ms", "g": "וַיּוֹלֶד" },
         { "t": "Abram,", "s": "H87", "m": "HNp", "g": "אַבְרָם" },
         { "t": "Nahor,", "s": "H5152", "m": "HNp", "g": "נָחוֹר" },
         { "t": "and Haran.", "s": "H2039", "m": "HNp", "g": "הָרָן" }
@@ -10725,13 +10477,7 @@
         },
         { "t": "of Terah:", "s": "H8646", "m": "HNp", "g": "תֶּרַח תֶּרַח" },
         { "t": "Terah", "s": "H8646", "m": "HNp", "g": "תֶּרַח תֶּרַח" },
-        {
-          "t": "begat",
-          "s": "H3205",
-          "m": "HVhp3ms",
-          "g": "הוֹלִיד",
-          "n": "begat: became the father of."
-        },
+        { "t": "begat", "s": "H3205", "m": "HVhp3ms", "g": "הוֹלִיד" },
         { "t": "Abram,", "s": "H87", "m": "HNp", "g": "אַבְרָם" },
         { "t": "Nahor,", "s": "H5152", "m": "HNp", "g": "נָחוֹר" },
         { "t": "and Haran;", "s": "H2039", "m": "HNp", "g": "הָרָן וְהָרָן" },
@@ -20126,13 +19872,7 @@
       ],
       [
         { "t": "And Bethuel", "s": "H1328", "m": "HC/Np", "g": "וּבְתוּאֵל" },
-        {
-          "t": "begat",
-          "s": "H3205",
-          "m": "HVqp3ms",
-          "g": "יָלַד",
-          "n": "begat: became the father of."
-        },
+        { "t": "begat", "s": "H3205", "m": "HVqp3ms", "g": "יָלַד" },
         { "t": "Rebekah:", "s": "H7259", "m": "HNp", "g": "רִבְקָה" },
         { "t": "these eight", "s": "H8083", "m": "HAcmsa", "g": "שְׁמֹנָה" },
         { "t": "Milcah", "s": "H4435", "m": "HNp", "g": "מִלְכָּה" },
@@ -23538,13 +23278,7 @@
       ],
       [
         { "t": "And Jokshan", "s": "H3370", "m": "HC/Np", "g": "וְיָקְשָׁן" },
-        {
-          "t": "begat",
-          "s": "H3205",
-          "m": "HVqp3ms",
-          "g": "יָלַד",
-          "n": "begat: became the father of."
-        },
+        { "t": "begat", "s": "H3205", "m": "HVqp3ms", "g": "יָלַד" },
         { "t": "Sheba,", "s": "H7614", "m": "HNp", "g": "שְׁבָא" },
         { "t": "and Dedan.", "s": "H1719", "m": "HNp", "g": "דְּדָן" },
         { "t": "And the sons", "s": "H1121", "m": "HC/Ncmpc", "g": "וּבְנֵי" },
@@ -23936,13 +23670,7 @@
         },
         { "t": "son:", "s": "H1121", "m": "HNcmsc", "g": "בֶּן" },
         { "t": "Abraham", "s": "H85", "m": "HNp", "g": "אַבְרָהָם אַבְרָהָם" },
-        {
-          "t": "begat",
-          "s": "H3205",
-          "m": "HVhp3ms",
-          "g": "הוֹלִיד",
-          "n": "begat: became the father of."
-        },
+        { "t": "begat", "s": "H3205", "m": "HVhp3ms", "g": "הוֹלִיד" },
         { "t": "Isaac:", "s": "H3327", "m": "HNp", "g": "יִצְחָק" }
       ],
       [
