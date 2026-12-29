@@ -259,7 +259,6 @@ The **?** menu holds the pages about the app itself:
 
 Inside a page:
 
-- The **▲ ▼** buttons jump to the previous or next heading.
 - The **magnifying glass** (or **Ctrl+F** / **⌘F** on a computer) searches the page. **Enter** goes to the next match, **Shift+Enter** to the previous one.
 
 ## Settings

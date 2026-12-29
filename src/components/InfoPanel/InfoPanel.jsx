@@ -122,7 +122,6 @@ export default function InfoPanel({
   const page = INFO_PAGES.find((p) => p.id === pageId);
   const [text, setText] = useState(null); // null = loading, "" = missing
   const panelRef = useRef(null);
-  const [headingCount, setHeadingCount] = useState(0);
 
   useEffect(() => {
     let alive = true;
@@ -167,38 +166,6 @@ export default function InfoPanel({
       ? page.label[lang] || page.label.en
       : "";
 
-  // ▲ / ▼ buttons: jump the page to the previous / next heading.
-  const headings = () =>
-    panelRef.current
-      ? [
-          ...panelRef.current.querySelectorAll(
-            ".info-body h3, .info-body h4, .info-body h5",
-          ),
-        ]
-      : [];
-  useEffect(() => {
-    // Count headings once the page has rendered, to show the buttons only when there are some.
-    const id = requestAnimationFrame(() => setHeadingCount(headings().length));
-    return () => cancelAnimationFrame(id);
-  }, [shown, pageId]);
-  const jumpHeading = useCallback((dir) => {
-    const panel = panelRef.current;
-    if (!panel) return;
-    const top = panel.getBoundingClientRect().top;
-    // Room left above the heading, plus the find bar when it is open (it sticks to the top).
-    const GAP = 12 + (panel.querySelector(".info-find-bar")?.offsetHeight || 0);
-    // Each heading's position inside the scrolled panel.
-    const ys = headings().map(
-      (h) => h.getBoundingClientRect().top - top + panel.scrollTop - GAP,
-    );
-    const now = panel.scrollTop;
-    const target =
-      dir > 0
-        ? ys.find((y) => y > now + 4)
-        : ([...ys].reverse().find((y) => y < now - 4) ?? 0); // before the first heading: back to the top
-    if (target === undefined) return;
-    panel.scrollTo({ top: Math.max(0, target), behavior: "smooth" });
-  }, []);
   // ---- find on page ----
   const [findOpen, setFindOpen] = useState(false);
   const [query, setQuery] = useState("");
@@ -310,11 +277,6 @@ export default function InfoPanel({
           close: "Close find",
         };
 
-  const navT =
-    lang === "es"
-      ? { prev: "Encabezado anterior", next: "Encabezado siguiente" }
-      : { prev: "Previous heading", next: "Next heading" };
-
   return (
     <>
       <div className="strongs-backdrop" onClick={onClose} />
@@ -324,52 +286,6 @@ export default function InfoPanel({
         aria-label={title}
         ref={panelRef}
       >
-        {headingCount > 0 && (
-          <div className="info-heading-nav">
-            <button
-              type="button"
-              onClick={() => jumpHeading(-1)}
-              aria-label={navT.prev}
-              title={navT.prev}
-            >
-              <svg
-                viewBox="0 0 24 24"
-                width="20"
-                height="20"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.4"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-              >
-                <path d="M12 19V5" />
-                <path d="M6 11l6-6 6 6" />
-              </svg>
-            </button>
-            <button
-              type="button"
-              onClick={() => jumpHeading(1)}
-              aria-label={navT.next}
-              title={navT.next}
-            >
-              <svg
-                viewBox="0 0 24 24"
-                width="20"
-                height="20"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.4"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-              >
-                <path d="M12 5v14" />
-                <path d="M18 13l-6 6-6-6" />
-              </svg>
-            </button>
-          </div>
-        )}
         {canFind && findOpen && (
           <div className="info-find-bar" role="search">
             <input

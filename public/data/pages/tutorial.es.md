@@ -259,7 +259,6 @@ El menú **?** contiene las páginas sobre la aplicación misma:
 
 Dentro de una página:
 
-- Los botones **▲ ▼** saltan al título anterior o siguiente.
 - La **lupa** (o **Ctrl+F** / **⌘F** en una computadora) busca dentro de la página. **Enter** va al siguiente resultado, **Mayús+Enter** al anterior.
 
 ## Ajustes
