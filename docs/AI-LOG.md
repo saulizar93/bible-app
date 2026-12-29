@@ -1184,3 +1184,4 @@
 - 2026-12-28: index.html: start-up screen (app icon, pulsing, title, theme colors) inside #root until React renders.
 - 2026-12-28: InfoPanel: removed the ▲/▼ heading-navigation buttons (JSX, jumpHeading, headingCount, CSS); tutorial.en/es.md line about them removed.
 - 2026-12-29: scripts/rvo/transform.py: manual edits can match a word split across joined tokens (new _find_phrase; e.g. Mt 12:15 'sabiéndolo' = 'sabiéndo' G1097 + 'lo' G846). Rebuilt rvo-strong.
+- 2026-12-29: Archaic-word notes for KJV Genesis: arcaismos_kjv.py gains BOOK_GLOSSARY (per-book definitions; Genesis ~200 words) and Genesis OVERRIDE entries (generations/toledot, help meet, ears of corn, clave, bands, etc.); ran for Genesis (950 notes, 733 verses) + aplicar.py. Matthew unchanged.

@@ -209,17 +209,147 @@ GLOSSARY = {
     'suck': 'nurse, breast-feed ("give suck")',
 }
 
+# Book-specific definitions: added to GLOSSARY for that book only, and replacing a
+# GLOSSARY definition that fits another book (e.g. Matthew) but not this one.
+SOJOURN = 'live as a foreigner, stay for a while'
+BOOK_GLOSSARY = {
+    'Genesis': {
+        # GLOSSARY words with a different sense in Genesis
+        'bare': 'bore (gave birth to); carried',
+        'entreated': 'treated ("entreated Abram well" = treated him well)',
+        'offended': 'wronged, sinned against',
+        'savour': 'smell, aroma ("sweet savour" = pleasing aroma)',
+        'verily': 'truly, surely',
+        'uppermost': 'top, highest',
+        'straitly': 'closely, in detail',
+        'custom': 'way, manner ("the custom of women" = her monthly period)',
+        'tribute': 'forced labour ("a servant unto tribute" = put to forced labour)',
+        'brethren': 'brothers; also relatives, kinsmen ("we be brethren" = we are family)',
+        'meat': 'food (of any kind)',
+        # words not in GLOSSARY
+        'whales': 'great sea creatures (Hebrew tannînim)',
+        'firmament': 'expanse, the sky (Hebrew rāqîaʿ, "something spread out")',
+        'replenish': 'fill (not "refill")',
+        'bdellium': 'a fragrant resin (or possibly pearls)',
+        'onyx': 'a precious stone (Hebrew šōham)',
+        'compasseth': 'goes around, encircles', 'compassed': 'surrounded',
+        'subtil': 'crafty, cunning', 'enmity': 'hostility, hatred',
+        'tiller': 'farmer ("tiller of the ground")',
+        'firstlings': 'firstborn animals (of the flock)',
+        'vagabond': 'wanderer',
+        'instructer': 'forger ("an instructer of every artificer" = a forger of every kind of tool)',
+        'artificer': 'tool, instrument (of bronze and iron)',
+        'begat': 'became the father of', 'beget': 'father, become the father of',
+        'begettest': 'father, become the father of',
+        'gopher': 'an unknown kind of wood (Hebrew gōper), perhaps cypress',
+        'sevens': 'in sevens (seven of each kind, or seven pairs)',
+        'asswaged': 'went down, subsided', 'abated': 'went down, decreased',
+        'pluckt': 'plucked, picked', 'seedtime': 'sowing time',
+        'isles': 'coastlands, distant shores',
+        'slime': 'tar, bitumen (asphalt)', 'slimepits': 'tar pits (pits of bitumen)',
+        'morter': 'mortar', 'confound': 'confuse, mix up',
+        'betwixt': 'between', 'whither': 'where, to which place',
+        'possessor': 'owner (Hebrew qōnēh, also "maker, creator")',
+        'tithes': 'a tenth (of everything)',
+        'shoelatchet': 'sandal strap',
+        'herdmen': 'herdsmen', 'menservants': 'male servants',
+        'womenservants': 'female servants', 'maidservants': 'female servants',
+        'handmaid': 'female servant, slave girl', 'handmaids': 'female servants, slave girls',
+        'handmaidens': 'female servants, slave girls',
+        'bondwoman': 'slave woman', 'bondman': 'slave', 'bondmen': 'slaves',
+        'peradventure': 'perhaps, maybe',
+        'fourscore': 'eighty (four times twenty)', 'threescore': 'sixty (three times twenty)',
+        'sojourn': SOJOURN, 'sojourned': 'lived as a foreigner, stayed for a while',
+        'sojourner': 'foreign resident', 'stead': 'place ("in his stead" = in his place)',
+        'fetcht': 'fetched, brought', 'bowshot': 'the distance an arrow flies',
+        'aileth': 'troubles ("what aileth thee" = what is wrong with you)',
+        'buryingplace': 'burial place, grave',
+        'intreat': 'plead (on someone\'s behalf)',
+        'intreated': 'prayed, pleaded ("was intreated of him" = answered his prayer)',
+        'ungirded': 'unharnessed, took the loads off (the camels)',
+        'provender': 'fodder, animal feed', 'betimes': 'early (in the morning)',
+        'lentiles': 'lentils', 'pottage': 'stew, thick soup', 'sod': 'boiled, cooked',
+        'venison': 'game (meat from hunting), not only deer',
+        'savoury': 'tasty, well-seasoned ("savoury meat" = a tasty dish)',
+        'kid': 'young goat', 'kids': 'young goats',
+        'supplanted': 'tripped up, cheated (a play on Jacob\'s name, "heel-grabber")',
+        'cunning': 'skilful', 'wot': 'know', 'wotteth': 'knows',
+        'favoured': 'looking ("well favoured" = good-looking; "ill favoured" = ugly)',
+        'mandrakes': 'a plant whose root was believed to help women conceive',
+        'ringstraked': 'striped, with rings or streaks (on the legs)',
+        'grisled': 'spotted, dappled', 'strakes': 'streaks, stripes', 'pilled': 'peeled',
+        'chesnut': 'plane tree (Hebrew ʿarmôn), not a chestnut',
+        'gutters': 'watering troughs, channels', 'milch': 'giving milk, nursing',
+        'tabret': 'tambourine', 'chode': 'quarrelled, argued',
+        'strove': 'quarrelled, contended',
+        'unawares': 'without (him) knowing, secretly',
+        'yesternight': 'last night', 'vail': 'veil', 'booths': 'shelters (made of branches)',
+        'dukes': 'chiefs, clan leaders', 'overdrive': 'drive too hard',
+        'requite': 'repay, pay back', 'surety': 'guarantee, pledge ("of a surety" = certainly; "be surety" = guarantee)',
+        'communed': 'talked, spoke together', 'communing': 'talking',
+        'hearken': 'listen (and obey)', 'hearkened': 'listened (and obeyed)',
+        'builded': 'built', 'hasted': 'hurried', 'sware': 'swore (an oath)',
+        'digged': 'dug', 'forgat': 'forgot', 'gat': 'got, went ("gat him up" = got up)',
+        'stript': 'stripped', 'laded': 'loaded', 'lade': 'load',
+        'wroth': 'angry', 'eventide': 'evening', 'kine': 'cows',
+        'obeisance': 'a deep bow (to show respect)',
+        'merchantmen': 'merchants, traders', 'traffick': 'trade, do business',
+        'spicery': 'spices', 'beguiled': 'deceived', 'harlot': 'prostitute',
+        'whoredom': 'prostitution, sexual immorality',
+        'butler': 'cupbearer (the king\'s wine steward)', 'butlers': 'cupbearers',
+        'butlership': 'office of cupbearer', 'bakemeats': 'baked goods, pastries',
+        'rank': 'full, plump (healthy)',
+        'fatfleshed': 'fat, plump', 'leanfleshed': 'thin, gaunt',
+        'vestures': 'garments, clothing',
+        'signet': 'seal, signet ring (used to sign)',
+        'earing': 'ploughing', 'dearth': 'famine, scarcity',
+        'tenor': 'content, substance (of what was said)',
+        'messes': 'portions (of food)', 'dainties': 'delicacies, rich food',
+        'divineth': 'practises divination, finds out by omens',
+        'nought': 'nothing', 'espied': 'saw, spotted', 'endued': 'endowed, gifted',
+        'innocency': 'innocence', 'selfwill': 'stubbornness, wilfulness',
+        'waxen': 'grown, become ("waxen old" = grown old)',
+        'overspread': 'populated (spread over)',
+        'wittingly': 'deliberately, on purpose',
+        'nativity': 'birth ("land of his nativity" = his birthplace)',
+        'kindred': 'relatives, family; homeland',
+        'loins': 'hips, waist; the body as the source of descendants',
+        'bowels': 'insides: the womb or body ("out of thine own bowels" = your own child), or the heart as the seat of feelings',
+        'yearn': 'grow warm ("his bowels did yearn" = he was deeply moved)',
+        'lien': 'lain ("lien with" = slept with)',
+        'lighted': 'got down (from a camel); came upon (a place)',
+        'hindermost': 'last, at the rear', 'tidings': 'news', 'yonder': 'over there',
+        'travail': 'labour (in childbirth)', 'travailed': 'was in labour, went into labour',
+        'shekel': 'a weight of silver (about 11 grams), later a coin',
+        'shekels': 'weights of silver (about 11 grams each), later coins',
+        'cubits': 'about 18 inches (45 cm) each, the length of a forearm',
+        'husbandman': 'farmer', 'fowl': 'birds (any flying creature)',
+        'progenitors': 'ancestors', 'befall': 'happen (to)', 'befell': 'happened (to)',
+        'whereof': 'of which', 'whereon': 'on which', 'whensoever': 'whenever',
+        'whomsoever': 'whomever',
+        'couching': 'lying down, crouching', 'couched': 'lay down, crouched',
+        'whelp': 'cub', 'ravin': 'tear (its prey), devour',
+        'lawgiver': 'ruler\'s staff, sceptre (Hebrew məḥōqēq); or a lawgiver',
+        'habitations': 'dwellings, places where they lived',
+        'grove': 'a tamarisk tree (Hebrew ʾēšel)',
+    },
+}
+
 # Words noted only where OVERRIDE lists them. 'devil' is "the devil" (diabolos)
 # except where the Greek is daimonion (a demon).
 CONTEXT = {'meet', 'borders', 'suffer', 'suffered', 'thought', 'watch', 'room', 'rooms',
            'ear', 'ears', 'idle', 'debtor', 'ought', 'let', 'generation', 'palace', 'hall',
            'band', 'fellows', 'evil', 'repented', 'canaanite', 'issue', 'flax', 'strain',
-           'council', 'corrupt', 'prevented', 'single', 'away', 'devil'}
+           'council', 'corrupt', 'prevented', 'single', 'away', 'devil',
+           'generations', 'bands', 'clave', 'repenteth', 'plain', 'tender', 'lightly'}
 
 ALLOW = 'allow, permit'
 NO_THOUGHT = '"take no thought" = do not be anxious, do not worry'
 DEMON = 'demon, evil spirit (Greek daimonion)'
 DIVORCE = '"put away" = divorce'
+TOLEDOT = 'family history, account (Hebrew tôlədôt): "these are the generations of" = this is the story of'
+HELP_MEET = 'suitable ("an help meet for him" = a helper suitable for him)'
+EARS = 'heads (of grain)'
 OVERRIDE = {
     'Matthew': {
         (1, 1): {'generation': 'family history, record of ancestry'},
@@ -295,6 +425,43 @@ OVERRIDE = {
         (27, 66): {'watch': 'guard (of soldiers)'},
         (28, 11): {'watch': 'guard (of soldiers)'},
     },
+    'Genesis': {
+        (2, 4): {'generations': TOLEDOT},
+        (2, 18): {'meet': HELP_MEET},
+        (2, 20): {'meet': HELP_MEET},
+        (5, 1): {'generations': TOLEDOT},
+        (6, 6): {'repented': 'was sorry, grieved (Hebrew nāḥam), not "turned from sin"'},
+        (6, 7): {'repenteth': 'grieves ("it repenteth me" = I am sorry, Hebrew nāḥam)'},
+        (6, 9): {'generations': TOLEDOT + '; "perfect in his generations" = blameless among the people of his time'},
+        (10, 1): {'generations': TOLEDOT},
+        (10, 32): {'generations': 'family lines, genealogies'},
+        (11, 10): {'generations': TOLEDOT},
+        (11, 27): {'generations': TOLEDOT},
+        (20, 6): {'suffered': 'allowed'},
+        (22, 3): {'clave': 'split (the wood)'},
+        (25, 12): {'generations': TOLEDOT},
+        (25, 13): {'generations': 'family lines (in order of birth)'},
+        (25, 19): {'generations': TOLEDOT},
+        (25, 27): {'plain': 'quiet, mild (Hebrew tām, "complete, blameless")'},
+        (26, 10): {'lightly': 'easily'},
+        (29, 17): {'tender': 'weak, dull ("tender eyed" = with weak or dull eyes; the Hebrew may also mean "soft, gentle")'},
+        (31, 7): {'suffered': 'allowed'},
+        (31, 28): {'suffered': 'allowed'},
+        (32, 7): {'bands': 'camps, companies (of people and flocks)'},
+        (32, 10): {'bands': 'camps, companies (of people and flocks)'},
+        (34, 3): {'clave': 'clung, was deeply attached'},
+        (36, 1): {'generations': TOLEDOT},
+        (36, 9): {'generations': TOLEDOT},
+        (37, 2): {'generations': TOLEDOT},
+        (39, 6): {'ought': 'anything (= aught)'},
+        (41, 5): {'ears': EARS}, (41, 6): {'ears': EARS}, (41, 7): {'ears': EARS},
+        (41, 22): {'ears': EARS}, (41, 23): {'ears': EARS}, (41, 24): {'ears': EARS},
+        (41, 26): {'ears': EARS}, (41, 27): {'ears': EARS},
+        (44, 15): {'divine': 'find things out by divination (omens)'},
+        (47, 18): {'ought': 'anything (= aught)'},
+        (48, 6): {'issue': 'offspring, children'},
+        (49, 5): {'habitations': 'perhaps "swords" or "plans" (the Hebrew mekērâ is uncertain)'},
+    },
 }
 
 PUNCT = '.,;:?!()“”"‘’\'—-'
@@ -316,6 +483,7 @@ def notes_for_book(book):
     d = json.load(open(os.path.join(ROOT, 'public', 'data', 'bibles', 'kjv-strong', f'{no}.json'),
                        encoding='utf-8'))
     over = OVERRIDE.get(en, {})
+    gloss = {**GLOSSARY, **BOOK_GLOSSARY.get(en, {})}
     out = {}
     for ch, vv in d['w'].items():
         for i, toks in enumerate(vv):
@@ -338,7 +506,7 @@ def notes_for_book(book):
                     elif w in CONTEXT:
                         continue
                     else:
-                        df = GLOSSARY.get(w)
+                        df = gloss.get(w)
                     if not df:
                         continue
                     seen.add(w)
