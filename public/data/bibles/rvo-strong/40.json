@@ -397,18 +397,18 @@
       "Y conociendo Jesús sus pensamientos, les dijo: Todo reino dividido contra sí mismo queda desolado, y toda ciudad o casa dividida contra sí misma no permanecerá.",
       "Y si Satanás echa fuera a Satanás, contra sí mismo está dividido; ¿cómo, pues, permanecerá su reino?",
       "Y si yo por Belcebú echo fuera los demonios, ¿por quién los echan vuestros hijos? Por tanto, ellos serán vuestros jueces.",
-      "Y si por espíritu de Dios yo echo fuera los demonios, ciertamente ha llegado a vosotros el reino de Dios.",
-      "Porque, ¿cómo puede alguno entrar en la casa del valiente, y saquear sus alhajas, si primero no prendiere al valiente? y entonces saqueará su casa.",
-      "El que no es conmigo, contra mí es; y el que conmigo no recoge, derrama.",
-      "Por tanto os digo: Todo pecado y blasfemia será perdonado a los hombres: pero la blasfemia contra el Espíritu no será perdonada a los hombres.",
-      "Y cualquiera que hablare contra el Hijo del hombre, le será perdonado: pero cualquiera que hablare contra el Espíritu Santo, no le será perdonado, ni en este siglo, ni en el venidero.",
-      "O haced el árbol bueno, y su fruto bueno, o haced el árbol corrompido, y su fruto dañado; porque por el fruto es conocido el árbol.",
-      "Generación de víboras, ¿cómo podéis hablar bien, siendo malos? porque de la abundancia del corazón habla la boca.",
-      "El hombre bueno del buen tesoro del corazón saca buenas cosas: y el hombre malo del mal tesoro saca malas cosas.",
-      "Pero yo os digo, que toda palabra ociosa que hablaren los hombres, de ella darán cuenta en el día del juicio.",
+      "Pero si yo por el Espíritu de Dios echo fuera los demonios, entonces el reino de Dios ha llegado a vosotros.",
+      "Porque, ¿cómo puede uno entrar a la casa del hombre fuerte, y saquear sus bienes, si primero no ata al hombre fuerte? Y entonces podrá saquear su casa.",
+      "El que no es conmigo, contra mí es; y el que conmigo no recoge, desparrama.",
+      "Por tanto os digo: Todo pecado y blasfemia será perdonado a los hombres; pero la blasfemia contra el Espíritu no les será perdonada a los hombres.",
+      "Y cualquiera que hablare contra el Hijo del hombre, le será perdonado; pero cualquiera que hablare contra el Espíritu Santo, no le será perdonado, ni en este siglo ni en el venidero.",
+      "O haced el árbol bueno, y su fruto bueno, o haced el árbol malo, y su fruto malo; porque por el fruto se conoce el árbol.",
+      "¡Generación de víboras! ¿Cómo podéis hablar lo bueno, siendo malos? Porque de la abundancia del corazón habla la boca.",
+      "El hombre bueno, del buen tesoro del corazón saca buenas cosas; y el hombre malo, del mal tesoro saca malas cosas.",
+      "Pero yo os digo que toda palabra ociosa que hablaren los hombres, de ella darán cuenta en el día del juicio.",
       "Porque por tus palabras serás justificado, y por tus palabras serás condenado.",
       "Entonces respondieron algunos de los escribas y de los Fariseos, diciendo: Maestro, deseamos ver de ti señal.",
-      "Y él respondió, y les dijo: La generación mala y adulterina demanda señal; pero señal no le será dada, sino la señal de Jonás profeta.",
+      "Pero Él respondió, y les dijo: La generación mala y adúltera demanda señal; mas señal no le será dada, sino la señal del profeta Jonás.",
       "Porque como estuvo Jonás en el vientre de la ballena tres días y tres noches, así estará el Hijo del hombre en el corazón de la tierra tres días y tres noches.",
       "Los hombres de Nínive se levantarán en el juicio con esta generación, y la condenarán; porque ellos se arrepintieron a la predicación de Jonás; y he aquí más que Jonás en este lugar.",
       "La reina del Austro se levantará en el juicio con esta generación, y la condenará; porque vino de los fines de la tierra para oir la sabiduría de Salomón: y he aquí más que Salomón en este lugar.",
@@ -36047,7 +36047,7 @@
       ],
       [
         {
-          "t": "Y",
+          "t": "Pero",
           "s": "G1161",
           "m": "CONJ",
           "g": "δε"
@@ -36059,13 +36059,19 @@
           "g": "ει"
         },
         {
+          "t": "yo",
+          "s": "G1473",
+          "m": "P-1NS",
+          "g": "εγω"
+        },
+        {
           "t": "por",
           "s": "G1722",
           "m": "PREP",
           "g": "εν"
         },
         {
-          "t": "espíritu",
+          "t": "el Espíritu",
           "s": "G4151",
           "m": "N-DSN",
           "g": "πνευματι"
@@ -36075,12 +36081,6 @@
           "s": "G2316",
           "m": "N-GSM",
           "g": "θεου"
-        },
-        {
-          "t": "yo",
-          "s": "G1473",
-          "m": "P-1NS",
-          "g": "εγω"
         },
         {
           "t": "echo fuera",
@@ -36099,10 +36099,22 @@
           "g": "δαιμονια"
         },
         {
-          "t": "ciertamente",
+          "t": "entonces",
           "s": "G686",
           "m": "PRT",
           "g": "αρα"
+        },
+        {
+          "t": "el reino",
+          "s": "G932",
+          "m": "N-NSF",
+          "g": "βασιλεια"
+        },
+        {
+          "t": "de Dios",
+          "s": "G2316",
+          "m": "N-GSM",
+          "g": "θεου"
         },
         {
           "t": "ha llegado",
@@ -36117,20 +36129,8 @@
           "g": "εφ"
         },
         {
-          "t": "vosotros",
+          "t": "vosotros.",
           "s": "G5209"
-        },
-        {
-          "t": "el reino",
-          "s": "G932",
-          "m": "N-NSF",
-          "g": "βασιλεια"
-        },
-        {
-          "t": "de Dios.",
-          "s": "G2316",
-          "m": "N-GSM",
-          "g": "θεου"
         }
       ],
       [
@@ -36153,7 +36153,7 @@
           "g": "δυναται"
         },
         {
-          "t": "alguno",
+          "t": "uno",
           "s": "G5100",
           "m": "X-NSM",
           "g": "τις"
@@ -36165,7 +36165,7 @@
           "g": "εισελθειν"
         },
         {
-          "t": "en",
+          "t": "a",
           "s": "G1519",
           "m": "PREP",
           "g": "εις"
@@ -36185,8 +36185,10 @@
           "s": "G3588"
         },
         {
-          "t": "valiente,",
-          "s": "G2478"
+          "t": "hombre fuerte,",
+          "s": "G2478",
+          "m": "A-GSM",
+          "g": "ισχυρου"
         },
         {
           "t": "y",
@@ -36207,7 +36209,7 @@
           "g": "αυτου"
         },
         {
-          "t": "alhajas,",
+          "t": "bienes,",
           "s": "G4632",
           "m": "N-APN",
           "g": "σκευη"
@@ -36229,19 +36231,19 @@
           "s": "G3361"
         },
         {
-          "t": "prendiere",
+          "t": "ata",
           "s": "G1210",
           "m": "V-AAS-3S",
           "g": "δηση"
         },
         {
-          "t": "al valiente?",
+          "t": "al hombre fuerte?",
           "s": "G2478",
-          "m": "A-ASM",
-          "g": "ισχυρον"
+          "m": "A-GSM",
+          "g": "ισχυρου"
         },
         {
-          "t": "y",
+          "t": "Y",
           "s": "G2532",
           "m": "CONJ",
           "g": "και"
@@ -36253,10 +36255,10 @@
           "g": "τοτε"
         },
         {
-          "t": "saqueará",
+          "t": "podrá saquear",
           "s": "G1283",
-          "m": "V-FAI-3S",
-          "g": "διαρπασει"
+          "m": "V-AAN",
+          "g": "διαρπασαι"
         },
         {
           "t": "su",
@@ -36331,7 +36333,7 @@
           "g": "συναγων"
         },
         {
-          "t": "derrama.",
+          "t": "desparrama.",
           "s": "G4650",
           "m": "V-PAI-3S",
           "g": "σκορπιζει"
@@ -36393,7 +36395,7 @@
           "s": "G3588"
         },
         {
-          "t": "hombres:",
+          "t": "hombres;",
           "s": "G444",
           "m": "N-DPM",
           "g": "ανθρωποις"
@@ -36431,7 +36433,7 @@
           "g": "ουκ"
         },
         {
-          "t": "será perdonada",
+          "t": "les será perdonada",
           "s": "G863",
           "m": "V-FPI-3S",
           "g": "αφεθησεται"
@@ -36501,7 +36503,7 @@
           "g": "αυτω"
         },
         {
-          "t": "será perdonado:",
+          "t": "será perdonado;",
           "s": "G863",
           "m": "V-FPI-3S",
           "g": "αφεθησεται"
@@ -36583,7 +36585,7 @@
           "s": "G5129"
         },
         {
-          "t": "siglo,",
+          "t": "siglo",
           "s": "G165",
           "m": "N-DSM",
           "g": "αιωνι"
@@ -36687,7 +36689,7 @@
           "g": "δενδρον"
         },
         {
-          "t": "corrompido,",
+          "t": "malo,",
           "s": "G4550",
           "m": "A-ASN",
           "g": "σαπρον"
@@ -36711,7 +36713,7 @@
           "g": "καρπου"
         },
         {
-          "t": "dañado;",
+          "t": "malo;",
           "s": "G4550",
           "m": "A-ASM",
           "g": "σαπρον"
@@ -36739,7 +36741,7 @@
           "g": "καρπου"
         },
         {
-          "t": "es conocido",
+          "t": "se conoce",
           "s": "G1097",
           "m": "V-PPI-3S",
           "g": "γινωσκεται"
@@ -36757,19 +36759,19 @@
       ],
       [
         {
-          "t": "Generación",
+          "t": "¡Generación",
           "s": "G1081",
           "m": "N-VPN",
           "g": "γεννηματα"
         },
         {
-          "t": "de víboras,",
+          "t": "de víboras!",
           "s": "G2191",
           "m": "N-GPF",
           "g": "εχιδνων"
         },
         {
-          "t": "¿cómo",
+          "t": "¿Cómo",
           "s": "G4459",
           "m": "ADV-I",
           "g": "πως"
@@ -36787,7 +36789,7 @@
           "g": "λαλειν"
         },
         {
-          "t": "bien,",
+          "t": "lo bueno,",
           "s": "G18",
           "m": "A-APN",
           "g": "αγαθα"
@@ -36803,7 +36805,7 @@
           "g": "πονηροι"
         },
         {
-          "t": "porque",
+          "t": "Porque",
           "s": "G1063",
           "m": "CONJ",
           "g": "γαρ"
@@ -36863,7 +36865,7 @@
           "g": "ανθρωπος"
         },
         {
-          "t": "bueno",
+          "t": "bueno,",
           "s": "G18",
           "m": "A-NSM",
           "g": "αγαθος"
@@ -36905,13 +36907,10 @@
           "g": "εκβαλλει"
         },
         {
-          "t": "buenas",
+          "t": "buenas cosas;",
           "s": "G18",
-          "m": "A-APN",
-          "g": "αγαθα"
-        },
-        {
-          "t": "cosas:"
+          "m": "A-NSM",
+          "g": "αγαθος"
         },
         {
           "t": "y",
@@ -36930,7 +36929,7 @@
           "g": "ανθρωπος"
         },
         {
-          "t": "malo",
+          "t": "malo,",
           "s": "G4190",
           "m": "A-NSM",
           "g": "πονηρος"
@@ -36981,7 +36980,7 @@
           "s": "G5213"
         },
         {
-          "t": "digo,",
+          "t": "digo",
           "s": "G3004",
           "m": "V-PAI-1S",
           "g": "λεγω"
@@ -37207,13 +37206,19 @@
       ],
       [
         {
-          "t": "Y",
+          "t": "Pero",
           "s": "G1161",
           "m": "CONJ",
           "g": "δε"
         },
         {
-          "t": "él respondió,",
+          "t": "Él",
+          "s": "G3588",
+          "m": "T-NSM",
+          "g": "ο"
+        },
+        {
+          "t": "respondió,",
           "s": "G611",
           "m": "V-AOP-NSM",
           "g": "αποκριθεις"
@@ -37253,7 +37258,7 @@
           "g": "και"
         },
         {
-          "t": "adulterina",
+          "t": "adúltera",
           "s": "G3428",
           "m": "N-NSF",
           "g": "μοιχαλις"
@@ -37271,7 +37276,7 @@
           "g": "σημειον"
         },
         {
-          "t": "pero",
+          "t": "mas",
           "s": "G2532",
           "m": "CONJ",
           "g": "και"
@@ -37317,16 +37322,16 @@
           "g": "σημειον"
         },
         {
-          "t": "de Jonás",
-          "s": "G2495",
-          "m": "N-GSM",
-          "g": "ιωνα"
-        },
-        {
-          "t": "profeta.",
+          "t": "del profeta",
           "s": "G4396",
           "m": "N-GSM",
           "g": "προφητου"
+        },
+        {
+          "t": "Jonás.",
+          "s": "G2495",
+          "m": "N-GSM",
+          "g": "ιωνα"
         }
       ],
       [

@@ -1186,3 +1186,5 @@
 - 2026-12-29: scripts/rvo/transform.py: manual edits can match a word split across joined tokens (new _find_phrase; e.g. Mt 12:15 'sabiéndolo' = 'sabiéndo' G1097 + 'lo' G846). Rebuilt rvo-strong.
 - 2026-12-29: Archaic-word notes for KJV Genesis: arcaismos_kjv.py gains BOOK_GLOSSARY (per-book definitions; Genesis ~200 words) and Genesis OVERRIDE entries (generations/toledot, help meet, ears of corn, clave, bands, etc.); ran for Genesis (950 notes, 733 verses) + aplicar.py. Matthew unchanged.
 - 2026-12-29: arcaismos_kjv.py: 'begat' removed from the Genesis glossary; reran for Genesis + aplicar.py.
+- 2026-12-29: ediciones-manuales.json: Mateo 12:28 RVO reworded ('Pero si yo por el Espíritu de Dios echo fuera los demonios, entonces el reino de Dios ha llegado a vosotros.'), every word tagged; transform.py rebuilt.
+- 2026-12-29: ediciones-manuales.json: Mateo 12:29 RVO (hombre fuerte, bienes, ata, 'podrá' supplied in italics); transform.py rebuilt.
