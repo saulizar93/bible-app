@@ -388,15 +388,15 @@
       "y les encargó que no lo diesen a conocer;",
       "para que se cumpliese lo que fue dicho por el profeta Isaías, cuando dijo:",
       "He aquí mi siervo, a quien he escogido; mi Amado, en quien se agrada mi alma; Pondré mi Espíritu sobre Él, y a los Gentiles anunciará juicio.",
-      "No contenderá, ni voceará: ni nadie oirá en las calles su voz.",
-      "La caña cascada no quebrará, y el pábilo que humea no apagará, hasta que saque a victoria el juicio.",
-      "Y en su nombre esperarán los Gentiles.",
-      "Entonces fue traído a él un endemoniado, ciego y mudo, y le sanó; de tal manera, que el ciego y mudo hablaba y veía.",
-      "Y todas las gentes estaban atónitas, y decían: ¿Será éste aquel Hijo de David?",
-      "Pero los Fariseos, oyéndolo, decían: Este no echa fuera los demonios, sino por Belcebú, príncipe de los demonios.",
-      "Y Jesús, como sabía los pensamientos de ellos, les dijo: Todo reino dividido contra sí mismo, es desolado; y toda ciudad o casa dividida contra sí misma, no permanecerá.",
+      "No contenderá, ni voceará; ni nadie oirá en las calles su voz.",
+      "La caña cascada no quebrará, y el pábilo que humea no apagará, hasta que haga prevalecer la justicia.",
+      "Y en su nombre pondrán su esperanza las naciones.",
+      "Entonces fue traído a Él un endemoniado, ciego y mudo; y le sanó, de tal manera que el ciego y mudo hablaba y veía.",
+      "Y toda la gente estaba maravillada, y decía: ¿Será éste aquel Hijo de David?",
+      "Pero los Fariseos, al oírlo, decían: Éste no echa fuera los demonios sino por Belcebú, príncipe de los demonios.",
+      "Y conociendo Jesús sus pensamientos, les dijo: Todo reino dividido contra sí mismo queda desolado, y toda ciudad o casa dividida contra sí misma no permanecerá.",
       "Y si Satanás echa fuera a Satanás, contra sí mismo está dividido; ¿cómo, pues, permanecerá su reino?",
-      "Y si yo por Belcebú echo fuera los demonios, ¿vuestros hijos por quién los echan? Por tanto, ellos serán vuestros jueces.",
+      "Y si yo por Belcebú echo fuera los demonios, ¿por quién los echan vuestros hijos? Por tanto, ellos serán vuestros jueces.",
       "Y si por espíritu de Dios yo echo fuera los demonios, ciertamente ha llegado a vosotros el reino de Dios.",
       "Porque, ¿cómo puede alguno entrar en la casa del valiente, y saquear sus alhajas, si primero no prendiere al valiente? y entonces saqueará su casa.",
       "El que no es conmigo, contra mí es; y el que conmigo no recoge, derrama.",
@@ -16751,7 +16751,7 @@
           "s": "G3126",
           "m": "N-DSM",
           "g": "μαμμωνα",
-          "n": "Mammon (mamona): Del arameo māmōnā, que significa «riquezas», «dinero», «bienes» o «propiedades». En Mateo 6:24, Jesús personifica las riquezas como un amo que compite con Dios por la lealtad del ser humano. Representa el poder que los bienes materiales pueden ejercer sobre una persona cuando estos se convierten en el objeto principal de su confianza, amor y servicio. En los cómics de Hellblazer de DC, Mammon aparece como un archidemonio asociado con el lucro y la avaricia."
+          "n": "«Mammon (mamona)»: Del arameo māmōnā, que significa «riquezas», «dinero», «bienes» o «propiedades». En Mateo 6:24, Jesús personifica las riquezas como un amo que compite con Dios por la lealtad del ser humano. Representa el poder que los bienes materiales pueden ejercer sobre una persona cuando estos se convierten en el objeto principal de su confianza, amor y servicio. En los cómics de Hellblazer de DC, Mammon aparece como un archidemonio asociado con el lucro y la avaricia."
         }
       ],
       [
@@ -35270,7 +35270,7 @@
           "g": "ουδε"
         },
         {
-          "t": "voceará:",
+          "t": "voceará;",
           "s": "G2905",
           "m": "V-FAI-3S",
           "g": "κραυγασει"
@@ -35333,7 +35333,8 @@
           "t": "cascada",
           "s": "G4937",
           "m": "V-RPP-ASM",
-          "g": "συντετριμμενον"
+          "g": "συντετριμμενον",
+          "n": "«cascada»: agrietada, trizada, quebrada o desgastada;"
         },
         {
           "t": "no",
@@ -35357,7 +35358,8 @@
           "t": "el pábilo",
           "s": "G3043",
           "m": "N-ASN",
-          "g": "λινον"
+          "g": "λινον",
+          "n": "«pábilo»: mecha de fibras que absorbe el combustible para mantener la llama."
         },
         {
           "t": "que humea",
@@ -35388,29 +35390,23 @@
           "s": "G302"
         },
         {
-          "t": "saque",
+          "t": "haga",
           "s": "G1544",
           "m": "V-2AAS-3S",
           "g": "εκβαλη"
         },
         {
-          "t": "a",
-          "s": "G1519",
-          "m": "PREP",
-          "g": "εις"
-        },
-        {
-          "t": "victoria",
+          "t": "prevalecer",
           "s": "G3534",
           "m": "N-ASN",
           "g": "νικος"
         },
         {
-          "t": "el",
+          "t": "la",
           "s": "G3588"
         },
         {
-          "t": "juicio.",
+          "t": "justicia.",
           "s": "G2920",
           "m": "N-ASF",
           "g": "κρισιν"
@@ -35442,14 +35438,16 @@
           "g": "ονοματι"
         },
         {
-          "t": "esperarán",
+          "t": "pondrán su esperanza",
           "s": "G1679",
           "m": "V-FAI-3P-ATT",
           "g": "ελπιουσιν"
         },
         {
-          "t": "los Gentiles.",
-          "s": "G1483"
+          "t": "las naciones.",
+          "s": "G1484",
+          "m": "N-NPN",
+          "g": "εθνη"
         }
       ],
       [
@@ -35466,7 +35464,7 @@
           "g": "προσηνεχθη"
         },
         {
-          "t": "a él",
+          "t": "a Él",
           "s": "G846",
           "m": "P-DSM",
           "g": "αυτω"
@@ -35490,7 +35488,7 @@
           "g": "και"
         },
         {
-          "t": "mudo,",
+          "t": "mudo;",
           "s": "G2974",
           "m": "A-NSM",
           "g": "κωφος"
@@ -35508,13 +35506,13 @@
           "g": "αυτον"
         },
         {
-          "t": "sanó;",
+          "t": "sanó,",
           "s": "G2323",
           "m": "V-AAI-3S",
           "g": "εθεραπευσεν"
         },
         {
-          "t": "de tal manera,",
+          "t": "de tal manera",
           "s": "G5620",
           "m": "CONJ",
           "g": "ωστε"
@@ -35568,23 +35566,23 @@
           "g": "και"
         },
         {
-          "t": "todas",
+          "t": "toda",
           "s": "G3956",
           "m": "A-NPM",
           "g": "παντες"
         },
         {
-          "t": "las",
+          "t": "la",
           "s": "G3588"
         },
         {
-          "t": "gentes",
+          "t": "gente",
           "s": "G3793",
           "m": "N-NPM",
           "g": "οχλοι"
         },
         {
-          "t": "estaban atónitas,",
+          "t": "estaba maravillada,",
           "s": "G1839",
           "m": "V-IMI-3P",
           "g": "εξισταντο"
@@ -35596,7 +35594,7 @@
           "g": "και"
         },
         {
-          "t": "decían:",
+          "t": "decía:",
           "s": "G3004",
           "m": "V-IAI-3P",
           "g": "ελεγον"
@@ -35648,7 +35646,7 @@
           "g": "φαρισαιοι"
         },
         {
-          "t": "oyéndolo,",
+          "t": "al oírlo,",
           "s": "G191",
           "m": "V-AAP-NPM",
           "g": "ακουσαντες"
@@ -35658,7 +35656,7 @@
           "s": "G2036"
         },
         {
-          "t": "Este",
+          "t": "Éste",
           "s": "G3778",
           "m": "D-NSM",
           "g": "ουτος"
@@ -35680,7 +35678,7 @@
           "s": "G3588"
         },
         {
-          "t": "demonios,",
+          "t": "demonios",
           "s": "G1140",
           "m": "N-APN",
           "g": "δαιμονια"
@@ -35726,32 +35724,28 @@
           "g": "και"
         },
         {
-          "t": "Jesús,",
-          "s": "G2424",
-          "m": "N-NSM",
-          "g": "ιησους"
-        },
-        {
-          "t": "como sabía",
+          "t": "conociendo",
           "s": "G1492",
           "m": "V-RAP-NSM",
           "g": "ειδως"
         },
         {
-          "t": "los",
-          "s": "G3588"
+          "t": "Jesús",
+          "s": "G2424",
+          "m": "N-NSM",
+          "g": "ιησους"
         },
         {
-          "t": "pensamientos",
-          "s": "G1761",
-          "m": "N-APF",
-          "g": "ενθυμησεις"
-        },
-        {
-          "t": "de ellos,",
+          "t": "sus",
           "s": "G846",
           "m": "P-GPM",
           "g": "αυτων"
+        },
+        {
+          "t": "pensamientos,",
+          "s": "G1761",
+          "m": "N-APF",
+          "g": "ενθυμησεις"
         },
         {
           "t": "les",
@@ -35788,16 +35782,17 @@
           "g": "καθ"
         },
         {
-          "t": "sí mismo,",
+          "t": "sí mismo",
           "s": "G1438",
           "m": "F-3GSF",
           "g": "εαυτης"
         },
         {
-          "t": "es desolado;",
+          "t": "queda desolado,",
           "s": "G2049",
           "m": "V-PPI-3S",
-          "g": "ερημουται"
+          "g": "ερημουται",
+          "n": "«desolado»: vacío, destruido o abandonado"
         },
         {
           "t": "y",
@@ -35842,7 +35837,7 @@
           "g": "καθ"
         },
         {
-          "t": "sí misma,",
+          "t": "sí misma",
           "s": "G1438",
           "m": "F-3GSF",
           "g": "εαυτης"
@@ -35988,17 +35983,7 @@
           "g": "δαιμονια"
         },
         {
-          "t": "¿vuestros",
-          "s": "G5216"
-        },
-        {
-          "t": "hijos",
-          "s": "G5207",
-          "m": "N-NPM",
-          "g": "υιοι"
-        },
-        {
-          "t": "por",
+          "t": "¿por",
           "s": "G1722",
           "m": "PREP",
           "g": "εν"
@@ -36014,10 +35999,20 @@
           "s": "G3588"
         },
         {
-          "t": "echan?",
+          "t": "echan",
           "s": "G1544",
-          "m": "V-PAI-3P",
-          "g": "εκβαλλουσιν"
+          "m": "V-PAI-1S",
+          "g": "εκβαλλω"
+        },
+        {
+          "t": "vuestros",
+          "s": "G5216"
+        },
+        {
+          "t": "hijos?",
+          "s": "G5207",
+          "m": "N-NPM",
+          "g": "υιοι"
         },
         {
           "t": "Por",

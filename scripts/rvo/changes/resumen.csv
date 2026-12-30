@@ -520,8 +520,8 @@ declarado → traducido,"declarado,",traducido,,2
 declarado → traducido,"interpretado,","traducido,",,1
 doncella → joven,doncellas,jóvenes,,23
 doncella → joven,doncella,joven,,9
+edición manual,él,él,,8
 edición manual,y,y,,7
-edición manual,él,él,,7
 edición manual,para,para,,4
 edición manual,pero,mas,,4
 edición manual,"digo,",digo,,3
@@ -1222,6 +1222,23 @@ edición manual,"mi amado,","mi|g3450 amado,|g27",,1
 edición manual,alma:,alma;,,1
 edición manual,pondré mi,pondré|g5087 mi|g3450,,1
 edición manual,"él,","él,",,1
+edición manual,voceará:,voceará;,,1
+edición manual,saque a victoria el juicio.,haga|g1544 prevalecer|g3534 la|g3588 justicia.|g2920,,1
+edición manual,esperarán los gentiles.,pondrán su esperanza|g1679 las naciones.|g1484,,1
+edición manual,"mudo,",mudo;,,1
+edición manual,sanó;,"sanó,",,1
+edición manual,"de tal manera,",de tal manera,,1
+edición manual,todas las gentes,toda|g3956 la|g3588 gente|g3793,,1
+edición manual,"estaban atónitas,","estaba maravillada,",,1
+edición manual,decían:,decía:,,1
+edición manual,"oyéndolo,","al oírlo,",,1
+edición manual,este,éste,,1
+edición manual,"demonios,",demonios,,1
+edición manual,"jesús, como sabía los pensamientos de ellos,","conociendo|g1492 jesús|g2424 sus|g846 pensamientos,|g1761",,1
+edición manual,"sí mismo,",sí mismo,,1
+edición manual,es desolado;,"queda desolado,",,1
+edición manual,"sí misma,",sí misma,,1
+edición manual,¿vuestros hijos por quién los echan?,¿por|g1722 quién|g5101 los|g3588 echan|g1544 vuestros|g5216 hijos?|g5207,,1
 edición manual,sirviéndole:,sirviéndole:|g1247,,1
 edición manual,"otra cosa, en legítima asamblea se pueda decidir.","otra cosa,|g2087 en|g1722 legítima|g1772 asamblea|g1577 se pueda decidir.|g1956",,1
 edición manual,con la cual nos hizo aceptos en el amado:,con|g1722 la cual|g3739 nos|g1473 hizo aceptos|g5487 en|g1722 el amado:|g25,,1
@@ -4431,9 +4448,10 @@ tetragrámaton (Dios/Señor) → YHWH,"alegres á dios,","alegres á yhwh,",,1
 tetragrámaton (Dios/Señor) → YHWH,dios!,yhwh!,,1
 tetragrámaton (Dios/Señor) → YHWH,"al señor,","a yhwh,",,1
 token sin texto,y,,el número Strong se perdió en este versículo,4
+token sin texto,los,,el número Strong se perdió en este versículo,4
 token sin texto,de,,el número Strong se perdió en este versículo,3
-token sin texto,los,,el número Strong se perdió en este versículo,3
 token sin texto,con,,el número Strong se perdió en este versículo,3
+token sin texto,a,,el número Strong se perdió en este versículo,2
 token sin texto,que,,el número Strong se perdió en este versículo,2
 token sin texto,he aquí,,el número Strong se perdió en este versículo,1
 token sin texto,"jerusalén,",,el número Strong se perdió en este versículo,1
@@ -4452,7 +4470,6 @@ token sin texto,dijeren,,el número Strong se perdió en este versículo,1
 token sin texto,todo mal,,el número Strong se perdió en este versículo,1
 token sin texto,ni,,el número Strong se perdió en este versículo,1
 token sin texto,tanto,,el número Strong se perdió en este versículo,1
-token sin texto,a,,el número Strong se perdió en este versículo,1
 token sin texto,antiguos:,,el número Strong se perdió en este versículo,1
 token sin texto,os,,el número Strong se perdió en este versículo,1
 token sin texto,"hagáis,",,el número Strong se perdió en este versículo,1
@@ -4492,6 +4509,7 @@ token sin texto,qué,,el número Strong se perdió en este versículo,1
 token sin texto,es:,,el número Strong se perdió en este versículo,1
 token sin texto,es en los,,el número Strong se perdió en este versículo,1
 token sin texto,mas,,el número Strong se perdió en este versículo,1
+token sin texto,los gentiles.,,el número Strong se perdió en este versículo,1
 token sin texto,sirviéndole:,,el número Strong se perdió en este versículo,1
 token sin texto,en,,el número Strong se perdió en este versículo,1
 vianda → comida,vianda,comida,,16
