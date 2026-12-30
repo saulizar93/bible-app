@@ -164,6 +164,53 @@ Si un apóstol que predicara otro evangelio sería anatema, también lo es cualq
 
 Y si seguimos la cadena que Roma realmente tiene, no llega limpiamente hasta los apóstoles. Pasa por los papas que Roma misma considera válidos: por la «pornocracia» del siglo X, cuando el papado estaba controlado por Teodora y Marozia, y Sergio III, Juan XI y Juan XII ocuparon el trono; por Benedicto IX, que **vendió** el papado en 1045; por Alejandro VI (Rodrigo Borgia), que compró su elección y tuvo hijos siendo cardenal y siendo papa (vea la página **Historia de la Iglesia**). Esa es la verdadera sucesión del papado romano: una cadena que pasa por hombres que, según la propia norma de los apóstoles, no tenían parte en la fe de los apóstoles (1 Corintios 6:9-10; Gálatas 5:19-21).
 
+### ¿«Un solo cristianismo hasta la Reforma»?
+
+Los apologistas católicos dicen a menudo que durante mil quinientos años hubo una sola Iglesia, la católica, hasta que Lutero la dividió en 1517. La historia dice otra cosa. Siempre hubo cristianos que no pertenecían a Roma, y Roma pasó siglos acallándolos. Los mismos apóstoles lo esperaban: «Porque es necesario que también entre vosotros haya herejías, para que los que son aprobados se manifiesten entre vosotros» (1 Corintios 11:19).
+
+**La misma Roma era monarquiana (unicitaria: un solo monarca)**
+
+Los primeros obispos de Roma cuyas creencias conocemos de verdad no eran trinitarios. **Ceferino** (c. 199–217) confesó «un solo Dios, Jesucristo», y **Calixto** (c. 217–222) enseñaba que el Padre y el Hijo son «un solo espíritu indivisible» y llamaba «diteístas» a los que enseñaban dos personas divinas (Hipólito, _Refutación_ 9.6-7; vea la página **Los primeros obispos de Roma**). Y en esos mismos años Tertuliano, que escribió contra el monarquiano **Praxeas**, admitió que los monarquianos eran la mayoría:
+
+> «Los sencillos, en verdad (no diré imprudentes e ignorantes), que siempre constituyen **la mayoría de los creyentes**, se sobresaltan ante la dispensación (de los Tres en Uno), porque su misma regla de fe los aparta de la pluralidad de dioses del mundo hacia el único Dios verdadero». (_Contra Praxeas_ 3)
+
+**Muchas clases de cristianos en los primeros siglos**
+
+- **Monarquianos** (unicidad): Noeto, Praxeas, Epígono, Cleómenes, Sabelio y los obispos de Roma ya mencionados (finales del siglo II y comienzos del III). Sus adversarios los llamaban «patripasianos» y después «sabelianos».
+- **Monarquianos dinámicos** (adopcionistas), que enseñaban que Jesús era un hombre investido del poder de Dios: **Teódoto** de Bizancio, excomulgado por Víctor de Roma hacia el año 190 (Eusebio, _Historia eclesiástica_ 5.28), y **Pablo de Samosata**, obispo de Antioquía, depuesto en 268.
+- **Marcionitas.** **Marción** (en Roma hacia 140–144) rechazaba el Antiguo Testamento y a su Dios, y aceptaba como Escritura solo un Lucas recortado y diez cartas de Pablo. Sus iglesias tenían sus propios obispos y se extendieron mucho; Justino dice que había arrastrado a «muchos de toda nación» (_Primera Apología_ 26).
+- **Grupos gnósticos** (valentinianos y otros), con sus propios evangelios y maestros.
+- **Montanistas**, seguidores de la «Nueva Profecía» en Frigia, el norte de África y Roma; Tertuliano se unió a ellos.
+- **Novacianos.** En 251 Novaciano fue elegido obispo rival de Roma; su iglesia mantuvo sus propios obispos en muchas ciudades durante siglos.
+- **Donatistas**, durante un tiempo probablemente la mayoría de los cristianos del norte de África (siglos IV y V).
+- **Arrianos.** Después de Nicea (325) gobernaron emperadores arrianos durante décadas, y Jerónimo escribió que «gimió el mundo entero, y se asombró de verse arriano» (_Diálogo contra los luciferianos_ 19). Los godos, los vándalos y los **lombardos** que se apoderaron de Occidente eran cristianos arrianos; los visigodos de España se hicieron católicos apenas en 589.
+- **La Iglesia del Oriente**, que rechazó el Concilio de Éfeso (431) y se extendió por Persia y la India hasta China.
+- **Las iglesias orientales** (copta, etíope, armenia, siríaca), que rechazaron Calcedonia (451).
+- **Los ortodoxos orientales**, separados de Roma desde 1054.
+
+**Disidentes en Occidente antes de Lutero**
+
+- **Pedro de Bruys** rechazaba el bautismo de infantes, la misa, las oraciones por los muertos y la veneración de las cruces; fue **quemado** en Saint-Gilles hacia 1131. Su seguidor **Enrique de Lausana** murió en prisión hacia 1148.
+- **Arnaldo de Brescia** predicaba contra la riqueza y el poder mundano del clero; fue **ahorcado y quemado** en 1155, y sus cenizas fueron arrojadas al Tíber.
+- **Los valdenses** (desde cerca de 1173), seguidores de Pedro Valdo de Lyon, tradujeron la Escritura a la lengua del pueblo y enviaron predicadores laicos. Fueron condenados en 1184, y en Italia también se les llamaba los «Pobres de Lombardía». Fueron perseguidos durante siglos y sobrevivieron en los Alpes.
+- **Los cátaros** del sur de Francia tenían una fe dualista que no era bíblica, pero también muestran que no había un solo cristianismo. Inocencio III convocó una cruzada contra ellos (la cruzada albigense, 1209–1229).
+- **Juan Wycliffe** (muerto en 1384) en Inglaterra tradujo la Biblia al inglés y rechazó la transubstanciación y la autoridad papal. Sus seguidores, los **lolardos**, fueron quemados bajo la ley _De heretico comburendo_ (1401).
+- **Jan Hus** en Bohemia predicó contra las indulgencias y la corrupción del clero. Fue al Concilio de Constanza con una promesa de salvoconducto del emperador, y fue **quemado** el 6 de julio de 1415; su compañero **Jerónimo de Praga** fue quemado en 1416. Se lanzaron cinco cruzadas contra los husitas (1420–1431), y todas fracasaron.
+
+(Los **hugonotes**, los protestantes franceses, vinieron después de comenzada la Reforma. Cuando miles de ellos fueron asesinados en la matanza de San Bartolomé de 1572, el papa Gregorio XIII lo celebró con un _Te Deum_ y mandó acuñar una medalla).
+
+**Cómo les respondió Roma**
+
+- **Quemando los libros.** Constantino mandó quemar los escritos de Arrio y castigar con la muerte a quien los escondiera (Sócrates, _Historia eclesiástica_ 1.9). Teodosio II mandó quemar los libros de Nestorio (435). El Concilio de Constanza condenó al fuego los escritos de Wycliffe y ordenó desenterrar sus huesos; en 1428 el papa Martín V los hizo exhumar, quemar y arrojar a un río. Por eso conocemos a la mayoría de los disidentes solo por lo que sus enemigos escribieron de ellos.
+- **Entregándolos para que los mataran.** El Concilio de Verona (1184) ordenó a los obispos buscar a los herejes y entregarlos al poder secular. El IV Concilio de Letrán (1215, canon 3) dio a quienes combatieran a los herejes la misma indulgencia que a los cruzados de Tierra Santa. Gregorio IX fundó la **Inquisición** papal (1231), e Inocencio IV autorizó la **tortura** (_Ad extirpanda_, 1252).
+- **Y luego afirmando que no había habido nadie más.** Con los disidentes quemados y sus escritos destruidos, era fácil decir que siempre había existido una sola Iglesia.
+
+**Por qué sobrevivió Lutero**
+
+El mensaje de Lutero no era nuevo; él mismo escribió en 1520, después de leer a Hus: «todos somos husitas sin saberlo». Lo diferente fue que estaba **protegido**. En 1521 el Edicto de Worms lo declaró proscrito, a quien cualquiera podía matar, y ordenó quemar sus libros. A Hus también le habían dado un salvoconducto, y lo quemaron de todos modos. Pero el príncipe de Lutero, **Federico el Sabio**, elector de Sajonia, hizo que lo «secuestraran» en el camino de regreso y lo escondieran en el castillo de Wartburg, donde tradujo el Nuevo Testamento al alemán. Luego la imprenta difundió sus escritos más rápido de lo que podían quemarlos. Sin ese príncipe, lo más probable es que Lutero hubiera sido quemado como Hus, sus libros destruidos, y su nombre añadido a la lista de «herejes» que, según Roma, nunca fueron de verdad la Iglesia.
+
+La verdadera iglesia nunca fue una sola institución visible con una sola sede. Siempre ha sido el pueblo que guarda la fe que enseñaron los apóstoles, comoquiera que los poderosos lo llamaran: «Salieron de nosotros, pero no eran de nosotros» (1 Juan 2:19) se dice de los que abandonan la doctrina de los apóstoles, no de los que rehúsan someterse a un obispo.
+
 # 4. El paganismo absorbido
 
 En 601 el papa Gregorio Magno instruyó a los misioneros en Inglaterra que no destruyeran los templos paganos, sino que los rociaran con agua bendita, pusieran en ellos altares y reliquias, y reemplazaran las fiestas de sacrificios paganos con fiestas cristianas, para que el pueblo siguiera acudiendo a «los lugares a los que está acostumbrado» (Beda, _Historia eclesiástica_ 1.30). En 609 el Panteón de Roma, el templo de todos los dioses, fue consagrado como iglesia de **Santa María y los Mártires**. Estatuas, procesiones, santos patronos para cada oficio y ciudad, agua bendita y ofrendas votivas (objeto o acción dedicado a un santo o un lugar sagrado para cumplir un voto) llenaron el espacio que habían ocupado los antiguos dioses (vea **Veneración de imágenes**).
@@ -523,3 +570,4 @@ Jesús le dio a Pedro «las llaves del reino del cielo» (Mateo 16:19), y Pedro 
 - _El Protoevangelio de Santiago_ y _El Evangelio de la infancia de Tomás_ (_Ante-Nicene Fathers_, vol. 8); _Decretum Gelasianum_.
 - Herbert Thurston y Andrew Shipman, «The Rosary», _The Catholic Encyclopedia_, vol. 13 (1912).
 - Gavin Ortlund, _What It Means to Be Protestant_ (2024); William Webster, _The Matthew 16 Controversy_ (1996).
+- Tertuliano, _Contra Praxeas_ 3; Eusebio, _Historia eclesiástica_ 5.28; Justino, _Primera Apología_ 26; Jerónimo, _Diálogo contra los luciferianos_ 19; Sócrates, _Historia eclesiástica_ 1.9; Concilio de Verona, _Ad abolendam_ (1184); IV Concilio de Letrán (1215), canon 3; Inocencio IV, _Ad extirpanda_ (1252); Concilio de Constanza (1415); Edicto de Worms (1521); Lutero, carta a Spalatin (febrero de 1520).

@@ -164,6 +164,53 @@ If an apostle who preached a different gospel would be accursed, then so is any 
 
 And if we follow the chain Rome actually has, it does not run back cleanly to the apostles. It runs through the popes Rome itself lists as valid: through the "pornocracy" of the tenth century, when the papacy was controlled by Theodora and Marozia, and Sergius III, John XI and John XII sat on the throne; through Benedict IX, who **sold** the papacy in 1045; through Alexander VI (Rodrigo Borgia), who bought his election and fathered children as a cardinal and as pope (see the **Church History** page). That is the real succession of the Roman papacy: a chain that passes through men who, by the apostles' own standard, had no part in the apostles' faith (1 Corinthians 6:9-10; Galatians 5:19-21).
 
+### "Only one Christianity until the Reformation"?
+
+Catholic apologists often say that for fifteen hundred years there was only one Church, the Catholic Church, until Luther divided it in 1517. History says otherwise. There were always Christians who did not belong to Rome, and Rome spent centuries silencing them. The apostles themselves expected it: "For there must be also heresies among you, that they which are approved may be made manifest among you" (1 Corinthians 11:19).
+
+**Rome itself was Monarchian**
+
+The first bishops of Rome whose beliefs we actually know were not Trinitarians. **Zephyrinus** (c. 199–217) confessed "one God, Jesus Christ," and **Callistus** (c. 217–222) taught that the Father and the Son are "one indivisible spirit" and called those who taught two divine persons "Ditheists" (Hippolytus, _Refutation_ 9.6-7; see the page **First Bishops of Rome**). And in those same years Tertullian, who wrote against the Monarchian **Praxeas**, admitted that the Monarchians were the majority:
+
+> "The simple, indeed, (I will not call them unwise and unlearned,) who always constitute **the majority of believers**, are startled at the dispensation (of the Three in One), on the ground that their very rule of faith withdraws them from the world's plurality of gods to the one only true God." (_Against Praxeas_ 3)
+
+**Many kinds of Christians in the early centuries**
+
+- **Monarchians** (Oneness): Noetus, Praxeas, Epigonus, Cleomenes, Sabellius and the bishops of Rome named above (late second to early third century). Their opponents called them "Patripassians" and later "Sabellians."
+- **Dynamic Monarchians** (adoptionists), who taught that Jesus was a man empowered by God: **Theodotus** of Byzantium, excommunicated by Victor of Rome about 190 (Eusebius, _Church History_ 5.28), and **Paul of Samosata**, bishop of Antioch, deposed in 268.
+- **Marcionites.** **Marcion** (in Rome about 140–144) rejected the Old Testament and its God and accepted as Scripture only an edited Luke and ten letters of Paul. His churches had their own bishops and spread widely; Justin says he had led "many of every nation" (_1 Apology_ 26).
+- **Gnostic groups** (Valentinians and others), with their own gospels and teachers.
+- **Montanists**, followers of the "New Prophecy" in Phrygia, North Africa and Rome; Tertullian joined them.
+- **Novatianists.** In 251 Novatian was elected a rival bishop of Rome; his church kept its own bishops in many cities for centuries.
+- **Donatists**, for a time probably the majority of Christians in North Africa (4th–5th centuries).
+- **Arians.** After Nicaea (325) Arian emperors ruled for decades, and Jerome wrote that "the whole world groaned, and was astonished to find itself Arian" (_Dialogue against the Luciferians_ 19). The Goths, Vandals and **Lombards** who took over the West were Arian Christians; the Visigoths of Spain became Catholic only in 589.
+- **The Church of the East**, which rejected the Council of Ephesus (431) and spread across Persia and India as far as China.
+- **The Oriental churches** (Coptic, Ethiopian, Armenian, Syriac), which rejected Chalcedon (451).
+- **The Eastern Orthodox**, separated from Rome since 1054.
+
+**Dissenters in the West before Luther**
+
+- **Peter of Bruys** rejected infant baptism, the Mass, prayers for the dead and the veneration of crosses; he was **burned** at Saint-Gilles about 1131. His follower **Henry of Lausanne** died in prison about 1148.
+- **Arnold of Brescia** preached against the wealth and worldly power of the clergy; he was **hanged and burned** in 1155, and his ashes were thrown into the Tiber.
+- **The Waldensians** (from about 1173), followers of Peter Valdes of Lyon, translated Scripture into the common language and sent out lay preachers. They were condemned in 1184, and in Italy were also called the "Poor Lombards." They were hunted for centuries and survived in the Alps.
+- **The Cathars** of southern France held an unbiblical dualist faith, but they too show there was no single Christianity. Innocent III called a crusade against them (the Albigensian Crusade, 1209–1229).
+- **John Wycliffe** (died 1384) in England translated the Bible into English and rejected transubstantiation and papal authority. His followers, the **Lollards**, were burned under the law _De heretico comburendo_ (1401).
+- **Jan Hus** in Bohemia preached against indulgences and the corruption of the clergy. He went to the Council of Constance under a promise of safe conduct from the emperor, and was **burned** on 6 July 1415; his companion **Jerome of Prague** was burned in 1416. Five crusades were launched against the Hussites (1420–1431), and all failed.
+
+(The **Huguenots**, the French Protestants, came after the Reformation began. When thousands of them were murdered in the St. Bartholomew's Day massacre of 1572, Pope Gregory XIII celebrated with a _Te Deum_ and had a medal struck.)
+
+**How Rome answered them**
+
+- **Burning the books.** Constantine ordered the writings of Arius burned and made hiding them a capital crime (Socrates, _Church History_ 1.9). Theodosius II ordered the books of Nestorius burned (435). The Council of Constance condemned Wycliffe's writings to the fire and ordered his bones dug up; in 1428 Pope Martin V had them exhumed, burned and thrown into a river. That is why we know most dissenters only through what their enemies wrote about them.
+- **Handing them over to be killed.** The Council of Verona (1184) ordered bishops to search out heretics and hand them to the secular power. The Fourth Lateran Council (1215, canon 3) gave those who fought heretics the same indulgence as crusaders to the Holy Land. Gregory IX founded the papal **Inquisition** (1231), and Innocent IV authorized **torture** (_Ad extirpanda_, 1252).
+- **Then claiming there had been no one else.** With the dissenters burned and their writings destroyed, it was easy to say that there had only ever been one Church.
+
+**Why Luther survived**
+
+Luther's message was not new; Luther himself wrote in 1520, after reading Hus, "we are all Hussites without knowing it." What was different was that he was **protected**. In 1521 the Edict of Worms declared him an outlaw whom anyone could kill and ordered his books burned. Hus had been given a safe conduct too, and was burned anyway. But Luther's prince, **Frederick the Wise**, Elector of Saxony, had him "kidnapped" on the road home and hidden in the Wartburg castle, where he translated the New Testament into German. The printing press then spread his writings faster than they could be burned. Without that prince, Luther would most likely have been burned like Hus, his books destroyed, and his name added to the list of "heretics" that Rome said had never really been the Church.
+
+The true church was never one visible institution with one headquarters. It has always been the people who keep the faith the apostles taught, whatever the powerful called them: "They went out from us, but they were not of us" (1 John 2:19) is said of those who leave the apostles' doctrine, not of those who refuse a bishop's.
+
 # 4. Paganism absorbed
 
 In 601 Pope Gregory the Great instructed missionaries in England not to destroy pagan temples but to sprinkle them with holy water, set up altars and relics in them, and replace the pagan sacrificial feasts with Christian festivals, so that the people would keep coming to "the places to which they have been accustomed" (Bede, _Ecclesiastical History_ 1.30). In 609 the Pantheon in Rome, the temple of all the gods, was consecrated as the church of **St. Mary and the Martyrs**. Statues, processions, patron saints for every trade and city, holy water and votive offerings (object or action dedicated to a saint, or sacred place to fulfill a vow) filled the space the old gods had occupied (see **Image veneration**).
@@ -523,3 +570,4 @@ Jesus gave Peter "the keys of the kingdom of heaven" (Matthew 16:19), and Peter 
 - _The Protoevangelium of James_ and _The Infancy Gospel of Thomas_ (_Ante-Nicene Fathers_, vol. 8); _Decretum Gelasianum_.
 - Herbert Thurston and Andrew Shipman, "The Rosary," _The Catholic Encyclopedia_, vol. 13 (1912).
 - Gavin Ortlund, _What It Means to Be Protestant_ (2024); William Webster, _The Matthew 16 Controversy_ (1996).
+- Tertullian, _Against Praxeas_ 3; Eusebius, _Church History_ 5.28; Justin, _1 Apology_ 26; Jerome, _Dialogue against the Luciferians_ 19; Socrates, _Church History_ 1.9; Council of Verona, _Ad abolendam_ (1184); Fourth Lateran Council (1215), canon 3; Innocent IV, _Ad extirpanda_ (1252); Council of Constance (1415); Edict of Worms (1521); Luther, letter to Spalatin (February 1520).

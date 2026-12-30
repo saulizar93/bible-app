@@ -1188,3 +1188,4 @@
 - 2026-12-29: arcaismos_kjv.py: 'begat' removed from the Genesis glossary; reran for Genesis + aplicar.py.
 - 2026-12-29: ediciones-manuales.json: Mateo 12:28 RVO reworded ('Pero si yo por el Espíritu de Dios echo fuera los demonios, entonces el reino de Dios ha llegado a vosotros.'), every word tagged; transform.py rebuilt.
 - 2026-12-29: ediciones-manuales.json: Mateo 12:29 RVO (hombre fuerte, bienes, ata, 'podrá' supplied in italics); transform.py rebuilt.
+- 2026-12-29: problems-with-catholicism.en/es.md section 3: new subsection 'Only one Christianity until the Reformation?' (Monarchian Rome + Tertullian Prax. 3; early groups; pre-Luther dissenters; book burning, Verona, Lateran IV, Inquisition; Luther protected by Frederick the Wise); sources line added.
