@@ -1189,3 +1189,5 @@
 - 2026-12-29: ediciones-manuales.json: Mateo 12:28 RVO reworded ('Pero si yo por el Espíritu de Dios echo fuera los demonios, entonces el reino de Dios ha llegado a vosotros.'), every word tagged; transform.py rebuilt.
 - 2026-12-29: ediciones-manuales.json: Mateo 12:29 RVO (hombre fuerte, bienes, ata, 'podrá' supplied in italics); transform.py rebuilt.
 - 2026-12-29: problems-with-catholicism.en/es.md section 3: new subsection 'Only one Christianity until the Reformation?' (Monarchian Rome + Tertullian Prax. 3; early groups; pre-Luther dissenters; book burning, Verona, Lateran IV, Inquisition; Luther protected by Frederick the Wise); sources line added.
+- 2026-12-29: problems-with-catholicism.en/es.md: Arians bullet now notes Constantine's deathbed baptism (337) by Eusebius of Nicomedia.
+- 2026-12-29: problems-with-catholicism.en/es.md: paragraph on house churches as a cause of early diversity (Rom 16:5 etc., 1 Cor 1:12, 15:12, Gal 1:6; Col 4:16).

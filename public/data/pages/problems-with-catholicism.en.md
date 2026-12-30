@@ -176,6 +176,8 @@ The first bishops of Rome whose beliefs we actually know were not Trinitarians. 
 
 **Many kinds of Christians in the early centuries**
 
+There is a simple reason for so much variety. The first Christians met in **homes**: "the church that is in their house" (Romans 16:5; also 1 Corinthians 16:19; Colossians 4:15; Philemon 2). There were no church buildings, no central headquarters and, for a long time, no collected New Testament in every congregation. Persecution often forced believers to meet quietly, and news travelled only as fast as a letter carried on foot or by ship. Each house church depended on whoever taught it, and over the years groups that rarely heard from one another drifted apart in doctrine and practice. The apostles' letters show it happening even in their lifetime: in Corinth some said "I am of Paul; and I of Apollos; and I of Cephas (_Peter_)" (1 Corinthians 1:12), some denied the resurrection (15:12), and the Galatians were "so soon removed… unto another gospel" (Galatians 1:6). The cure the apostles gave was not a central office but their own written teaching, to be read in every church (Colossians 4:16; 1 Thessalonians 5:27).
+
 - **Monarchians** (Oneness): Noetus, Praxeas, Epigonus, Cleomenes, Sabellius and the bishops of Rome named above (late second to early third century). Their opponents called them "Patripassians" and later "Sabellians."
 - **Dynamic Monarchians** (adoptionists), who taught that Jesus was a man empowered by God: **Theodotus** of Byzantium, excommunicated by Victor of Rome about 190 (Eusebius, _Church History_ 5.28), and **Paul of Samosata**, bishop of Antioch, deposed in 268.
 - **Marcionites.** **Marcion** (in Rome about 140–144) rejected the Old Testament and its God and accepted as Scripture only an edited Luke and ten letters of Paul. His churches had their own bishops and spread widely; Justin says he had led "many of every nation" (_1 Apology_ 26).
@@ -183,7 +185,7 @@ The first bishops of Rome whose beliefs we actually know were not Trinitarians. 
 - **Montanists**, followers of the "New Prophecy" in Phrygia, North Africa and Rome; Tertullian joined them.
 - **Novatianists.** In 251 Novatian was elected a rival bishop of Rome; his church kept its own bishops in many cities for centuries.
 - **Donatists**, for a time probably the majority of Christians in North Africa (4th–5th centuries).
-- **Arians.** After Nicaea (325) Arian emperors ruled for decades, and Jerome wrote that "the whole world groaned, and was astonished to find itself Arian" (_Dialogue against the Luciferians_ 19). The Goths, Vandals and **Lombards** who took over the West were Arian Christians; the Visigoths of Spain became Catholic only in 589.
+- **Arians.** Even **Constantine**, who called the Council of Nicaea, was baptized on his deathbed in 337 by **Eusebius of Nicomedia**, a leading supporter of Arius. After Nicaea (325) Arian emperors ruled for decades, and Jerome wrote that "the whole world groaned, and was astonished to find itself Arian" (_Dialogue against the Luciferians_ 19). The Goths, Vandals and **Lombards** who took over the West were Arian Christians; the Visigoths of Spain became Catholic only in 589.
 - **The Church of the East**, which rejected the Council of Ephesus (431) and spread across Persia and India as far as China.
 - **The Oriental churches** (Coptic, Ethiopian, Armenian, Syriac), which rejected Chalcedon (451).
 - **The Eastern Orthodox**, separated from Rome since 1054.
