@@ -520,7 +520,7 @@ declarado → traducido,"declarado,",traducido,,2
 declarado → traducido,"interpretado,","traducido,",,1
 doncella → joven,doncellas,jóvenes,,23
 doncella → joven,doncella,joven,,9
-edición manual,él,él,,8
+edición manual,él,él,,9
 edición manual,y,y,,7
 edición manual,pero,mas,,5
 edición manual,para,para,,4
@@ -549,6 +549,7 @@ edición manual,parecer,mostrar,,2
 edición manual,congojéis,preocupéis,,2
 edición manual,aquel hato,aquella piara|g34,,2
 edición manual,a la tierra,para la tierra|g1093,,2
+edición manual,"fuera,","afuera,",,2
 edición manual,"de jesucristo,","de jesús|g2424 el mesías,|g5547",,1
 edición manual,isaac:,isaac;,,1
 edición manual,hermanos:,hermanos;,,1
@@ -1261,6 +1262,22 @@ edición manual,malo,"malo,",,1
 edición manual,y él,pero|g1161 él|g3588,,1
 edición manual,adulterina,adúltera,,1
 edición manual,de jonás profeta.,del profeta|g4396 jonás.|g2495,,1
+edición manual,he aquí más,"he aquí,|g2400 uno mayor|g4119",,1
+edición manual,del austro,del sur,,1
+edición manual,vino,ella vino,,1
+edición manual,más,uno mayor,,1
+edición manual,ha salido,sale,,1
+edición manual,me volveré,volveré,,1
+edición manual,salí:,salí;,,1
+edición manual,"cuando viene,","cuando llega,",,1
+edición manual,adornada.,arreglada.,,1
+edición manual,son peores las cosas últimas del tal hombre que las primeras: así,el postrer estado|g2078 de aquel|g1565 hombre|g444 viene a ser|g1096 peor|g5501 que el primero.|g4413 así|g3779,,1
+edición manual,y estando él,mientras|g2089 él|g846,,1
+edición manual,hablando,hablaba,,1
+edición manual,"a las gentes,","a la|g3588 gente,|g3793",,1
+edición manual,que le querían hablar.,buscando|g2212 hablar|g2980 con él.|g846,,1
+edición manual,que te quieren hablar.,y quieren|g2212 hablar|g2980 contigo.|g4771,,1
+edición manual,hiciere,hace,,1
 edición manual,sirviéndole:,sirviéndole:|g1247,,1
 edición manual,"otra cosa, en legítima asamblea se pueda decidir.","otra cosa,|g2087 en|g1722 legítima|g1772 asamblea|g1577 se pueda decidir.|g1956",,1
 edición manual,con la cual nos hizo aceptos en el amado:,con|g1722 la cual|g3739 nos|g1473 hizo aceptos|g5487 en|g1722 el amado:|g25,,1
@@ -4532,6 +4549,8 @@ token sin texto,es:,,el número Strong se perdió en este versículo,1
 token sin texto,es en los,,el número Strong se perdió en este versículo,1
 token sin texto,mas,,el número Strong se perdió en este versículo,1
 token sin texto,los gentiles.,,el número Strong se perdió en este versículo,1
+token sin texto,que las,,el número Strong se perdió en este versículo,1
+token sin texto,que te,,el número Strong se perdió en este versículo,1
 token sin texto,sirviéndole:,,el número Strong se perdió en este versículo,1
 token sin texto,en,,el número Strong se perdió en este versículo,1
 vianda → comida,vianda,comida,,16

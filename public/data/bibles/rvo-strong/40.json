@@ -410,16 +410,16 @@
       "Entonces respondieron algunos de los escribas y de los Fariseos, diciendo: Maestro, deseamos ver de ti señal.",
       "Pero Él respondió, y les dijo: La generación mala y adúltera demanda señal; mas señal no le será dada, sino la señal del profeta Jonás.",
       "Porque como estuvo Jonás en el vientre de la ballena tres días y tres noches, así estará el Hijo del hombre en el corazón de la tierra tres días y tres noches.",
-      "Los hombres de Nínive se levantarán en el juicio con esta generación, y la condenarán; porque ellos se arrepintieron a la predicación de Jonás; y he aquí más que Jonás en este lugar.",
-      "La reina del Austro se levantará en el juicio con esta generación, y la condenará; porque vino de los fines de la tierra para oir la sabiduría de Salomón: y he aquí más que Salomón en este lugar.",
-      "Cuando el espíritu inmundo ha salido del hombre, anda por lugares secos, buscando reposo, y no lo halla.",
-      "Entonces dice: Me volveré a mi casa de donde salí: y cuando viene, la halla desocupada, barrida y adornada.",
-      "Entonces va, y toma consigo otros siete espíritus peores que él, y entrados, moran allí; y son peores las cosas últimas del tal hombre que las primeras: así también acontecerá a esta generación mala.",
-      "Y estando él aún hablando a las gentes, he aquí su madre y sus hermanos estaban fuera, que le querían hablar.",
-      "Y le dijo uno: He aquí tu madre y tus hermanos están fuera, que te quieren hablar.",
-      "Y respondiendo él al que le decía esto, dijo: ¿Quién es mi madre y quiénes son mis hermanos?",
+      "Los hombres de Nínive se levantarán en el juicio con esta generación, y la condenarán; porque ellos se arrepintieron a la predicación de Jonás; y he aquí, uno mayor que Jonás en este lugar.",
+      "La reina del Sur se levantará en el juicio con esta generación, y la condenará; porque ella vino de los fines de la tierra para oir la sabiduría de Salomón: y he aquí uno mayor que Salomón en este lugar.",
+      "Cuando el espíritu inmundo sale del hombre, anda por lugares secos, buscando reposo, y no lo halla.",
+      "Entonces dice: Volveré a mi casa de donde salí; y cuando llega, la halla desocupada, barrida y arreglada.",
+      "Entonces va, y toma consigo otros siete espíritus peores que él, y entrados, moran allí; y el postrer estado de aquel hombre viene a ser peor que el primero. Así también acontecerá a esta generación mala.",
+      "Mientras Él aún hablaba a la gente, he aquí su madre y sus hermanos estaban afuera, buscando hablar con Él.",
+      "Y le dijo uno: He aquí tu madre y tus hermanos están afuera, y quieren hablar contigo.",
+      "Y respondiendo Él al que le decía esto, dijo: ¿Quién es mi madre y quiénes son mis hermanos?",
       "Y extendiendo su mano hacia sus discípulos, dijo: He aquí mi madre y mis hermanos.",
-      "Porque todo aquel que hiciere la voluntad de mi Padre que está en los cielos, ese es mi hermano, y hermana, y madre."
+      "Porque todo aquel que hace la voluntad de mi Padre que está en los cielos, ese es mi hermano, y hermana, y madre."
     ],
     "13": [
       "Y aquel día, saliendo Jesús de casa, se sentó junto a la mar.",
@@ -37610,11 +37610,11 @@
           "g": "και"
         },
         {
-          "t": "he aquí",
+          "t": "he aquí,",
           "s": "G2400"
         },
         {
-          "t": "más",
+          "t": "uno mayor",
           "s": "G4119",
           "m": "A-NSN-C",
           "g": "πλειον"
@@ -37646,7 +37646,7 @@
           "g": "βασιλισσα"
         },
         {
-          "t": "del Austro",
+          "t": "del Sur",
           "s": "G3558",
           "m": "N-GSM",
           "g": "νοτου"
@@ -37716,7 +37716,7 @@
           "g": "οτι"
         },
         {
-          "t": "vino",
+          "t": "ella vino",
           "s": "G2064",
           "m": "V-2AAI-3S",
           "g": "ηλθεν"
@@ -37792,7 +37792,7 @@
           "s": "G2400"
         },
         {
-          "t": "más",
+          "t": "uno mayor",
           "s": "G4119",
           "m": "A-NSN-C",
           "g": "πλειον"
@@ -37840,7 +37840,7 @@
           "g": "ακαθαρτον"
         },
         {
-          "t": "ha salido",
+          "t": "sale",
           "s": "G1831",
           "m": "V-2AAS-3S",
           "g": "εξελθη"
@@ -37926,7 +37926,7 @@
           "g": "λεγει"
         },
         {
-          "t": "Me volveré",
+          "t": "Volveré",
           "s": "G1994",
           "m": "V-FAI-1S",
           "g": "επιστρεψω"
@@ -37954,7 +37954,7 @@
           "g": "οθεν"
         },
         {
-          "t": "salí:",
+          "t": "salí;",
           "s": "G1831",
           "m": "V-2AAI-1S",
           "g": "εξηλθον"
@@ -37966,7 +37966,7 @@
           "g": "και"
         },
         {
-          "t": "cuando viene,",
+          "t": "cuando llega,",
           "s": "G2064",
           "m": "V-2AAP-NSN",
           "g": "ελθον"
@@ -37996,7 +37996,7 @@
           "g": "και"
         },
         {
-          "t": "adornada.",
+          "t": "arreglada.",
           "s": "G2885",
           "m": "V-RPP-ASM",
           "g": "κεκοσμημενον"
@@ -38092,23 +38092,13 @@
           "g": "και"
         },
         {
-          "t": "son",
-          "s": "G1096",
-          "m": "V-PNI-3S",
-          "g": "γινεται"
-        },
-        {
-          "t": "peores",
-          "s": "G4191"
-        },
-        {
-          "t": "las cosas últimas",
+          "t": "el postrer estado",
           "s": "G2078",
           "m": "A-NPN-S",
           "g": "εσχατα"
         },
         {
-          "t": "del tal",
+          "t": "de aquel",
           "s": "G1565",
           "m": "D-GSM",
           "g": "εκεινου"
@@ -38120,17 +38110,25 @@
           "g": "ανθρωπου"
         },
         {
-          "t": "que las",
-          "s": "G3588"
+          "t": "viene a ser",
+          "s": "G1096",
+          "m": "V-PNI-3S",
+          "g": "γινεται"
         },
         {
-          "t": "primeras:",
+          "t": "peor",
+          "s": "G5501",
+          "m": "A-NPN",
+          "g": "χειρονα"
+        },
+        {
+          "t": "que el primero.",
           "s": "G4413",
           "m": "A-GPN-S",
           "g": "πρωτων"
         },
         {
-          "t": "así",
+          "t": "Así",
           "s": "G3779",
           "m": "ADV",
           "g": "ουτως"
@@ -38166,13 +38164,13 @@
       ],
       [
         {
-          "t": "Y",
-          "s": "G2532",
-          "m": "CONJ",
-          "g": "και"
+          "t": "Mientras",
+          "s": "G2089",
+          "m": "ADV",
+          "g": "ετι"
         },
         {
-          "t": "estando él",
+          "t": "Él",
           "s": "G846",
           "m": "P-GSM",
           "g": "αυτου"
@@ -38184,17 +38182,17 @@
           "g": "ετι"
         },
         {
-          "t": "hablando",
+          "t": "hablaba",
           "s": "G2980",
           "m": "V-PAP-GSM",
           "g": "λαλουντος"
         },
         {
-          "t": "a las",
+          "t": "a la",
           "s": "G3588"
         },
         {
-          "t": "gentes,",
+          "t": "gente,",
           "s": "G3793",
           "m": "N-DPM",
           "g": "οχλοις"
@@ -38238,28 +38236,28 @@
           "g": "ειστηκεισαν"
         },
         {
-          "t": "fuera,",
+          "t": "afuera,",
           "s": "G1854",
           "m": "ADV",
           "g": "εξω"
         },
         {
-          "t": "que le",
-          "s": "G846",
-          "m": "P-DSM",
-          "g": "αυτω"
-        },
-        {
-          "t": "querían",
+          "t": "buscando",
           "s": "G2212",
           "m": "V-PAP-NPM",
           "g": "ζητουντες"
         },
         {
-          "t": "hablar.",
+          "t": "hablar",
           "s": "G2980",
-          "m": "V-AAN",
-          "g": "λαλησαι"
+          "m": "V-PAP-GSM",
+          "g": "λαλουντος"
+        },
+        {
+          "t": "con Él.",
+          "s": "G846",
+          "m": "P-GSM",
+          "g": "αυτου"
         }
       ],
       [
@@ -38322,26 +38320,28 @@
           "g": "εστηκασιν"
         },
         {
-          "t": "fuera,",
+          "t": "afuera,",
           "s": "G1854",
           "m": "ADV",
           "g": "εξω"
         },
         {
-          "t": "que te",
-          "s": "G4671"
-        },
-        {
-          "t": "quieren",
+          "t": "y quieren",
           "s": "G2212",
           "m": "V-PAP-NPM",
           "g": "ζητουντες"
         },
         {
-          "t": "hablar.",
+          "t": "hablar",
           "s": "G2980",
           "m": "V-AAN",
           "g": "λαλησαι"
+        },
+        {
+          "t": "contigo.",
+          "s": "G4771",
+          "m": "P-2GS",
+          "g": "σου"
         }
       ],
       [
@@ -38358,7 +38358,7 @@
           "g": "αποκριθεις"
         },
         {
-          "t": "él",
+          "t": "Él",
           "s": "G3588",
           "m": "T-NSM",
           "g": "ο"
@@ -38530,7 +38530,7 @@
           "g": "αν"
         },
         {
-          "t": "hiciere",
+          "t": "hace",
           "s": "G4160",
           "m": "V-AAS-3S",
           "g": "ποιηση"
